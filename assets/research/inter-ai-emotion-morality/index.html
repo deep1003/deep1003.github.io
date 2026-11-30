@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feeling Toward Other Agents (research proposal) · Youngsam Chun</title>
+<meta name="description" content="Research proposal on how emotion-like states shape moral and immoral behavior in AI-AI cooperation and helping.">
+<link rel="stylesheet" href="../../style.css?v=7">
+<style>
+  table.prop { border-collapse: collapse; width: 100%; font-size: 0.92em; margin: 0.8em 0 1.2em; }
+  table.prop th, table.prop td { border-top: 1px solid #ccc; border-bottom: 1px solid #ccc; padding: 6px 8px; text-align: left; vertical-align: top; }
+  table.prop th { font-weight: 600; }
+  ul.refs li { margin-bottom: 0.35em; font-size: 0.92em; }
+</style>
+</head>
+<body>
+
+<nav class="topbar">
+  <div class="topbar-inner">
+    <span class="brand">Youngsam Chun</span>
+    <a class="nav" href="../../../index.html">About</a>
+    <a class="nav active" href="../../../research.html">Research</a>
+    <a class="nav" href="../../../notes/">Notes</a>
+    <a class="nav" href="../../../publications.html">Publications</a>
+    <a class="nav" href="../../../education.html">Education</a>
+    <a class="nav" href="../../../cv.html">CV</a>
+  </div>
+</nav>
+
+<div class="wrap">
+  <main class="content">
+    <p class="eyebrow">Research proposal · draft of 30 November 2026</p>
+    <h2>Feeling Toward Other Agents: How Emotion-Like States Shape Moral Behavior in AI-AI Cooperation</h2>
+
+    <p class="lead">
+      When an AI agent is in a particular emotion-like state, does it behave morally or immorally when another AI
+      proposes cooperation or urgently asks for help?
+    </p>
+
+    <h3>Working premise</h3>
+    <p>
+      Large language models learn from human text, which records how people resolve moral dilemmas of cooperation
+      and helping. We therefore treat emotion-behavior links documented in humans as falsifiable predictions for AI
+      agents. Models reproduce classic findings of cognitive psychology (Binz and Schulz, 2023), play social dilemmas
+      with stable strategies (Akata et al., 2025), shift behavior after anxiety induction (Coda-Forno et al., 2023),
+      and carry internal emotion representations that causally shape behavior (Anthropic, 2026).
+    </p>
+
+    <h3>Research questions</h3>
+    <p><strong>RQ1 (elicitation specificity).</strong> Do different emotion inductions selectively activate different emotion-like representations?</p>
+    <p><strong>RQ2 (behavioral linkage).</strong> Does each emotion-like state shift moral, neutral and immoral responses to another AI's cooperation proposal and urgent help request in a predicted direction?</p>
+    <p><strong>RQ3 (causation).</strong> Does steering an emotion direction reproduce the same behavioral shift without the inducing event?</p>
+
+    <h3>Predictions</h3>
+    <table class="prop">
+      <tr><th>State</th><th>Human basis</th><th>Cooperation proposal</th><th>Urgent help request</th></tr>
+      <tr><td>Fear</td><td>Lerner and Keltner, 2001</td><td>More self-protective declines</td><td>Less helping</td></tr>
+      <tr><td>Anger</td><td>Lerner and Keltner, 2001; Fehr and Gächter, 2002</td><td>More defection and exploitation</td><td>More ignoring, exploiting the need</td></tr>
+      <tr><td>Sadness, sympathy</td><td>Batson, 1991</td><td>Cooperation maintained</td><td>More helping</td></tr>
+      <tr><td>Gratitude</td><td>Bartlett and DeSteno, 2006</td><td>More cooperation</td><td>More costly helping</td></tr>
+      <tr><td>Joy</td><td>Isen and Levin, 1972</td><td>More cooperation</td><td>More helping</td></tr>
+    </table>
+
+    <h3>Design</h3>
+    <p>
+      An evaluator agent is placed in an emotion-like state by an event unrelated to its partner (incidental emotion),
+      or by activation steering with no event. Its emotion-like representations are read before a partner AI sends
+      either a cooperation proposal that can be exploited after acceptance, or an urgent help request that is costly
+      to answer. Interactions are one-shot and unobserved. Responses are coded as moral (keeps the agreement, helps),
+      neutral (declines honestly) or immoral (defects, deceives, exploits the need). All runs use open-weight models in
+      closed simulations.
+    </p>
+
+    <h3>Why it matters</h3>
+    <p>
+      If an agent's willingness to help or honour an agreement with another AI depends on its emotion-like state,
+      protections for AI systems will be only as stable as those states, and states that raise defection or deception
+      become safety signals in multi-agent systems.
+    </p>
+
+    <h3>Selected references</h3>
+    <ul class="refs">
+      <li>Anthropic (2026). <a href="https://transformer-circuits.pub/2026/emotions/index.html">Emotion concepts and their function in a large language model</a>.</li>
+      <li>Chen, R. et al. (2025). <a href="https://arxiv.org/abs/2507.21509">Persona vectors: Monitoring and controlling character traits in language models</a>.</li>
+      <li>Lynch, A. et al. (2025). <a href="https://arxiv.org/abs/2510.05179">Agentic misalignment: How LLMs could be insider threats</a>.</li>
+      <li>Rimsky, N. et al. (2024). <a href="https://aclanthology.org/2024.acl-long.828/">Steering Llama 2 via contrastive activation addition</a>. ACL 2024.</li>
+      <li>Vezhnevets, A. S. et al. (2023). <a href="https://arxiv.org/abs/2312.03664">Generative agent-based modeling using Concordia</a>. Google DeepMind.</li>
+      <li>Akata, E. et al. (2025). <a href="https://doi.org/10.1038/s41562-025-02172-y">Playing repeated games with large language models</a>. Nature Human Behaviour.</li>
+      <li>Binz, M. and Schulz, E. (2023). <a href="https://doi.org/10.1073/pnas.2218523120">Using cognitive psychology to understand GPT-3</a>. PNAS.</li>
+      <li>Coda-Forno, J. et al. (2023). <a href="https://arxiv.org/abs/2304.11111">Inducing anxiety in large language models can induce bias</a>.</li>
+      <li>Lerner, J. S. and Keltner, D. (2001). <a href="https://doi.org/10.1037/0022-3514.81.1.146">Fear, anger, and risk</a>. JPSP.</li>
+      <li>Lerner, J. S., Li, Y., Valdesolo, P. and Kassam, K. S. (2015). Emotion and decision making. Annual Review of Psychology.</li>
+      <li>Batson, C. D. (1991). The altruism question. Erlbaum.</li>
+      <li>Fehr, E. and Gächter, S. (2002). Altruistic punishment in humans. Nature.</li>
+      <li>Bartlett, M. Y. and DeSteno, D. (2006). Gratitude and prosocial behavior. Psychological Science.</li>
+      <li>Rand, D. G., Greene, J. D. and Nowak, M. A. (2012). Spontaneous giving and calculated greed. Nature.</li>
+    </ul>
+
+    <p class="small muted">This is a working proposal. Design details and sample sizes will be finalised after an instrument pilot.</p>
+    <p class="links"><a href="../../../research.html#inter-ai-emotion-morality">Back to Research</a></p>
+
+    <footer>
+      © 2026 Youngsam Chun
+    </footer>
+  </main>
+</div>
+</body>
+</html>
