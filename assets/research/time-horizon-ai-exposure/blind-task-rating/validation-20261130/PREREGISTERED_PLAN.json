@@ -1,0 +1,23 @@
+{
+  "n_sampled": 320,
+  "occupations": 80,
+  "per_occupation": 4,
+  "seed": 202611302,
+  "primary_margin": 0.05,
+  "sensitivity_margins": [
+    0.025,
+    0.1
+  ],
+  "difference_tests": "paired mean differences with occupation-clustered CR1 standard errors, t G-1, Holm across3pairs",
+  "equivalence_tests": "paired TOST, same clustered SE, Bonferroni alpha .05/3 across3pair-specific claims; all3pairs required for overall mean equivalence",
+  "agreement": "exact beta agreement, nominal Cohen kappa, task-level MAE, not just means",
+  "variance": "sample n-1 descriptive variance; paired cluster bootstrap intervals for variance differences, exploratory",
+  "missing": "new U excluded from all3paired primary summaries; report U rate and worst-case mean bounds; no zero fill",
+  "power": "pilot paired SD up to.327; zero-bias TOST normal approximation80% power, perpair Bonferroni, design_effect1.5 assumed, not empirical; about746rateable tasks for margin.05;320stage1sample not powered to establish narrow equivalence",
+  "stopping": "fixed320 stage1 analysis; no extra sampling based on p-values in this run; full confirmatory sample requires a separately fixed plan",
+  "scope": "sourceEnglishO*NET; all listed occupation tasks context; existing33occupations excluded; no Korean direct-label comparison",
+  "blinding": "labels hidden for new task sample; prior aggregate findings known same conversation, not fresh independent judge",
+  "new_judge": "current conversational Codex; user-designated GPT-6.1 Sol, exact runtime version not independently verified",
+  "source_sha256": "094378905e1f3349e50a9a83dc69643a2ef227954d611c8316a46da08cb3d8de",
+  "blind_sha256": "88ebf6798032ff8994903b00b84548c81aa11b51d894baeb747a9eaa1067044c"
+}

@@ -1,0 +1,48 @@
+{
+  "exclude_known_rubric_example_R096": {
+    "n": 253,
+    "pairs": [
+      {
+        "pair": "human-gpt4",
+        "mean": -0.023715415019762844,
+        "cluster_se": 0.015512823082520576,
+        "p_unadjusted": 0.13042129544380993
+      },
+      {
+        "pair": "human-codex",
+        "mean": 0.09486166007905138,
+        "cluster_se": 0.019314683671464633,
+        "p_unadjusted": 4.963825467949342e-06
+      },
+      {
+        "pair": "gpt4-codex",
+        "mean": 0.11857707509881422,
+        "cluster_se": 0.01597304053512208,
+        "p_unadjusted": 1.2992648736950014e-10
+      }
+    ]
+  },
+  "unique_task_texts": {
+    "n": 253,
+    "pairs": [
+      {
+        "pair": "human-gpt4",
+        "mean": -0.025691699604743084,
+        "cluster_se": 0.015598376869103443,
+        "p_unadjusted": 0.10361802062486028
+      },
+      {
+        "pair": "human-codex",
+        "mean": 0.09090909090909091,
+        "cluster_se": 0.01914185604510489,
+        "p_unadjusted": 9.268577042254749e-06
+      },
+      {
+        "pair": "gpt4-codex",
+        "mean": 0.116600790513834,
+        "cluster_se": 0.0157232857335104,
+        "p_unadjusted": 1.3444742452736116e-10
+      }
+    ]
+  }
+}
