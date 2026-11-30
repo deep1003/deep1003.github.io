@@ -224,6 +224,82 @@
 <div class="btr-downloads"><a href="blind-task-rating/validation-20261130/REPORT_KO.html" target="_blank" rel="noopener">상세 보고서</a><a href="blind-task-rating/validation-20261130/summary.csv" download>평균·분산 CSV</a><a href="blind-task-rating/validation-20261130/all320_joined.csv" download>320개 과업별 판단 CSV</a><a href="blind-task-rating/validation-20261130/statistics.json" download>검정·보류·표본 규모 JSON</a><a href="blind-task-rating/validation-20261130/PREREGISTERED_PLAN.json" download>평가 전 고정한 로컬 분석 계획</a><a href="blind-task-rating/v1/RUBRIC_KO.md" download>이전 rubric v1.0</a></div>
 <p class="small">방법 근거 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5502906/" target="_blank" rel="noopener">Lakens (2017), Equivalence Tests</a>. 원고와 기존 홈페이지 분석 수치는 변경하지 않았습니다.</p>
 </details>
+<details id="e-robustness-2026" lang="ko"><summary>강건성 점검과 한계 · 내용 노출(e)의 전이 타당성·시점 강건성과 완료 곡선(p)의 전이 가정 (Robustness checks and limitations)</summary>
+<style>#e-robustness-2026 table{border-collapse:collapse;font-size:15px;margin:10px 0}#e-robustness-2026 td,#e-robustness-2026 th{border-bottom:1px solid #e3e6ea;padding:6px 10px;text-align:right;white-space:nowrap}#e-robustness-2026 td:first-child,#e-robustness-2026 th:first-child{text-align:left;white-space:normal}#e-robustness-2026 h4{margin:18px 0 6px}</style>
+<p><strong>2026년 11월 30일 · 투고 원고 외 추가 검증.</strong> THAIE는 과업 단위 내용 노출(e, Eloundou β의 한국어 전이 추정치)과 완료 계수(p, METR 완료 곡선)의 곱이다. 아래 점검 1~2와 4는 e에 관한 가정을, 점검 3은 p의 전이 가정을 검증한다. 첫째, 영어 O*NET 평정을 임베딩 회귀로 한국어 과업 문장에 옮긴 값이 타당한가(전이 타당성, transfer validity). 둘째, 2023년 평가 시점에 고정한 e가 이후 역량 변화에도 유효한가(시점 강건성, temporal robustness). 원고의 분석 수치는 변경하지 않았다.</p>
+
+<h4>설계(Design)</h4>
+<ul>
+<li><strong>평정 절차.</strong> 단일 평정 모델(Claude Opus 5.5)을 배치마다 독립된 새 맥락에서 실행하는 블라인드 평정(blind rating)을 사용했다. 평정자에게는 사전 고정한 rubric과 과업 패킷만 제공하고, 기존 e·원 라벨·이전 판단·고용 결과는 제공하지 않았다. 계획·패킷·판단 파일은 해시로 사전 고정(pre-registration with hash locks)한 뒤 점수와 결합했다.</li>
+<li><strong>표본.</strong> 162개 직업 전체를 포괄하는 층화 표본(직업당 사전 항목 최대 3개, 항목당 문장 최대 2개, 951문장, 포함확률 기록), 원 라벨이 있는 영어 O*NET 과업 320개, 이전 예비감사 문항 151개, 한국어 문장의 영어 번역 150개를 사용했다.</li>
+<li><strong>추정.</strong> 평균 차이는 직업 군집 강건 표준오차(CR1)로 추정했다. 보류(U)는 0으로 대체하지 않고 완전 사례 분석과 경계 범위(bounds)를 함께 보고했다.</li>
+</ul>
+
+<h4>점검 1. 전이 타당성(Transfer validity)</h4>
+<p>한국어 직접 평정은 전이 e보다 평균 0.113 낮았다(95% CI −0.133~−0.093). 이 차이를 세 원천으로 분해했다.</p>
+<table><thead><tr><th>비교</th><th>평균 차이</th><th>95% CI</th></tr></thead><tbody>
+<tr><td>평정자 엄격성: 영어 원 과업, 직접 평정 − 원 인간·GPT-4 평균</td><td>−0.075</td><td>[−0.115, −0.035]</td></tr>
+<tr><td>언어 효과: 같은 문장의 영어 번역 − 한국어 원문</td><td>+0.004</td><td>[−0.028, +0.035]</td></tr>
+<tr><td>전이 관련 잔차: 한국어 차이 − 평정자 엄격성</td><td>−0.038</td><td>SE 0.025, p ≈ 0.12</td></tr>
+</tbody></table>
+<p>차이의 대부분은 전이 오류가 아니라 평정자 엄격성(rater stringency)으로 설명되며, 언어 효과는 관측되지 않았다(일치율 89%, Cohen κ = 0.75). 전이 관련 잔차는 0과 구별되지 않는다. 불일치는 전이 e가 0.05~0.30인 구간에 집중되며, 이 구간 문장은 직접 평정에서 대부분 E0로 판정되었다. 이는 연속 예측값을 산출하는 릿지 회귀의 수축(shrinkage) 특성과 정합적이다. 같은 항목 및 같은 직업 내 문장 간 차이의 상관은 0.06~0.07로 작아 군집에 따른 설계효과(design effect)는 제한적이다.</p>
+
+<h4>점검 2. 시점 강건성(Temporal robustness)</h4>
+<p>같은 평정자가 같은 1,271개 과업을 2023년 기능 조건과 2026년 기능 조건으로 평정한 대응 비교(paired comparison)이다. 2026 조건은 범주 구조(E0=0, E1=1, E2=0.5)를 유지하되, E2를 배포된 에이전트형 AI 기능(도구·API 호출, 웹 검색, 코드 실행, GUI 조작, 다형식 파일 처리 등)으로 확장하고, 이미지 이해는 E1, 이미지 생성·편집은 E2로 판정했다. 물리적 행위(physical AI)는 제외했다.</p>
+<table><thead><tr><th>지표</th><th>영어 O*NET</th><th>한국어</th></tr></thead><tbody>
+<tr><td>β, 2023 조건</td><td>0.264</td><td>0.170</td></tr>
+<tr><td>β, 2026 조건</td><td>0.264</td><td>0.181</td></tr>
+<tr><td>변화(2026 − 2023), 95% CI</td><td>−0.007 [−0.034, +0.020]</td><td>+0.005 [−0.012, +0.021]</td></tr>
+<tr><td>규칙 변경 효과(이미지 이해의 E1 분류)</td><td>+0.007</td><td>+0.002</td></tr>
+<tr><td>실현된 E2 경로를 1로 가중한 상한 민감도</td><td>+0.045</td><td>+0.046</td></tr>
+</tbody></table>
+<ul>
+<li><strong>결과.</strong> 2026년 기능 조건으로 재평정해도 e는 통계적으로 의미 있게 변하지 않았다. 2023년 평정이 이미 도구(E2)와 이미지(E3, 분석 시 E2로 병합) 경로를 0.5로 포함했기 때문으로 해석된다.</li>
+<li><strong>이중 계산 점검(double counting).</strong> E2는 경로의 존재 여부만 판정하고 과업 길이는 판정에서 제외했다. e의 변화와 로그 수행시간의 상관은 0이었고(r = −0.004), 자율 실행 자체를 근거로 한 E2 판정은 없었다. 직업 THAIE의 GPT-4 → Claude Opus 4.6 변화(+0.130)를 2×2 Shapley 분해하면 범위 효과(extensive margin) +0.002, 신뢰도 효과(intensive margin) +0.129, 상호작용 +0.003이다.</li>
+<li><strong>해석.</strong> 2023년 이후의 역량 진보는 수행 가능한 과업 범위의 확대보다 장시간 과업의 완수 신뢰도 향상으로 나타났다. 따라서 e를 고정하고 p를 모델 세대별로 갱신하는 설계가 이 표본에서 지지된다. 남는 불확실성은 범위가 아니라 가중치이다. 2026년 E2 경로의 97~100%가 실제 배포 제품으로 실현된 것으로 판정되었으므로, 원 연구의 0.5 할인은 2026년 기준으로 보수적일 수 있다(상한 +0.05).</li>
+<li><strong>고용 분석과의 관계.</strong> 2026 조건의 e는 2023~2025 고용 결과에 대한 사후 정보 편향(look-ahead bias)을 피하기 위해 원고의 패널 검정에 사용하지 않았다. 원고의 검정은 e와 p를 모두 2023년 시점(GPT-4 horizon)으로 맞춘 설계이다.</li>
+</ul>
+
+<h4>점검 3. 완료 곡선(p)의 전이 가정(Transferability of the completion curve)</h4>
+<p>원고 패널 결과(전체 고용 −4.31, 30세 미만 −6.47 log points)를 동결 입력으로 재현한 뒤, GPT-4 기준 완료 곡선의 위치(50% horizon)와 기울기(κ)를 바꿔 같은 사양으로 재추정했다(상위 5분위 33개 직업).</p>
+<ul>
+<li><strong>위치 불변성(location invariance).</strong> GPT-4 horizon에서는 거의 모든 과업이 horizon보다 길어 완료 계수가 꼬리 구간(p ≈ (h/d)<sup>κ</sup>)에 놓인다. 따라서 h를 바꾸면 모든 직업 점수가 같은 비율로 변하고 표준화된 노출은 유지된다. METR 도메인별 horizon이 시사하는 범위(문서·추론형 0.4~0.8배, 시각적 컴퓨터 사용 0.01~0.03배)를 포함해 h를 0.01~2.5배로 바꿔도 추정치는 −4.28로 같았다.</li>
+<li><strong>기울기 의존성(slope dependence).</strong> κ를 METR 값(0.64)의 0.5~2배로 바꾸면 추정치는 −3.87~−4.29(p &lt; 0.001)로 유지된다. 0.25배(κ ≈ 0.16)에서는 −2.88(p = 0.017), κ = 0.10에서는 −2.28(p ≈ 0.10)로 약해지고, κ → 0에서는 Eloundou β의 결과(유의한 단절 없음)로 수렴한다.</li>
+<li><strong>외부 근거.</strong> METR 도메인 자료의 기울기는 대부분 0.5~1.0으로 소프트웨어 값과 비슷하다. 반면 Anthropic Economic Index의 과업별 성공률은 수행시간에 따라 거의 감소하지 않는다(등가 κ ≈ 0~0.15). 다만 이 성공은 사람이 개입한 대화에서 판정한 보조 성공(assisted success)으로, THAIE가 나타내려는 자율 완료(autonomous completion)와 구성개념이 다르다.</li>
+<li><strong>해석.</strong> 원고 결과는 곡선의 위치에는 강건하지만, 수행시간에 따른 완료 할인이 충분히 가파르다는 가정에 조건부이다. 이 가정은 자율 실행 벤치마크와 일치하고 보조 사용 자료와는 일치하지 않는다. 즉 결과는 THAIE를 자율 완료 가능성의 척도로 해석할 때 성립한다.</li>
+</ul>
+<h4>점검 4. 회귀 전이 모델의 강건성(Robustness of the regression transfer model)</h4>
+<p>한국어 과업 문장의 e 평균(0.275)은 미국 원 라벨 평균(0.328)보다 낮다. 이 차이가 임베딩 기반 릿지 회귀(BGE-M3, α = 0.3)라는 모델 선택에서 비롯되는지 점검했다. 저장된 임베딩과 학습 자료로 원 예측치를 정확히 재현한 뒤(최대 오차 10<sup>−16</sup>) 다음을 비교했다.</p>
+<table><thead><tr><th>점검</th><th>결과</th></tr></thead><tbody>
+<tr><td>언어 입력 효과: 같은 문장의 영어 번역 e − 한국어 e(150쌍)</td><td>−0.016 [−0.033, +0.001], r = 0.91</td></tr>
+<tr><td>보정(calibration), 영어: 원 라벨 ~ 교차검증 e</td><td>평균 차이 0.000, 기울기 1.07</td></tr>
+<tr><td>보정, 영어: 직접 평정 ~ 교차검증 e</td><td>평균 차이 −0.083, 기울기 1.10</td></tr>
+<tr><td>보정, 한국어: 직접 평정 ~ 전이 e</td><td>평균 차이 −0.113, 기울기 0.95</td></tr>
+<tr><td>인코더 민감도: Qwen3-Embedding-0.6B 사용 시 한국어 평균</td><td>0.300 (BGE-M3 0.275, r = 0.84)</td></tr>
+<tr><td>모델 형태: 다항 로지스틱 기대값 / 등위(isotonic) 재보정</td><td>0.250 / 0.266</td></tr>
+<tr><td>수축 진단: 미국 교차검증 예측의 평균·표준편차(원 라벨)</td><td>0.334·0.249 (0.328·0.319)</td></tr>
+</tbody></table>
+<ul>
+<li><strong>언어 입력.</strong> 같은 문장을 영어로 번역해 같은 모델에 넣으면 e가 오히려 약간 낮아진다. 한국어 입력이 e를 끌어내리지 않는다.</li>
+<li><strong>보정 동등성.</strong> 직접 평정 대비 e의 보정 기울기는 영어(1.10)와 한국어(0.95)가 비슷하고, 영어 교차검증 예측은 원 라벨 평균을 편향 없이 재현한다(차이 0.000). 회귀 모델은 두 언어에서 같은 방식으로 작동한다.</li>
+<li><strong>모델 의존성.</strong> 인코더와 모델 형태를 바꾸면 한국어 평균은 0.250~0.300 범위에서 움직인다. 모델 선택에 따른 불확실성은 약 ±0.025이며, 모든 사양에서 미국 평균보다 낮다.</li>
+<li><strong>수축.</strong> 릿지 예측은 평균을 보존하되 분산을 줄인다(표준편차 0.319 → 0.249). 이 효과는 낮은 노출 과업을 높게 예측하는 방향이므로 한국 평균을 낮추는 원인이 아니다.</li>
+<li><strong>해석.</strong> 한국 평균이 낮은 주된 원인은 과업 구성이다. 한국 직업사전 문장의 약 50%가 장치·기계 조작, 기능, 농림어업, 단순노무 대분류에 속하며(미국 대응 계열 약 30%), 이 계열의 평균 e는 0.13~0.16이다.</li>
+</ul>
+<h4>한계(Limitations)</h4>
+<ul>
+<li>평정자는 단일 언어 모델이며 독립된 다수 평정자 간 합의나 인간 정답(ground truth)이 아니다. 독립 맥락은 평정 간 정보 공유를 막지만 평정자 간 독립성을 보장하지 않는다.</li>
+<li>2026 조건을 평정한 평정자 자신이 2026년 모델이므로 에이전트 능력의 과대 또는 과소 평가 가능성을 배제할 수 없다. 영어 원 과업은 공개 자료라 평정자가 원 라벨을 기억했을 가능성도 있다.</li>
+<li>평정자는 원 라벨보다 일관되게 엄격했다(−0.075). 대응 비교는 이 편향을 상쇄하지만, 더 관대한 평정자에서 2026 조건의 변화가 더 클 가능성은 남는다.</li>
+<li>직업별 추정은 직업당 약 5개의 판정 문장에 근거하므로, 고노출 직업 내부의 순위 변화는 표집·평정 오차와 구별하기 어렵다. 같은 조건의 재평정에서도 라벨의 9~13%가 달라졌다.</li>
+<li>과업 구성 차이(한국 직업사전과 O*NET의 과업 범위 차이)는 식별하지 않았다.</li>
+<li>p의 점검은 GPT-4 기준 패널 결과에 한정되며, GPT-5 기준 한국·미국 예측 비교는 다시 계산하지 않았다. 과업 유형별로 서로 다른 곡선을 배정하는 혼합 사양은 수행하지 않았다. 비소프트웨어 직업 과업에서 자율 완료율과 수행시간을 함께 관측한 공개 자료는 확인되지 않았다(GDPval, Remote Labor Index는 과업 단위 자료 미공개).</li>
+<li>모델이 생성한 수행시간 추정치(d)의 타당성은 검증하지 않았다.</li>
+</ul>
+<p class="small">재현 자료: 평정 계획·rubric·블라인드 패킷·판단 잠금 파일과 분석 코드는 연구자 보관 폴더(83, 85)에 있다.</p>
+</details>
+
+
 </details>
 
 <p><em>E</em> is Eloundou β, the task-level exposure rating that THAIE weights; d̂ is predicted human task duration. H₅₀ and H₈₀ are the agent’s human-duration horizons at 50% and 80% success. Jₒ and Sⱼ count the entries in occupation o and tasks in entry j; 𝒥ₒ and 𝒮ⱼ denote those sets. Scores average tasks within entries, then entries within occupations.</p><p>For Eloundou β = 0.80, the 2025 GPT-5 curve gives THAIE ≈ 0.61 for a 50-minute task and 0.29 for a 400-minute task. With curve slope held fixed, longer agent horizons raise the weight assigned to longer tasks.</p><p>Unlike <a href="https://www.anthropic.com/research/labor-market-impacts">Anthropic’s usage-based exposure</a>, THAIE measures capability-constrained potential. Durations and transferred completion weights are estimates. The descriptive comparisons below use the 2025 reference; the Korean panel test uses the GPT-4 reference horizon.</p><div class="age-interpretation" id="external-validation-2025"><h3>What the measure adds</h3><p>Within the 33 highly exposed Korean occupations in the panel, a one-standard-deviation increase in THAIE is associated with a trend-adjusted post-2022 employment difference of <strong>−4.3 log points</strong>, whereas Eloundou β shows no significant break. The panel includes occupation and year fixed effects and an exposure-specific linear trend. This relative difference is distinct from aggregate occupational growth and does not identify an AI employment effect.</p><aside aria-labelledby="duration-evidence-heading" class="age-interpretation" id="duration-evidence"><h4 id="duration-evidence-heading">What the evidence supports</h4><p>The duration-only specification reproduces the main total-employment association within the highly exposed group. Squared and cubed completion weights also give similar estimates. These comparisons support the information supplied by task duration in this sample; they do not establish that METR’s logistic curve outperforms simpler duration measures.</p><p>THAIE’s contribution is a modular measurement framework that separates the original time-saving assessment from a duration-dependent completion constraint. It makes capability curves, curve slopes and completion criteria explicit so their consequences can be compared under the same task portfolio. The transferred factor remains a modelling assumption, not a validated workplace success probability.</p><p lang="ko"><strong>수행시간의 기여와 함수의 우월성은 구분합니다.</strong> 고노출 직업군의 전체 고용 연관은 수행시간만 사용해도 재현되며, 완료 계수를 제곱하거나 세제곱한 가중에서도 비슷한 결과가 나옵니다. 이는 이 표본에서 수행시간이 추가하는 정보를 뒷받침하지만, 로지스틱 함수가 더 단순한 시간 가중보다 우월함을 입증하지는 않습니다. THAIE의 기여는 기존 시간 단축 판정과 시간에 따른 완료 제약을 구분하고, 역량 곡선과 완료 기준의 선택을 명시적으로 비교할 수 있는 측정 틀입니다.</p></aside><p>Across the full 2013–2025 Korean period, exposed employment expanded as gains among workers aged 40 and over outweighed losses among workers under 30. Monitoring entry opportunities therefore matters even where total employment grows.</p><h3>Prediction in highly exposed occupations</h3><p>Under common controls, THAIE reduced cross-validated prediction error relative to Eloundou β by <strong>5.3% in Korea</strong> and <strong>8.2% in the United States</strong> within highly exposed occupations. Gains varied across partitions, and neither exposure model improved on the controls-only benchmark. This is conditional, exploratory evidence rather than general predictive superiority.</p><details><summary>Comparison conditions and results</summary><div class="table-wrap"><table><thead><tr><th>Country</th><th>Occupations</th><th>Eloundou β, MAE</th><th>THAIE, MAE</th><th>Error reduction</th></tr></thead><tbody><tr><td>Korea</td><td>27</td><td>11.06</td><td>10.47</td><td><strong>5.3%</strong></td></tr><tr><td>United States</td><td>22</td><td>18.81</td><td>17.26</td><td><strong>8.2%</strong></td></tr></tbody></table></div><p>April employment at ages 16+ in 2020–2025. The outcome is the 2022–2025 log change in employed persons. High exposure is the upper employment-weighted quintile of Eloundou β. Both models use the 2025 GPT-5 horizon framework, fixed 2020–2022 employment weights and the same five-fold occupation splits, controlling for 2020–2022 employment growth, log baseline employment and country-specific major occupational categories.</p><p>MAE is in log points; lower is better. Across 50 further partitions, THAIE improved MAE in 26 cases in Korea and 31 in the United States. Controls-only MAEs were lower at 8.64 and 16.12. This retrospective comparison is exploratory and uses shared training labels; it does not establish independent measurement validation, general predictive superiority or an AI employment effect. Industry-year shocks and population changes are not controlled here.</p><p>The US employment source is the <a href="https://www.census.gov/data/datasets/time-series/demo/cps/cps-basic.html">Basic Monthly Current Population Survey</a>. This common-window prediction check is separate from the Korean long-panel break estimate.</p></details></div></section><section class="story-opening" id="radar-2025"><p class="eyebrow">The exposure landscape</p><h2>AI exposure across selected occupations</h2><p>Panel a compares occupational scores under four model generations: GPT-4 (March 2023), Claude 3.7 Sonnet (February 2025), GPT-5 (August 2025) and Claude Opus 4.6 (February 2026). Panel b shows the task-level landscape under the GPT-5 horizon.</p><figure id="landscape-panel-a"><img alt="Panel a. Occupational exposure radar for 20 occupations, with GPT-4 (March 2023) in blue, Claude 3.7 Sonnet (February 2025) in orange, GPT-5 (August 2025) in green and Claude Opus 4.6 (February 2026) in purple, on the same raw score scale." fetchpriority="high" loading="eager" src="radar_four_generations/thaie_four_generations.png" width="2865" height="2637" style="display:block;width:100%;max-width:1000px;height:auto;margin:auto"/></figure><figure id="task-map-2025" style="margin:28px 0 0"><img alt="Panel b. Korean task landscape on a dark background; colour shows GPT-5 2025 AI exposure and height shows illustrative employment allocation." class="story-figure" loading="lazy" src="nature_landscape/panel_b_dark.png" style="display:block;width:100%;max-width:1100px;height:auto;margin:auto"/><figcaption><strong>The exposure landscape.</strong> <strong>a,</strong> The same 20 occupations and raw score scale. Blue denotes THAIE under GPT-4 (March 2023, H50 = 4.0 min), orange under Claude 3.7 Sonnet (February 2025, H50 = 60 min), green under GPT-5 (August 2025, H50 = 203 min) and purple under Claude Opus 4.6 (February 2026, H50 = 718.8 min). H50 is the 50 percent completion horizon published by METR. <strong>b,</strong> Task positions reflect embedding similarity; colour shows THAIE 2025 under the same GPT-5 horizon. Height allocates average 2023–2025 occupational employment across task statements and is not observed task-level employment. Human durations are estimated.</figcaption></figure></section><section id="explorer"><details><summary>Explore occupations, tasks and methods</summary><details id="data-explorer"><summary>Open the interactive occupation map and searchable task records</summary><section class="map-section" id="map"><p class="small">Use the map and search to inspect individual records. Model comparisons are optional; the main narrative uses the 2025 reference.</p><div class="section-head"><div><h3>Occupation map</h3></div><label class="model-control">Agent capability scenario<select id="model"><option value="gpt4_2023">GPT-4 · 2023 · 4 min</option><option value="claude37_2025">Claude 3.7 Sonnet · 2025 · 60 min</option><option selected="" value="gpt5_2025">GPT-5 · 2025 · 203 min</option><option value="opus46_2026">Claude Opus 4.6 · 2026 · 719 min</option></select></label></div>
