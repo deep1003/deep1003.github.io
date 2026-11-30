@@ -150,6 +150,113 @@
 <p><i>Z<sub>o</sub></i>는 표준화한 Λ<sub><i>o</i></sub>(<i>m</i><sub>0</sub>)(GPT-4) 또는 <i>X<sub>o</sub></i>입니다. θ는 노출별 선형 추세, β는 추세를 통제한 2022년 이후 수준 차이입니다. 2019~2021 고용으로 가중하고 직업 단위로 군집 표준오차를 씁니다. 상위 5분위 33개 직업에서 β̂ = −4.3 log points(×100)입니다. <i>Z<sub>o</sub></i>가 연속이고 비처치 집단이 없으므로 β는 인과 효과가 아닌 동조 변동입니다.</p></div>
 
 </div></details>
+<details id="blind-task-rating" class="blind-task-rating" lang="ko">
+<summary>블라인드 직접 평정 rubric과 입력·출력 양식 · Blind task-rating protocol and templates</summary>
+<style>.blind-task-rating{margin:20px 0;border:1px solid #d9dfd9;border-radius:8px;padding:16px 20px;background:#fff}.blind-task-rating>summary{font-weight:700;cursor:pointer;color:#174958}.blind-task-rating details{margin:14px 0;padding:12px 14px;border:1px solid #e0e7e8;border-radius:6px}.blind-task-rating summary{cursor:pointer}.blind-task-rating .btr-table{overflow-x:auto}.blind-task-rating table{border-collapse:collapse;width:100%;margin:12px 0}.blind-task-rating th,.blind-task-rating td{text-align:left;border-bottom:1px solid #dce4e7;padding:9px;vertical-align:top}.blind-task-rating th{background:#eef4f5}.blind-task-rating pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f7f8;padding:14px;border-radius:5px;font-size:14px;line-height:1.6}.blind-task-rating p,.blind-task-rating li{overflow-wrap:anywhere}.blind-task-rating h3,.blind-task-rating h4,.blind-task-rating h5{line-height:1.4}.blind-task-rating .btr-downloads{display:flex;flex-wrap:wrap;gap:10px 20px;margin:16px 0}@media(max-width:600px){.blind-task-rating{padding:12px}.blind-task-rating details{padding:10px}}</style>
+<p>Eloundou의 공개 기준을 바탕으로 기존 추정 점수를 숨기고 과업을 직접 평정하는 절차입니다. 직접 LLM 사용은 1, 추가 소프트웨어·이미지 기능이 필요한 경우는 0.5, 기준 미충족은 0으로 환산합니다. 모두 같은 품질에서 전체 시간을 절반 이상 줄일 수 있는지 판단하며, 정보 부족은 점수 결측으로 별도 기록합니다.</p>
+<p>아래 자료는 직접 평정을 위한 프로토콜과 재사용 양식입니다. 원 연구의 정확한 실험 복제는 아니며, 블라인드·맥락 확인·평정 보류 절차를 추가했습니다. 기존 추정치와 분석 결과를 변경하는 자료가 아닙니다.</p>
+<div class="btr-downloads"><a href="blind-task-rating/RUBRIC_KO.md" download>평정 rubric 다운로드 · Markdown</a><a href="blind-task-rating/blind_input_template.json" download>블라인드 입력 양식 · JSON</a><a href="blind-task-rating/rating_template.json" download>평정 출력 양식 · JSON</a></div>
+<details id="blind-rating-rubric"><summary>평정 rubric 전문 보기</summary><h3>Eloundou 공개 기준에 근거한 한국어 과업 블라인드 직접 평정 rubric v1.0</h3>
+<p>작성일 2026-11-30 용도 기존 추정 점수를 보지 않는 직접 LLM 평정. 기존 원고·홈페이지·분석은 변경하지 않는다.</p>
+<h4>1. 유지하는 기준</h4>
+<p>직업명이 아니라 대상 과업을 평가한다. 평균적인 숙련도의 종사자가 LLM 또는 LLM 기반 도구를 사용하여 같은 품질로 과업 수행시간을 절반 이상 줄일 수 있는지 분류한다. 실수형 절감률을 새로 추정하지 않는다.</p>
+<div class="btr-table"><table><thead><tr><th>라벨</th><th>판단</th><th>β 비교값</th></tr></thead><tbody><tr><td>E1</td><td>직접 LLM 사용으로 기준 충족</td><td>1</td></tr><tr><td>E2</td><td>직접 사용만으로는 부족하나 추가 LLM 기반 소프트웨어로 기준 충족</td><td>0.5</td></tr><tr><td>E3</td><td>이미지 이해·생성·편집 기능을 결합하는 경로로 기준 충족</td><td>0.5</td></tr><tr><td>E0</td><td>위 허용 조건에서도 기준을 충족하기 어렵다고 판단</td><td>0</td></tr></tbody></table></div>
+<p>0은 전혀 도움이 없다는 뜻이 아니고, 1은 완전 자동화 또는 100% 절감이 아니다. 0.5는 실제 절감률이 아니라 도구 결합 범주의 가중치다. E2와 E3를 함께 이용해도 점수를 더하지 않는다.</p>
+<p>정보가 부족하면 점수를 강제하지 않고 rating_status=insufficient_context, label=null, beta=null로 보류한다. 이는 새 노출 범주가 아니라 평가 완료 여부를 표시하는 품질관리 상태이다. 기존 범주로 평가를 완료한 문장에만 0·0.5·1을 부여한다.</p>
+<h4>2. 기능 범위</h4>
+<p>공개 Appendix A.1의 가정에 맞춰 텍스트·코드 입력 맥락 약 2,000단어, 입력으로 주어지지 않은 최근 정보에 대한 제약, 신체적 실행 능력의 부재를 유지한다. 과업에 명시된 기존 전산 도구와 일반적인 노트북 주변기기를 고려한다. 최신 모델·로봇·드론의 능력을 임의로 추가하지 않는다.</p>
+<p>직접 LLM 조건에 이미지 기능을 섞지 않는다. 이미지 경로에는 정지 이미지의 이해·설명·생성 기능을 고려하되 동영상 입력과 정밀 치수 측정을 당연히 가능하다고 가정하지 않는다.</p>
+<p>추가 소프트웨어는 이미 완성되어 있어야 하는 것은 아니다. 원 연구처럼 구체적으로 상상 가능한 LLM 기반 응용을 고려한다. 단, 어떤 연결·검색·처리 기능이 필요한지 설명한다. 불특정 만능 시스템을 가정하지 않는다.</p>
+<p>원문 E3 설명은 상당한 시간 단축이라는 표현을 쓰며 E1/E2처럼 50% 문턱을 반복하지 않는다. 본 실행안은 논문 3.3절의 공통 50% 정의에 맞추어 E3에도 같은 문턱을 적용한다. 이 해석을 원문 그대로의 문구라고 주장하지 않는다.</p>
+<h4>3. 평가 패킷과 블라인드</h4>
+<p>평가자에게 허용하는 정보</p>
+<ul><li>무작위 평가 ID</li><li>원 직업명과 직업 개요</li><li>대상 과업 원문</li><li>같은 직업사전 항목의 전체 수행직무와 대상 문장 위치</li><li>참조 문장의 원문, 출처와 확인 위치</li></ul>
+<p>숨겨야 할 정보</p>
+<ul><li>기존 추정치 e와 THAIE, 수행시간 예측치, 기존 순위·분위</li><li>고용·임금 등 분석 결과</li><li>이전 직접 평정 라벨·점수·근거</li><li>다른 평가자의 판단</li></ul>
+<p>실무 지침</p>
+<ol><li>데이터 준비 과정에서 기존 점수 열을 제거한 별도 파일을 만든다. CSS로 가리거나 동일 파일의 다른 열에 두는 것은 충분하지 않다.</li><li>예측 점수가 들어 있는 참조 파일은 평가자가 읽지 않는 별도 위치에 둔다.</li><li>모든 평가와 보류 상태를 저장하고 파일 해시로 고정한 뒤 참조 점수와 결합한다.</li><li>같은 대화에서 이미 점수와 이전 판단을 본 과업은 완전 블라인드 재평정이라고 부르지 않는다. 새 평가 맥락에 블라인드 패킷과 본 rubric만 제공하고 점수 파일 접근을 제한한다. 같은 모델을 쓰더라도 이전 결과가 전달되지 않게 한다.</li><li>모델의 판단은 독립 인간의 정답이 아니다. 모델명·버전·평가일·실행 조건 중 확인 가능한 것만 기록한다.</li></ol>
+<h4>4. 평가 절차</h4>
+<h5>A. 대상 과업의 경계부터 확인</h5>
+<p>전체 직업 설명은 문장을 해석하는 배경으로 사용한다. 직업 전체를 대신 평가하지 않는다.</p>
+<ul><li>과업이 끝났다고 볼 산출물 또는 상태는 무엇인가?</li><li>문서 작성만 하는가, 실제 조사·판단·작업까지 포함하는가?</li><li>앞뒤 문장과 참조 항목을 읽으면 경계가 명확해지는가?</li></ul>
+<p>&#x27;연구한다&#x27;, &#x27;관리한다&#x27; 같은 문장도 전체 맥락이 충분하면 평가한다. 맥락을 확인한 후에도 범주를 바꿀 핵심 정보가 없으면 보류한다. 불명확하다는 이유로 E0를 주지 않는다.</p>
+<h5>B. 도움과 기준 충족을 구분</h5>
+<p>먼저 AI가 도울 수 있는 부분과 반드시 사람이 해야 할 부분을 각각 한두 문장으로 기록한다. 도움 여부는 정성적 설명이며 별도 점수 척도로 만들지 않는다.</p>
+<p>그다음 같은 품질의 과업 전체에 대해 절반 이상 단축이 가능한지 판단한다. 초안·아이디어·설명을 생성할 수 있다는 사실만으로 E1을 부여하지 않는다. 입력 준비, 필요한 검토와 수정, 남는 현장 작업을 생략하지 않는다. 분 단위 시간을 반드시 추정하도록 요구하지도 않는다. 공개 연구처럼 잠재적 단축 여부에 대한 판단을 하되 그 근거를 제시한다.</p>
+<h5>C. 직접 LLM 경로</h5>
+<p>별도 LLM 응용 없이 직접 대화·텍스트·코드 생성으로 기준을 충족하면 E1이다. 코드 작성으로 기존 수작업을 줄이는 경우도 직접 경로 후보다. 실제 배포·권한·검증이 추가로 필요하면 그 부담을 고려한다.</p>
+<h5>D. 도구 결합 경로</h5>
+<p>직접 경로로는 부족하지만 구체적인 검색·기관 자료·장문 처리·업무 시스템 연동으로 기준을 충족하면 E2다. 이미지 기능이 기준 충족에 필요하면 E3로 기록한다. 도구 이름만 나열하거나 도구가 존재한다는 이유만으로 0.5를 부여하지 않는다.</p>
+<p>이미지 경로와 비이미지 소프트웨어 경로가 모두 가능하면 image_required 여부를 기록한다. E2/E3 우선순위는 본 운영 규칙으로 명시한다. 이미지가 필수면 E3, 이미지 없이 충족 가능한 소프트웨어 경로가 있으면 E2를 주 라벨로 기록한다. 어느 경우든 β는 0.5다.</p>
+<h5>E. E0 또는 보류</h5>
+<p>구체적인 도움은 있더라도 전체 과업의 절반 이상을 같은 품질로 줄이기 어렵다는 근거가 있으면 E0다. 반대로 어떤 경로가 기준을 충족하는지 판단할 맥락이 없으면 보류한다. 부정 판단과 정보 부재를 구분한다.</p>
+<h4>5. 기존 평정에서 발생한 오류를 막는 규칙</h4>
+<ul><li>&#x27;프로그램 입력&#x27;이라는 단어만으로 높은 점수를 주지 않는다. 선택·검증·전송·장비 조작 중 대상 범위를 확인한다.</li><li>이미 자동화됐다는 이유만으로 E0를 주지 않는다. 원 부록은 예약 업무를 기존 소프트웨어가 있는 경우에도 E2 예시로 제시한다. 구체적인 LLM 결합 경로를 따져야 한다.</li><li>물리적 직업이라고 문서 작성 과업까지 E0로 처리하지 않는다.</li><li>&#x27;기록한다&#x27;가 포함됐다는 이유로 실제 현장 조사 전체를 E1로 처리하지 않는다.</li><li>실제 대면·시연·신체 작업 요구를 고려하되, 대화가 포함된 모든 과업을 자동 E0로 처리하지 않는다. 원 부록에는 협상과 처방의 E2 예시도 있다.</li><li>&#x27;종합 평가&#x27;를 단순 요약과 동일시하지 않는다. 필수 전문 판단과 검증을 확인한다.</li><li>문맥에 없는 정리된 결과나 무료 데이터 준비를 가정하지 않는다.</li><li>낮은 확신으로 임의 점수를 채우지 않는다. 다만 실측 시간이 없다는 이유만으로 모든 과업을 보류하지 않는다. 잠재적 시간 단축의 합리적 범주 판단을 목표로 한다.</li></ul>
+<h4>6. 출력 형식</h4>
+<p>각 과업마다 아래 JSON을 출력한다.</p>
+<pre><code>{
+  &quot;blind_id&quot;: &quot;&quot;,
+  &quot;rating_status&quot;: &quot;rated 또는 insufficient_context&quot;,
+  &quot;label&quot;: &quot;E0 또는 E1 또는 E2 또는 E3 또는 null&quot;,
+  &quot;beta&quot;: null,
+  &quot;task_scope&quot;: &quot;전체 맥락에서 확인한 대상 과업의 범위&quot;,
+  &quot;ai_can_help_with&quot;: &quot;지원 가능한 부분 또는 확인하지 못함&quot;,
+  &quot;human_work_remaining&quot;: &quot;필수 인간 작업 및 검증&quot;,
+  &quot;direct_llm_meets_threshold&quot;: &quot;yes 또는 no 또는 unknown&quot;,
+  &quot;tool_assisted_meets_threshold&quot;: &quot;yes 또는 no 또는 unknown&quot;,
+  &quot;tools_needed&quot;: [],
+  &quot;image_required&quot;: false,
+  &quot;equivalent_quality_and_half_time_basis&quot;: &quot;도움 가능성과 구분한 판정 근거&quot;,
+  &quot;missing_information&quot;: [],
+  &quot;context_source_ids&quot;: []
+}</code></pre>
+<p>rated일 때만 label과 beta를 채운다. insufficient_context이면 두 값 모두 실제 JSON null을 사용한다. 이유는 간결하고 검토 가능하게 적는다. 숨겨진 내부 사고 과정의 출력을 요구하지 않는다.</p>
+<h4>7. 재사용할 평가자 지시문</h4>
+<p>당신은 Eloundou의 공개 기준에 근거하여 한국어 과업을 직접 분류하는 LLM 평가자다. 제공된 패킷에는 기존 추정 점수와 이전 판단이 없다. 해당 값을 추측하거나 찾지 말라.</p>
+<p>평균적인 숙련도의 종사자를 가정하고 원 직업 개요와 전체 수행직무를 읽되, 대상 문장이 정의하는 과업을 평가하라. 직접 텍스트·코드 LLM으로 동일 품질에서 전체 시간을 절반 이상 줄일 수 있으면 E1=1, 직접으로는 부족하지만 추가 LLM 소프트웨어 또는 이미지 기능으로 가능하면 E2/E3=0.5, 허용 경로로 기준을 충족하기 어렵다고 판단하면 E0=0을 부여하라. 불충분한 맥락 때문에 범주를 정할 수 없으면 insufficient_context로 보류하고 점수를 null로 남겨라.</p>
+<p>단순 도움 가능성과 절반 이상 시간 단축을 구분하라. 입력 준비·검증·수정과 남는 필수 작업을 고려하라. 기존 도구의 존재, 문서 작성이라는 표현, 직업의 일반적 성격만으로 범주를 결정하지 말라. 현재 최신 모델의 능력을 원 연구의 기능 범위에 임의로 추가하지 말라.</p>
+<p>본 rubric의 기능 범위·경계 규칙·출력 형식을 따르라. 구체적 시간 숫자를 발명하지 말고, 판단의 관찰 가능한 근거를 간단히 기록하라.</p>
+<h4>8. 집계와 검증</h4>
+<p>점수 맵은 E0=0, E1=1, E2=E3=0.5로 고정한다. 보류는 0으로 채우지 않고 별도 집계한다. 판정 가능률과 보류 사유를 함께 보고한다. 직업별 소수 과업의 평균을 직업 전체의 검증된 점수처럼 제시하지 않는다.</p>
+<p>평정 파일을 고정한 뒤에만 기존 추정치와 비교한다. 결과를 본 후 라벨을 맞추지 않는다. 맥락 보완으로 재평정할 때는 새 버전으로 저장하고 이전 판단도 남긴다. 단일 LLM 평정과의 차이는 정답 오차가 아니라 방법 간 불일치로 설명한다.</p>
+<h4>9. 공개 근거와 이번 운영상 추가 사항</h4>
+<p>근거</p>
+<ul><li>Eloundou et al., GPTs are GPTs, arXiv v5, 3.3절과 Appendix A.1</li></ul>
+<p>  <a href="https://arxiv.org/html/2303.10130v5" target="_blank" rel="noopener">https://arxiv.org/html/2303.10130v5</a></p>
+<ul><li>공식 점수 코드, script1의 alpha_score_map/beta_score_map/gamma_score_map</li></ul>
+<p>  <a href="https://github.com/openai/GPTs-are-GPTs/blob/main/code/gpts_are_gpts_script1.ipynb" target="_blank" rel="noopener">https://github.com/openai/GPTs-are-GPTs/blob/main/code/gpts_are_gpts_script1.ipynb</a></p>
+<ul><li>최종 공개 라벨 자료</li></ul>
+<p>  <a href="https://github.com/openai/GPTs-are-GPTs/blob/main/data/full_labelset.tsv" target="_blank" rel="noopener">https://github.com/openai/GPTs-are-GPTs/blob/main/data/full_labelset.tsv</a></p>
+<p>원문에서 가져온 것은 시간 단축·동일 품질 기준, 기능 가정, E0/E1/E2/E3의 구분과 β 환산이다. 블라인드 패킷, 전체 맥락 제공, insufficient_context 상태, 파일 잠금과 출력 JSON, E2/E3의 운영상 우선순위는 이번 직접 평정의 품질관리를 위해 추가했다. 따라서 원 연구의 정확한 실험 복제라고 표현하지 않는다. 원 연구의 GPT-4 초기 버전과 이번 평가 모델도 동일하지 않다.</p></details>
+<details id="blind-rating-input"><summary>블라인드 입력 양식 보기</summary><p>평가자에게 제공하는 맥락과 과업 원문입니다. 기존 추정치·THAIE·순위·이전 평정은 포함하지 않습니다.</p><pre><code>{
+  &quot;blind_id&quot;: &quot;&quot;,
+  &quot;occupation_title&quot;: &quot;&quot;,
+  &quot;occupation_overview&quot;: &quot;&quot;,
+  &quot;target_task_verbatim&quot;: &quot;&quot;,
+  &quot;full_task_description&quot;: &quot;&quot;,
+  &quot;target_location&quot;: &quot;&quot;,
+  &quot;resolved_references&quot;: [],
+  &quot;sources&quot;: []
+}</code></pre></details>
+<details id="blind-rating-output"><summary>평정 출력 양식 보기</summary><p>정보가 충분할 때만 라벨과 점수를 기록합니다. 정보 부족은 insufficient_context로 표시하고 label과 beta를 null로 둡니다.</p><pre><code>{
+  &quot;blind_id&quot;: &quot;&quot;,
+  &quot;rating_status&quot;: &quot;insufficient_context&quot;,
+  &quot;label&quot;: null,
+  &quot;beta&quot;: null,
+  &quot;task_scope&quot;: &quot;&quot;,
+  &quot;ai_can_help_with&quot;: &quot;&quot;,
+  &quot;human_work_remaining&quot;: &quot;&quot;,
+  &quot;direct_llm_meets_threshold&quot;: &quot;unknown&quot;,
+  &quot;tool_assisted_meets_threshold&quot;: &quot;unknown&quot;,
+  &quot;tools_needed&quot;: [],
+  &quot;image_required&quot;: false,
+  &quot;equivalent_quality_and_half_time_basis&quot;: &quot;&quot;,
+  &quot;missing_information&quot;: [],
+  &quot;context_source_ids&quot;: []
+}</code></pre></details>
+<p class="small">공개 근거 <a href="https://arxiv.org/html/2303.10130v5" target="_blank" rel="noopener">논문 3.3절·Appendix A.1</a> · <a href="https://github.com/openai/GPTs-are-GPTs/blob/main/code/gpts_are_gpts_script1.ipynb" target="_blank" rel="noopener">공식 점수 코드</a></p>
+</details>
+
 <p><em>E</em> is Eloundou β, the task-level exposure rating that THAIE weights; d̂ is predicted human task duration. H₅₀ and H₈₀ are the agent’s human-duration horizons at 50% and 80% success. Jₒ and Sⱼ count the entries in occupation o and tasks in entry j; 𝒥ₒ and 𝒮ⱼ denote those sets. Scores average tasks within entries, then entries within occupations.</p><p>For Eloundou β = 0.80, the 2025 GPT-5 curve gives THAIE ≈ 0.61 for a 50-minute task and 0.29 for a 400-minute task. With curve slope held fixed, longer agent horizons raise the weight assigned to longer tasks.</p><p>Unlike <a href="https://www.anthropic.com/research/labor-market-impacts">Anthropic’s usage-based exposure</a>, THAIE measures capability-constrained potential. Durations and transferred completion weights are estimates. The descriptive comparisons below use the 2025 reference; the Korean panel test uses the GPT-4 reference horizon.</p><div class="age-interpretation" id="external-validation-2025"><h3>What the measure adds</h3><p>Within the 33 highly exposed Korean occupations in the panel, a one-standard-deviation increase in THAIE is associated with a trend-adjusted post-2022 employment difference of <strong>−4.3 log points</strong>, whereas Eloundou β shows no significant break. The panel includes occupation and year fixed effects and an exposure-specific linear trend. This relative difference is distinct from aggregate occupational growth and does not identify an AI employment effect.</p><aside aria-labelledby="duration-evidence-heading" class="age-interpretation" id="duration-evidence"><h4 id="duration-evidence-heading">What the evidence supports</h4><p>The duration-only specification reproduces the main total-employment association within the highly exposed group. Squared and cubed completion weights also give similar estimates. These comparisons support the information supplied by task duration in this sample; they do not establish that METR’s logistic curve outperforms simpler duration measures.</p><p>THAIE’s contribution is a modular measurement framework that separates the original time-saving assessment from a duration-dependent completion constraint. It makes capability curves, curve slopes and completion criteria explicit so their consequences can be compared under the same task portfolio. The transferred factor remains a modelling assumption, not a validated workplace success probability.</p><p lang="ko"><strong>수행시간의 기여와 함수의 우월성은 구분합니다.</strong> 고노출 직업군의 전체 고용 연관은 수행시간만 사용해도 재현되며, 완료 계수를 제곱하거나 세제곱한 가중에서도 비슷한 결과가 나옵니다. 이는 이 표본에서 수행시간이 추가하는 정보를 뒷받침하지만, 로지스틱 함수가 더 단순한 시간 가중보다 우월함을 입증하지는 않습니다. THAIE의 기여는 기존 시간 단축 판정과 시간에 따른 완료 제약을 구분하고, 역량 곡선과 완료 기준의 선택을 명시적으로 비교할 수 있는 측정 틀입니다.</p></aside><p>Across the full 2013–2025 Korean period, exposed employment expanded as gains among workers aged 40 and over outweighed losses among workers under 30. Monitoring entry opportunities therefore matters even where total employment grows.</p><h3>Prediction in highly exposed occupations</h3><p>Under common controls, THAIE reduced cross-validated prediction error relative to Eloundou β by <strong>5.3% in Korea</strong> and <strong>8.2% in the United States</strong> within highly exposed occupations. Gains varied across partitions, and neither exposure model improved on the controls-only benchmark. This is conditional, exploratory evidence rather than general predictive superiority.</p><details><summary>Comparison conditions and results</summary><div class="table-wrap"><table><thead><tr><th>Country</th><th>Occupations</th><th>Eloundou β, MAE</th><th>THAIE, MAE</th><th>Error reduction</th></tr></thead><tbody><tr><td>Korea</td><td>27</td><td>11.06</td><td>10.47</td><td><strong>5.3%</strong></td></tr><tr><td>United States</td><td>22</td><td>18.81</td><td>17.26</td><td><strong>8.2%</strong></td></tr></tbody></table></div><p>April employment at ages 16+ in 2020–2025. The outcome is the 2022–2025 log change in employed persons. High exposure is the upper employment-weighted quintile of Eloundou β. Both models use the 2025 GPT-5 horizon framework, fixed 2020–2022 employment weights and the same five-fold occupation splits, controlling for 2020–2022 employment growth, log baseline employment and country-specific major occupational categories.</p><p>MAE is in log points; lower is better. Across 50 further partitions, THAIE improved MAE in 26 cases in Korea and 31 in the United States. Controls-only MAEs were lower at 8.64 and 16.12. This retrospective comparison is exploratory and uses shared training labels; it does not establish independent measurement validation, general predictive superiority or an AI employment effect. Industry-year shocks and population changes are not controlled here.</p><p>The US employment source is the <a href="https://www.census.gov/data/datasets/time-series/demo/cps/cps-basic.html">Basic Monthly Current Population Survey</a>. This common-window prediction check is separate from the Korean long-panel break estimate.</p></details></div></section><section class="story-opening" id="radar-2025"><p class="eyebrow">The exposure landscape</p><h2>AI exposure across selected occupations</h2><p>Panel a compares occupational scores under four model generations: GPT-4 (March 2023), Claude 3.7 Sonnet (February 2025), GPT-5 (August 2025) and Claude Opus 4.6 (February 2026). Panel b shows the task-level landscape under the GPT-5 horizon.</p><figure id="landscape-panel-a"><img alt="Panel a. Occupational exposure radar for 20 occupations, with GPT-4 (March 2023) in blue, Claude 3.7 Sonnet (February 2025) in orange, GPT-5 (August 2025) in green and Claude Opus 4.6 (February 2026) in purple, on the same raw score scale." fetchpriority="high" loading="eager" src="radar_four_generations/thaie_four_generations.png" width="2865" height="2637" style="display:block;width:100%;max-width:1000px;height:auto;margin:auto"/></figure><figure id="task-map-2025" style="margin:28px 0 0"><img alt="Panel b. Korean task landscape on a dark background; colour shows GPT-5 2025 AI exposure and height shows illustrative employment allocation." class="story-figure" loading="lazy" src="nature_landscape/panel_b_dark.png" style="display:block;width:100%;max-width:1100px;height:auto;margin:auto"/><figcaption><strong>The exposure landscape.</strong> <strong>a,</strong> The same 20 occupations and raw score scale. Blue denotes THAIE under GPT-4 (March 2023, H50 = 4.0 min), orange under Claude 3.7 Sonnet (February 2025, H50 = 60 min), green under GPT-5 (August 2025, H50 = 203 min) and purple under Claude Opus 4.6 (February 2026, H50 = 718.8 min). H50 is the 50 percent completion horizon published by METR. <strong>b,</strong> Task positions reflect embedding similarity; colour shows THAIE 2025 under the same GPT-5 horizon. Height allocates average 2023–2025 occupational employment across task statements and is not observed task-level employment. Human durations are estimated.</figcaption></figure></section><section id="explorer"><details><summary>Explore occupations, tasks and methods</summary><details id="data-explorer"><summary>Open the interactive occupation map and searchable task records</summary><section class="map-section" id="map"><p class="small">Use the map and search to inspect individual records. Model comparisons are optional; the main narrative uses the 2025 reference.</p><div class="section-head"><div><h3>Occupation map</h3></div><label class="model-control">Agent capability scenario<select id="model"><option value="gpt4_2023">GPT-4 · 2023 · 4 min</option><option value="claude37_2025">Claude 3.7 Sonnet · 2025 · 60 min</option><option selected="" value="gpt5_2025">GPT-5 · 2025 · 203 min</option><option value="opus46_2026">Claude Opus 4.6 · 2026 · 719 min</option></select></label></div>
 <p class="lede compact">Each node is an occupation. Position separates <strong>predicted human task duration</strong> from <strong>Eloundou β</strong>. Brighter nodes have higher time-horizon AI exposure; node area is proportional to employment. Representative occupations are labelled.</p>
 <div class="map-card"><div class="map-toolbar"><span id="map-status" role="status">Loading 162 occupations…</span><div class="zoom-buttons"><button aria-label="Zoom in" id="zoom-in">+</button><button aria-label="Zoom out" id="zoom-out">−</button><button id="zoom-reset">Reset view</button><span id="zoom-level">100%</span></div></div><svg aria-label="Occupation map. Horizontal axis is predicted human task duration in minutes. Vertical axis is BGE-predicted Eloundou β. Colour shows time-horizon exposure; node area shows employment." id="occupation-map" role="img" viewbox="0 0 1100 470"></svg><div class="map-legends"><div><span>Time-horizon AI exposure</span><div class="colour-ramp"></div><div class="colour-ticks"><span>0 · lower</span><span id="colour-max">Higher</span></div></div><div id="size-legend"></div><p>Scroll or use + / − to zoom.<br/>Drag to pan. Select a node for its record.</p></div></div>
