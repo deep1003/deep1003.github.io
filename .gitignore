@@ -13,3 +13,8 @@ notes/**/source/
 .playwright-cli/
 _backup_style_20261118/
 _backup_untracked_20261127/
+
+# Python 캐시와 백업본
+__pycache__/
+*.pyc
+*.backup-*.html
