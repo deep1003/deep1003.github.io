@@ -298,6 +298,39 @@
 </ul>
 <p class="small">재현 자료: 평정 계획·rubric·블라인드 패킷·판단 잠금 파일과 분석 코드는 연구자 보관 폴더(83, 85)에 있다.</p>
 </details>
+<details id="youth-trend-2027" lang="ko"><summary>청년 고용 추세와 2027년 탐지 가능성 · 두 자료 비교 (Youth employment trend and detectability through 2027)</summary>
+<style>#youth-trend-2027 table{border-collapse:collapse;font-size:15px;margin:10px 0}#youth-trend-2027 td,#youth-trend-2027 th{border-bottom:1px solid #e3e6ea;padding:6px 10px;text-align:right;white-space:nowrap}#youth-trend-2027 td:first-child,#youth-trend-2027 th:first-child{text-align:left;white-space:normal}#youth-trend-2027 img{width:100%;max-width:760px;margin:8px 0}</style>
+<p><strong>2026년 12월 1일 · 원고 외 추가 분석.</strong> 원고의 분석 수치는 변경하지 않았다.</p>
+<p><strong>핵심 결론.</strong> 2027년까지 자료가 늘어도 지금과 같은 속도라면 통계적으로 유의한 AI 효과는 나오지 않을 것으로 예상된다. 반대로 2027년에 유의한 결과가 나온다면, 이는 현재보다 3배 이상 가파른 급격한 추세 이탈이 발생했음을 뜻한다.</p>
+<h4>설계(Design)</h4>
+<ul>
+<li><strong>자료.</strong> 지역별고용조사(2013~2025, 반기, 141개 직업)와 고용보험 피보험자 통계(EIS, 2013.04~2026.10, 월별, 96개 직종)를 각각 분석했다. 노출 집단은 원고의 최고 노출 5분위(Q5)이다.</li>
+<li><strong>결과 변수.</strong> 직업 안에서 30세 미만 대비 40세 이상 고용의 로그 비율, log(under-30 / 40+)를 사용했다. 이 연령 삼중차분(triple difference)은 직업 고유의 수요 충격을 상쇄한다.</li>
+<li><strong>추정.</strong> 직업·시점 고정효과, 사전 기간 고용 가중 WLS, 직업 군집 표준오차를 사용했다. 사후 기간은 조사 2023년 이후, EIS 2022년 12월 이후이다.</li>
+</ul>
+<h4>결과 1. 장기 추세 통제 후 단절 없음</h4>
+<table><tr><th>사양(specification)</th><th>지역별고용조사</th><th>고용보험(EIS)</th></tr>
+<tr><td>단순 삼중차분</td><td>−19.7 (p = 0.012)</td><td>−33.1 (p = 0.001)</td></tr>
+<tr><td>사전 추세 외삽(pre-trend extrapolation)</td><td>+2.2 (p = 0.78)</td><td>−2.5 (p = 0.80)</td></tr>
+<tr><td>사전 기간 연간 기울기</td><td>−3.4</td><td>−4.5</td></tr></table>
+<p>단순 삼중차분의 유의성은 2013년부터 이어진 장기 하락에서 나온다. 사전 추세를 통제하면 2022년 이후 Q5 고유의 효과는 0에 가깝다.</p>
+<h4>결과 2. 최소탐지효과(MDE, 검정력 80%, 유의수준 5%)</h4>
+<table><tr><th>추정량</th><th>조사, 현재 → 2027 말</th><th>EIS, 현재 → 2027 말</th></tr>
+<tr><td>수준 DID (log points)</td><td>21.5 → 15.1</td><td>27.6 → 23.3</td></tr>
+<tr><td>기울기 단절 (연간 log points)</td><td>4.9 → 6.9</td><td>8.4 → 7.0</td></tr></table>
+<p>EIS에서 관측된 2022년 이후 추가 하락은 연 약 2 log points이며, 2027년 말 탐지 한계(연 약 7)의 3분의 1 이하이다. 가속이 지속되는 시나리오와 사전 추세가 유지되는 시나리오 모두 블록 부트스트랩 300회에서 검정력이 0%였다.</p>
+<h4>결과 3. 반사실 예측 구간(counterfactual band)</h4>
+<p>2022년 이전 추세의 95% 예측 구간을 2027년 말까지 연장했다. 2022년 이후 관측값은 조사 6개 중 0개, EIS 47개월 중 0개가 구간 밖에 있다. EIS의 2027년 말 하한(−52.7)보다 관측값이 낮아지면 이를 추세 이탈의 첫 증거로 본다.</p>
+<img src="projection-2027/proj2027_band_survey.png" alt="Regional Employment Survey: Q5 minus other gap in log under-30 to 40+ ratio with pre-trend 95% prediction interval to 2027">
+<img src="projection-2027/proj2027_band_eis.png" alt="Employment insurance: Q5 minus other gap in log under-30 to 40+ ratio with pre-trend 95% prediction interval to 2027">
+<h4>한계(Limitations)</h4>
+<ul>
+<li>2027년 값은 관측치가 아니라 시뮬레이션이며, 효과 추정이 아니라 탐지 가능성 평가에만 사용했다.</li>
+<li>EIS는 고용보험 가입 임금근로자만 포괄하므로 조사와 포괄 범위가 다르다.</li>
+<li>월별 잔차의 자기상관으로 인해 예측 구간은 HAC 공분산으로 보정했으나 여전히 다소 좁을 수 있다.</li>
+</ul>
+</details>
+
 
 
 </details>
