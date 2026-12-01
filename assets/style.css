@@ -351,3 +351,46 @@ table.schedule tr.off td { color: var(--ink-faint); font-style: italic; }
   .content { max-width: none; }
   a { color: var(--ink); }
 }
+
+
+/* ---------- Oxford background card ---------------------------- */
+figure.oxford-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: min(100%, 390px);
+  margin: 20px 0 28px;
+  padding: 10px;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  background: var(--bg-card);
+}
+figure.oxford-card img {
+  display: block;
+  flex: 0 0 104px;
+  width: 104px;
+  height: 82px;
+  object-fit: cover;
+  object-position: center;
+  border: 1px solid var(--rule-soft);
+  border-radius: 8px;
+}
+figure.oxford-card figcaption {
+  display: grid;
+  gap: 4px;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--ink-faint);
+}
+figure.oxford-card figcaption strong {
+  font-size: 13px;
+  line-height: 1.35;
+  color: var(--ink);
+}
+figure.oxford-card .oxford-card-kicker {
+  color: var(--accent);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+}
