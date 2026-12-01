@@ -8,7 +8,7 @@
 <meta property="og:title" content="Youngsam Chun">
 <meta property="og:description" content="Responsible AI Researcher — AI safety, governance, and value alignment.">
 <meta property="og:type" content="website">
-<link rel="stylesheet" href="assets/style.css?v=8">
+<link rel="stylesheet" href="assets/style.css?v=9">
 </head>
 <body>
 
@@ -99,13 +99,35 @@
     </p>
 
     <figure class="oxford-card">
-      <img src="assets/oxford-economic-networks-summer-school.jpg" alt="Oxford Summer School in Economic Networks badge">
+      <button class="oxford-photo-trigger" type="button" aria-label="View the Oxford Summer School photo" aria-haspopup="dialog" aria-controls="oxford-photo-dialog">
+        <img src="assets/oxford-economic-networks-summer-school.jpg" alt="">
+      </button>
       <figcaption>
         <span class="oxford-card-kicker">Oxford Martin School</span>
         <strong>Summer School in Economic Networks</strong>
         <span>Youngsam Chun · Seoul National University</span>
       </figcaption>
     </figure>
+    <p class="oxford-research-link">
+      My interest in economic complexity and networks now informs my work on AI knowledge ecosystems and national AI policy gaps.
+    </p>
+    <dialog class="oxford-photo-dialog" id="oxford-photo-dialog" aria-label="Oxford Summer School photo">
+      <form method="dialog">
+        <button class="oxford-photo-close" aria-label="Close photo">Close</button>
+      </form>
+      <img src="assets/oxford-economic-networks-summer-school.jpg" alt="Oxford Summer School in Economic Networks badge for Youngsam Chun, Seoul National University">
+    </dialog>
+    <script>
+      (() => {
+        const trigger = document.querySelector(".oxford-photo-trigger");
+        const dialog = document.querySelector("#oxford-photo-dialog");
+        if (!trigger || !dialog) return;
+        trigger.addEventListener("click", () => dialog.showModal());
+        dialog.addEventListener("click", (event) => {
+          if (event.target === dialog) dialog.close();
+        });
+      })();
+    </script>
 
     <p>
       This work also travels into policy. In October 2026 I presented with the KDI delegation at the
