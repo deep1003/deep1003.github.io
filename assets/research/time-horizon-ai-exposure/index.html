@@ -330,6 +330,30 @@
 <li>월별 잔차의 자기상관으로 인해 예측 구간은 HAC 공분산으로 보정했으나 여전히 다소 좁을 수 있다.</li>
 </ul>
 </details>
+<details id="youth-trend-2027-sex" lang="ko"><summary>성별 분해 · 청년 고용 추세와 2027년 탐지 가능성 (Youth employment trend by sex)</summary>
+<style>#youth-trend-2027-sex table{border-collapse:collapse;font-size:15px;margin:10px 0}#youth-trend-2027-sex td,#youth-trend-2027-sex th{border-bottom:1px solid #e3e6ea;padding:6px 10px;text-align:right;white-space:nowrap}#youth-trend-2027-sex td:first-child,#youth-trend-2027-sex th:first-child{text-align:left;white-space:normal}#youth-trend-2027-sex img{width:100%;max-width:900px;margin:8px 0}</style>
+<p><strong>2026년 12월 1일 · 원고 외 추가 분석.</strong> 앞 섹션과 같은 설계(직업 안 log(30세 미만 / 40세 이상)의 Q5 대 기타 비교, 사전 추세 외삽, 블록 부트스트랩 300회)를 남녀별로 반복했다. 지역별고용조사의 30세 미만은 15~29세이다. 고용보험의 성별 자료는 2019년 11월부터만 확보되어 사전 기간이 약 3년(코로나 기간 포함)에 그친다.</p>
+<h4>결과</h4>
+<table><tr><th>자료 · 성별</th><th>기간</th><th>사전 기울기(연)</th><th>추세 외삽 DID</th><th>사후 기울기 단절(연)</th><th>95% 구간 이탈</th><th>MDE 2027 (수준 / 기울기)</th></tr>
+<tr><td>조사 · 남성</td><td>2013–2025</td><td>−2.2</td><td>−0.3 (p = 0.97)</td><td>+0.0 (SE 2.2)</td><td>0/6</td><td>14.0 / 5.6</td></tr>
+<tr><td>조사 · 여성</td><td>2013–2025</td><td>−6.6</td><td>+7.9 (p = 0.44)</td><td>+1.1 (SE 2.4)</td><td>0/6</td><td>20.3 / 9.9</td></tr>
+<tr><td>고용보험 · 남성</td><td>2019.11–2026.10</td><td>−2.1</td><td>−10.4 (p = 0.17)</td><td>−3.8 (SE 3.3)</td><td>44/47</td><td>19.2 / 9.8</td></tr>
+<tr><td>고용보험 · 여성</td><td>2019.11–2026.10</td><td>−3.8</td><td>+1.9 (p = 0.78)</td><td>−3.5 (SE 2.7)</td><td>0/47</td><td>16.5 / 5.4</td></tr></table>
+<h4>해석</h4>
+<ul>
+<li><strong>13년 사전 기간을 가진 지역별고용조사에서는 남녀 모두 2022년 이후 단절이 없다.</strong> 여성 청년의 상대 비중은 남성보다 3배 빠르게(연 −6.6) 하락해 왔지만, 이 하락은 2013년부터 이어진 것이다.</li>
+<li><strong>고용보험 남성은 예외적 신호를 보인다.</strong> 2023년 이후 관측값이 짧은 사전 추세의 예측 구간을 47개월 중 44개월 이탈했다. 다만 회귀 기반 추정(추세 외삽 DID −10.4, 기울기 단절 −3.8)은 유의하지 않다. 사전 기간이 3년이고 코로나 기간을 포함해 추세 추정이 불안정하므로 이 이탈은 확정적 근거가 아니라 관찰 대상으로 본다. 성별을 합친 고용보험 장기 분석(2013~)의 사전 기울기는 연 −4.5로, 남성 단기 기울기(연 −2.1)보다 가파르다.</li>
+<li><strong>핵심 결론은 성별로 나눠도 유지된다.</strong> 2027년까지 현재 속도가 이어지면 어느 집단에서도 회귀 기반 효과가 유의해질 가능성은 낮다(검정력 0~37%). 유의한 결과가 나오려면 연 5~10 log points 수준의 추가 이탈이 필요하다.</li>
+</ul>
+<img src="projection-2027/proj2027_sex_survey.png" alt="Regional Employment Survey by sex: Q5 minus other gap with pre-trend 95% prediction interval to 2027">
+<img src="projection-2027/proj2027_sex_eis.png" alt="Employment insurance by sex, 2019-11 onward: Q5 minus other gap with pre-trend 95% prediction interval to 2027">
+<h4>한계(Limitations)</h4>
+<ul>
+<li>고용보험 성별 자료의 사전 기간이 짧아 예측 구간이 추세 불확실성을 충분히 반영하지 못할 수 있다. 2013~2019년 성별 자료를 추가 수집하면 남성 신호를 장기 추세와 비교해 검증할 수 있다.</li>
+<li>여성 표본은 조사에서 직업 수가 92개로 적어 표준오차가 크다.</li>
+</ul>
+</details>
+
 
 
 
