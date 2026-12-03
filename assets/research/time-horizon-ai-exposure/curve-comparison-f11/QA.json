@@ -1,0 +1,67 @@
+{
+  "runs": 23235,
+  "families": 79,
+  "models": 20,
+  "curve_checks": {
+    "C0": {
+      "monotone": true,
+      "range_0_1": true,
+      "h50_identity": true,
+      "intercept_independent_optimizer_difference": 6.291056564577957e-11
+    },
+    "C1": {
+      "monotone": true,
+      "range_0_1": true,
+      "h50_identity": true,
+      "intercept_independent_optimizer_difference": 1.9139628770759032e-08
+    },
+    "C2": {
+      "monotone": true,
+      "range_0_1": true,
+      "h50_identity": true,
+      "intercept_independent_optimizer_difference": 2.2919413034117042e-09
+    },
+    "C3": {
+      "monotone": true,
+      "range_0_1": true,
+      "h50_identity": true,
+      "intercept_independent_optimizer_difference": 2.1822722295894437e-08
+    }
+  },
+  "C0_existing_CV_max_logloss_difference": 2.8247085614996337e-08,
+  "Korean_QA": {
+    "mapped_sentences": 37583,
+    "occupations": 162,
+    "mu": 6.270687035498156,
+    "geometric_mean_minutes": 77.20846017838564,
+    "duration_q05_q50_q95": [
+      32.133727274314296,
+      72.97664807532624,
+      223.3841354753175
+    ],
+    "baseline_max_Lambda_difference": 2.074159711040746e-06,
+    "corrected_mapping": true,
+    "missing_months": [
+      "2022-01",
+      "2022-02",
+      "2022-03",
+      "2022-04",
+      "2022-05",
+      "2022-06",
+      "2022-07",
+      "2022-08",
+      "2022-09",
+      "2022-10",
+      "2022-11",
+      "2022-12",
+      "2023-01",
+      "2023-02"
+    ],
+    "no_employment_effect_estimated": true
+  },
+  "C0_missing_preserved": true,
+  "C1_missing_preserved": true,
+  "C2_missing_preserved": true,
+  "C3_missing_preserved": true,
+  "graphs_rendered_by_validation": 0
+}
