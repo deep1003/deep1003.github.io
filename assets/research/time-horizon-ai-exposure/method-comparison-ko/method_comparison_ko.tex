@@ -2,7 +2,7 @@
 \usepackage[margin=18mm,headheight=16pt,footskip=10mm]{geometry}
 \usepackage{fontspec,kotex}
 \setmainfont{texgyrepagella-regular.otf}[BoldFont=texgyrepagella-bold.otf,ItalicFont=texgyrepagella-italic.otf,BoldItalicFont=texgyrepagella-bolditalic.otf]
-\setmainhangulfont{Apple SD Gothic Neo}[ItalicFont=*,ItalicFeatures={FakeSlant=0.15}]
+\setmainhangulfont{Noto Sans CJK KR}[ItalicFont=*,ItalicFeatures={FakeSlant=0.15}]
 \setsansfont{texgyreheros-regular.otf}[BoldFont=texgyreheros-bold.otf]
 \usepackage{amsmath,amssymb,booktabs,tabularx,array,xcolor,fancyhdr}
 \usepackage[hidelinks]{hyperref}
@@ -128,10 +128,12 @@ $x_s$는 개별 업무 설명 문장이고, $\phi(x_s)$는 다국어 임베딩�
 \]
 \[
 p_m(d)=\left[1+\exp\left\{
-\kappa_m\log_2\left(\frac{d}{h_m}\right)\right\}\right]^{-1},
+\kappa\log_2\left(\frac{d}{h_m}\right)\right\}\right]^{-1},
 \qquad
-\kappa_m=\frac{\ln4}{\log_2(h_m/h_{80,m})}
+\kappa=0.578\ \text{(모든 모델 공통)}
 \]
+κ는 METR TH1.1 실행 자료에서 모델별 $h_m$과 함께 추정한 공통 기울기이며, 모델 간 차이는 $h_m$으로만 나타납니다.
+
 직업별 THAIE는 사전 항목 안에서 과업 점수를 평균하고, 해당 직업의 사전 항목들을 다시 평균합니다.
 \[
 \Lambda_o(m)=\frac1{|J_o|}\sum_{j\in J_o}

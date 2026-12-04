@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-17-manuscript-method",
+  "version": "2026-12-03-common-slope-TH1.1-C0",
   "tasks": 39102,
   "entries": 6072,
   "mappedTasks": 37583,
@@ -8,20 +8,20 @@
   "highExposureTasks": 6263,
   "curves": {
     "gpt4_2023": {
-      "h50_min": 4.0,
-      "slope_per_doubling": 0.641
+      "h50_min": 3.7,
+      "slope_per_doubling": 0.578
     },
     "claude37_2025": {
-      "h50_min": 60.4,
-      "slope_per_doubling": 0.597
+      "h50_min": 60.2,
+      "slope_per_doubling": 0.578
     },
     "gpt5_2025": {
-      "h50_min": 203.0,
-      "slope_per_doubling": 0.576
+      "h50_min": 202.8,
+      "slope_per_doubling": 0.578
     },
     "opus46_2026": {
-      "h50_min": 718.8,
-      "slope_per_doubling": 0.412
+      "h50_min": 497.7,
+      "slope_per_doubling": 0.578
     }
   },
   "scoreEncoder": "BAAI/bge-m3",
@@ -87,5 +87,6 @@
     "descriptive_reference": "2025 GPT-5",
     "paper_panel_reference": "GPT-4, 33 E5-selected high-exposure occupations",
     "supplementary_models": "Website-only 2025-exposure demographic and degree analyses"
-  }
+  },
+  "curveSpecification": "Common slope kappa jointly fitted with model-specific 50% horizons on METR Time Horizon 1.1 run data (20 models, F1.1 C0). Model data cutoff 2026-10."
 }
