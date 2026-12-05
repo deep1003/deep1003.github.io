@@ -1,0 +1,29 @@
+{
+  "release_id": "COMMON_V8_FROZEN_20261205_R1",
+  "freeze_date": "2026-12-05",
+  "document_count": 223944,
+  "PC_STP": {
+    "input": 141448,
+    "both_read": 139368,
+    "unread_at_least_one": 2080,
+    "missing_reader1": 1320,
+    "missing_reader2": 1320,
+    "both_missing": 560,
+    "states": {
+      "DI_PROVISIONAL": 68333,
+      "X_PENDING": 27807,
+      "PENDING_HUMAN_CONFLICT": 18397,
+      "DI_PROVISIONAL_SUBTYPE_THIRD_READER": 17214,
+      "U_RETAINED": 7617,
+      "UNREAD_PENDING": 2080
+    },
+    "conservative_content": 85547,
+    "broad_content": 139368,
+    "U_X_mixed_not_forced_to_U": 7407
+  },
+  "mapping_document_pool_conservative": 87852,
+  "country_rows_metadata_screened": 2350,
+  "mapping_started": false,
+  "review_required": true,
+  "no_final_policy_gap_results": true
+}

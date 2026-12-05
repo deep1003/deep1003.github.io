@@ -1,0 +1,169 @@
+{
+  "scheme_id": "KIM_20261202_MODIFIED_COFOG_REVIEW",
+  "status": "PI_REVIEW_BEFORE_NEW_MAPPING",
+  "source": "2026-12-02 received coauthor classification draft",
+  "official_cofog_separate": true,
+  "active_function_codes": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C08",
+    "C10"
+  ],
+  "inactive_in_modified_scheme": [
+    "C07",
+    "C09"
+  ],
+  "auxiliary_codes": {
+    "C00": "Cross-cutting AI governance; statistical only, excluded from functional share denominator",
+    "R00": "No identifiable government function; binary flag, excluded from functional share denominator"
+  },
+  "main_categories": [
+    {
+      "id": "C01",
+      "name_ko": "일반 공공행정",
+      "name_en": "General public services",
+      "scope": "집행·입법, 재무·재정·외교, 대외원조, 공통서비스·기초연구와 전자·디지털정부.",
+      "official_relation": "공식 COFOG 01을 바탕으로 적용"
+    },
+    {
+      "id": "C02",
+      "name_ko": "국방",
+      "name_en": "Defence",
+      "scope": "군사·민방위·군사원조·국방 R&D. 군사 AI·자율무기 포함.",
+      "official_relation": "공식 02 기반"
+    },
+    {
+      "id": "C03",
+      "name_ko": "공공질서 및 안전",
+      "name_en": "Public order and safety",
+      "scope": "경찰·소방·법원·교정·관련 R&D. 예측치안·사법 AI·AI 이용 범죄 대응.",
+      "official_relation": "공식 03 기반"
+    },
+    {
+      "id": "C04",
+      "name_ko": "경제업무",
+      "name_en": "Economic affairs",
+      "scope": "경제·상업, 농림어업, 에너지, 산업·건설·교통·통신과 경제 R&D. AI 산업·반도체·컴퓨팅·데이터센터.",
+      "official_relation": "04.1.2 노동 관련 부분은 C10으로 이동"
+    },
+    {
+      "id": "C05",
+      "name_ko": "환경보호",
+      "name_en": "Environmental protection",
+      "scope": "폐기물·폐수·오염·생물다양성·환경 R&D. AI 에너지·탄소 발자국과 기후 대응 AI.",
+      "official_relation": "공식 05 기반"
+    },
+    {
+      "id": "C06",
+      "name_ko": "주택 및 지역사회 시설",
+      "name_en": "Housing and community amenities",
+      "scope": "일반 주택·지역사회 개발, 급수·가로등·도시계획·스마트시티와 관련 R&D.",
+      "official_relation": "06.1의 사회적 대상·복지 주거 부분은 C10으로 이동"
+    },
+    {
+      "id": "C08",
+      "name_ko": "여가·문화·종교",
+      "name_en": "Recreation, culture and religion",
+      "scope": "여가·스포츠·문화·방송·출판·종교·공동체·관련 R&D. 생성형 AI 저작권·창작산업·미디어 규제.",
+      "official_relation": "공식 08 기반"
+    },
+    {
+      "id": "C10",
+      "name_ko": "사회정책",
+      "name_en": "Social policy",
+      "scope": "사회적 위험으로부터의 보호와 보건·교육·돌봄·주거의 권리 제공을 주요 목적으로 하는 공공 활동.",
+      "official_relation": "공식 07·09·10, 노동과 사회적 주거 일부를 통합"
+    }
+  ],
+  "social_categories": [
+    {
+      "id": "K01",
+      "ko": "사회보장",
+      "en": "Social security",
+      "definition_ko": "질병·노령·장애·업무상 재해·가족·모성·사망(유족) 등 사회적 위험에 대한 소득보장과 사회보험·공공부조·사회수당을 다루는 정책 영역. 실업급여는 K03으로 분리한다.",
+      "definition_en": "Policy addressing income protection against sickness, old age, invalidity, employment injury, family, maternity and survivorship, and the institutions delivering it: social insurance, social assistance and demogrants. Unemployment benefits belong to K03.",
+      "axis": "재원·제도에 따른 사회보험 / 공공부조 / 사회수당",
+      "boundary": "급여 자격판정·전달·재원에 관한 AI는 소득보장 목적을 확인한다. 의료 보장체계는 K02, 실업급여는 K03. 돌봄 현금지원은 소득보장과 돌봄 제공 목적을 각각 확인한다.",
+      "keywords": "연금, 소득보장, 사회보험, 공공부조, 급여 자격, pension, income protection, benefit eligibility",
+      "refs": [
+        "kim",
+        "ilo"
+      ]
+    },
+    {
+      "id": "K02",
+      "ko": "보건의료",
+      "en": "Health and medical care",
+      "definition_ko": "의료제품·기기·장비, 외래·병원·공중보건 서비스, 보건 연구개발과 기타 보건을 다루며, 국가보건서비스·건강보험·의료급여 등 보장체계와 재원을 포함한다.",
+      "definition_en": "Policies on medical products, appliances and equipment, outpatient and hospital services, public health, health R&D and other health functions, together with national health services, health insurance and medical aid, distinguished by coverage and financing systems.",
+      "axis": "서비스 기능 + 보장체계·재원",
+      "boundary": "진단·치료·예방·보건체계의 목적을 확인한다. 일상생활 지원은 K04와 구분하며, 단순 기술 성능 문서를 보건정책과 동일하게 취급하지 않는다.",
+      "keywords": "진료, 공중보건, 건강보험, 의료급여, health services, diagnosis, public health, health financing",
+      "refs": [
+        "kim",
+        "un"
+      ]
+    },
+    {
+      "id": "K03",
+      "ko": "고용",
+      "en": "Employment",
+      "definition_ko": "노동시장과 일자리에 관한 정책 영역. 적극적 노동시장정책, 실업급여 등 소극적 정책, 고용보호·근로조건·임금결정 등 노동시장 규제·제도를 포함한다.",
+      "definition_en": "Policy on the labour market and jobs, comprising active labour market policies, passive policies such as unemployment benefits, and labour-market regulation and institutions, including employment protection, working conditions and wage setting.",
+      "axis": "적극적 정책 / 소극적 정책 / 규제·제도",
+      "boundary": "고용서비스·훈련·고용장려·지원고용·직접일자리·창업지원을 포함한다. 교육훈련은 취업·전직 목적이 확인되면 K03, 교육 제공 목적도 명확하면 K05와 병행한다.",
+      "keywords": "취업, 실업급여, 직업훈련, 근로조건, employment services, labour market, unemployment benefits, algorithmic management",
+      "refs": [
+        "kim",
+        "lmp"
+      ]
+    },
+    {
+      "id": "K04",
+      "ko": "돌봄",
+      "en": "Care",
+      "definition_ko": "돌봄이 필요한 노인·장애인·영유아·학령기 아동에게 제공되는 돌봄서비스와 그 제도. 장기요양·활동지원·보육·방과후 돌봄·가족돌봄자 지원을 포함한다.",
+      "definition_en": "Policy on care services and their institutions for older people, persons with disabilities, infants and young children, and school-age children in need of care, including long-term care, personal assistance, childcare, after-school care and support for family carers.",
+      "axis": "급여 형태에 따른 현물 / 현금 / 바우처 / 시간(돌봄휴가)",
+      "boundary": "영유아와 학령기 아동을 포함한다. 보조기술은 실제 돌봄 목적을 확인한다. 고령화 일반 언급이나 온라인 아동보호·연령확인만으로 돌봄서비스라고 판단하지 않는다.",
+      "keywords": "장기요양, 활동지원, 보육, 방과후 돌봄, 돌봄휴가, long-term care, personal assistance, childcare, family carers",
+      "refs": [
+        "kim"
+      ]
+    },
+    {
+      "id": "K05",
+      "ko": "교육",
+      "en": "Education",
+      "definition_ko": "취학전·초등·중등·중등후 비고등·고등교육, 수준 미정 교육, 교육 부수서비스와 교육 연구개발을 포함한 교육 제공과 교육제도.",
+      "definition_en": "Policy on the provision and system of education, covering pre-primary, primary, secondary, post-secondary non-tertiary and tertiary education, education not definable by level, subsidiary services and education R&D.",
+      "axis": "교육 수준 + 공교육 / 사교육 / 보충적·형평성 지원",
+      "boundary": "취학전 교육을 포함한다. 교육과정·기관·학습 제공과 교육 접근을 확인한다. 보육·방과후 돌봄의 생활지원 목적은 K04, 고용 목적의 훈련은 K03과 구분하거나 병행한다.",
+      "keywords": "교육과정, 교원, 평생학습, 장학금, education provision, curricula, lifelong learning, scholarships",
+      "refs": [
+        "kim",
+        "un"
+      ]
+    },
+    {
+      "id": "K06",
+      "ko": "주택",
+      "en": "Housing",
+      "definition_ko": "주택 소유·구매 지원, 주거수당, 적정가격 주택 공급, 사회임대주택과 임대시장 지원·규제 등 주거 안정과 주거비 부담을 다루는 정책 영역.",
+      "definition_en": "Policy on housing security and affordability, including support for homeownership and homebuyers, housing allowances, subsidies for affordable housing, social rental housing, and rental-market support and regulation.",
+      "axis": "공급 측 / 수요 측 / 시장 규제",
+      "boundary": "복지정책으로서의 주거 안정·주거비 부담을 확인한다. 일반 도시 인프라는 C06. 부동산 가격 예측·건설 자동화·관광 숙박 규제는 주거보장 목적이 없으면 K06으로 자동 연결하지 않는다.",
+      "keywords": "주거비, 주거급여, 사회임대, 임차인, housing affordability, housing allowance, social housing, rental regulation",
+      "refs": [
+        "kim",
+        "ahd"
+      ]
+    }
+  ],
+  "subcategories_status": "24 draft lower categories deferred; not mapped",
+  "provenance_note": "Definitions follow the received draft; keywords, boundary examples and weight anchors are researcher operational proposals for review, not verbatim Hill & Irving quotations."
+}
