@@ -1,42 +1,52 @@
 {
   "ADDR": {
     "scenarios": 8,
+    "links": 19,
+    "unique_L4": 17,
     "L3_status": {
       "매핑": 8,
       "휴먼 검토": 0,
       "미매핑": 0
     },
-    "L3_count_basis": "연결된 L4의 실제 상위 L3가 있는 시나리오 수",
-    "links": 34,
-    "unique_L4": 27,
+    "L3_count_basis": "최종 선택된 L4의 실제 상위 L3가 있는 시나리오 수",
     "L4_status": {
-      "매핑": 2,
-      "휴먼 검토": 6
+      "매핑": 5,
+      "휴먼 검토": 3
     },
     "subcategory_status": {
       "미매핑": 3,
       "휴먼 검토": 5
     },
-    "mean_weight": 0.8685882352941177
+    "mean_weight": 0.9445263157894737,
+    "link_status": {
+      "매핑 확실": 12,
+      "휴먼 검토": 7
+    },
+    "basis": "홈페이지·Excel·CSV·JSON·Markdown 공통 최종 선택 결과"
   },
   "CALL": {
     "scenarios": 8,
+    "links": 21,
+    "unique_L4": 18,
     "L3_status": {
       "매핑": 8,
       "휴먼 검토": 0,
       "미매핑": 0
     },
-    "L3_count_basis": "연결된 L4의 실제 상위 L3가 있는 시나리오 수",
-    "links": 28,
-    "unique_L4": 24,
+    "L3_count_basis": "최종 선택된 L4의 실제 상위 L3가 있는 시나리오 수",
     "L4_status": {
-      "휴먼 검토": 6,
-      "매핑": 2
+      "휴먼 검토": 4,
+      "매핑": 4
     },
     "subcategory_status": {
       "휴먼 검토": 6,
       "미매핑": 2
     },
-    "mean_weight": 0.8911428571428571
+    "mean_weight": 0.9439047619047619,
+    "link_status": {
+      "매핑 확실": 11,
+      "휴먼 검토": 10
+    },
+    "basis": "홈페이지·Excel·CSV·JSON·Markdown 공통 최종 선택 결과"
   }
 }

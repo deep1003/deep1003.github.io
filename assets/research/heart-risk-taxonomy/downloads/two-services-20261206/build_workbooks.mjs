@@ -3,7 +3,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {Workbook,SpreadsheetFile} from '@oai/artifact-tool';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
-const data=JSON.parse(await fs.readFile(path.join(root,'06_매핑결과/final_results.json'),'utf8'));
+const data=JSON.parse(await fs.readFile(path.join(root,'06_매핑결과/selected_results.json'),'utf8'));
 const output=path.join(root,'06_매핑결과');const previews=path.join(root,'07_검토기록');await fs.mkdir(output,{recursive:true});
 const headers=['순번','대분류','잠재리스크 시나리오','Taxonomy_L3_id','Taxonomy_L3_name','Taxonomy_L4_id','Taxonomy_L4_name','L4 미배정 사유','L4 배정 사유','category_id','category_name','subcategory_id','subcategory_name','subcategory 미매핑 사유','subcategory 매핑 사유','P1 점수','P2 점수','P3 점수','P4 점수','P5 점수','최종 가중치','점수 표준편차','L4 상태','subcategory 상태','시나리오 명칭','키워드'];
 const widths=[14,22,58,24,30,28,40,40,68,16,24,22,40,60,68,12,12,12,12,12,14,16,14,18,40,45];
@@ -14,7 +14,7 @@ for(const service of ['ADDR','CALL']){
   for(const l of s.l4.length?s.l4:[null]){
    const sub=s.subcategory;
    records.push({link:l,values:[s.id,s.service,s.scenario,l?.hierarchy.L3.id||'',l?.hierarchy.L3.name||'',l?.L4_ID||'',l?.L4_name||'',l?'':'적합한 후보 없음',l?.reason||'',
-    [...new Set(sub.items.map(x=>x.category_id))].join('\n'),[...new Set(sub.items.map(x=>x.category_name))].join('\n'),sub.items.map(x=>x.id).join('\n'),sub.items.map(x=>x.name).join('\n'),sub.items.length?'':sub.reason,sub.items.length?sub.reason:'',...(l?.scores||['','','','','']),'','',l?.status||'미매핑',sub.status,s.name,s.keywords.join(', ')]});
+    [...new Set(sub.items.map(x=>x.category_id))].join('\n'),[...new Set(sub.items.map(x=>x.category_name))].join('\n'),sub.items.map(x=>x.id).join('\n'),sub.items.map(x=>x.name).join('\n'),sub.items.length?'':sub.reason,sub.items.length?sub.reason:'',...(l?.scores||['','','','','']),'','',l?.display_status||'미매핑',sub.status,s.name,s.keywords.join(', ')]});
   }
  }
  const n=records.length+1;sh.getRangeByIndexes(0,0,n,headers.length).values=[headers,...records.map(x=>x.values)];

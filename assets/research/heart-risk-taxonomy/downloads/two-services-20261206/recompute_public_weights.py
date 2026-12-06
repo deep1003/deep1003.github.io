@@ -2,7 +2,7 @@ from pathlib import Path
 import json,statistics,csv
 P=Path(__file__).resolve().parent
 read=lambda f:json.loads(f.read_text())
-data=read(P/'final_results.json');panels=[read(P/f'P{i}_round3.json') for i in range(1,6)]
+data=read(P/'audit_full_results.json');panels=[read(P/f'P{i}_round3.json') for i in range(1,6)]
 rows=[]
 for source in data['all_candidate_links']:
  sid=source['scenario_id'];cid=source['L4_ID'];votes=[next(v for r in p['rows'] if r['scenario_id']==sid for v in r['l4'] if v['id']==cid) for p in panels]
