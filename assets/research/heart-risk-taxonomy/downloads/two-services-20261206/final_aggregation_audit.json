@@ -260,5 +260,14 @@
     "subcategory_adjudicate의 3표 지지는 부분 대응과 조건부 후보도 포함한다. accepted_ids의 동일 문자열만으로 정의의 완전 동치나 자동 운영 적용을 보장하지 않는다.",
     "새 재첨부와 앞선 Library 저장본의 바이트 동일성은 기존 한계로 남아 있다. 감사는 이 작업 폴더에 고정된 원문 파일의 해시·행·보존 여부를 확인했다.",
     "코드와 산출물을 읽고 독립 계산했으며 원본 집계 스크립트는 재실행하지 않았다. 감사 보고 파일만 새로 생성했다."
-  ]
+  ],
+  "editorial_revision": {
+    "scope": "기존 판정은 유지하고 설명만 쉬운 문장으로 편집",
+    "L4_reasons": 74,
+    "subcategory_reasons": 16,
+    "sentences_per_reason": "2~3",
+    "all_scores_statuses_hierarchy_and_panel_records_unchanged": true,
+    "original_reasons_preserved": true,
+    "current_results_sha256": "cb09008398246106241ef754d5a3a2f6e5c7f3b867c4eb436e4a5a01217801d7"
+  }
 }

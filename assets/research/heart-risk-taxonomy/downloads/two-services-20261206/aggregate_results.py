@@ -33,6 +33,16 @@ for s in scenarios:
  sub['items']=[dict(id=x,name=subdefs[x]['subcategory'],category_id=subdefs[x]['category_id'],category_name=subdefs[x]['category']) for x in sub['subcategory_ids']]
  results.append(dict(**s,l4=kept,l4_status='미매핑' if not kept else '휴먼 검토' if any(x['status']=='휴먼 검토' for x in kept) else '매핑',subcategory=sub))
 out=dict(method='5개 전문 역할 LLM 패널의 3차 델파이 시뮬레이션',model='gpt-6.1-sol (spawn 설정; backend 별도 보고 없음)',score_scale=[0,1],score_meaning='시나리오-L4 연결 적합도',taxonomy_version='v10',results=results,all_candidate_links=links,limitations=['동일 모델 계열 가상 역할의 결과이며 독립 인간 전문가 검증이 아님','재첨부 파일과 앞서 전달된 저장본의 바이트 동일성 미확인','가중치는 발생확률·심각도·정확도가 아님','운영 안전성·통계적 유의성·비용 비교 미검증'])
+# Editorial explanations are separate from immutable panel judgments and scores.
+plain_file=P/'05_분석/쉬운_매핑사유_20261206.json'
+if plain_file.exists():
+ plain=read(plain_file)
+ for x in links:
+  key=x['scenario_id']+'|'+x['L4_ID']
+  x['original_reason']=x['reason'];x['reason']=plain['L4_reasons'][key]
+ for row in results:
+  sub=row['subcategory'];sub['original_reason']=sub['reason'];sub['reason']=plain['subcategory_reasons'][row['id']]
+ out['reason_style']=plain['version']
 (O/'final_results.json').write_text(json.dumps(out,ensure_ascii=False,indent=2))
 summary={}
 for service in ['ADDR','CALL']:
