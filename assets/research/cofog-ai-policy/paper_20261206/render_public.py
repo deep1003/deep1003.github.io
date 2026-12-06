@@ -51,7 +51,7 @@ def main(assets,figs):
  m=pd.read_csv(assets/'main_results.csv');C=m.query("metric=='functional_composition' and period=='P2'").sort_values(['gap','category']).category.tolist();K=m.query("metric=='whole_corpus_attention' and period=='P2' and category.str.startswith('K')").sort_values(['gap','category']).category.tolist();cm=pd.read_csv(assets/'country_metrics.csv');balance=assets;noise=pd.read_csv(assets/'robustness_results.csv');w=pd.read_csv(assets/'welfare_similarity.csv')
  manifest=[];geometry=[]
  def save(fig,name,inputs):
-  note = ('거리가 작을수록 구성이 유사함. 복지체제별 국가별 동일 가중 평균. 2026년은 부분연도.\n95% 공유 군집 부트스트랩 구간. 정책 관심 구성을 비교하는 탐색적 분석.' if name=='06_welfare_similarity' else '표본 균형 진단의 분위수 구간이며 주 분석 신뢰구간과 다름.\n한국−비교 국가 평균. 음수는 상대적 정책 관심 공백. 2026년은 부분연도.' if name=='04_balanced_sampling' else '한국−비교 국가 평균. 음수는 상대적 정책 관심 공백. 국가별 동일 가중치. 2026년은 부분연도.\n가중치는 정책 문헌의 분야별 연결 강도를 나타냄.')
+  note = ('거리가 작을수록 구성이 유사함. 복지체제별 국가별 동일 가중 평균. 2026년은 부분연도.\n95% 공유 군집 부트스트랩 구간. 정책 관심 구성을 비교하는 탐색적 분석.' if name=='06_welfare_similarity' else '표본 균형 진단의 분위수 구간이며 주 분석 신뢰구간과 다름.\n한국−비교 국가 평균. 비교 국가보다 낮으면 상대적 정책 공백, 높으면 상대적 정책 집중. 2026년은 부분연도.' if name=='04_balanced_sampling' else '한국−비교 국가 평균. 비교 국가보다 낮으면 상대적 정책 공백, 높으면 상대적 정책 집중. 국가별 동일 가중치. 2026년은 부분연도.\n가중치는 정책 문헌의 분야별 연결 강도를 나타냄.')
   format_axes(fig)
   fig.text(.01,.012,note,fontsize=8,color='#555')
   fig.tight_layout(rect=(0,.075,1,.87 if name=='06_welfare_similarity' else .96))
