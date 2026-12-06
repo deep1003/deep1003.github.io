@@ -5,29 +5,7 @@
       "main_results.csv"
     ],
     "stylistic_reference": "https://github.com/ChenLiu-1996/figures4papers/tree/main/figure_ImmunoStruct",
-    "adaptation": "own code; restrained palette, open spines, horizontal interval markers, vector export",
-    "display_precision": 3,
-    "KIM6_display_labels": [
-      "K01 사회보장",
-      "K02 보건",
-      "K03 고용",
-      "K04 돌봄",
-      "K05 교육",
-      "K06 주택"
-    ],
-    "gap_unit": "%p",
-    "period_markers": [
-      "D",
-      "o"
-    ],
-    "period_faces": [
-      "white",
-      "#B64342"
-    ],
-    "period_y_offset": [
-      0,
-      0
-    ]
+    "adaptation": "own code; restrained palette, open spines, horizontal interval markers, vector export"
   },
   {
     "figure": "02_social_composition",
@@ -35,29 +13,7 @@
       "main_results.csv"
     ],
     "stylistic_reference": "https://github.com/ChenLiu-1996/figures4papers/tree/main/figure_ImmunoStruct",
-    "adaptation": "own code; restrained palette, open spines, horizontal interval markers, vector export",
-    "display_precision": 3,
-    "KIM6_display_labels": [
-      "K01 사회보장",
-      "K02 보건",
-      "K03 고용",
-      "K04 돌봄",
-      "K05 교육",
-      "K06 주택"
-    ],
-    "gap_unit": "%p",
-    "period_markers": [
-      "D",
-      "o"
-    ],
-    "period_faces": [
-      "white",
-      "#B64342"
-    ],
-    "period_y_offset": [
-      0,
-      0
-    ]
+    "adaptation": "own code; restrained palette, open spines, horizontal interval markers, vector export"
   },
   {
     "figure": "03_direct_attention",
@@ -65,29 +21,7 @@
       "main_results.csv"
     ],
     "stylistic_reference": "https://github.com/ChenLiu-1996/figures4papers/tree/main/figure_ImmunoStruct",
-    "adaptation": "own code; restrained palette, open spines, horizontal interval markers, vector export",
-    "display_precision": 3,
-    "KIM6_display_labels": [
-      "K01 사회보장",
-      "K02 보건",
-      "K03 고용",
-      "K04 돌봄",
-      "K05 교육",
-      "K06 주택"
-    ],
-    "gap_unit": "%p",
-    "period_markers": [
-      "D",
-      "o"
-    ],
-    "period_faces": [
-      "white",
-      "#B64342"
-    ],
-    "period_y_offset": [
-      0,
-      0
-    ]
+    "adaptation": "own code; restrained palette, open spines, horizontal interval markers, vector export"
   },
   {
     "figure": "04_balanced_sampling",
@@ -97,17 +31,7 @@
       "balanced_results_n30_bootstrap_all22.csv"
     ],
     "stylistic_reference": "https://github.com/ChenLiu-1996/figures4papers/tree/main/figure_ImmunoStruct",
-    "adaptation": "own code; restrained palette, open spines, horizontal interval markers, vector export",
-    "display_precision": 3,
-    "KIM6_display_labels": [
-      "K01 사회보장",
-      "K02 보건",
-      "K03 고용",
-      "K04 돌봄",
-      "K05 교육",
-      "K06 주택"
-    ],
-    "gap_unit": "%p"
+    "adaptation": "own code; restrained palette, open spines, horizontal interval markers, vector export"
   },
   {
     "figure": "05_robustness",
@@ -115,17 +39,7 @@
       "robustness_results.csv"
     ],
     "stylistic_reference": "https://github.com/ChenLiu-1996/figures4papers/tree/main/figure_ImmunoStruct",
-    "adaptation": "own code; restrained palette, open spines, horizontal interval markers, vector export",
-    "display_precision": 3,
-    "KIM6_display_labels": [
-      "K01 사회보장",
-      "K02 보건",
-      "K03 고용",
-      "K04 돌봄",
-      "K05 교육",
-      "K06 주택"
-    ],
-    "gap_unit": "%p"
+    "adaptation": "own code; restrained palette, open spines, horizontal interval markers, vector export"
   },
   {
     "figure": "06_welfare_similarity",
@@ -133,44 +47,12 @@
       "welfare_similarity.csv"
     ],
     "stylistic_reference": "https://github.com/ChenLiu-1996/figures4papers/tree/main/figure_ImmunoStruct",
-    "adaptation": "own code; restrained palette, open spines, horizontal interval markers, vector export",
-    "display_precision": 3,
-    "KIM6_display_labels": [
-      "K01 사회보장",
-      "K02 보건",
-      "K03 고용",
-      "K04 돌봄",
-      "K05 교육",
-      "K06 주택"
-    ],
-    "gap_unit": "%p",
-    "period_markers": [
-      "D",
-      "o"
-    ],
-    "period_faces": [
-      "white",
-      "#B64342"
-    ],
-    "period_y_offset": [
-      0,
-      0
-    ]
+    "adaptation": "own code; restrained palette, open spines, horizontal interval markers, vector export"
   },
   {
     "figure": "07_country_profiles",
     "inputs": [
       "country_metrics.csv"
-    ],
-    "display_precision": 3,
-    "KIM6_display_labels": [
-      "K01 사회보장",
-      "K02 보건",
-      "K03 고용",
-      "K04 돌봄",
-      "K05 교육",
-      "K06 주택"
-    ],
-    "gap_unit": "%p"
+    ]
   }
 ]

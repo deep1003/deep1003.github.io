@@ -5,14 +5,14 @@ import numpy as np,pandas as pd
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
-from matplotlib.ticker import StrMethodFormatter
+from matplotlib.ticker import StrMethodFormatter, FuncFormatter
 import re
 plt.rcParams["svg.hashsalt"]="cofog-display-20261206"
 def format_axes(fig):
  from matplotlib.ticker import ScalarFormatter
  for ax in fig.axes:
-  if isinstance(ax.xaxis.get_major_formatter(),ScalarFormatter):ax.xaxis.set_major_formatter(StrMethodFormatter("{x:,.3f}"))
-  if isinstance(ax.yaxis.get_major_formatter(),ScalarFormatter):ax.yaxis.set_major_formatter(StrMethodFormatter("{x:,.3f}"))
+  if isinstance(ax.xaxis.get_major_formatter(),ScalarFormatter):ax.xaxis.set_major_formatter(FuncFormatter(lambda x, pos: f"{x:,.3f}".rstrip("0").rstrip(".") if abs(x) > 1e-12 else "0"))
+  if isinstance(ax.yaxis.get_major_formatter(),ScalarFormatter):ax.yaxis.set_major_formatter(FuncFormatter(lambda x, pos: f"{x:,.3f}".rstrip("0").rstrip(".") if abs(x) > 1e-12 else "0"))
 C=['C01','C02','C03','C04','C05','C06','C08','C10'];K=[f'K{i:02}' for i in range(1,7)]
 COLORS=['#3775BA','#B64342','#357A63','#89528E']
 plt.rcParams.update({'font.family':'DejaVu Sans','font.size':11,'axes.spines.top':False,'axes.spines.right':False,'legend.frameon':False,'svg.fonttype':'none','pdf.fonttype':42,'savefig.facecolor':'white'})
@@ -33,9 +33,9 @@ REGIME_LABELS={'Nordic':'북유럽형','Continental':'대륙형','Liberal':'자�
 def test_label(t):
  if t in REGIME_LABELS:return REGIME_LABELS[t]
  if t=='baseline':return '기준 분석'
- if t.startswith('drop_'):return '무작위 삭제 '+f'{100*float(t[5:]):.3f}%'
- if t.startswith('sigma_'):return '강도 교란 표준편차 '+f'{float(t[6:]):.3f}'
- if t.startswith('disagreement_ge_'):return '판독 차이 ≥'+f'{float(t[16:]):.3f}'+' 제외'
+ if t.startswith('drop_'):return '무작위 삭제 '+f'{100*float(t[5:]):g}%'
+ if t.startswith('sigma_'):return '강도 교란 표준편차 '+f'{float(t[6:]):g}'
+ if t.startswith('disagreement_ge_'):return '판독 차이 ≥'+f'{float(t[16:]):g}'+' 제외'
  return t
 
 def main(assets,figs):
@@ -44,7 +44,7 @@ def main(assets,figs):
  m=pd.read_csv(assets/'main_results.csv');cm=pd.read_csv(assets/'country_metrics.csv');balance=assets;noise=pd.read_csv(assets/'robustness_results.csv');w=pd.read_csv(assets/'welfare_similarity.csv')
  manifest=[];geometry=[]
  def save(fig,name,inputs):
-  note = ('거리가 작을수록 구성이 유사함. 복지체제별 국가 동일 가중 평균. 2026년은 부분연도.\n95.000% 공유 군집 부트스트랩 구간. 탐색적 비교이며 복지체제 소속을 뜻하지 않음.' if name=='06_welfare_similarity' else '표본 균형 진단의 분위수 구간이며 주 분석 신뢰구간과 다름.\n한국−비교국 평균. 음수는 상대적 공백. 2026년은 부분연도.' if name=='04_balanced_sampling' else '한국−비교국 평균. 음수는 상대적 공백. 국가 동일 가중치. 2026년은 부분연도.\n가중치는 문헌 관심도를 나타내며 지출·미충족 필요·인과효과를 뜻하지 않음.')
+  note = ('거리가 작을수록 구성이 유사함. 복지체제별 국가 동일 가중 평균. 2026년은 부분연도.\n95% 공유 군집 부트스트랩 구간. 탐색적 비교이며 복지체제 소속을 뜻하지 않음.' if name=='06_welfare_similarity' else '표본 균형 진단의 분위수 구간이며 주 분석 신뢰구간과 다름.\n한국−비교국 평균. 음수는 상대적 공백. 2026년은 부분연도.' if name=='04_balanced_sampling' else '한국−비교국 평균. 음수는 상대적 공백. 국가 동일 가중치. 2026년은 부분연도.\n가중치는 문헌 관심도를 나타내며 지출·미충족 필요·인과효과를 뜻하지 않음.')
   format_axes(fig)
   fig.text(.01,.012,note,fontsize=8,color='#555')
   fig.tight_layout(rect=(0,.075,1,.96))
@@ -63,9 +63,9 @@ def main(assets,figs):
    q=m[(m.metric==metric)&(m.period==t)].set_index('category').loc[cats];pos=yy
    ax.hlines(pos,q.lo,q.hi,color=['#808080','#B64342'][j],lw=[2.6,1.4][j],alpha=[.75,.9][j],zorder=2+j);ax.scatter(q.gap,pos,facecolors=['white','#B64342'][j],edgecolors=['#808080','#8F2F30'][j],linewidths=[1.5,.8][j],marker=['D','o'][j],label=['전기(2019~2022년)','후기(2023~2026년)'][j],s=[55,36][j],zorder=4+j)
   ax.axvline(0,color='#333',lw=.9);ax.set_yticks(yy,[f'{k} {ens[k]}' for k in cats]);ax.invert_yaxis();ax.set_xlabel('한국−비교국 평균(%p)');ax.set_title(title,loc='left',weight='bold');ax.grid(axis='x',alpha=.15);ax.legend();save(fig,name,['main_results.csv'])
- gapplot('functional_composition',C,'01_function_gaps','정부 기능 구성비의 상대적 격차와 95.000% 신뢰구간')
- gapplot('social_composition',K,'02_social_composition','사회정책 내부 구성비의 상대적 격차와 95.000% 신뢰구간')
- gapplot('whole_corpus_attention',K,'03_direct_attention','전체 문헌 직접 관심도의 상대적 격차와 95.000% 신뢰구간')
+ gapplot('functional_composition',C,'01_function_gaps','정부 기능 구성비의 상대적 격차와 95% 신뢰구간')
+ gapplot('social_composition',K,'02_social_composition','사회정책 내부 구성비의 상대적 격차와 95% 신뢰구간')
+ gapplot('whole_corpus_attention',K,'03_direct_attention','전체 문헌 직접 관심도의 상대적 격차와 95% 신뢰구간')
  # Strict reference for n30; legacy n95 uses available-country means and is labelled.
  fig,axes=plt.subplots(1,2,figsize=(14,6),sharey=True)
  configs=[('balanced_results.csv','표본 수 95, 비복원 추출(기존 가용 비교국)'),('balanced_results_n30_all22.csv','표본 수 30, 비복원 추출(22개 비교국 고정)'),('balanced_results_n30_bootstrap_all22.csv','표본 수 30, 복원 추출(22개 비교국 고정)')]
