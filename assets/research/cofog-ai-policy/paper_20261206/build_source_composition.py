@@ -9,7 +9,7 @@ def main(registry,units,complete,output):
     keys=['dpa_full','oecd','policy_commons','stp']; flow=[];composition=[]
     for key in keys:
         nr,nu,nc=[int(d.dataset_id.eq(key).sum()) for d in [r,u,c]]
-        flow.append(dict(source=key,mapping_rows=nr,period_units=nu,complete_units=nc,incomplete_units=nu-nc,complete_share=100*nc/len(c)))
+        flow.append(dict(source={'dpa_full':'DPA','oecd':'OECD.AI','policy_commons':'Policy Commons','stp':'STP'}[key],mapping_rows=nr,period_units=nu,complete_units=nc,incomplete_units=nu-nc,complete_share=100*nc/len(c)))
         for kor in [True,False]:
             for period in ['P1','P2']:
                 subset=c[(c.country.eq('KOR')==kor)&c.period.eq(period)]
