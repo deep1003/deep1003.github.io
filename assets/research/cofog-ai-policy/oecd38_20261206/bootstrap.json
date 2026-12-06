@@ -1,0 +1,10 @@
+{
+  "B": 2000,
+  "seed": 20261205,
+  "clusters": 67600,
+  "cluster_rule": "global DOC document_id or DPA policy_id; shared across countries and periods",
+  "interval": "percentile 95%",
+  "sign": "Korea minus equal-country reference",
+  "multiple_comparison_family": "metric x period; Holm and BH",
+  "valid_resamples_min": 1568
+}

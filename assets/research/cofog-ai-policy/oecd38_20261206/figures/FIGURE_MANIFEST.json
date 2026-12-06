@@ -1,0 +1,117 @@
+[
+  {
+    "figure": "01_oecd_function",
+    "metric": "functional_composition",
+    "categories": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C08",
+      "C10"
+    ],
+    "input_sha256": "d1b173e8908af8da7050d98ec038911dc4f6c09b4429b9056e99f36bd1205f9e",
+    "period_y_offset": [
+      0,
+      0
+    ],
+    "markers": [
+      "D",
+      "o"
+    ],
+    "facecolors": [
+      "white",
+      "#B64342"
+    ],
+    "edgecolors": [
+      "#808080",
+      "#8F2F30"
+    ],
+    "CI_colors": [
+      "#808080",
+      "#B64342"
+    ],
+    "stylistic_reference": "https://github.com/ChenLiu-1996/figures4papers/tree/main/figure_ImmunoStruct",
+    "implementation": "own code; open spines and restrained palette; user-defined same-row markers"
+  },
+  {
+    "figure": "02_oecd_social",
+    "metric": "social_composition",
+    "categories": [
+      "K01",
+      "K02",
+      "K03",
+      "K04",
+      "K05",
+      "K06"
+    ],
+    "input_sha256": "d1b173e8908af8da7050d98ec038911dc4f6c09b4429b9056e99f36bd1205f9e",
+    "period_y_offset": [
+      0,
+      0
+    ],
+    "markers": [
+      "D",
+      "o"
+    ],
+    "facecolors": [
+      "white",
+      "#B64342"
+    ],
+    "edgecolors": [
+      "#808080",
+      "#8F2F30"
+    ],
+    "CI_colors": [
+      "#808080",
+      "#B64342"
+    ],
+    "stylistic_reference": "https://github.com/ChenLiu-1996/figures4papers/tree/main/figure_ImmunoStruct",
+    "implementation": "own code; open spines and restrained palette; user-defined same-row markers"
+  },
+  {
+    "figure": "03_oecd_direct",
+    "metric": "whole_corpus_attention",
+    "categories": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C08",
+      "C10",
+      "K01",
+      "K02",
+      "K03",
+      "K04",
+      "K05",
+      "K06"
+    ],
+    "input_sha256": "d1b173e8908af8da7050d98ec038911dc4f6c09b4429b9056e99f36bd1205f9e",
+    "period_y_offset": [
+      0,
+      0
+    ],
+    "markers": [
+      "D",
+      "o"
+    ],
+    "facecolors": [
+      "white",
+      "#B64342"
+    ],
+    "edgecolors": [
+      "#808080",
+      "#8F2F30"
+    ],
+    "CI_colors": [
+      "#808080",
+      "#B64342"
+    ],
+    "stylistic_reference": "https://github.com/ChenLiu-1996/figures4papers/tree/main/figure_ImmunoStruct",
+    "implementation": "own code; open spines and restrained palette; user-defined same-row markers"
+  }
+]

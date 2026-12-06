@@ -1,0 +1,144 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "frozen_vector_reconstruction_C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unique_row_C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "range_C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "metadata_binding_present_C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "same_model_prompt_C_primary",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "same_model_prompt_C_review",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "same_model_prompt_C_adjudication",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "frozen_vector_reconstruction_K",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "unique_row_K",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "range_K",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "metadata_binding_present_K",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "parent_bound",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "same_model_prompt_K_primary",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "same_model_prompt_K_review",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "same_model_prompt_K_adjudication",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "common_complete_count",
+      "passed": true,
+      "detail": 76051
+    },
+    {
+      "check": "old23_unit_ids_unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "old23_all_weights_unchanged",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "independent_point_estimates",
+      "passed": true,
+      "detail": 8.881784197001252e-14
+    },
+    {
+      "check": "independent_bootstrap_keys",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "check": "independent_bootstrap_gap",
+      "passed": true,
+      "detail": 2.1316282072803006e-14
+    },
+    {
+      "check": "independent_bootstrap_lo",
+      "passed": true,
+      "detail": 4.263256414560601e-14
+    },
+    {
+      "check": "independent_bootstrap_hi",
+      "passed": true,
+      "detail": 4.1744385725905886e-14
+    },
+    {
+      "check": "independent_bootstrap_p_centered_bootstrap",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "check": "independent_bootstrap_valid_bootstrap",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "check": "independent_bootstrap_p_holm",
+      "passed": true,
+      "detail": 0.0
+    },
+    {
+      "check": "independent_bootstrap_q_bh",
+      "passed": true,
+      "detail": 0.0
+    }
+  ],
+  "tolerance": 1e-10,
+  "independent_point_estimate_implementation": true,
+  "bootstrap_independent_implementation": true,
+  "new_llm_inference_repeated": false
+}

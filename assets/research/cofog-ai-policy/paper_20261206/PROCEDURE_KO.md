@@ -51,3 +51,8 @@ python render_public.py --data /public/aggregates --output /separate/public_figu
 ```
 
 주 분석 두 실행의 main_results.csv를 키·null 포함 대조한다. 원격 worktree 생성과 배포는 분석 재생 명령과 분리한다. 홈페이지 렌더·HTTP 검증 결과는 별도 배포 보고서에 남긴다.
+
+
+## 2026-12-06 공개 표시 갱신
+
+수치 계산·CSV 정밀도는 변경하지 않았다. 정수는 소수점 없이 천 단위 구분, 실수·CI는 셋째 자리, 반올림 0.000 p값은 p<0.001이다. 차이 단위는 퍼센트포인트(%p, percentage points), 비율은 %다. K01 사회보장, K02 보건, K03 고용, K04 돌봄, K05 교육, K06 주택 표시 라벨과 한국어 글리프를 적용했다. 전후 forest plot은 같은 y좌표의 전기 빈 회색 마름모 D와 후기 채운 적색 원 o, 회색·적색 CI이며 상하 분리하지 않는다. 이전 그림·패키지는 연구 폴더의 별도 백업과 git 이력으로 보존했다. 재현 렌더는 render_public.py를 사용한다.
