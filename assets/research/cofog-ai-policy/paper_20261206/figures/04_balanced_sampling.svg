@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-06T15:13:00.512916</dc:date>
+    <dc:date>2026-12-06T16:33:50.468417</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -218,7 +218,7 @@ L 511.847345 60.9
      </g>
     </g>
     <g id="text_8">
-     <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="300.135653" y="402.287656" transform="rotate(-0 300.135653 402.287656)">한국−비교국 평균(%p)</text>
+     <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="300.135653" y="402.287656" transform="rotate(-0 300.135653 402.287656)">한국−비교 국가 평균(%p)</text>
     </g>
    </g>
    <g id="matplotlib.axis_2">
@@ -498,7 +498,7 @@ L 970.813298 60.9
      </g>
     </g>
     <g id="text_22">
-     <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="767.514347" y="402.287656" transform="rotate(-0 767.514347 402.287656)">한국−비교국 평균(%p)</text>
+     <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="767.514347" y="402.287656" transform="rotate(-0 767.514347 402.287656)">한국−비교 국가 평균(%p)</text>
     </g>
    </g>
    <g id="matplotlib.axis_4">
@@ -626,32 +626,32 @@ L 993.24 372.94
   </g>
   <g id="text_24">
    <text style="font-size: 8px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; fill: #555555" transform="translate(7.2 434.1975)">표본 균형 진단의 분위수 구간이며 주 분석 신뢰구간과 다름.</text>
-   <text style="font-size: 8px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; fill: #555555" transform="translate(7.2 442.476)">한국−비교국 평균. 음수는 상대적 공백. 2026년은 부분연도.</text>
+   <text style="font-size: 8px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; fill: #555555" transform="translate(7.2 442.476)">한국−비교 국가 평균. 음수는 상대적 정책 관심 공백. 2026년은 부분연도.</text>
   </g>
   <g id="legend_1">
    <g id="PathCollection_7">
     <g>
-     <use xlink:href="#mbaecd6737d" x="472.411406" y="15.512344" style="fill: #3775ba; stroke: #3775ba"/>
+     <use xlink:href="#mbaecd6737d" x="467.335547" y="15.512344" style="fill: #3775ba; stroke: #3775ba"/>
     </g>
    </g>
    <g id="text_25">
-    <text style="font-size: 9px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: start" x="488.611406" y="17.874844" transform="rotate(-0 488.611406 17.874844)">표본 수 95, 비복원 추출(22개 비교국 고정)</text>
+    <text style="font-size: 9px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: start" x="483.535547" y="17.874844" transform="rotate(-0 483.535547 17.874844)">표본 수 95, 비복원 추출(22개 비교 국가 고정)</text>
    </g>
    <g id="PathCollection_8">
     <g>
-     <use xlink:href="#mb3ae1d4d51" x="472.411406" y="28.040625" style="fill: #b64342; stroke: #b64342"/>
+     <use xlink:href="#mb3ae1d4d51" x="467.335547" y="28.040625" style="fill: #b64342; stroke: #b64342"/>
     </g>
    </g>
    <g id="text_26">
-    <text style="font-size: 9px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: start" x="488.611406" y="30.403125" transform="rotate(-0 488.611406 30.403125)">표본 수 30, 비복원 추출(22개 비교국 고정)</text>
+    <text style="font-size: 9px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: start" x="483.535547" y="30.403125" transform="rotate(-0 483.535547 30.403125)">표본 수 30, 비복원 추출(22개 비교 국가 고정)</text>
    </g>
    <g id="PathCollection_9">
     <g>
-     <use xlink:href="#meb41788413" x="472.411406" y="40.568906" style="fill: #357a63; stroke: #357a63"/>
+     <use xlink:href="#meb41788413" x="467.335547" y="40.568906" style="fill: #357a63; stroke: #357a63"/>
     </g>
    </g>
    <g id="text_27">
-    <text style="font-size: 9px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: start" x="488.611406" y="42.931406" transform="rotate(-0 488.611406 42.931406)">표본 수 30, 복원 추출(22개 비교국 고정)</text>
+    <text style="font-size: 9px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: start" x="483.535547" y="42.931406" transform="rotate(-0 483.535547 42.931406)">표본 수 30, 복원 추출(22개 비교 국가 고정)</text>
    </g>
   </g>
  </g>

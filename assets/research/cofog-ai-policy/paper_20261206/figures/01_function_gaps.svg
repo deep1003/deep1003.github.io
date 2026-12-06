@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-06T15:12:59.708972</dc:date>
+    <dc:date>2026-12-06T16:33:49.881936</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -119,7 +119,7 @@ L 758.7515 59.351625
      </g>
     </g>
     <g id="text_6">
-     <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="457.145" y="396.599281" transform="rotate(-0 457.145 396.599281)">한국−비교국 평균(%p)</text>
+     <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="457.145" y="396.599281" transform="rotate(-0 457.145 396.599281)">한국−비교 국가 평균(%p)</text>
     </g>
    </g>
    <g id="matplotlib.axis_2">
@@ -344,8 +344,8 @@ z
    </g>
   </g>
   <g id="text_18">
-   <text style="font-size: 8px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; fill: #555555" transform="translate(7.2 430.729125)">한국−비교국 평균. 음수는 상대적 공백. 국가 동일 가중치. 2026년은 부분연도.</text>
-   <text style="font-size: 8px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; fill: #555555" transform="translate(7.2 439.055625)">가중치는 문헌 관심도를 나타내며 지출·미충족 필요·인과효과를 뜻하지 않음.</text>
+   <text style="font-size: 8px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; fill: #555555" transform="translate(7.2 430.834125)">한국−비교 국가 평균. 음수는 상대적 정책 관심 공백. 국가별 동일 가중치. 2026년은 부분연도.</text>
+   <text style="font-size: 8px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; fill: #555555" transform="translate(7.2 439.055625)">가중치는 정책 문헌의 분야별 연결 강도를 나타냄.</text>
   </g>
  </g>
  <defs>
