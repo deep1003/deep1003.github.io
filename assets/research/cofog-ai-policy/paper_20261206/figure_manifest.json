@@ -1,0 +1,58 @@
+[
+  {
+    "figure": "01_function_gaps",
+    "inputs": [
+      "main_results.csv"
+    ],
+    "stylistic_reference": "https://github.com/ChenLiu-1996/figures4papers/tree/main/figure_ImmunoStruct",
+    "adaptation": "own code; restrained palette, open spines, horizontal interval markers, vector export"
+  },
+  {
+    "figure": "02_social_composition",
+    "inputs": [
+      "main_results.csv"
+    ],
+    "stylistic_reference": "https://github.com/ChenLiu-1996/figures4papers/tree/main/figure_ImmunoStruct",
+    "adaptation": "own code; restrained palette, open spines, horizontal interval markers, vector export"
+  },
+  {
+    "figure": "03_direct_attention",
+    "inputs": [
+      "main_results.csv"
+    ],
+    "stylistic_reference": "https://github.com/ChenLiu-1996/figures4papers/tree/main/figure_ImmunoStruct",
+    "adaptation": "own code; restrained palette, open spines, horizontal interval markers, vector export"
+  },
+  {
+    "figure": "04_balanced_sampling",
+    "inputs": [
+      "balanced_results.csv",
+      "balanced_results_n30_all22.csv",
+      "balanced_results_n30_bootstrap_all22.csv"
+    ],
+    "stylistic_reference": "https://github.com/ChenLiu-1996/figures4papers/tree/main/figure_ImmunoStruct",
+    "adaptation": "own code; restrained palette, open spines, horizontal interval markers, vector export"
+  },
+  {
+    "figure": "05_robustness",
+    "inputs": [
+      "robustness_results.csv"
+    ],
+    "stylistic_reference": "https://github.com/ChenLiu-1996/figures4papers/tree/main/figure_ImmunoStruct",
+    "adaptation": "own code; restrained palette, open spines, horizontal interval markers, vector export"
+  },
+  {
+    "figure": "06_welfare_similarity",
+    "inputs": [
+      "welfare_similarity.csv"
+    ],
+    "stylistic_reference": "https://github.com/ChenLiu-1996/figures4papers/tree/main/figure_ImmunoStruct",
+    "adaptation": "own code; restrained palette, open spines, horizontal interval markers, vector export"
+  },
+  {
+    "figure": "07_country_profiles",
+    "inputs": [
+      "country_metrics.csv"
+    ]
+  }
+]

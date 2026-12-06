@@ -1,0 +1,24 @@
+{
+  "python": "3.13.9 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 19:11:29) [Clang 20.1.8 ]",
+  "platform": "macOS-26.6-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "numpy": "2.5.1",
+  "pandas": "3.0.3",
+  "seed_main": 20261205,
+  "B": 2000,
+  "new_llm_inference": false,
+  "packages": {
+    "numpy": "2.5.1",
+    "pandas": "3.0.3",
+    "scipy": "1.18.0",
+    "statsmodels": "0.15.0",
+    "matplotlib": "3.10.9",
+    "pyarrow": "23.0.1",
+    "beautifulsoup4": "4.12.3"
+  },
+  "hardware_observed": {
+    "hw_model": "Mac16,7",
+    "memory_bytes": 51539607552,
+    "architecture": "arm64"
+  }
+}

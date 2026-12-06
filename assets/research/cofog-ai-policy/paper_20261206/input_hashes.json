@@ -1,0 +1,47 @@
+[
+  {
+    "file": "01_input_registry/SOURCE_ROW_REGISTRY.parquet",
+    "sha256": "c749a81599546582a1a033681beb6771ad07d7afd006d9881937ad4d19078f83",
+    "bytes": 142693404
+  },
+  {
+    "file": "04_round1_mapping/primary/DECISIONS.parquet",
+    "sha256": "af4714c5861d77545c2434c65706e6ae5e226a423fb24f66a0660e889f2d2f2a",
+    "bytes": 15599397
+  },
+  {
+    "file": "04_round1_mapping/adjudication/DECISIONS.parquet",
+    "sha256": "e27446cc886eefc1fcbb92a85d4b7c1b7359a66087bd8eba87a8a89ad0536312",
+    "bytes": 13461853
+  },
+  {
+    "file": "06_round2_mapping/primary/DECISIONS.parquet",
+    "sha256": "8b3dd25744d58290530cd3b342e1c39338e395469d2282467bad11c54d5dd5ae",
+    "bytes": 3260741
+  },
+  {
+    "file": "06_round2_mapping/adjudication/DECISIONS.parquet",
+    "sha256": "0fdd34c8392779173ed690951517b52b0276b45c6c86ae28421f993e522b48c4",
+    "bytes": 2498168
+  },
+  {
+    "file": "04_round1_mapping/ROW_MAPPING_WIDE_FINAL.parquet",
+    "sha256": "1517aa9566acfc5a4c866131333f4d3b3ed618b006e1e70a0dcab5e9b8762617",
+    "bytes": 147363193
+  },
+  {
+    "file": "06_round2_mapping/ROW_MAPPING_WIDE_FINAL.parquet",
+    "sha256": "7650316a9fe5a390fe2393d218d0ab5f9c656e42ead668213bc3aa808e834641",
+    "bytes": 38523520
+  },
+  {
+    "file": "05_round1_gaps/POLICY_DOCUMENT_PERIOD_UNITS.parquet",
+    "sha256": "62db6008f693841de93bb39bed5b27768e1478e56f74e14ef0255b72d120f0dd",
+    "bytes": 8539345
+  },
+  {
+    "file": "07_round2_gaps/POLICY_DOCUMENT_PERIOD_UNITS.parquet",
+    "sha256": "633f91e390e244a8cff5fe77d489ba567e68e3dc38be0caeabe610d211188467",
+    "bytes": 2244480
+  }
+]

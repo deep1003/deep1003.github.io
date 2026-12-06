@@ -1,1119 +1,1417 @@
-<!DOCTYPE html>
-<html lang="ko">
- <head>
-  <meta charset="utf-8"/>
-  <meta content="width=device-width,initial-scale=1" name="viewport"/>
-  <title>
-   AI 정책문헌의 분류 기준과 매핑 방법 | 검수용 연구 설계
-  </title>
-  <meta content="2026년 12월 2일 김기태 박사 제공 분류안에 따른 대분류·사회정책 6개 중분류와 독립 문서 매핑 방법론. 새 분석 실행 전 검수용 페이지." name="description"/>
-  <style>
-   :root{--ink:#173136;--muted:#51686b;--line:#d6e1dc;--paper:#f6f8f3;--teal:#176b64;--gold:#a86c28}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.8 -apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR',sans-serif}a{color:var(--teal);text-underline-offset:4px}header{background:#173b3c;color:#fff;padding:48px max(6vw,24px) 42px}header .kicker{color:#bed9ce;font-size:13px;letter-spacing:.05em}h1{font-size:clamp(29px,4.4vw,49px);line-height:1.32;letter-spacing:-.04em;max-width:1050px;margin:18px 0}header p{max-width:950px;color:#d8e5df}header a{color:#d8e5df}.badge{display:inline-block;border:1px solid #73978c;border-radius:20px;padding:3px 12px;margin:4px 5px 4px 0;font-size:13px}.badge.pending{border-color:#d8b887;color:#ffe2ae}nav{position:sticky;top:0;z-index:4;display:flex;gap:22px;overflow:auto;white-space:nowrap;background:#f6f8f3f5;border-bottom:1px solid var(--line);padding:12px max(4vw,20px)}nav a{text-decoration:none;font-weight:650;font-size:14px}main{max-width:1220px;margin:auto;padding:0 24px 48px}section{padding:45px 0 6px;scroll-margin-top:65px}h2{font-size:27px;letter-spacing:-.035em;margin:0 0 18px}h3{font-size:19px;margin:22px 0 10px}p{margin:10px 0 16px}.lead{font-size:20px;max-width:1000px}.notice{border-left:4px solid var(--gold);background:#fff4e3;padding:17px 20px;margin:20px 0}.note{border-left:4px solid var(--teal);background:#eaf2ec;padding:16px 20px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.card{border:1px solid var(--line);border-radius:12px;background:#fff;padding:21px}.card h3{margin:0 0 8px}.card .value{font-size:29px;font-weight:750;color:var(--teal)}.muted,.small{color:var(--muted)}.small{font-size:13px}.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff;margin:16px 0}table{border-collapse:collapse;width:100%;font-size:14px}caption{text-align:left;padding:12px 15px;color:var(--muted);font-size:13px}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:13px 14px;line-height:1.75}thead th{background:#eaf0e9}tbody th{white-space:nowrap;background:#f5f8f4}.wide{min-width:1100px}.wide td:nth-child(2){min-width:335px}.wide td:nth-child(3){min-width:245px}.wide td:nth-child(4){min-width:155px}.wide td:nth-child(5){min-width:145px}.en{display:block;font-size:13px;color:var(--muted)}details{margin:12px 0;border:1px solid var(--line);border-radius:9px;padding:10px 13px;background:#fff}summary{cursor:pointer;font-weight:650}td details{border:0;background:transparent;padding:0;margin:8px 0}td details p{font-size:13px}.tagline{display:block;font-size:13px;color:var(--muted)}ol.steps{padding-left:24px}ol.steps>li{margin:0 0 18px;padding-left:5px}.formula{border:1px solid var(--line);border-radius:10px;background:#eaf0e9;padding:17px 20px;overflow-wrap:anywhere}.formula code{font-family:ui-monospace,Menlo,monospace;font-size:15px}.checklist li{margin:8px 0}code{overflow-wrap:anywhere}footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:13px}.sources li{margin:10px 0}a:focus-visible,summary:focus-visible{outline:3px solid #a86c28;outline-offset:4px}@media(max-width:760px){header{padding:32px 20px}main{padding:0 16px 32px}.cards{grid-template-columns:1fr}section{padding-top:32px}h2{font-size:24px}.lead{font-size:18px}nav{gap:18px;padding-left:16px}.tablewrap table:not(.wide){min-width:680px}}@media print{nav{position:static}body{background:#fff}header{background:#fff;color:#111;padding:20px 0}header p,header .kicker,header a{color:#333}.badge{color:#333!important;border-color:#999!important}main{max-width:none;padding:0}.cards{grid-template-columns:repeat(3,1fr)}section{break-inside:auto}.tablewrap{overflow:visible}.wide{min-width:0;font-size:10px}.wide td{min-width:0!important}details{break-inside:avoid}}
-  </style>
- </head>
- <body>
-  <header>
-   <div class="kicker">
-    김기태·천영삼 공동연구 · 분류 기준 및 방법론 검수
-   </div>
-   <h1>
-    AI 정책문헌의 정부 기능과
-    <br/>
-    사회정책 관심을 어떻게 읽을 것인가
-   </h1>
-   <p>
-    김기태 박사님이 2026년 12월 2일 제공한 분류안을 기준으로 대분류와 사회정책 6개 중분류를 정리했습니다. 정의의 직접 근거와 연구진의 매핑 운영안을 구분해 제시합니다.
-   </p>
-   <span class="badge">
-    자료 동결 2026.12.05
-   </span>
-   <span class="badge pending">
-    분류·방법론 검수 대기
-   </span>
-   <span class="badge pending">
-    새 매핑·분석 미실행
-   </span>
-   <p class="small">
-    <a href="/research.html">
-     연구 목록
-    </a>
-    ·
-    <a href="archive/before-20261205.html">
-     이전 페이지 보관본
-    </a>
-   </p>
-  </header>
-  <nav aria-label="페이지 목차">
-   <a href="#status">
-    진행 상태
-   </a>
-   <a href="#framework">
-    분류체계
-   </a>
-   <a href="#kim6">
-    6개 영역 정의
-   </a>
-   <a href="#boundaries">
-    경계 사례
-   </a>
-   <a href="#method">
-    매핑 방법
-   </a>
-   <a href="#comparison">
-    비교 지표
-   </a>
-   <a href="#review">
-    검수 항목
-   </a>
-   <a href="#sources">
-    근거
-   </a>
-  </nav>
-  <main>
-   <section id="status">
-    <h2>
-     1. 현재 단계와 동결 범위
-    </h2>
-    <p class="lead">
-     공통 입력을 고정하고, 새 분류 기준과 판독 방법을 먼저 검수하는 단계입니다.
-    </p>
-    <div class="notice">
-     <strong>
-      실행 보류
-     </strong>
-     <br/>
-     이 페이지의 새 분류체계에 따른 문서 매핑·정책공백 분석은 아직 시작하지 않았습니다. 박사님의 검수와 명시적인 시작 지시 이후에 실행합니다. 이전 결과는 보관 자료이며 이 설계의 분석 결과가 아닙니다.
-    </div>
-    <div class="cards">
-     <div class="card">
-      <div class="value">
-       223,944
-      </div>
-      <h3>
-       동결한 공통 문서
-      </h3>
-      <p>
-       원문 버전·계보·제외 및 보류 상태를 함께 보존했습니다. 모두가 최종 분석 적격이라는 뜻은 아닙니다.
-      </p>
-     </div>
-     <div class="card">
-      <div class="value">
-       139,368 / 141,448
-      </div>
-      <h3>
-       PC·STP 양 모델 판독
-      </h3>
-      <p>
-       2,080건은 한 모델 이상에서 판독이 빠져 있습니다. 원본을 남기고 미판독 상태로 동결했습니다.
-      </p>
-     </div>
-     <div class="card">
-      <div class="value">
-       85,547
-      </div>
-      <h3>
-       PC·STP 잠정 D/I 포함
-      </h3>
-      <p>
-       AI 내용 조건의 수량입니다. 국가·기간·중복 적격을 적용한 최종 국가 비교 표본 수와 다릅니다.
-      </p>
-     </div>
-    </div>
-    <div class="notice">
-     <strong>
-      국가 비교 준비의 제한
-     </strong>
-     <p>
-      기존 자료에 국가·발행 주체 미확인 플래그가 다수 남아 있습니다. 이를 AI 판독 합의만으로 검증 완료로 바꾸지 않았습니다. 현재 동결 규칙에서 국가·역할·기존 중복 조건을 통과한 보수적 입력은
-      <b>
-       2,350행
-      </b>
-      이며, 나머지 국가 검수와 DPA의 공통 판독 보완 전에는 전체 국가의 정책공백이나 순위를 확정할 수 없습니다.
-     </p>
-    </div>
-    <p class="small">
-     동결본 COMMON_V8_FROZEN_20261205_R1 · 판정 및 국가 검증 대기 상태 포함 · DPA의 과거 판독은 보존하되 새 공통 프롬프트의 두 독립 판독 완료로 자동 인정하지 않음 · 신규 정책 수집 시점은 원천별로 다르며 동결일이 수집일은 아님.
-    </p>
-    <details>
-     <summary>
-      잠정 판독 상태와 분석 조건
-     </summary>
-     <p>
-      D는 직접 관련, I는 실제 간접 연결, U는 AI 연결 판단의 불확실, X는 내용 확인 후 명백한 무관련입니다. 약한 실제 연결은 I로 보존합니다. 인용 실패·국가 미확인·짧은 초록은 별도 품질 상태입니다.
-     </p>
-     <p>
-      대표 결과는 보수적 D+I, 민감도는 넓은 기준입니다. 최종 제외 전 X_pending과 상충 건은 넓은 기준에 보존합니다. 미판독은 U·X·무관련 0으로 대체하지 않습니다. U/X 혼합은 넓은 표본에 남기되 U 정답으로 강제하지 않습니다. CB-v0.8의 별도 비중 기준은 승인 전까지 실행하지 않습니다.
-     </p>
-     <p>
-      제3 판독, 5% 포함 감사, 사람 검수, 보류 평가 표본 및 미판독 보완은 남은 작업입니다. 이 페이지의 수량은 데이터 상태 점검이며 새 사회정책 분야 매핑 결과가 아닙니다.
-     </p>
-    </details>
-   </section>
-   <section id="framework">
-    <h2>
-     2. 공식 COFOG와 이번 연구의 수정 체계
-    </h2>
-    <p>
-     기준 출처는
-     <b>
-      「AI 정책문헌의 3단계 정책 분류 체계」 12월 2일 수신본
-     </b>
-     입니다. 정부기능분류(COFOG)를 바탕으로 연구 목적에 맞게 재구성한 안이며, 공식 COFOG 10개 대분류를 그대로 사용한 체계와 구별합니다.
-    </p>
-    <div class="note">
-     <b>
-      핵심 변경
-     </b>
-     <br/>
-     보건 C07과 교육 C09를 사회정책 C10으로 통합합니다. 04.1.2 노동 관련 부분과 06.1의 사회적 대상·복지 주거 부분도 C10으로 옮깁니다. 따라서 수정 체계의 C10은 공식 COFOG 10 ‘사회보호’보다 넓습니다. C07·C09는 이 체계에서
-     <b>
-      미사용
-     </b>
-     이며 정책 관심이 0이라는 의미가 아닙니다.
-    </div>
-    <div class="tablewrap">
-     <table>
-      <caption>
-       수정 체계의 활성 대분류 8개. 정책의 기술명이 아니라 적용 목적과 정부 기능을 기준으로 판독합니다.
-      </caption>
-      <thead>
-       <tr>
-        <th scope="col">
-         코드
-        </th>
-        <th scope="col">
-         명칭
-        </th>
-        <th scope="col">
-         주요 범위
-        </th>
-        <th scope="col">
-         공식 분류와의 관계
-        </th>
-       </tr>
-      </thead>
-      <tbody>
-       <tr>
-        <th scope="row">
-         C01
-        </th>
-        <td>
-         <b>
-          일반 공공행정
-         </b>
-         <span class="en">
-          General public services
-         </span>
-        </td>
-        <td>
-         집행·입법, 재무·재정·외교, 대외원조, 공통서비스·기초연구와 전자·디지털정부.
-        </td>
-        <td>
-         공식 COFOG 01을 바탕으로 적용
-        </td>
-       </tr>
-       <tr>
-        <th scope="row">
-         C02
-        </th>
-        <td>
-         <b>
-          국방
-         </b>
-         <span class="en">
-          Defence
-         </span>
-        </td>
-        <td>
-         군사·민방위·군사원조·국방 R&amp;D. 군사 AI·자율무기 포함.
-        </td>
-        <td>
-         공식 02 기반
-        </td>
-       </tr>
-       <tr>
-        <th scope="row">
-         C03
-        </th>
-        <td>
-         <b>
-          공공질서 및 안전
-         </b>
-         <span class="en">
-          Public order and safety
-         </span>
-        </td>
-        <td>
-         경찰·소방·법원·교정·관련 R&amp;D. 예측치안·사법 AI·AI 이용 범죄 대응.
-        </td>
-        <td>
-         공식 03 기반
-        </td>
-       </tr>
-       <tr>
-        <th scope="row">
-         C04
-        </th>
-        <td>
-         <b>
-          경제업무
-         </b>
-         <span class="en">
-          Economic affairs
-         </span>
-        </td>
-        <td>
-         경제·상업, 농림어업, 에너지, 산업·건설·교통·통신과 경제 R&amp;D. AI 산업·반도체·컴퓨팅·데이터센터.
-        </td>
-        <td>
-         04.1.2 노동 관련 부분은 C10으로 이동
-        </td>
-       </tr>
-       <tr>
-        <th scope="row">
-         C05
-        </th>
-        <td>
-         <b>
-          환경보호
-         </b>
-         <span class="en">
-          Environmental protection
-         </span>
-        </td>
-        <td>
-         폐기물·폐수·오염·생물다양성·환경 R&amp;D. AI 에너지·탄소 발자국과 기후 대응 AI.
-        </td>
-        <td>
-         공식 05 기반
-        </td>
-       </tr>
-       <tr>
-        <th scope="row">
-         C06
-        </th>
-        <td>
-         <b>
-          주택 및 지역사회 시설
-         </b>
-         <span class="en">
-          Housing and community amenities
-         </span>
-        </td>
-        <td>
-         일반 주택·지역사회 개발, 급수·가로등·도시계획·스마트시티와 관련 R&amp;D.
-        </td>
-        <td>
-         06.1의 사회적 대상·복지 주거 부분은 C10으로 이동
-        </td>
-       </tr>
-       <tr>
-        <th scope="row">
-         C08
-        </th>
-        <td>
-         <b>
-          여가·문화·종교
-         </b>
-         <span class="en">
-          Recreation, culture and religion
-         </span>
-        </td>
-        <td>
-         여가·스포츠·문화·방송·출판·종교·공동체·관련 R&amp;D. 생성형 AI 저작권·창작산업·미디어 규제.
-        </td>
-        <td>
-         공식 08 기반
-        </td>
-       </tr>
-       <tr>
-        <th scope="row">
-         C10
-        </th>
-        <td>
-         <b>
-          사회정책
-         </b>
-         <span class="en">
-          Social policy
-         </span>
-        </td>
-        <td>
-         사회적 위험으로부터의 보호와 보건·교육·돌봄·주거의 권리 제공을 주요 목적으로 하는 공공 활동.
-        </td>
-        <td>
-         공식 07·09·10, 노동과 사회적 주거 일부를 통합
-        </td>
-       </tr>
-      </tbody>
-     </table>
-    </div>
-    <div class="tablewrap">
-     <table>
-      <caption>
-       비교용 대분류와 구분하는 보조 범주
-      </caption>
-      <thead>
-       <tr>
-        <th>
-         코드
-        </th>
-        <th>
-         명칭
-        </th>
-        <th>
-         처리
-        </th>
-       </tr>
-      </thead>
-      <tbody>
-       <tr>
-        <th scope="row">
-         C00
-        </th>
-        <td>
-         기능 중립 AI 거버넌스
-         <span class="en">
-          Cross-cutting AI governance
-         </span>
-        </td>
-        <td>
-         특정 정부 기능이 식별되지 않는 수평적 규제·윤리·위험관리·표준·거버넌스. 통계용으로 따로 보고하고 기능별 구성비 분모에서 제외합니다.
-        </td>
-       </tr>
-       <tr>
-        <th scope="row">
-         R00
-        </th>
-        <td>
-         정부 기능 없음
-         <span class="en">
-          No identifiable government function
-         </span>
-        </td>
-        <td>
-         모델 공개·일반 기술 동향 등에서 정부 기능이 식별되지 않는 경우의 0/1 보조 표시. 단순 미판독을 R00=1로 만들지 않으며 기능별 비중 분모에서 제외합니다.
-        </td>
-       </tr>
-      </tbody>
-     </table>
-    </div>
-    <p>
-     공식 COFOG 10개를 활용하는 비교·강건성 검증은 별도의 코드북·출력으로 관리합니다. 공식 C10과 수정 C10의 결과를 같은 열에 섞지 않습니다. 새 주분석은 아래 KIM 6개 중분류를 중심으로 구성합니다.
-    </p>
-   </section>
-   <section id="kim6">
-    <h2>
-     3. C10 아래의 사회정책 6개 중분류
-    </h2>
-    <p>
-     한국어·영어 정의는 제공된 초안의 취지를 반영해 정리했습니다.
-     <b>
-      경계 사례와 대표 키워드는 연구진의 판독 운영 제안
-     </b>
-     이며, 김기태 박사님의 원문 문장이나 Hill &amp; Irving (2009)의 직접 인용으로 취급하지 않습니다. 직접 근거는 수신 분류안, 이론 배경의 연도는 Hill &amp; Irving
-     <b>
-      2009
-     </b>
-     로 일치시킵니다.
-    </p>
-    <div class="tablewrap">
-     <table class="wide">
-      <caption>
-       영한 정의서 · 중분류별 참고문헌과 판독 보조 키워드. 작은 화면에서는 표를 좌우로 이동할 수 있습니다.
-      </caption>
-      <thead>
-       <tr>
-        <th>
-         영역
-        </th>
-        <th>
-         정의와 추가 구분
-        </th>
-        <th>
-         포함·제외 경계 운영안
-        </th>
-        <th>
-         대표 키워드
-        </th>
-        <th>
-         근거
-        </th>
-       </tr>
-      </thead>
-      <tbody>
-       <tr>
-        <th scope="row">
-         K01
-         <br/>
-         <span class="muted">
-          사회보장
-         </span>
-        </th>
-        <td>
-         <b>
-          Social security
-         </b>
-         <p>
-          질병·노령·장애·업무상 재해·가족·모성·사망(유족) 등 사회적 위험에 대한 소득보장과 사회보험·공공부조·사회수당을 다루는 정책 영역. 실업급여는 K03으로 분리한다.
-         </p>
-         <details>
-          <summary>
-           English definition
-          </summary>
-          <p lang="en">
-           Policy addressing income protection against sickness, old age, invalidity, employment injury, family, maternity and survivorship, and the institutions delivering it: social insurance, social assistance and demogrants. Unemployment benefits belong to K03.
-          </p>
-         </details>
-         <span class="tagline">
-          추가 구분: 재원·제도에 따른 사회보험 / 공공부조 / 사회수당
-         </span>
-        </td>
-        <td>
-         급여 자격판정·전달·재원에 관한 AI는 소득보장 목적을 확인한다. 의료 보장체계는 K02, 실업급여는 K03. 돌봄 현금지원은 소득보장과 돌봄 제공 목적을 각각 확인한다.
-        </td>
-        <td>
-         연금, 소득보장, 사회보험, 공공부조, 급여 자격, pension, income protection, benefit eligibility
-        </td>
-        <td>
-         김기태·천영삼 공동연구 분류안, 2026년 12월 2일 수신본
-         <br/>
-         <a href="https://www.ilo.org/publications/c102-social-security-minimum-standards-convention-1952" rel="noopener" target="_blank">
-          ILO, Social Security (Minimum Standards) Convention, 1952 (No. 102)
-         </a>
-        </td>
-       </tr>
-       <tr>
-        <th scope="row">
-         K02
-         <br/>
-         <span class="muted">
-          보건의료
-         </span>
-        </th>
-        <td>
-         <b>
-          Health and medical care
-         </b>
-         <p>
-          의료제품·기기·장비, 외래·병원·공중보건 서비스, 보건 연구개발과 기타 보건을 다루며, 국가보건서비스·건강보험·의료급여 등 보장체계와 재원을 포함한다.
-         </p>
-         <details>
-          <summary>
-           English definition
-          </summary>
-          <p lang="en">
-           Policies on medical products, appliances and equipment, outpatient and hospital services, public health, health R&amp;D and other health functions, together with national health services, health insurance and medical aid, distinguished by coverage and financing systems.
-          </p>
-         </details>
-         <span class="tagline">
-          추가 구분: 서비스 기능 + 보장체계·재원
-         </span>
-        </td>
-        <td>
-         진단·치료·예방·보건체계의 목적을 확인한다. 일상생활 지원은 K04와 구분하며, 단순 기술 성능 문서를 보건정책과 동일하게 취급하지 않는다.
-        </td>
-        <td>
-         진료, 공중보건, 건강보험, 의료급여, health services, diagnosis, public health, health financing
-        </td>
-        <td>
-         김기태·천영삼 공동연구 분류안, 2026년 12월 2일 수신본
-         <br/>
-         <a href="https://unstats.un.org/unsd/publication/SeriesM/SeriesM_84E.pdf" rel="noopener" target="_blank">
-          United Nations (2000), Classifications of Expenditure According to Purpose, COFOG
-         </a>
-        </td>
-       </tr>
-       <tr>
-        <th scope="row">
-         K03
-         <br/>
-         <span class="muted">
-          고용
-         </span>
-        </th>
-        <td>
-         <b>
-          Employment
-         </b>
-         <p>
-          노동시장과 일자리에 관한 정책 영역. 적극적 노동시장정책, 실업급여 등 소극적 정책, 고용보호·근로조건·임금결정 등 노동시장 규제·제도를 포함한다.
-         </p>
-         <details>
-          <summary>
-           English definition
-          </summary>
-          <p lang="en">
-           Policy on the labour market and jobs, comprising active labour market policies, passive policies such as unemployment benefits, and labour-market regulation and institutions, including employment protection, working conditions and wage setting.
-          </p>
-         </details>
-         <span class="tagline">
-          추가 구분: 적극적 정책 / 소극적 정책 / 규제·제도
-         </span>
-        </td>
-        <td>
-         고용서비스·훈련·고용장려·지원고용·직접일자리·창업지원을 포함한다. 교육훈련은 취업·전직 목적이 확인되면 K03, 교육 제공 목적도 명확하면 K05와 병행한다.
-        </td>
-        <td>
-         취업, 실업급여, 직업훈련, 근로조건, employment services, labour market, unemployment benefits, algorithmic management
-        </td>
-        <td>
-         김기태·천영삼 공동연구 분류안, 2026년 12월 2일 수신본
-         <br/>
-         <a href="https://data-explorer.oecd.org/vis?df%5Bag%5D=OECD.ELS.JAI&amp;df%5Bds%5D=dsDisseminateFinalDMZ&amp;df%5Bid%5D=DSD_LMP%40DF_LMP&amp;df%5Bvs%5D=1.0" rel="noopener" target="_blank">
-          OECD, Labour Market Programmes database
-         </a>
-        </td>
-       </tr>
-       <tr>
-        <th scope="row">
-         K04
-         <br/>
-         <span class="muted">
-          돌봄
-         </span>
-        </th>
-        <td>
-         <b>
-          Care
-         </b>
-         <p>
-          돌봄이 필요한 노인·장애인·영유아·학령기 아동에게 제공되는 돌봄서비스와 그 제도. 장기요양·활동지원·보육·방과후 돌봄·가족돌봄자 지원을 포함한다.
-         </p>
-         <details>
-          <summary>
-           English definition
-          </summary>
-          <p lang="en">
-           Policy on care services and their institutions for older people, persons with disabilities, infants and young children, and school-age children in need of care, including long-term care, personal assistance, childcare, after-school care and support for family carers.
-          </p>
-         </details>
-         <span class="tagline">
-          추가 구분: 급여 형태에 따른 현물 / 현금 / 바우처 / 시간(돌봄휴가)
-         </span>
-        </td>
-        <td>
-         영유아와 학령기 아동을 포함한다. 보조기술은 실제 돌봄 목적을 확인한다. 고령화 일반 언급이나 온라인 아동보호·연령확인만으로 돌봄서비스라고 판단하지 않는다.
-        </td>
-        <td>
-         장기요양, 활동지원, 보육, 방과후 돌봄, 돌봄휴가, long-term care, personal assistance, childcare, family carers
-        </td>
-        <td>
-         김기태·천영삼 공동연구 분류안, 2026년 12월 2일 수신본
-        </td>
-       </tr>
-       <tr>
-        <th scope="row">
-         K05
-         <br/>
-         <span class="muted">
-          교육
-         </span>
-        </th>
-        <td>
-         <b>
-          Education
-         </b>
-         <p>
-          취학전·초등·중등·중등후 비고등·고등교육, 수준 미정 교육, 교육 부수서비스와 교육 연구개발을 포함한 교육 제공과 교육제도.
-         </p>
-         <details>
-          <summary>
-           English definition
-          </summary>
-          <p lang="en">
-           Policy on the provision and system of education, covering pre-primary, primary, secondary, post-secondary non-tertiary and tertiary education, education not definable by level, subsidiary services and education R&amp;D.
-          </p>
-         </details>
-         <span class="tagline">
-          추가 구분: 교육 수준 + 공교육 / 사교육 / 보충적·형평성 지원
-         </span>
-        </td>
-        <td>
-         취학전 교육을 포함한다. 교육과정·기관·학습 제공과 교육 접근을 확인한다. 보육·방과후 돌봄의 생활지원 목적은 K04, 고용 목적의 훈련은 K03과 구분하거나 병행한다.
-        </td>
-        <td>
-         교육과정, 교원, 평생학습, 장학금, education provision, curricula, lifelong learning, scholarships
-        </td>
-        <td>
-         김기태·천영삼 공동연구 분류안, 2026년 12월 2일 수신본
-         <br/>
-         <a href="https://unstats.un.org/unsd/publication/SeriesM/SeriesM_84E.pdf" rel="noopener" target="_blank">
-          United Nations (2000), Classifications of Expenditure According to Purpose, COFOG
-         </a>
-        </td>
-       </tr>
-       <tr>
-        <th scope="row">
-         K06
-         <br/>
-         <span class="muted">
-          주택
-         </span>
-        </th>
-        <td>
-         <b>
-          Housing
-         </b>
-         <p>
-          주택 소유·구매 지원, 주거수당, 적정가격 주택 공급, 사회임대주택과 임대시장 지원·규제 등 주거 안정과 주거비 부담을 다루는 정책 영역.
-         </p>
-         <details>
-          <summary>
-           English definition
-          </summary>
-          <p lang="en">
-           Policy on housing security and affordability, including support for homeownership and homebuyers, housing allowances, subsidies for affordable housing, social rental housing, and rental-market support and regulation.
-          </p>
-         </details>
-         <span class="tagline">
-          추가 구분: 공급 측 / 수요 측 / 시장 규제
-         </span>
-        </td>
-        <td>
-         복지정책으로서의 주거 안정·주거비 부담을 확인한다. 일반 도시 인프라는 C06. 부동산 가격 예측·건설 자동화·관광 숙박 규제는 주거보장 목적이 없으면 K06으로 자동 연결하지 않는다.
-        </td>
-        <td>
-         주거비, 주거급여, 사회임대, 임차인, housing affordability, housing allowance, social housing, rental regulation
-        </td>
-        <td>
-         김기태·천영삼 공동연구 분류안, 2026년 12월 2일 수신본
-         <br/>
-         <a href="https://www.oecd.org/en/data/datasets/oecd-affordable-housing-database.html" rel="noopener" target="_blank">
-          OECD Affordable Housing Database
-         </a>
-        </td>
-       </tr>
-      </tbody>
-     </table>
-    </div>
-    <p>
-     <b>
-      소분류 24개는 보류
-     </b>
-     합니다. 회색 처리된 소분류를 현행 활성 코드로 매핑하지 않습니다. 이번 검수·실행 범위는 대분류와 6개 중분류입니다.
-    </p>
-    <p>
-     <a href="classification-review-20261202.json">
-      분류 기준 JSON 내려받기
-     </a>
-    </p>
-   </section>
-   <section id="boundaries">
-    <h2>
-     4. 반드시 분리해서 읽을 경계 사례
-    </h2>
-    <div class="tablewrap">
-     <table>
-      <caption>
-       아래는 실제 결과가 아니라 판독 규칙을 검수하기 위한 예시입니다.
-      </caption>
-      <thead>
-       <tr>
-        <th>
-         문서에 나타난 목적
-        </th>
-        <th>
-         예상 연결
-        </th>
-        <th>
-         확인할 근거
-        </th>
-       </tr>
-      </thead>
-      <tbody>
-       <tr>
-        <td>
-         복지급여 수급 자격을 심사하는 AI
-        </td>
-        <td>
-         C10 · K01
-        </td>
-        <td>
-         기술을 쓰는 기관이 아니라 소득보장·급여 전달 목적. 일반 전자정부 C01로만 분류하지 않음.
-        </td>
-       </tr>
-       <tr>
-        <td>
-         노인의 일상생활을 돕는 돌봄로봇 / 병원 진단 AI
-        </td>
-        <td>
-         전자는 K04, 후자는 K02
-        </td>
-        <td>
-         생활 지원과 의료 행위를 구분. 문서에 둘 다 있으면 별도 근거로 복수 연결.
-        </td>
-       </tr>
-       <tr>
-        <td>
-         영유아 보육·방과후 돌봄 / 학교 교육과정
-        </td>
-        <td>
-         전자는 K04, 후자는 K05
-        </td>
-        <td>
-         보육·생활지원과 학습·교수 목적. 연령만으로 두 영역을 결정하지 않음.
-        </td>
-       </tr>
-       <tr>
-        <td>
-         실직자 전직 훈련 / 일반 AI 교육과정
-        </td>
-        <td>
-         K03 / K05
-        </td>
-        <td>
-         취업·노동시장 대상과 교육 제공 목적. 두 목적이 명확하면 병행.
-        </td>
-       </tr>
-       <tr>
-        <td>
-         임차인 주거비 부담 지원 / 일반 스마트시티 기반시설
-        </td>
-        <td>
-         C10·K06 / C06
-        </td>
-        <td>
-         주거 안정·사회적 지원과 일반 지역사회 시설을 분리.
-        </td>
-       </tr>
-       <tr>
-        <td>
-         온라인 아동 연령확인 또는 일반 개인정보보호
-        </td>
-        <td>
-         K04 자동 연결 금지
-        </td>
-        <td>
-         아동이나 데이터라는 단어가 아니라 실제 돌봄서비스 목적이 있는지 확인. AI 관련 I와 사회정책 영역 weight는 다른 판단.
-        </td>
-       </tr>
-      </tbody>
-     </table>
-    </div>
-   </section>
-   <section id="method">
-    <h2>
-     5. 새 문서 매핑의 실행 방법론
-    </h2>
-    <p>
-     아래 절차는
-     <b>
-      검수 후 실행할 계획
-     </b>
-     입니다. 기존 결과나 새 매핑이 이미 완료됐다는 설명이 아닙니다.
-    </p>
-    <div class="note">
-     <b>
-      문헌 범위와 출처 계보
-     </b>
-     <p>
-      OECD.AI·DPA·Policy Commons·STP를 공통 원장으로 연결합니다. STP 주분석 범위는 원 STP의 계보 membership으로 정하며, 대표 출처가 OECD나 DPA로 바뀌었다고 STP에서 빼지 않습니다. 네 출처 전체를 합친 확장 범위와 원천별 비교는 별도 설정으로 구분합니다.
-     </p>
-     <p>
-      기관 정책보고서·R&amp;D 과제 결과·해외정책 분석·공식 보도자료는 정책문헌으로 검토합니다. 순수 학술논문과 글로벌 상업 리서치의 제외 상태는 문서유형 축에서 관리하며 AI 무관련 X와 혼동하지 않습니다. 국제기구는 별도 집합으로 두고 본부 국가에 귀속하지 않습니다.
-     </p>
-     <p class="small">
-      계보는 확정·유력·후보를 구분해 근거를 기록하고 후보만으로 병합하지 않습니다. 출처 우선순위는 동일 문서 관계가 확인된 경우에만 적용합니다.
-     </p>
-    </div>
-    <ol class="steps">
-     <li>
-      <b>
-       동일 입력 고정
-      </b>
-      <br/>
-      문서 ID·본문 버전·연도·국가 역할·출처 계보·AI 포함 상태를 고정합니다. 한 문서가 여러 국가에 연결돼도 본문 버전은 한 번 판독하고 국가 행에 동일 weight를 연결합니다. 제목·초록이 수정되면 새 버전과 영향 목록을 만듭니다.
-     </li>
-     <li>
-      <b>
-       원문 품질과 국가 역할 확인
-      </b>
-      <br/>
-      잘못 연결된 초록·사이트 공통 소개문·번역·짧은 초록을 구분합니다. 반복 문장은 후보 신호일 뿐 자동 삭제 근거가 아닙니다. 한국어·일본어·중국어를 언어 때문에 제외하지 않습니다. 국가 미확인과 중복 미해결은 국가 분석에서 보류합니다.
-     </li>
-     <li>
-      <b>
-       문장·문단별 근거 탐색
-      </b>
-      <br/>
-      제목·초록 전체를 읽고 기능·정책 목적·대상·조치를 식별합니다. 키워드와 sentence embedding은 후보 검색을 보조할 수 있지만 유사도만으로 범주나 weight를 확정하지 않습니다.
-     </li>
-     <li>
-      <b>
-       여러 문장에 나뉜 근거 결합
-      </b>
-      <br/>
-      목적·대상·조치가 서로 다른 문장에 있을 때 같은 정책을 가리키는지 확인하고 문맥을 함께 판독합니다. 한 문장에 특정 단어가 없다는 이유로 연결을 누락하지 않습니다. 근거의 시작·끝 위치와 사용한 텍스트 버전을 저장합니다.
-     </li>
-     <li>
-      <b>
-       대분류와 중분류 연결
-      </b>
-      <br/>
-      수정 대분류의 기능을 읽고, 사회정책 목적이 확인되면 K01~K06을 복수 연결합니다. 숫자 임계치만으로 하위영역을 차단하지 않습니다. 중분류가 강한데 C10이 0인 경우에는 근거와 계층 정합성을 재검토하며 자동으로 점수를 잘라 맞추지 않습니다.
-     </li>
-     <li>
-      <b>
-       각자 독립 판독·최초본 동결
-      </b>
-      <br/>
-      Codex와 Claude가 같은 입력과 같은 근거 자료를 사용하되, 서로의 KIM6/COFOG 판단을 보기 전에 전체 문서의 최초 결과를 각각 동결합니다. 코드북·모델·프롬프트·입력 해시와 판독 근거를 보존합니다.
-     </li>
-     <li>
-      <b>
-       교환·오류 검토·최종 조정
-      </b>
-      <br/>
-      최초본의 범주별 차이, 누락·과잉 연결과 weight 차이를 비교합니다. 제3 판독과 사람 표본 검수에서 수정한 이유를 기록하고 최초본을 유지합니다. 두 score의 단순 평균을 정답으로 삼지 않습니다.
-     </li>
-    </ol>
-    <h3>
-     연결 강도 weight의 의미
-    </h3>
-    <p>
-     weight는 범주와 문서의
-     <b>
-      정책적 연결 강도
-     </b>
-     를 나타내는 0~1 실수입니다. 정답 확률·예산·정책 성과가 아닙니다. 문서별 여러 범주를 연결할 수 있고 합이1일 필요가 없습니다. 증거 신뢰도는 별도 필드로 관리합니다.
-    </p>
-    <div class="tablewrap">
-     <table>
-      <caption>
-       점수 기준점 제안. 다섯 값만 사용한다는 뜻은 아니며 검수 후 고정합니다.
-      </caption>
-      <thead>
-       <tr>
-        <th>
-         값
-        </th>
-        <th>
-         판독 기준점
-        </th>
-       </tr>
-      </thead>
-      <tbody>
-       <tr>
-        <th>
-         0
-        </th>
-        <td>
-         충분한 판독 후 해당 범주 연결 근거가 없음.
-        </td>
-       </tr>
-       <tr>
-        <th>
-         0.25
-        </th>
-        <td>
-         실제 연결은 있으나 부수적이거나 범위가 제한적.
-        </td>
-       </tr>
-       <tr>
-        <th>
-         0.50
-        </th>
-        <td>
-         구체적인 정책 목적·대상·조치가 확인되지만 문서 전체의 일부.
-        </td>
-       </tr>
-       <tr>
-        <th>
-         0.75
-        </th>
-        <td>
-         주요 정책 목적 중 하나로 구체적인 조치가 제시됨.
-        </td>
-       </tr>
-       <tr>
-        <th>
-         1
-        </th>
-        <td>
-         문서의 중심 목적과 전반적 조치가 해당 범주에 집중.
-        </td>
-       </tr>
-       <tr>
-        <th>
-         null
-        </th>
-        <td>
-         미판독·판단 불능. 0으로 채우지 않고 보류 사유를 기록.
-        </td>
-       </tr>
-      </tbody>
-     </table>
-    </div>
-    <p class="small">
-     AI 관련성이 I라는 이유만으로 사회정책 weight를 낮추지 않습니다. AI 연결의 직접성, 사회정책 목적의 강도, 근거 품질은 서로 다른 축입니다.
-    </p>
-    <details>
-     <summary>
-      최소 저장 항목과 평가 방법
-     </summary>
-     <p>
-      문서/본문 버전 ID, 분석자·실행 ID, 분류체계·코드북 버전, 범주, weight, 근거 문장과 위치, 정책 목적·대상·조치, 보류 이유, 인용 검증 상태를 저장합니다. 범주별 양성/음성 차이와 weight 차이를 평가하고 일치도와 정확도를 구별합니다. 사람 정답이 생기기 전 정밀도·재현율을 확정하지 않습니다.
-     </p>
-     <p>
-      코드북 조정용 표본과 보류 평가 표본을 구분합니다. 모델 포함 판단은 잠정적이며 5% 사람 감사와 제외 판단의 강화 검증을 적용합니다. κ 하나를 통과 기준이나 정확도로 사용하지 않습니다.
-     </p>
-    </details>
-   </section>
-   <section id="comparison">
-    <h2>
-     6. 매핑 이후의 집계·비교 계획
-    </h2>
-    <h3>
-     시간과 단위
-    </h3>
-    <p>
-     전기는2019~2022년, 후기는2023~2026년입니다. 2022년 전체를 전기에 두므로 2022년11월을 월 단위로 자른 분석과 같지 않습니다. 2026년은 부분 연도이며 포함/제외 민감도를 함께 계획합니다.
-    </p>
-    <p>
-     DPA의 연도별 추세는 이벤트 수입니다. 4년 구간에서는 같은 정책을 국가·기간별 한 번 세고, 기간 안의 이벤트별 분야 weight 중 max를 기본으로 집약합니다. mean은 민감도입니다. 기간 밖 최신 내용을 과거에 붙이지 않습니다. 다른 출처는 공식 정책 계보가 확인되지 않으면 문서 단위로 남깁니다.
-    </p>
-    <h3>
-     두 지표의 분모를 구분
-    </h3>
-    <div class="formula">
-     <p>
-      <code>
-       정책별 분야 강도 W(p,c,t,k) = 기간 내 해당 정책 이벤트 weight의 max
-      </code>
-     </p>
-     <p>
-      <code>
-       관심 강도 I(c,t,k) = Σ W(단위,k) / 적격 정책·문서 단위 수
-      </code>
-     </p>
-     <p>
-      <code>
-       6개 분야 구성비 S(c,t,k) = Σ W(단위,k) / Σ(j=1…6) Σ W(단위,j)
-      </code>
-     </p>
-    </div>
-    <p>
-     기능별 비교에서는 C00·R00을 분모에서 제외합니다. 6개 분야 구성비는 사회정책 영역 내부의 배분이며 전체 AI 정책의 사회정책 비중과 다른 지표입니다. 분모가0이거나 판독이 빠진 경우를 0%로 만들지 않습니다. max는 이벤트가 많은 정책에서 커질 기회가 있으므로 이벤트 수와 최대값 근거를 감사합니다.
-    </p>
-    <h3>
-     한국의 상대적 공백을 읽는 방법
-    </h3>
-    <p>
-     비교 국가들의 국가별 구성비를 동일 가중해 기준으로 삼는 안을 검수합니다. 분야별
-     <b>
-      기준 평균 구성비 − 한국 구성비
-     </b>
-     가 양수면 한국 문헌의 해당 분야 상대적 비중이 낮다는 뜻입니다. 국가 문서 수로 가중한 기준과 출처별 결과는 별도 민감도로 둡니다. 이 차이를 정책 필요·재정 부족·정책 효과 또는 생성형 AI의 인과효과라고 해석하지 않습니다.
-    </p>
-    <h3>
-     국가 집합
-    </h3>
-    <p>
-     김기태 박사님이 제안한 비교 복지국가22개국을 기본 참조 집합으로 검토하고 한국은 별도로 둡니다. 아래22개 목록에 한국은 포함돼 있지 않습니다.
-    </p>
-    <details>
-     <summary>
-      22개 비교 복지국가
-     </summary>
-     <p>
-      호주·오스트리아·벨기에·캐나다·덴마크·핀란드·프랑스·독일·그리스·아일랜드·이탈리아·일본·룩셈부르크·네덜란드·뉴질랜드·노르웨이·포르투갈·스페인·스웨덴·스위스·영국·미국
-     </p>
-     <p class="small">
-      Brady·Huber·Stephens의 Comparative Welfare States 자료를 근거로 제안된 집합. 자료의 자체 국가 약호와 ISO 코드를 혼동하지 않고 별도 대응합니다.
-     </p>
-    </details>
-    <p>
-     OECD·G20 및 문서 수 하위10% 제외 비교를 민감도로 준비합니다. 국가 목록·기준 시점·문서/정책 단위·하위10% 계산과 동률 처리 규칙은 실행 전에 고정합니다. 문서가 없다는 것과 수집·국가 식별이 불가능한 것은 구분합니다.
-    </p>
-   </section>
-   <section id="review">
-    <h2>
-     7. 검수 후에 실행할 항목
-    </h2>
-    <ul class="checklist">
-     <li>
-      공식 COFOG와 수정 대분류의 구분, C07·C09 통합과 노동·복지 주거의 이동이 적절한가?
-     </li>
-     <li>
-      6개 중분류의 영한 정의와 돌봄·의료·교육·고용·주택의 경계가 제공된 기준과 일치하는가?
-     </li>
-     <li>
-      0~1 weight의 의미·기준점·계층 정합성 점검과 복수 연결 방식이 적절한가?
-     </li>
-     <li>
-      문서와 정책 단위, 4년 max/mean, 국가 역할과 참조집합의 정의가 적절한가?
-     </li>
-     <li>
-      미판독·국가/중복 보류·X_pending을 숨기지 않고 분모와 민감도로 구분했는가?
-     </li>
-    </ul>
-    <div class="notice">
-     <b>
-      검수와 시작 지시를 기다립니다.
-     </b>
-     <br/>
-     이 페이지를 업데이트하면서 새 분류 모델을 실행하거나 새 정책공백 결과를 만들지 않았습니다. 기준 수정은 새 코드북 버전으로 기록한 뒤, 승인된 동일 입력으로 양측이 독립 매핑을 시작합니다.
-    </div>
-    <p>
-     <a href="mapping-protocol-review-20261205.md">
-      방법론 검수안 내려받기
-     </a>
-     ·
-     <a href="freeze-status-20261205.json">
-      공개 데이터 상태 요약
-     </a>
-     ·
-     <a href="archive/before-20261205.html">
-      이전 페이지 보관본
-     </a>
-    </p>
-   </section>
-   <section id="sources">
-    <h2>
-     8. 근거와 출처 구분
-    </h2>
-    <ul class="sources">
-     <li>
-      김기태·천영삼 공동연구, 「AI 정책문헌의 3단계 정책 분류 체계」 및 「복지국가 표본」, 2026년12월2일 제공 초안. 이번 정의서의 직접 근거이며 비공개 원문·메일은 게시하지 않습니다.
-     </li>
-     <li>
-      Hill &amp; Irving (2009)는 이론적 배경입니다. 김기태 박사님의 수정 정의와 본 페이지의 키워드·경계 예시를 이 문헌의 직접 인용으로 표기하지 않습니다.
-     </li>
-     <li>
-      <a href="https://unstats.un.org/unsd/publication/SeriesM/SeriesM_84E.pdf">
-       United Nations (2000), COFOG가 수록된 공식 분류 해설
-      </a>
-      . 공식 체계와 연구용 수정 체계를 대조하는 기준.
-     </li>
-     <li>
-      <a href="https://www.ilo.org/publications/c102-social-security-minimum-standards-convention-1952">
-       ILO, Convention No.102 (1952)
-      </a>
-      . 사회적 위험과 보장 제도의 배경.
-     </li>
-     <li>
-      <a href="https://www.oecd.org/en/data/datasets/oecd-affordable-housing-database.html">
-       OECD Affordable Housing Database
-      </a>
-      . 주택 정책 범주의 배경. 실제 매핑은 제공된 분류안의 범위를 먼저 고정합니다.
-     </li>
-     <li>
-      <a href="https://www.lisdatacenter.org/wp-content/uploads/CWS-codebook-2020.pdf">
-       Brady, Huber &amp; Stephens (2020), Comparative Welfare States Data Set
-      </a>
-      . 비교 국가 집합의 근거.
-     </li>
-    </ul>
-    <p class="small">
-     공식 외부 링크는2026년12월5일 접속 확인. 검수용 운영 예시와 점수 기준은 연구진 제안이며 새 분석의 실측 결과가 아닙니다.
-    </p>
-   </section>
-   <footer>
-    김기태·천영삼 공동연구 · 분류 및 방법론 검수본 · 업데이트2026.12.05
-    <br/>
-    공통 자료는 현재 판독·보류 상태로 동결했으며 최종 판정 정확도나 국가 귀속의 완전 검증을 의미하지 않습니다. 홈페이지 이전 버전은 별도로 보관했습니다.
-   </footer>
-  </main>
- </body>
-</html>
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><link rel="icon" href="data:,"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="23개국 AI 정책문헌의 기능·사회정책 관심과 한국의 상대적 공백. 동결 판독 재현, 강건성, 복지체제 유사도."><title>AI 정책문헌의 정부 기능과 한국의 상대적 사회정책 공백</title><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:#1d2b36;background:#f5f7fa;font-family:-apple-system,BlinkMacSystemFont,"Noto Sans KR",sans-serif;line-height:1.85;word-break:keep-all}header,main,footer,nav{max-width:1160px;margin:auto}header{padding:72px 36px 36px}h1{font-size:clamp(29px,4vw,46px);line-height:1.35;letter-spacing:-.04em}h2{font-size:26px;color:#173d5b;line-height:1.5;margin-top:0}h3{margin-top:32px;color:#284d69}.eyebrow{color:#3775ba;font-size:12px;font-weight:700;letter-spacing:.12em}.subtitle{font-size:21px;color:#526373}.notice{padding:18px 22px;background:#e8f0f8;border-left:4px solid #3775ba;border-radius:4px}nav{padding:16px 30px;display:flex;flex-wrap:wrap;gap:10px 24px;background:#15374f}nav a{color:white;text-decoration:none;font-size:14px}main{background:white;padding:0 36px}section{padding:42px 0;border-bottom:1px solid #dce3e9;scroll-margin-top:16px}p{max-width:1000px}a{color:#175e9c;text-underline-offset:3px}.table-scroll{overflow-x:auto;margin:24px 0;border:1px solid #dce3e9;border-radius:5px}table{border-collapse:collapse;width:100%;font-size:12px;line-height:1.7}th,td{padding:10px 12px;border-bottom:1px solid #e1e7ec;text-align:right;vertical-align:top;white-space:nowrap}th{background:#edf2f7;color:#294a63}td:first-child,th:first-child{text-align:left}details table td:last-child{white-space:normal;min-width:230px}tr:nth-child(even){background:#fafbfd}figure{margin:28px 0}img{display:block;width:100%;height:auto;max-width:100%}figcaption{font-size:13px;color:#526373;margin-top:10px}details{margin:22px 0;border:1px solid #dce3e9;padding:16px;border-radius:5px}summary{cursor:pointer;font-weight:600}.equation{padding:24px;background:#f3f6f9;line-height:2;font-family:Georgia,serif;overflow:auto}code{background:#f0f4f7;padding:2px 5px}footer{font-size:12px;padding:32px;color:#526373}@media(max-width:650px){header{padding:36px 18px 24px}main{padding:0 18px}nav{padding:14px 18px;gap:8px 17px}section{padding:30px 0}h2{font-size:23px}th,td{padding:8px}details{padding:10px}}@media print{nav{display:none}body{background:white}main{max-width:none}section{break-inside:auto}details{display:block}a{color:inherit}}</style></head><body>
+<header><p class="eyebrow">RESEARCH PAPER · REPRODUCIBLE RELEASE 2026-12-06</p><h1>AI 정책문헌의 정부 기능별 관심과<br>한국의 상대적 사회정책 공백</h1><p class="subtitle">23개국의 2019~2022년과 2023~2026년 비교</p><p>다중 범주 의미 매핑 · 국가 동일 가중치 · 공유 군집 부트스트랩</p><div class="notice">공백 = 한국 − 비교국. 음수는 상대적 공백이다. 문헌 관심도의 비교이며 실제 정책 부재·재정 부족·인과효과를 뜻하지 않는다. 2026년은 불완전 연도다.</div></header>
+<nav aria-label="논문 목차"><a href="#abstract">초록</a><a href="#questions">연구질문</a><a href="#literature">선행연구</a><a href="#methods">방법</a><a href="#results">결과</a><a href="#robustness">강건성</a><a href="#welfare">복지체제</a><a href="#discussion">논의</a><a href="#limits">한계</a><a href="#reproducibility">재현성</a></nav>
+<main>
+<section id="abstract"><h2>초록</h2><p>한국을 포함한 23개국의 AI·디지털 정책문헌 73,651행을 재정의된 정부 기능과 6개 사회정책 범주에 다중 매핑하였다. 문서 ID·국가·연도를 보존한 행별 판독 후 DPA를 정책·국가·기간별로 집계하였다. 주 분석은 완결 70,456개 단위에서 국가별 지표를 계산하고 한국을 제외한 22개국을 동일 가중치로 비교한다. 후기 사회정책 내부 구성비에서 한국은 보건 −9.86pp, 돌봄 −4.61pp, 고용 +6.77pp, 교육 +7.04pp다. 전체 문헌 직접 관심도와 구성비의 분모는 다르며, 돌봄·교육의 전체 관심도 차이는 Holm 보정 후 유의하지 않다. 보건의 상대적 관심 감소는 여러 변형에서 나타나지만 출처 구성과 판독 불일치에 민감한 결과도 있다. 일본과 한국의 사회정책 구성비 RMSE는 10.55pp에서 2.88pp로 감소하나, 문헌 유사도를 복지체제 전환으로 해석할 수 없다.</p></section>
+<section id="questions"><h2>1. 연구질문</h2><ol><li>정부 기능별 AI 정책문헌 관심의 구성은 한국과 다른 22개국 사이에 어떻게 다른가?</li><li>전체 문헌에서 사회정책을 직접 다루는 강도와 사회정책 내부 6개 분야의 구성은 전후에 어떻게 달라지는가?</li><li>관찰된 차이는 문헌량, 가중치 교란, 판독 불일치, 출처 구성과 비교국 선택에 얼마나 민감한가?</li><li>한국의 사회정책 관심 구성은 어떤 국가·복지체제 참조 프로필과 가까운가?</li></ol></section>
+<section id="literature"><h2>2. 선행연구와 분석 위치</h2><p><a href="https://unstats.un.org/unsd/classifications/cofog/revision">유엔 정부기능분류(COFOG)</a>는 정부 활동의 목적을 비교하는 공식 체계다. 본 연구는 이를 정책문헌 분석에 맞게 재정의한 원고를 사용한다. 공식 COFOG 10개 기능을 그대로 분류한 결과가 아니다. 보건·교육을 C10 사회정책으로 묶고 C00·R00 보조 슬롯을 사용한다.</p><p><a href="https://doi.org/10.1093/pan/mps028">Grimmer &amp; Stewart(2013)</a>의 텍스트 측정 검증 원칙에 따라 의미 판독, 코드북, 근거, 집계 및 한계를 구분한다. <a href="https://aclanthology.org/D19-1410/">Reimers &amp; Gurevych(2019)</a>와 <a href="https://arxiv.org/abs/2402.03216">Chen 등(2024)의 M3-Embedding</a>은 의미 표현·검색의 기술적 배경이다. 임베딩 유사도를 정책 연결 강도나 정확도로 간주하지 않는다.</p><p>복지체제는 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8604703/">Santos &amp; Simões(2021), Table 1</a>에 근거한다. 그 연구의 사회지출 지표와 본 연구의 문헌 관심도는 다른 측정 대상이다. 새로운 분류 검증이나 인과 식별을 수행한 것으로 주장하지 않는다.</p></section>
+<span id="meeting-update"></span><span id="status"></span><span id="framework"></span><span id="kim6"></span><span id="boundaries"></span><span id="method"></span><span id="comparison"></span><span id="review"></span><span id="sources"></span><section id="methods"><h2>3. 자료와 방법</h2><h3>3.1 입력과 기간</h3><p>사용자 승인에 따라 Claude v2_4의 <code>include_main=True</code>를 그대로 사용하였다. 현재 공통 v8 마스터를 완성한 것으로 표현하지 않는다. 원 마스터 본분석 114,397행 중 지정 23국·2019~2026년의 73,651행을 사용한다. 한국 7,070행은 전기 2,817행, 후기 4,253행이다. 원본과 기존 결과는 보존하였다. 전기는 2019~2022년, 후기는 2023~2026년이며 2022년 11~12월도 전기에 둔다.</p><div class="table-scroll"><table class="dataframe result-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>출처</th>
+      <th>매핑 행 수</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>dpa_full</td>
+      <td>17,226.000</td>
+    </tr>
+    <tr>
+      <td>oecd</td>
+      <td>1,187.000</td>
+    </tr>
+    <tr>
+      <td>policy_commons</td>
+      <td>36,797.000</td>
+    </tr>
+    <tr>
+      <td>stp</td>
+      <td>18,441.000</td>
+    </tr>
+  </tbody>
+</table></div><details><summary>23개국 매핑 입력 순위</summary><div class="table-scroll"><table class="dataframe result-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>순위</th>
+      <th>국가</th>
+      <th>매핑 행 수</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1.000</td>
+      <td>USA</td>
+      <td>24,980.000</td>
+    </tr>
+    <tr>
+      <td>2.000</td>
+      <td>KOR</td>
+      <td>7,070.000</td>
+    </tr>
+    <tr>
+      <td>3.000</td>
+      <td>DEU</td>
+      <td>6,761.000</td>
+    </tr>
+    <tr>
+      <td>4.000</td>
+      <td>GBR</td>
+      <td>6,244.000</td>
+    </tr>
+    <tr>
+      <td>5.000</td>
+      <td>CAN</td>
+      <td>4,438.000</td>
+    </tr>
+    <tr>
+      <td>6.000</td>
+      <td>FRA</td>
+      <td>3,349.000</td>
+    </tr>
+    <tr>
+      <td>7.000</td>
+      <td>AUS</td>
+      <td>2,826.000</td>
+    </tr>
+    <tr>
+      <td>8.000</td>
+      <td>ITA</td>
+      <td>2,240.000</td>
+    </tr>
+    <tr>
+      <td>9.000</td>
+      <td>ESP</td>
+      <td>2,124.000</td>
+    </tr>
+    <tr>
+      <td>10.000</td>
+      <td>JPN</td>
+      <td>2,096.000</td>
+    </tr>
+    <tr>
+      <td>11.000</td>
+      <td>BEL</td>
+      <td>1,757.000</td>
+    </tr>
+    <tr>
+      <td>12.000</td>
+      <td>SWE</td>
+      <td>1,296.000</td>
+    </tr>
+    <tr>
+      <td>13.000</td>
+      <td>NLD</td>
+      <td>1,200.000</td>
+    </tr>
+    <tr>
+      <td>14.000</td>
+      <td>CHE</td>
+      <td>946.000</td>
+    </tr>
+    <tr>
+      <td>15.000</td>
+      <td>IRL</td>
+      <td>933.000</td>
+    </tr>
+    <tr>
+      <td>16.000</td>
+      <td>AUT</td>
+      <td>894.000</td>
+    </tr>
+    <tr>
+      <td>17.000</td>
+      <td>DNK</td>
+      <td>777.000</td>
+    </tr>
+    <tr>
+      <td>18.000</td>
+      <td>FIN</td>
+      <td>716.000</td>
+    </tr>
+    <tr>
+      <td>19.000</td>
+      <td>PRT</td>
+      <td>679.000</td>
+    </tr>
+    <tr>
+      <td>20.000</td>
+      <td>NZL</td>
+      <td>671.000</td>
+    </tr>
+    <tr>
+      <td>21.000</td>
+      <td>GRC</td>
+      <td>605.000</td>
+    </tr>
+    <tr>
+      <td>22.000</td>
+      <td>NOR</td>
+      <td>536.000</td>
+    </tr>
+    <tr>
+      <td>23.000</td>
+      <td>LUX</td>
+      <td>513.000</td>
+    </tr>
+  </tbody>
+</table></div></details><p>출처는 OECD.AI, DPA, Policy Commons와 STP 통합 자료다. 출처의 검색 범위·기관 구성은 같지 않다. 한국 STP 비중은 이 입력에서 81.9%다. 다음 표는 동일한 공백 분모가 아니라 원행 텍스트 품질을 설명한다.</p><div class="table-scroll"><table class="dataframe result-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>group</th>
+      <th>rows</th>
+      <th>short_abstract</th>
+      <th>title_only</th>
+      <th>30단어 미만 초록 %</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>비교 22국</td>
+      <td>66,581.000</td>
+      <td>3,352.000</td>
+      <td>1,232.000</td>
+      <td>5.034</td>
+    </tr>
+    <tr>
+      <td>한국</td>
+      <td>7,070.000</td>
+      <td>3,240.000</td>
+      <td>1,863.000</td>
+      <td>45.827</td>
+    </tr>
+  </tbody>
+</table></div>
+<h3>3.2 행 단위 의미 매핑과 영한 정의</h3><p>모든 결과는 <code>input_row_id</code>, <code>document_id</code>, 국가, 연도에 연결된다. 동일 텍스트를 공유해도 국가별 행은 유지한다. 메타데이터를 가린 판독 문맥 64,848개를 GPT-OSS120B가 판독하고 Gemma4 31B가 검토하였다. 위험·불일치 사례의 최종 조정은 GPT-OSS가 수행했으므로 독립 제3 모델 판독이 아니다. 대분류 41,865개 문맥 검토·38,152개 조정, 중분류 11,293개 검토·7,543개 조정의 기록을 보존한다.</p><p>제목·초록·존재하는 키워드·토픽 전체의 정책 목적과 적용 맥락을 읽는다. BGE-M3 청크 임베딩은 근거 순서의 보조 수단이다. 단어 빈도나 임베딩 점수로 직접 가중치를 정하지 않는다. 0은 판독 후 연결 없음, .25는 실제이나 주변적 연결, .50은 실질적 부분, .75는 주요 목적, 1은 중심적·전반적 연결이다. .01 단위로 보간하며 합을 1로 강제하지 않는다. 예산·법률의 존재는 필수 조건이 아니다.</p><p>C10&gt;0인 16,656행을 중분류로 읽었다. 조건부 강도 v를 사용하여 <strong>w(K)=w(C10)×v(K)</strong>로 계산하고 소수 넷째 자리까지 보존한다. 돌봄은 영유아·학령기 아동을 포함한다. 상위 0의 하위 값은 구조적 0, 판독 불능은 null이며 서로 바꾸지 않는다.</p><details><summary>16개 출력 슬롯의 한국어·영어 범주명과 원문 정의</summary><div class="table-scroll"><table class="dataframe result-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>ID</th>
+      <th>한국어</th>
+      <th>English</th>
+      <th>영한 원문 정의</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>C01</td>
+      <td>일반 공공행정</td>
+      <td>General public services</td>
+      <td>집행 및 입법 기관,&nbsp;&nbsp;재무·재정 , 외무,&nbsp;&nbsp; 대외 경제 원조,&nbsp;&nbsp; 일반 서비스,&nbsp;&nbsp; 기초 연구,&nbsp;&nbsp; 일반 공공 행정 관련 연구 개발(R&amp;D)&nbsp;&nbsp; 관련 정책들&nbsp;&nbsp; +&nbsp;&nbsp;+ 전자정부&nbsp;&nbsp; (Polic ies&nbsp;&nbsp; on&nbsp;&nbsp;Executive and legislative organs, financial and fiscal affairs, external affairs ,&nbsp;&nbsp;Foreign economic aid ,&nbsp;&nbsp;General services ,&nbsp;&nbsp;Basic research ,&nbsp;&nbsp;R&amp;D general public services ,&nbsp;&nbsp;General public services&nbsp;&nbsp;n.e.c ,&nbsp;&nbsp;Public debt transactions ,&nbsp;&nbsp;Transfers of a general character between different levels of government ) +&nbsp;&nbsp;e-governm e nt, digital government</td>
+    </tr>
+    <tr>
+      <td>C02</td>
+      <td>국방</td>
+      <td>Defence</td>
+      <td>군사 국방, 민방위, 해외 군사원조, 국방 R&amp;D를 다루는 정책.&nbsp;&nbsp; 기타 국방&nbsp;&nbsp; +&nbsp;&nbsp;군사 AI, 자율무기 체계 포함&nbsp;&nbsp; (Polic i es&nbsp;&nbsp;on military ,&nbsp;&nbsp;civil&nbsp;&nbsp;defence , foreign military aid ,&nbsp;&nbsp; defence&nbsp;&nbsp;R&amp;D,&nbsp;&nbsp; defence&nbsp;&nbsp; n.e.c. )&nbsp;&nbsp; +&nbsp;&nbsp;military AI and autonomous weapons</td>
+    </tr>
+    <tr>
+      <td>C03</td>
+      <td>공공질서 및 안전</td>
+      <td>Public order and safety</td>
+      <td>경찰, 소방, 법원, 교정,&nbsp;&nbsp;공공 질서 및 안전 관련 연구개발(R&amp;D) , +&nbsp;&nbsp; 예측 치안, 감시, 사법 AI, AI 이용 범죄 대응&nbsp;&nbsp; (Poli cies&nbsp;&nbsp;on police, fire protection, law courts, prisons ,&nbsp;&nbsp; R&amp;D public order and safety ,&nbsp;&nbsp;Public order and safety&nbsp;&nbsp;n.e.c. ) ,&nbsp;&nbsp;+&nbsp;&nbsp;predictive policing, surveillance, judicial AI and AI-enabled crime</td>
+    </tr>
+    <tr>
+      <td>C04</td>
+      <td>경제업무</td>
+      <td>Economic affairs</td>
+      <td>일반경제·상업 , , 농림어업,&nbsp;&nbsp;연료 및&nbsp;&nbsp;에너지, 광업·제조·건설, 교통, 통신,&nbsp;&nbsp; 기타 산업,&nbsp;&nbsp;경제 R&amp;D ,&nbsp;&nbsp; 기타 경제 업무 +&nbsp;&nbsp;AI 산업 육성, 반도체·컴퓨팅 인프라 , 데이터센터&nbsp;&nbsp; (Poli cies&nbsp;&nbsp;on general economic and commercial affairs,&nbsp;&nbsp;Agriculture, forestry, fishing and hunting , fuel &amp;&nbsp;&nbsp;energy, mining, manufacturing and construction, transport, communication , other industries,&nbsp;&nbsp;economic R&amp;D,&nbsp;&nbsp;economic affairs&nbsp;&nbsp;n.e.c. )&nbsp;&nbsp; +&nbsp;&nbsp;AI industry,&nbsp;&nbsp;infrastructure on&nbsp;&nbsp;semiconductors&nbsp;&nbsp;and&nbsp;&nbsp;comput ing ,&nbsp;&nbsp;d ata center</td>
+    </tr>
+    <tr>
+      <td>C05</td>
+      <td>환경보호</td>
+      <td>Environmental protection</td>
+      <td>폐기물&nbsp;&nbsp;관리,&nbsp;&nbsp; 폐수 관리, 오염 방지, 생물다양성&nbsp;&nbsp;및&nbsp;&nbsp;경관 보호, 환경 R&amp; D ,&nbsp;&nbsp;기타 환경보호 +&nbsp;&nbsp;AI의 에너지·탄소 발자국, 기후 대응 AI 포함&nbsp;&nbsp;(Polic ies&nbsp;&nbsp;on waste and waste-water management, pollution abatement, biodiversity and landscape and environmental R&amp;D )&nbsp;&nbsp;+ energy and carbon footprint and climate AI</td>
+    </tr>
+    <tr>
+      <td>C06</td>
+      <td>주택 및 지역사회 시설</td>
+      <td>Housing and community amenities</td>
+      <td>주택개발 ,&nbsp;&nbsp;지역사회개발 ,&nbsp;&nbsp;급수 ,&nbsp;&nbsp;가로등 ,&nbsp;&nbsp;주택&nbsp;&nbsp; 및&nbsp;&nbsp; 지역&nbsp;&nbsp; 사회시설&nbsp;&nbsp; 관련&nbsp;&nbsp; 연구개발 ,&nbsp;&nbsp; 기타&nbsp;&nbsp; 주택&nbsp;&nbsp; 및&nbsp;&nbsp; 지역&nbsp;&nbsp; 사회시설 +&nbsp;&nbsp;&nbsp;&nbsp;스마트시티·도시계획&nbsp;&nbsp; 포함&nbsp;&nbsp; (Polic ies&nbsp;&nbsp;on housing development, community development, water supply, street lighting ,&nbsp;&nbsp;R&amp;D&nbsp;&nbsp; housing and community amenities ,&nbsp;&nbsp;Housing and community amenities&nbsp;&nbsp;n.e.c. ) +&nbsp;&nbsp;smart cities and urban planning</td>
+    </tr>
+    <tr>
+      <td>C08</td>
+      <td>여가·문화·종교</td>
+      <td>Recreation, culture and religion</td>
+      <td>여가·스포츠 ,&nbsp;&nbsp;문화 ,&nbsp;&nbsp;방송·출판 ,&nbsp;&nbsp;종교·공동체&nbsp;&nbsp; 서비스 ,&nbsp;&nbsp;여가 , 문화&nbsp;&nbsp; 및&nbsp;&nbsp; 종교&nbsp;&nbsp; 관련&nbsp;&nbsp; 연구개발 (R&amp;D) ,&nbsp;&nbsp;기타&nbsp;&nbsp; 여가 ,&nbsp;&nbsp;문화&nbsp;&nbsp; 및&nbsp;&nbsp; 종교 +&nbsp;&nbsp; 생성형 AI 저작권·창작 산업, 미디어·플랫폼 규제 (Polic ies&nbsp;&nbsp;on recreation and sport, culture, broadcasting and publishing, religious and community services , R&amp;D recreation, culture and religion, Recreation, culture and religion&nbsp;&nbsp;n.e.c. ) +&nbsp;&nbsp;generative-AI copyright, creative industries and media regulation</td>
+    </tr>
+    <tr>
+      <td>C10</td>
+      <td>사회정책</td>
+      <td>Social policy</td>
+      <td>개인을 사회적 위험(질병·장애, 노령, 유족, 가족·아동, 실업, 주거, 사회적 배제)으로부터 보호하거나 ,&nbsp;&nbsp;보건·교육·돌봄·주거를 권리로서 제공하는 것을 1차 목적으로 하는 공공 활동 (COFOG 07 ,&nbsp;&nbsp;09 ,&nbsp;&nbsp;10&nbsp;&nbsp; 및&nbsp;&nbsp; 04.1 에서&nbsp;&nbsp;노동 부문) . 질병 및 장애 ,&nbsp;&nbsp; 노령 ,&nbsp;&nbsp;유족 ,&nbsp;&nbsp;가족 및 아동 ,&nbsp;&nbsp;실업 ,&nbsp;&nbsp; 주거 ,&nbsp;&nbsp;기타 사회적 소외 계층 ,&nbsp;&nbsp; 사회 보호 관련 연구개발(R&amp;D) ,&nbsp;&nbsp;기타 사회 보호 . +&nbsp;&nbsp; 여기에서 주거는 복지정책의&nbsp;&nbsp;일환으로서의&nbsp;&nbsp;주거정책을 의미함 Public action whose primary purpose is to protect individuals against social risks or to deliver health, education, care and housing as entitlements (COFOG 07, 09, 10,&nbsp;&nbsp;&amp;&nbsp;&nbsp;l abor part of COFOG&nbsp;&nbsp;04.1 ) + housing here means a policy as part of social policy</td>
+    </tr>
+    <tr>
+      <td>C00</td>
+      <td>기능 중립 AI 거버넌스</td>
+      <td>Cross-cutting AI governance</td>
+      <td>특정 정부 기능을 식별할 수 없고 AI 전반에 수평적으로 적용되는 규제, 윤리 원칙, 위험관리, 표준, 감독기구,&nbsp;&nbsp;거버넌스,&nbsp;&nbsp; 국가 AI 전략의 총괄 부분 (COFOG 밖, 주 분석에서 제외) (Horizontal AI regulation, ethics, risk management, standards, oversight bodies , governance&nbsp;&nbsp;and the overarching parts of national AI strategies with no identifiable government function (outside COFOG; excluded from the main analysis))</td>
+    </tr>
+    <tr>
+      <td>R00</td>
+      <td>정부 기능 없음</td>
+      <td>No identifiable government function</td>
+      <td>모델 공개, 컴퓨팅 성능, 일반 기술 동향처럼 어떤 정부 기능도 식별되지 않는 문서의 표시(0 또는 1). 비중 계산의 분모에서 제외 (A 0/1 flag for documents with no identifiable government function, such as model releases or generic technology trends; excluded from the share denominator)</td>
+    </tr>
+    <tr>
+      <td>K01</td>
+      <td>사회보장</td>
+      <td>Social security</td>
+      <td>질병·노령·장애·업무상 재해·가족·모성·사망(유족) 등 사회적 위험에 대한 소득보장 ( ILO 제 102 호 협약 기준) 과 그 제도(사회보험·공공부조· 사 회수당 )를 다루는 정책 영역.&nbsp;&nbsp; 실업급여는&nbsp;&nbsp; 소득보장제도이지만,&nbsp;&nbsp;K03으로 분리한다. (Policy addressing income protection against social risks (sickness, old age, invalidity, employment injury, family, maternity, survivorship) and the institutions delivering it .&nbsp;&nbsp; Based on financing type, S ocial insurance, social assistance,&nbsp;&nbsp;demogrants .&nbsp;&nbsp; U nemployment benefits&nbsp;&nbsp;b elong&nbsp;&nbsp;to K03.) 조작적 확장: 급여 행정·자격판정 AI와 기본소득 논의를 소득보장 범위로 판독; 현금급여만으로&nbsp;&nbsp;한정 하지 않음</td>
+    </tr>
+    <tr>
+      <td>K02</td>
+      <td>보건</td>
+      <td>Health</td>
+      <td>의 료제품, 기기 및 장비, 외래서비스, 병원서비스, 공중 보건서비스, 보건 관련 연구개발(R&amp;D), 기타 보건&nbsp;&nbsp; ( C OFOG 07&nbsp;&nbsp;기준)과 아울러 국가보건서비스,&nbsp;&nbsp; 건강보험,&nbsp;&nbsp; 의료급여&nbsp;&nbsp;( 보장체계 및 재원 기준)&nbsp;&nbsp; (Polic ies&nbsp;&nbsp;on&nbsp;&nbsp;Medical products, appliances and equipment ,&nbsp;&nbsp;Outpatient services ,&nbsp;&nbsp;Hospital services ,&nbsp;&nbsp;Public health services ,&nbsp;&nbsp;R&amp;D health ,&nbsp;&nbsp;Health&nbsp;&nbsp;n.e.c.&nbsp;&nbsp;&nbsp;&nbsp; (based on the six COFOG 07 sub-functions).)&nbsp;&nbsp;and National health services, national health insurance and medi c al aid for the poor (based on financing systems) 조작적 확장: 의료 AI 기술 문서도 보건 목적이 명시되면 연결; 기술 성능만 있고 보건 맥락이 약하면 낮은 weight</td>
+    </tr>
+    <tr>
+      <td>K03</td>
+      <td>고용</td>
+      <td>Employment</td>
+      <td>노동시장과 일자리에 관한 정책 영역으로, 적극적 노동시장정책(고용서비스·훈련·고용장려금·지원고용/재활·직접일자리·창업지원), 소극적 정책(실업급여 등), 노동시장 규제·제도(고용보호·근로조건·임금결정) .&nbsp;&nbsp;(Policy on the&nbsp;&nbsp;labour&nbsp;&nbsp;market and jobs, comprising active labour market policies (employment services, training, employment incentives, supported employment/rehabilitation, direct job creation, start-up support), passive policies (unemployment benefits), and labour market regulation/institutions (employment protection, working conditions, wage setting).) 조작적 확장: '디지털 역량/인재 양성'은 취업·노동시장 목적이 드러날 때 K03, 교육과정 중심이면 K05, 둘 다면 병행</td>
+    </tr>
+    <tr>
+      <td>K04</td>
+      <td>돌봄</td>
+      <td>Care</td>
+      <td>돌봄이 필요한 노인·장애인·영유아·학령기 아동에게 제공되는 돌봄서비스와 그 제도(장기요양, 활동지원, 보육, 방과후 돌봄, 가족돌봄자 지원)를 다루는 정책 영역.&nbsp;&nbsp; 급여 성격에 따라&nbsp;&nbsp;현물서비스, 현금급여( 돌봄수당 ), 바우처, 시간( 돌봄휴가 ) (Policy on care services and their institutions for older people, persons with disabilities, infants/young children and school-age children in need of care (long-term care, personal assistance, childcare, after-school care, support for family carers) . Based on the type of benefits, cash, in-kind, voucher or time (care leave,&nbsp;&nbsp;etc ) 조작적 확장: '보조기술(assistive technology)'은 돌봄 목적이 드러날 때만 연결; 고령화 일반 언급은 낮은 weight</td>
+    </tr>
+    <tr>
+      <td>K05</td>
+      <td>교육</td>
+      <td>Education</td>
+      <td>취학전 ·초등·중등· 중등후&nbsp;&nbsp; 비고등 ·고등교육, 수준 미정 교육, 교육 부수서비스와 교육 R&amp;D를 포함한 교육 제공과 교육제도를 다루는 정책 영역(COFOG 09 기준).&nbsp;&nbsp; 공급 및 재원 기준으로는 공교육(무상 및 의무) ,&nbsp;&nbsp;사교육(시장) ,&nbsp;&nbsp;보충적·형평성 지원(장학금·교육복지 바우처)&nbsp;&nbsp; (Policy on the provision and system of education, covering pre-primary and primary, secondary, post-secondary non-tertiary and tertiary education, education not definable by level, subsidiary services and education R&amp;D (based on COFOG 09).)&nbsp;&nbsp; B ased on&nbsp;&nbsp;Provision and Financing type, Public Education (Free and Compulsory), Private Education (Market-based), Supplementary and Equity Support (Scholarships and Educational Welfare Vouchers) 조작적 확장: '인재 양성(talent development)'은 교육기관·교육과정 제공이 드러나면 K05; 취업·전직 목적이면 K03 병행. 원고 표의 '미취학 제외' 과거 대응안은 새 세부범주(취학전 포함)가 우선</td>
+    </tr>
+    <tr>
+      <td>K06</td>
+      <td>주택</td>
+      <td>Housing</td>
+      <td>주택 소유·구매 지원, 주거수당과 적정가격주택 공급 지원, 사회임대주택·임대시장 지원과 규제 등 주거 안정과 주거비 부담을 다루는 정책 영역(OECD Affordable Housing Database 정책 범주 기준). (Policy on housing security and affordability, including support for homeownership/homebuyers, housing allowances and subsidies for affordable housing, social rental housing and rental-market support/regulation (based on the OECD Affordable Housing Database policy&nbsp;&nbsp;categories).&nbsp;&nbsp;Based on Mode of Intervention (Supply vs. Demand) Criteria:&nbsp;&nbsp;Supply-side (Construction and Regulation of Public Rental Housing), Demand-side (Housing Benefits, Vouchers, and Financial Support), Market Regulation (Rent Ceilings and Taxation) 조작적 확장: 원고 목록이 OECD 적정가격 주택 데이터베이스(OECD Affordable Housing Database, AHD)의 최신 개편과 다를 수 있음; 원고 목록을 우선 적용</td>
+    </tr>
+  </tbody>
+</table></div></details>
+<h3>3.3 정책·문서 단위와 분모</h3><p>DPA는 행 매핑 뒤 정책 ID×국가×4년 기간마다 한 번, 범주별 최대값으로 집계한다. 다른 출처는 제공된 문서 행을 유지한다. 다국가 문서는 국가별로 전량 반영하며 같은 문서·정책의 종속성은 부트스트랩 군집으로 연결한다. 출처 간 중복 제거가 완전히 적용된 마스터는 아니다. OECD.AI&gt;DPA&gt;PC&gt;STP 우선순위가 모든 행에 이미 구현됐다고 주장하지 않는다.</p><div class="equation">N<sub>ct</sub> = 국가·기간의 완결 분석 단위 수<br>W<sub>ctk</sub> = 범주 연결 가중치 합<br>I<sub>ctk</sub> = 100 W<sub>ctk</sub> / N<sub>ct</sub>　전체 문헌 직접 관심도<br>S<sub>ctk</sub> = 100 W<sub>ctk</sub> / Σ<sub>j∈분류수준</sub>W<sub>ctj</sub>　수준 내부 구성비<br>G<sub>tk</sub> = 한국 지표 − (1/22) Σ 비교국 지표<br>ΔG<sub>k</sub> = G<sub>P2,k</sub> − G<sub>P1,k</sub></div><p>전체 문헌 관심도 I에는 C10=0 문서의 K 구조적 0을 포함한다. 기능 구성비는 8개 C, 사회정책 구성비는 6개 K 가중치 합을 분모로 쓴다. 구성비 분모가 0이면 미정의다. 관심도는 양성 문서 비율이 아니다. 모든 표의 음수는 상대적 공백이다.</p><p>기간 집계 70,539개 중 대분류·중분류 공통 완결 표본은 70,456개(83개 제외)다. 기존 기능 양성 완결 표본 49,753개, 기존 사회정책 양성 완결 표본 16,246개를 쓰는 부가 분석은 별도로 표시한다. 따라서 기존 수치와 작은 차이는 조용히 덮어쓰지 않고 분모 차이로 설명한다.</p>
+<h3>3.4 추정과 검증</h3><p>공유 정책·문서 ID에 Poisson(1) 재가중치를 주고 전 국가·전 기간에 같은 값을 적용하는 2,000회 군집 부트스트랩을 사용하였다. 시드는 20261205다. 95% 구간, 유효 반복 수, 중심화 부트스트랩 양측 근사 p값을 제공한다. 지표×기간별 범주 묶음에서 <a href="https://doi.org/10.2307/4615733">Holm(1979)</a> 보정 p값이 주 다중비교 결과이며 BH q값은 다운로드 표에 제공한다. 보정 전 95% 구간과 보정 p값은 다른 판정 기준이다. 이 불확실성은 코퍼스 재표집에 한정되고 국가별 미수집 문헌·LLM 측정오차를 보정하지 않는다.</p></section>
+<section id="results"><h2>4. 결과</h2><h3>4.1 정부 기능 내부 구성비</h3><div class="table-scroll"><table class="dataframe result-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>분야</th>
+      <th>전기 한국</th>
+      <th>전기 비교</th>
+      <th>전기 공백</th>
+      <th>후기 한국</th>
+      <th>후기 비교</th>
+      <th>후기 공백</th>
+      <th>후기 95% 구간</th>
+      <th>후기 Holm p</th>
+      <th>변화 ΔG</th>
+      <th>변화 Holm p</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>C01 일반 공공행정</td>
+      <td>8.831</td>
+      <td>19.745</td>
+      <td>-10.914</td>
+      <td>16.677</td>
+      <td>17.788</td>
+      <td>-1.111</td>
+      <td>[-2.50, 0.34]</td>
+      <td>0.255</td>
+      <td>9.803</td>
+      <td>0.004</td>
+    </tr>
+    <tr>
+      <td>C02 국방</td>
+      <td>4.108</td>
+      <td>5.050</td>
+      <td>-0.943</td>
+      <td>2.931</td>
+      <td>3.687</td>
+      <td>-0.756</td>
+      <td>[-1.50, -0.08]</td>
+      <td>0.162</td>
+      <td>0.187</td>
+      <td>1.000</td>
+    </tr>
+    <tr>
+      <td>C03 공공질서 및 안전</td>
+      <td>7.734</td>
+      <td>8.880</td>
+      <td>-1.146</td>
+      <td>9.107</td>
+      <td>12.257</td>
+      <td>-3.149</td>
+      <td>[-4.61, -1.83]</td>
+      <td>0.004</td>
+      <td>-2.003</td>
+      <td>0.257</td>
+    </tr>
+    <tr>
+      <td>C04 경제업무</td>
+      <td>40.291</td>
+      <td>33.389</td>
+      <td>6.901</td>
+      <td>40.015</td>
+      <td>32.358</td>
+      <td>7.657</td>
+      <td>[5.68, 9.66]</td>
+      <td>0.004</td>
+      <td>0.755</td>
+      <td>1.000</td>
+    </tr>
+    <tr>
+      <td>C05 환경보호</td>
+      <td>6.216</td>
+      <td>6.769</td>
+      <td>-0.553</td>
+      <td>4.539</td>
+      <td>6.279</td>
+      <td>-1.740</td>
+      <td>[-2.54, -0.97]</td>
+      <td>0.004</td>
+      <td>-1.187</td>
+      <td>0.364</td>
+    </tr>
+    <tr>
+      <td>C06 주택 및 지역사회 시설</td>
+      <td>3.997</td>
+      <td>2.846</td>
+      <td>1.151</td>
+      <td>3.350</td>
+      <td>2.288</td>
+      <td>1.062</td>
+      <td>[0.58, 1.59]</td>
+      <td>0.004</td>
+      <td>-0.089</td>
+      <td>1.000</td>
+    </tr>
+    <tr>
+      <td>C08 여가·문화·종교</td>
+      <td>4.388</td>
+      <td>3.598</td>
+      <td>0.790</td>
+      <td>5.372</td>
+      <td>6.268</td>
+      <td>-0.895</td>
+      <td>[-1.91, 0.12]</td>
+      <td>0.253</td>
+      <td>-1.685</td>
+      <td>0.099</td>
+    </tr>
+    <tr>
+      <td>C10 사회정책</td>
+      <td>24.436</td>
+      <td>19.722</td>
+      <td>4.713</td>
+      <td>18.008</td>
+      <td>19.076</td>
+      <td>-1.067</td>
+      <td>[-2.47, 0.26]</td>
+      <td>0.255</td>
+      <td>-5.781</td>
+      <td>0.004</td>
+    </tr>
+  </tbody>
+</table></div><figure><a href="paper_20261206/figures/01_function_gaps.pdf"><img src="paper_20261206/figures/01_function_gaps.png" alt="그림 1. 기능 내부 구성비. 점은 한국−22개국 평균, 선은 보정 전 95% 군집 구간." loading="lazy" width="1200"></a><figcaption>그림 1. 기능 내부 구성비. 점은 한국−22개국 평균, 선은 보정 전 95% 군집 구간.</figcaption></figure><p>C10 사회정책의 상대적 구성비 차이는 전기 양수에서 후기 음수로 바뀐다. 그러나 이 변화가 출처 구성에 독립적이라고 단정할 수 없다. 출처 표준화에서는 기존 분모의 변화 방향이 바뀐다.</p>
+<h3>4.2 사회정책 내부 6개 분야</h3><div class="table-scroll"><table class="dataframe result-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>분야</th>
+      <th>전기 한국</th>
+      <th>전기 비교</th>
+      <th>전기 공백</th>
+      <th>후기 한국</th>
+      <th>후기 비교</th>
+      <th>후기 공백</th>
+      <th>후기 95% 구간</th>
+      <th>후기 Holm p</th>
+      <th>변화 ΔG</th>
+      <th>변화 Holm p</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>K01 사회보장</td>
+      <td>3.852</td>
+      <td>8.646</td>
+      <td>-4.793</td>
+      <td>8.235</td>
+      <td>7.418</td>
+      <td>0.817</td>
+      <td>[-1.11, 2.82]</td>
+      <td>0.776</td>
+      <td>5.610</td>
+      <td>0.003</td>
+    </tr>
+    <tr>
+      <td>K02 보건</td>
+      <td>54.589</td>
+      <td>42.757</td>
+      <td>11.831</td>
+      <td>21.763</td>
+      <td>31.625</td>
+      <td>-9.862</td>
+      <td>[-13.44, -5.99]</td>
+      <td>0.003</td>
+      <td>-21.693</td>
+      <td>0.003</td>
+    </tr>
+    <tr>
+      <td>K03 고용</td>
+      <td>10.342</td>
+      <td>18.890</td>
+      <td>-8.548</td>
+      <td>24.720</td>
+      <td>17.953</td>
+      <td>6.766</td>
+      <td>[3.75, 9.76]</td>
+      <td>0.003</td>
+      <td>15.315</td>
+      <td>0.003</td>
+    </tr>
+    <tr>
+      <td>K04 돌봄</td>
+      <td>7.234</td>
+      <td>7.936</td>
+      <td>-0.701</td>
+      <td>9.256</td>
+      <td>13.864</td>
+      <td>-4.608</td>
+      <td>[-7.92, -1.53]</td>
+      <td>0.019</td>
+      <td>-3.906</td>
+      <td>0.157</td>
+    </tr>
+    <tr>
+      <td>K05 교육</td>
+      <td>23.398</td>
+      <td>20.993</td>
+      <td>2.405</td>
+      <td>35.097</td>
+      <td>28.059</td>
+      <td>7.039</td>
+      <td>[3.50, 10.78]</td>
+      <td>0.004</td>
+      <td>4.634</td>
+      <td>0.250</td>
+    </tr>
+    <tr>
+      <td>K06 주택</td>
+      <td>0.585</td>
+      <td>0.779</td>
+      <td>-0.193</td>
+      <td>0.929</td>
+      <td>1.081</td>
+      <td>-0.152</td>
+      <td>[-0.65, 0.40]</td>
+      <td>0.776</td>
+      <td>0.041</td>
+      <td>0.905</td>
+    </tr>
+  </tbody>
+</table></div><figure><a href="paper_20261206/figures/02_social_composition.pdf"><img src="paper_20261206/figures/02_social_composition.png" alt="그림 2. K01 사회보장·K02 보건·K03 고용·K04 돌봄·K05 교육·K06 주택의 내부 구성비." loading="lazy" width="1200"></a><figcaption>그림 2. K01 사회보장·K02 보건·K03 고용·K04 돌봄·K05 교육·K06 주택의 내부 구성비.</figcaption></figure><p>후기 보건 −9.86pp와 돌봄 −4.61pp는 상대적 공백, 고용 +6.77pp와 교육 +7.04pp는 상대적 집중이다. 보건의 전후 변화 −21.69pp는 Holm 보정 후에도 유의하다. 돌봄은 후기 수준의 공백과 달리 전후 변화의 Holm p=.157이며 확대를 확정하지 않는다. 교육 변화도 유의하지 않다. 사회보장·주택의 후기 차이를 실질적 부재라고 해석하지 않는다.</p>
+<h3>4.3 전체 문헌 직접 관심도</h3><div class="table-scroll"><table class="dataframe result-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>분야</th>
+      <th>전기 한국</th>
+      <th>전기 비교</th>
+      <th>전기 공백</th>
+      <th>후기 한국</th>
+      <th>후기 비교</th>
+      <th>후기 공백</th>
+      <th>후기 95% 구간</th>
+      <th>후기 Holm p</th>
+      <th>변화 ΔG</th>
+      <th>변화 Holm p</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>K01 사회보장</td>
+      <td>0.375</td>
+      <td>0.741</td>
+      <td>-0.366</td>
+      <td>0.732</td>
+      <td>0.677</td>
+      <td>0.055</td>
+      <td>[-0.13, 0.24]</td>
+      <td>0.700</td>
+      <td>0.421</td>
+      <td>0.011</td>
+    </tr>
+    <tr>
+      <td>K02 보건</td>
+      <td>5.308</td>
+      <td>3.772</td>
+      <td>1.536</td>
+      <td>1.934</td>
+      <td>2.953</td>
+      <td>-1.019</td>
+      <td>[-1.38, -0.63]</td>
+      <td>0.007</td>
+      <td>-2.555</td>
+      <td>0.007</td>
+    </tr>
+    <tr>
+      <td>K03 고용</td>
+      <td>1.006</td>
+      <td>1.683</td>
+      <td>-0.678</td>
+      <td>2.197</td>
+      <td>1.632</td>
+      <td>0.565</td>
+      <td>[0.25, 0.88]</td>
+      <td>0.010</td>
+      <td>1.243</td>
+      <td>0.007</td>
+    </tr>
+    <tr>
+      <td>K04 돌봄</td>
+      <td>0.703</td>
+      <td>0.727</td>
+      <td>-0.024</td>
+      <td>0.823</td>
+      <td>1.254</td>
+      <td>-0.431</td>
+      <td>[-0.76, -0.14]</td>
+      <td>0.076</td>
+      <td>-0.408</td>
+      <td>0.264</td>
+    </tr>
+    <tr>
+      <td>K05 교육</td>
+      <td>2.275</td>
+      <td>1.830</td>
+      <td>0.445</td>
+      <td>3.119</td>
+      <td>2.627</td>
+      <td>0.492</td>
+      <td>[0.12, 0.91]</td>
+      <td>0.129</td>
+      <td>0.047</td>
+      <td>1.000</td>
+    </tr>
+    <tr>
+      <td>K06 주택</td>
+      <td>0.057</td>
+      <td>0.083</td>
+      <td>-0.026</td>
+      <td>0.083</td>
+      <td>0.112</td>
+      <td>-0.029</td>
+      <td>[-0.07, 0.02]</td>
+      <td>0.700</td>
+      <td>-0.003</td>
+      <td>1.000</td>
+    </tr>
+  </tbody>
+</table></div><figure><a href="paper_20261206/figures/03_direct_attention.pdf"><img src="paper_20261206/figures/03_direct_attention.png" alt="그림 3. 전체 문헌 직접 관심도. 모든 완결 단위와 C10 미진입 구조적 0을 분모에 포함한다." loading="lazy" width="1200"></a><figcaption>그림 3. 전체 문헌 직접 관심도. 모든 완결 단위와 C10 미진입 구조적 0을 분모에 포함한다.</figcaption></figure><p>후기 전체 문헌 기준 보건은 −1.02pp, 돌봄은 −0.43pp다. 돌봄은 내부 구성비에서 Holm p&lt;.05이지만 전체 관심도에서는 p=.076이다. 교육의 전체 관심도 차이도 p=.129로 유의하지 않다. 분모가 다른 두 지표를 같은 정책공백으로 바꿔 부르지 않는다.</p><details><summary>모든 국가×기간×범주의 주 분석 수치</summary><p><a href="paper_20261206/country_metrics.csv">전체 23개국 CSV</a>에서 확인할 수 있다.</p></details><figure><a href="paper_20261206/figures/07_country_profiles.pdf"><img src="paper_20261206/figures/07_country_profiles.png" alt="그림 4. 23개국의 사회정책 내부 구성비. 한국을 포함한 모든 국가를 표시한다." loading="lazy" width="1200"></a><figcaption>그림 4. 23개국의 사회정책 내부 구성비. 한국을 포함한 모든 국가를 표시한다.</figcaption></figure></section>
+<section id="robustness"><h2>5. 균형 표본과 강건성</h2><h3>5.1 문헌량 균형</h3><p>각 국가×기간에서 95개 비복원, 30개 비복원·복원 추출을 2,000회 반복했다. n=95는 완결 표본의 최소 셀이다. n=30의 주 비교는 22개 참조국 고정이며, 어느 국가의 구성비가 미정의인 반복은 해당 비교에서 제외한다. 유효 반복 수를 파일에 기록한다. 기존 가용 국가 평균 방식은 역사적 대조 파일로 제공한다. 그림의 분포 구간은 표본 균형 진단으로, 주 분석 신뢰구간·p값과 구별한다.</p><figure><a href="paper_20261206/figures/04_balanced_sampling.pdf"><img src="paper_20261206/figures/04_balanced_sampling.png" alt="그림 5. 균형 추출 분포의 95% 범위. 비복원·복원을 구분하고 참조 정의를 범례에 표시한다." loading="lazy" width="1200"></a><figcaption>그림 5. 균형 추출 분포의 95% 범위. 비복원·복원을 구분하고 참조 정의를 범례에 표시한다.</figcaption></figure>
+<h3>5.2 네 가지 검증과 반대 결과</h3><p>① 5·10·20% 무작위 삭제 ② 양성 지지집합을 유지하는 .05·.10·.20 강도 교란 ③ 판독 차이 ≥.25·.50·.75인 단위 제거 ④ 체제별 비교국 변경을 수행했다. 삭제·교란은 국가×기간마다 적용했다. 강도 교란은 0↔양성 오분류를 검증하지 못한다. 불일치 기준에서 미검토 문서를 일치로 간주하지 않는다.</p><figure><a href="paper_20261206/figures/05_robustness.pdf"><img src="paper_20261206/figures/05_robustness.png" alt="그림 6. 후기 사회정책 내부 구성비의 모든 강건성 변형. 음수와 양수·반전 결과를 함께 제시한다." loading="lazy" width="1200"></a><figcaption>그림 6. 후기 사회정책 내부 구성비의 모든 강건성 변형. 음수와 양수·반전 결과를 함께 제시한다.</figcaption></figure><div class="table-scroll"><table class="dataframe result-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>test</th>
+      <th>K01 사회보장</th>
+      <th>K02 보건</th>
+      <th>K03 고용</th>
+      <th>K04 돌봄</th>
+      <th>K05 교육</th>
+      <th>K06 주택</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Continental</td>
+      <td>0.812</td>
+      <td>-9.879</td>
+      <td>6.542</td>
+      <td>-3.748</td>
+      <td>6.550</td>
+      <td>-0.278</td>
+    </tr>
+    <tr>
+      <td>Japan</td>
+      <td>1.844</td>
+      <td>-2.270</td>
+      <td>-1.623</td>
+      <td>-3.389</td>
+      <td>5.242</td>
+      <td>0.196</td>
+    </tr>
+    <tr>
+      <td>Liberal</td>
+      <td>1.110</td>
+      <td>-13.037</td>
+      <td>9.167</td>
+      <td>-4.792</td>
+      <td>8.412</td>
+      <td>-0.860</td>
+    </tr>
+    <tr>
+      <td>Nordic</td>
+      <td>1.584</td>
+      <td>-5.729</td>
+      <td>3.320</td>
+      <td>-4.126</td>
+      <td>4.383</td>
+      <td>0.568</td>
+    </tr>
+    <tr>
+      <td>Southern</td>
+      <td>-0.640</td>
+      <td>-11.100</td>
+      <td>9.102</td>
+      <td>-6.623</td>
+      <td>8.939</td>
+      <td>0.322</td>
+    </tr>
+    <tr>
+      <td>baseline</td>
+      <td>0.817</td>
+      <td>-9.862</td>
+      <td>6.766</td>
+      <td>-4.608</td>
+      <td>7.039</td>
+      <td>-0.152</td>
+    </tr>
+    <tr>
+      <td>disagreement_ge_0.25</td>
+      <td>5.625</td>
+      <td>-10.417</td>
+      <td>7.580</td>
+      <td>-1.798</td>
+      <td>-1.203</td>
+      <td>0.214</td>
+    </tr>
+    <tr>
+      <td>disagreement_ge_0.5</td>
+      <td>5.928</td>
+      <td>-11.540</td>
+      <td>5.913</td>
+      <td>-1.308</td>
+      <td>1.431</td>
+      <td>-0.425</td>
+    </tr>
+    <tr>
+      <td>disagreement_ge_0.75</td>
+      <td>2.559</td>
+      <td>-11.605</td>
+      <td>7.991</td>
+      <td>-0.890</td>
+      <td>2.815</td>
+      <td>-0.870</td>
+    </tr>
+    <tr>
+      <td>drop_0.05</td>
+      <td>0.818</td>
+      <td>-9.857</td>
+      <td>6.766</td>
+      <td>-4.622</td>
+      <td>7.048</td>
+      <td>-0.153</td>
+    </tr>
+    <tr>
+      <td>drop_0.1</td>
+      <td>0.807</td>
+      <td>-9.866</td>
+      <td>6.773</td>
+      <td>-4.617</td>
+      <td>7.056</td>
+      <td>-0.152</td>
+    </tr>
+    <tr>
+      <td>drop_0.2</td>
+      <td>0.810</td>
+      <td>-9.845</td>
+      <td>6.779</td>
+      <td>-4.607</td>
+      <td>7.017</td>
+      <td>-0.154</td>
+    </tr>
+    <tr>
+      <td>sigma_0.05</td>
+      <td>0.825</td>
+      <td>-9.859</td>
+      <td>6.780</td>
+      <td>-4.599</td>
+      <td>7.007</td>
+      <td>-0.154</td>
+    </tr>
+    <tr>
+      <td>sigma_0.1</td>
+      <td>0.815</td>
+      <td>-9.823</td>
+      <td>6.777</td>
+      <td>-4.600</td>
+      <td>6.980</td>
+      <td>-0.149</td>
+    </tr>
+    <tr>
+      <td>sigma_0.2</td>
+      <td>0.744</td>
+      <td>-9.631</td>
+      <td>6.772</td>
+      <td>-4.591</td>
+      <td>6.829</td>
+      <td>-0.124</td>
+    </tr>
+  </tbody>
+</table></div><p>큰 불일치 ≥.25를 제거하면 교육은 +7.04pp에서 −1.20pp로 반전된다. 돌봄 공백은 −1.80pp로 줄며 같은 변형의 전체 관심도는 약 +0.004pp로 사실상 0이다. 보건의 공백은 유지된다. 이는 불일치 제거가 무작위 검증 표본이 아니라 분석 대상 자체를 크게 바꾸는 선택이라는 점과 함께 해석해야 한다. 결정적 변형의 반복 수 1과 lo=hi는 신뢰구간이 아니다.</p>
+<h3>5.3 출처·연도 등 기존 민감도</h3><p>아래 표는 기존 양성 완결 분모의 ΔG를 한국−비교국으로 변환한 부가 결과다. 새 주 분석과 작은 차이가 있다. 모든 변형은 다운로드에 제공한다. C10의 변화는 기존 주 분석 −5.77pp와 달리 출처 표준화에서 +1.62pp로 반전된다. 사회정책 내부 출처 표준화는 공통 출처 PC만 사용하고 한국 기여 단위가 8개·20개여서 안정적 조정으로 간주하지 않는다. 고용·교육의 변화 방향도 이 조건에서 반전된다.</p><details><summary>연도·출처·짧은 초록·AI 등급 필터의 모든 분야 결과</summary><div class="table-scroll"><table class="dataframe result-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>분야</th>
+      <th>variant</th>
+      <th>주 분석 ΔG (기존 분모)</th>
+      <th>변형 ΔG</th>
+      <th>same_delta_direction</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>C01 일반 공공행정</td>
+      <td>exclude_2026</td>
+      <td>9.802</td>
+      <td>9.237</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C01 일반 공공행정</td>
+      <td>exclude_DPA</td>
+      <td>9.802</td>
+      <td>5.068</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C01 일반 공공행정</td>
+      <td>exclude_OFF_TOPIC_PERIPHERAL</td>
+      <td>9.802</td>
+      <td>9.931</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C01 일반 공공행정</td>
+      <td>exclude_PC</td>
+      <td>9.802</td>
+      <td>14.285</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C01 일반 공공행정</td>
+      <td>exclude_title_only</td>
+      <td>9.802</td>
+      <td>9.712</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C01 일반 공공행정</td>
+      <td>source_standardized_common_support</td>
+      <td>9.802</td>
+      <td>10.040</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C02 국방</td>
+      <td>exclude_2026</td>
+      <td>0.186</td>
+      <td>0.381</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C02 국방</td>
+      <td>exclude_DPA</td>
+      <td>0.186</td>
+      <td>0.526</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C02 국방</td>
+      <td>exclude_OFF_TOPIC_PERIPHERAL</td>
+      <td>0.186</td>
+      <td>0.252</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C02 국방</td>
+      <td>exclude_PC</td>
+      <td>0.186</td>
+      <td>-1.145</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>C02 국방</td>
+      <td>exclude_title_only</td>
+      <td>0.186</td>
+      <td>-0.507</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>C02 국방</td>
+      <td>source_standardized_common_support</td>
+      <td>0.186</td>
+      <td>-3.646</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>C03 공공질서 및 안전</td>
+      <td>exclude_2026</td>
+      <td>-2.002</td>
+      <td>-2.046</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C03 공공질서 및 안전</td>
+      <td>exclude_DPA</td>
+      <td>-2.002</td>
+      <td>-0.774</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C03 공공질서 및 안전</td>
+      <td>exclude_OFF_TOPIC_PERIPHERAL</td>
+      <td>-2.002</td>
+      <td>-1.977</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C03 공공질서 및 안전</td>
+      <td>exclude_PC</td>
+      <td>-2.002</td>
+      <td>-5.962</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C03 공공질서 및 안전</td>
+      <td>exclude_title_only</td>
+      <td>-2.002</td>
+      <td>-1.795</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C03 공공질서 및 안전</td>
+      <td>source_standardized_common_support</td>
+      <td>-2.002</td>
+      <td>0.778</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>C04 경제업무</td>
+      <td>exclude_2026</td>
+      <td>0.751</td>
+      <td>1.492</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C04 경제업무</td>
+      <td>exclude_DPA</td>
+      <td>0.751</td>
+      <td>4.449</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C04 경제업무</td>
+      <td>exclude_OFF_TOPIC_PERIPHERAL</td>
+      <td>0.751</td>
+      <td>0.971</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C04 경제업무</td>
+      <td>exclude_PC</td>
+      <td>0.751</td>
+      <td>-0.349</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>C04 경제업무</td>
+      <td>exclude_title_only</td>
+      <td>0.751</td>
+      <td>0.473</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C04 경제업무</td>
+      <td>source_standardized_common_support</td>
+      <td>0.751</td>
+      <td>-4.446</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>C05 환경보호</td>
+      <td>exclude_2026</td>
+      <td>-1.190</td>
+      <td>-0.742</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C05 환경보호</td>
+      <td>exclude_DPA</td>
+      <td>-1.190</td>
+      <td>-0.739</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C05 환경보호</td>
+      <td>exclude_OFF_TOPIC_PERIPHERAL</td>
+      <td>-1.190</td>
+      <td>-1.396</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C05 환경보호</td>
+      <td>exclude_PC</td>
+      <td>-1.190</td>
+      <td>-0.838</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C05 환경보호</td>
+      <td>exclude_title_only</td>
+      <td>-1.190</td>
+      <td>-1.580</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C05 환경보호</td>
+      <td>source_standardized_common_support</td>
+      <td>-1.190</td>
+      <td>-0.830</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C06 주택 및 지역사회 시설</td>
+      <td>exclude_2026</td>
+      <td>-0.092</td>
+      <td>-0.452</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C06 주택 및 지역사회 시설</td>
+      <td>exclude_DPA</td>
+      <td>-0.092</td>
+      <td>-0.039</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C06 주택 및 지역사회 시설</td>
+      <td>exclude_OFF_TOPIC_PERIPHERAL</td>
+      <td>-0.092</td>
+      <td>-0.142</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C06 주택 및 지역사회 시설</td>
+      <td>exclude_PC</td>
+      <td>-0.092</td>
+      <td>0.677</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>C06 주택 및 지역사회 시설</td>
+      <td>exclude_title_only</td>
+      <td>-0.092</td>
+      <td>-0.190</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C06 주택 및 지역사회 시설</td>
+      <td>source_standardized_common_support</td>
+      <td>-0.092</td>
+      <td>-3.088</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C08 여가·문화·종교</td>
+      <td>exclude_2026</td>
+      <td>-1.685</td>
+      <td>-1.594</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C08 여가·문화·종교</td>
+      <td>exclude_DPA</td>
+      <td>-1.685</td>
+      <td>-1.562</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C08 여가·문화·종교</td>
+      <td>exclude_OFF_TOPIC_PERIPHERAL</td>
+      <td>-1.685</td>
+      <td>-1.748</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C08 여가·문화·종교</td>
+      <td>exclude_PC</td>
+      <td>-1.685</td>
+      <td>-1.638</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C08 여가·문화·종교</td>
+      <td>exclude_title_only</td>
+      <td>-1.685</td>
+      <td>-2.248</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C08 여가·문화·종교</td>
+      <td>source_standardized_common_support</td>
+      <td>-1.685</td>
+      <td>-0.423</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C10 사회정책</td>
+      <td>exclude_2026</td>
+      <td>-5.770</td>
+      <td>-6.276</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C10 사회정책</td>
+      <td>exclude_DPA</td>
+      <td>-5.770</td>
+      <td>-6.928</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C10 사회정책</td>
+      <td>exclude_OFF_TOPIC_PERIPHERAL</td>
+      <td>-5.770</td>
+      <td>-5.891</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C10 사회정책</td>
+      <td>exclude_PC</td>
+      <td>-5.770</td>
+      <td>-5.031</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C10 사회정책</td>
+      <td>exclude_title_only</td>
+      <td>-5.770</td>
+      <td>-3.865</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>C10 사회정책</td>
+      <td>source_standardized_common_support</td>
+      <td>-5.770</td>
+      <td>1.616</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>K01 사회보장</td>
+      <td>exclude_2026</td>
+      <td>5.615</td>
+      <td>5.658</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K01 사회보장</td>
+      <td>exclude_DPA</td>
+      <td>5.615</td>
+      <td>5.141</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K01 사회보장</td>
+      <td>exclude_OFF_TOPIC_PERIPHERAL</td>
+      <td>5.615</td>
+      <td>5.749</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K01 사회보장</td>
+      <td>exclude_PC</td>
+      <td>5.615</td>
+      <td>2.574</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K01 사회보장</td>
+      <td>exclude_title_only</td>
+      <td>5.615</td>
+      <td>4.596</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K01 사회보장</td>
+      <td>source_standardized_common_support</td>
+      <td>5.615</td>
+      <td>34.096</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K02 보건</td>
+      <td>exclude_2026</td>
+      <td>-21.733</td>
+      <td>-21.151</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K02 보건</td>
+      <td>exclude_DPA</td>
+      <td>-21.733</td>
+      <td>-23.666</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K02 보건</td>
+      <td>exclude_OFF_TOPIC_PERIPHERAL</td>
+      <td>-21.733</td>
+      <td>-21.406</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K02 보건</td>
+      <td>exclude_PC</td>
+      <td>-21.733</td>
+      <td>-22.105</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K02 보건</td>
+      <td>exclude_title_only</td>
+      <td>-21.733</td>
+      <td>-15.843</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K02 보건</td>
+      <td>source_standardized_common_support</td>
+      <td>-21.733</td>
+      <td>-11.339</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K03 고용</td>
+      <td>exclude_2026</td>
+      <td>15.398</td>
+      <td>15.534</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K03 고용</td>
+      <td>exclude_DPA</td>
+      <td>15.398</td>
+      <td>14.838</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K03 고용</td>
+      <td>exclude_OFF_TOPIC_PERIPHERAL</td>
+      <td>15.398</td>
+      <td>15.739</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K03 고용</td>
+      <td>exclude_PC</td>
+      <td>15.398</td>
+      <td>21.840</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K03 고용</td>
+      <td>exclude_title_only</td>
+      <td>15.398</td>
+      <td>12.924</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K03 고용</td>
+      <td>source_standardized_common_support</td>
+      <td>15.398</td>
+      <td>-1.387</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>K04 돌봄</td>
+      <td>exclude_2026</td>
+      <td>-3.889</td>
+      <td>-2.947</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K04 돌봄</td>
+      <td>exclude_DPA</td>
+      <td>-3.889</td>
+      <td>-0.035</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K04 돌봄</td>
+      <td>exclude_OFF_TOPIC_PERIPHERAL</td>
+      <td>-3.889</td>
+      <td>-3.921</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K04 돌봄</td>
+      <td>exclude_PC</td>
+      <td>-3.889</td>
+      <td>-22.591</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K04 돌봄</td>
+      <td>exclude_title_only</td>
+      <td>-3.889</td>
+      <td>-2.664</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K04 돌봄</td>
+      <td>source_standardized_common_support</td>
+      <td>-3.889</td>
+      <td>-12.667</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K05 교육</td>
+      <td>exclude_2026</td>
+      <td>4.568</td>
+      <td>2.704</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K05 교육</td>
+      <td>exclude_DPA</td>
+      <td>4.568</td>
+      <td>3.801</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K05 교육</td>
+      <td>exclude_OFF_TOPIC_PERIPHERAL</td>
+      <td>4.568</td>
+      <td>3.949</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K05 교육</td>
+      <td>exclude_PC</td>
+      <td>4.568</td>
+      <td>18.645</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K05 교육</td>
+      <td>exclude_title_only</td>
+      <td>4.568</td>
+      <td>0.988</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K05 교육</td>
+      <td>source_standardized_common_support</td>
+      <td>4.568</td>
+      <td>-9.725</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>K06 주택</td>
+      <td>exclude_2026</td>
+      <td>0.041</td>
+      <td>0.203</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K06 주택</td>
+      <td>exclude_DPA</td>
+      <td>0.041</td>
+      <td>-0.079</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>K06 주택</td>
+      <td>exclude_OFF_TOPIC_PERIPHERAL</td>
+      <td>0.041</td>
+      <td>-0.110</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>K06 주택</td>
+      <td>exclude_PC</td>
+      <td>0.041</td>
+      <td>1.636</td>
+      <td>True</td>
+    </tr>
+    <tr>
+      <td>K06 주택</td>
+      <td>exclude_title_only</td>
+      <td>0.041</td>
+      <td>-0.001</td>
+      <td>False</td>
+    </tr>
+    <tr>
+      <td>K06 주택</td>
+      <td>source_standardized_common_support</td>
+      <td>0.041</td>
+      <td>1.022</td>
+      <td>True</td>
+    </tr>
+  </tbody>
+</table></div></details><p><a href="paper_20261206/legacy_sensitivity_all.csv">전체 민감도</a>에는 약한 연결 문턱, C10 문턱, DPA 평균, 조건부 K, 다국가 분할 가중치, 한 국가씩 제외와 출처별 분석도 포함한다.</p></section>
+<section id="welfare"><h2>6. 복지체제별 구성 유사도</h2><p>이 부가 분석은 기존 사회정책 양성·하위 완결 16,246개 단위의 구성비를 사용한다. 참조 프로필은 각 국가의 구성비를 동일 가중치로 평균한다. Santos &amp; Simões(2021) Table 1의 원 분류는 일본과 한국을 대륙형에 포함한다. 일본을 별도 비교한 5집단은 본 연구의 변형이며 문헌의 원 분류가 아니다. 한국은 비교 집단에서 제외한다. 일본을 대륙형으로 되돌린 4집단 대안도 전체 결과에 함께 제공한다.</p><p>북유럽은 덴마크·핀란드·노르웨이·스웨덴, 대륙형은 오스트리아·벨기에·스위스·독일·프랑스·룩셈부르크·네덜란드, 자유주의형은 호주·캐나다·영국·아일랜드·뉴질랜드·미국, 남유럽형은 스페인·그리스·이탈리아·포르투갈이다. 일본 단독 집단은 체제 평균과 동등한 일반화 근거를 갖지 않는다. 원 표의 아이슬란드 및 다른 체제는 본 23국 표본 밖이다.</p><div class="equation">RMSE = 100 √[Σ<sub>k=1..6</sub>(p<sub>k</sub>−q<sub>k</sub>)² / 6]<br>JSD = √[(KL(p‖m)+KL(q‖m))/(2 ln 2)], m=(p+q)/2</div><p>RMSE는 pp, Jensen–Shannon distance는 밑 2의 0~1 거리다. 0항은 0으로 계산한다. 코사인 유사도·총변동 거리와 22개 개별 국가 비교도 제공한다.</p><div class="table-scroll"><table class="dataframe result-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>비교 집단</th>
+      <th>전기 RMSE pp</th>
+      <th>후기 RMSE pp</th>
+      <th>변화 pp</th>
+      <th>변화 95% 구간</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Nordic</td>
+      <td>6.792</td>
+      <td>3.727</td>
+      <td>-3.065</td>
+      <td>[-7.47, 1.09]</td>
+    </tr>
+    <tr>
+      <td>Continental</td>
+      <td>4.615</td>
+      <td>5.795</td>
+      <td>1.181</td>
+      <td>[-2.03, 3.84]</td>
+    </tr>
+    <tr>
+      <td>Liberal</td>
+      <td>8.675</td>
+      <td>7.660</td>
+      <td>-1.015</td>
+      <td>[-4.48, 2.25]</td>
+    </tr>
+    <tr>
+      <td>Southern</td>
+      <td>5.850</td>
+      <td>7.347</td>
+      <td>1.497</td>
+      <td>[-3.29, 5.43]</td>
+    </tr>
+    <tr>
+      <td>Japan</td>
+      <td>10.551</td>
+      <td>2.881</td>
+      <td>-7.671</td>
+      <td>[-11.79, -2.23]</td>
+    </tr>
+  </tbody>
+</table></div><figure><a href="paper_20261206/figures/06_welfare_similarity.pdf"><img src="paper_20261206/figures/06_welfare_similarity.png" alt="그림 7. 복지체제 참조 구성과 한국의 거리. 기존 사회정책 양성 완결 분모, 보정 전 95% 공유 군집 구간." loading="lazy" width="1200"></a><figcaption>그림 7. 복지체제 참조 구성과 한국의 거리. 기존 사회정책 양성 완결 분모, 보정 전 95% 공유 군집 구간.</figcaption></figure><p>원자료 재실행에서 일본 10.5511→2.8806pp, 북유럽 6.7920→3.7272pp, 대륙형 4.6147→5.7954pp를 확인했다. 일본의 RMSE 변화 구간은 [−11.79, −2.23]pp지만 북유럽·대륙형 변화 구간은 0을 포함한다. 이는 가까워지는 양상과 통계적 불확실성을 구분해야 함을 보여 준다. 복지체제별 거리의 이 구간은 다중비교 보정 전의 탐색적 결과다. 최근접 부트스트랩 빈도는 체제 소속 확률이 아니다.</p><details><summary>원 분류 대안·모든 국가·RMSE·JS·코사인·총변동 거리</summary><p><a href="paper_20261206/welfare_similarity.csv">372개 결과 전체</a>, <a href="paper_20261206/profiles.csv">6개 분야 프로필</a>, <a href="paper_20261206/nearest_rank_bootstrap.csv">최근접 빈도</a></p></details></section>
+<section id="discussion"><h2>7. 논의</h2><p>한국 AI 정책문헌의 관심은 사회정책 내부에서 보건 중심의 전기 구성에서 고용·교육의 비중이 큰 후기 구성으로 이동한다. 상대적 공백은 다른 분야와 국가의 변화에도 영향을 받는 비교 개념이다. 전체 문헌 관심도·사회정책 내부 구성비·절대 문서 수를 함께 보아야 한다. 보건의 일관된 음수 결과는 후속 정책문헌 점검의 우선순위를 제시하지만 실제 보건 AI 정책의 부족을 입증하지 않는다.</p><p>돌봄은 후기 내부 구성비에서 음수이나 전후 변화의 다중비교 결과, 전체 관심도와 판독 불일치 제거에서 해석이 약해진다. 교육·고용의 집중도 출처 표준화와 불일치 선택에 민감하다. 문헌 기반 비교로 설명 가능한 범위를 넘는 복지체제 전환·생성형 AI 효과·정부 성과를 주장하지 않는다.</p></section>
+<section id="limits"><h2>8. 제한</h2><ol><li>표본은 무작위 국가 정책 전수조사가 아니다. 출처·언어·수집량과 초록 길이가 국가별로 다르다.</li><li>v2_4의 미해결 국가·연도·기관·AI 관련성·중복·DPA 과거 텍스트 문제를 승인에 따라 보존하였다.</li><li>2026년은 불완전하며 2022년의 두 달은 생성형 AI 등장 이후여도 전기에 있다. 인과식별 설계가 아니다.</li><li>가중치는 모델의 의미 연결 강도다. 모델 간 검토가 사람 정답을 대체하지 않으며 정확도·정밀도·재현율을 보고하지 않는다.</li><li>C10 진입 오류가 하위 매핑에 전달된다. 구조적 0이 상위 판독의 정확성을 보장하지 않는다.</li><li>부트스트랩은 관측 코퍼스 군집 재가중치에 대한 변동성이다. 미수집과 판독 측정오차는 포함하지 않는다.</li><li>국가 평균은 국가별 동일 가중치이며 국민 수·정책 예산 가중 평균과 다르다. 일본 단독 참조는 일반적 동아시아 체제의 추정치가 아니다.</li></ol></section>
+<section id="conclusion"><h2>9. 결론</h2><p>문헌 관심도의 상대적 위치를 행별 근거와 국가별 분모를 보존하여 비교하였다. 보건의 후기 상대적 관심 공백은 여러 검증에서 유지되지만, 돌봄의 변화와 고용·교육의 일부 차이는 통계적·코퍼스 구성 민감성을 갖는다. 결과는 정책 부재의 판정이 아니라 원문과 실제 정책 지표를 후속 검토하기 위한 지도다.</p></section>
+<section id="reproducibility"><h2>10. 데이터·코드와 재현성</h2><p>동결 GPT-OSS·Gemma 판독을 결합하는 독립 계산 코드로 행 메타데이터, C/K 가중치와 DPA 기간 단위를 재구축하였다. 88개 산술 검사를 통과했고, 주 분석의 두 별도 실행 결과가 일치했다. 기존 균형 표본·강건성·복지체제 코드의 격리 재실행은 12개 CSV에서 최대 절대 차이 0이었다. 이는 동결 판정의 계산 재현이며 새 LLM 추론이나 독립 사람 정답 검증이 아니다.</p><p>원자료는 공개하지 않는다. 집계 CSV·그림·정의·프롬프트·코드는 공개한다. 공개 자료만으로 표·그림을 재생할 수 있고, 전체 판독 재실행에는 비공개 원장과 동결 판정 파일에 대한 정당한 접근이 필요하다. 이미지 안에 원문·개인정보·행 ID를 넣지 않았다.</p><ul><li><a href="paper_20261206/PROCEDURE_KO.md">전체 절차서 Markdown</a></li><li><a href="paper_20261206/reproducibility_package.zip">코드·설정·공개 집계 실행 패키지</a></li><li><a href="paper_20261206/VALIDATION_REPORT_KO.md">검증 보고서와 검증 범위</a></li><li><a href="paper_20261206/main_results.csv">주 분석 전체 수치</a> · <a href="paper_20261206/country_metrics.csv">23개국 국가별 지표</a> · <a href="paper_20261206/robustness_results.csv">강건성 전체</a></li><li><a href="paper_20261206/environment.json">실행 환경</a> · <a href="paper_20261206/input_hashes.json">입력 해시</a> · <a href="paper_20261206/figure_manifest.json">그림-데이터 대응</a></li><li><a href="archive_before_paper_20261206.html">갱신 전 홈페이지 보존본</a></li></ul><p>그림은 OECD 보고서의 간결한 비교 형태와 <a href="https://github.com/ChenLiu-1996/figures4papers">figures4papers</a> 예제의 열린 축·색상·구간 표현을 참고해 자체 코드로 작성했다. OECD의 공식 분석·승인을 뜻하지 않는다.</p></section>
+<section id="references"><h2>참고문헌</h2><ol><li>United Nations Statistics Division. Classification of the Functions of Government. <a href="https://unstats.un.org/unsd/classifications/cofog/revision">공식 분류 안내</a>.</li><li>Grimmer, J., &amp; Stewart, B. M. (2013). Text as Data. Political Analysis, 21, 267–297. <a href="https://doi.org/10.1093/pan/mps028">doi:10.1093/pan/mps028</a>.</li><li>Reimers, N., &amp; Gurevych, I. (2019). Sentence-BERT. <a href="https://aclanthology.org/D19-1410/">EMNLP-IJCNLP</a>.</li><li>Chen, J., et al. (2024). M3-Embedding. <a href="https://arxiv.org/abs/2402.03216">arXiv:2402.03216</a>.</li><li>Holm, S. (1979). A Simple Sequentially Rejective Multiple Test Procedure. Scandinavian Journal of Statistics, 6, 65–70. <a href="https://doi.org/10.2307/4615733">doi:10.2307/4615733</a>.</li><li>Santos, M., &amp; Simões, M. (2021). Globalisation, Welfare Models and Social Expenditure in OECD Countries. Open Economies Review, 32, 1063–1088. <a href="https://doi.org/10.1007/s11079-021-09646-2">doi:10.1007/s11079-021-09646-2</a>.</li><li>김기태 연구 원고 (2026-12-02). AI 정책문헌의 3단계 정책 분류. 연구 제공 코드북. <a href="paper_20261206/CATEGORY_CODEBOOK_FINAL.json">사용한 영한 정의</a>.</li></ol></section>
+</main><footer>Release COFOG-PAPER-20261206 · 동결 판독 계산 재현 · 비공개 원문 제외 · <a href="/research.html">연구 목록</a></footer></body></html>

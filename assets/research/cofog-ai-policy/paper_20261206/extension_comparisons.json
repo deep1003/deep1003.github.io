@@ -1,0 +1,74 @@
+[
+  {
+    "file": "10_balanced_sampling_20261206/balanced_results.csv",
+    "pass_": true,
+    "max_abs_error": 0.0,
+    "rows": 84
+  },
+  {
+    "file": "10_balanced_sampling_20261206/balanced_results_n30.csv",
+    "pass_": true,
+    "max_abs_error": 0.0,
+    "rows": 84
+  },
+  {
+    "file": "10_balanced_sampling_20261206/balanced_results_n30_all22.csv",
+    "pass_": true,
+    "max_abs_error": 0.0,
+    "rows": 84
+  },
+  {
+    "file": "10_balanced_sampling_20261206/balanced_results_n30_bootstrap_all22.csv",
+    "pass_": true,
+    "max_abs_error": 0.0,
+    "rows": 84
+  },
+  {
+    "file": "10_balanced_sampling_20261206/sample_counts.csv",
+    "pass_": true,
+    "max_abs_error": 0.0,
+    "rows": 46
+  },
+  {
+    "file": "10_balanced_sampling_20261206/sample_counts_n30.csv",
+    "pass_": true,
+    "max_abs_error": 0.0,
+    "rows": 46
+  },
+  {
+    "file": "10_balanced_sampling_20261206/sample_counts_n30_bootstrap.csv",
+    "pass_": true,
+    "max_abs_error": 0.0,
+    "rows": 46
+  },
+  {
+    "file": "11_noise_robustness_20261206/disagreement_counts.csv",
+    "pass_": true,
+    "max_abs_error": 0.0,
+    "rows": 3
+  },
+  {
+    "file": "11_noise_robustness_20261206/robustness_results.csv",
+    "pass_": true,
+    "max_abs_error": 0.0,
+    "rows": 1260
+  },
+  {
+    "file": "12_welfare_similarity_20261206/nearest_rank_bootstrap.csv",
+    "pass_": true,
+    "max_abs_error": 0.0,
+    "rows": 124
+  },
+  {
+    "file": "12_welfare_similarity_20261206/profiles.csv",
+    "pass_": true,
+    "max_abs_error": 0.0,
+    "rows": 108
+  },
+  {
+    "file": "12_welfare_similarity_20261206/similarity_results.csv",
+    "pass_": true,
+    "max_abs_error": 0.0,
+    "rows": 372
+  }
+]
