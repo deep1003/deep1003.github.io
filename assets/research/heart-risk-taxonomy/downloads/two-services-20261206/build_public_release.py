@@ -57,19 +57,19 @@ with zipfile.ZipFile(S/'two_services_reproducibility_20261206.zip','w',zipfile.Z
  z.write(S/'public_manifest.json','public_manifest.json')
 esc=html.escape
 def chart(st):
- colors={'매핑':'#287F85','휴먼 검토':'#9F9ACB','미매핑':'#E8B98A'};svg=['<svg width="100%" style="max-width:900px;height:auto" viewBox="0 0 800 190" role="img" aria-label="위험 단위별 L4와 subcategory 연결 상태"><rect width="800" height="190" fill="white"/>']
- for i,(label,counts) in enumerate([('L4',st['L4_status']),('subcategory',st['subcategory_status'])]):
+ colors={'매핑':'#287F85','휴먼 검토':'#9F9ACB','미매핑':'#E8B98A'};svg=['<svg width="100%" style="max-width:900px;height:auto" viewBox="0 0 800 250" role="img" aria-label="위험 단위별 L3, L4, subcategory 연결 상태"><rect width="800" height="250" fill="white"/>']
+ for i,(label,counts) in enumerate([('L3',st['L3_status']),('L4',st['L4_status']),('subcategory',st['subcategory_status'])]):
   y=30+i*60;left=160;svg.append(f'<text x="10" y="{y+24}" fill="#172F3C">{label}</text>')
   for state in ['매핑','휴먼 검토','미매핑']:
    n=counts.get(state,0);w=n/st['scenarios']*560
    if n:svg.extend([f'<rect x="{left}" y="{y}" width="{w}" height="35" fill="{colors[state]}"/>',f'<text x="{left+w/2}" y="{y+24}" text-anchor="middle" fill="#172F3C">{n}</text>'])
    left+=w
- for i,(state,color) in enumerate(colors.items()):svg.append(f'<rect x="{160+i*180}" y="155" width="15" height="15" fill="{color}"/><text x="{182+i*180}" y="168">{state}</text>')
+ for i,(state,color) in enumerate(colors.items()):svg.append(f'<rect x="{160+i*180}" y="215" width="15" height="15" fill="{color}"/><text x="{182+i*180}" y="228">{state}</text>')
  svg.append('</svg>');return ''.join(svg)
 blocks=[]
 for service,title,sid in [('ADDR','주소일괄변경 Agent','addr-agent-mapping-results'),('CALL','이음큐브 통화서비스','ieumcube-mapping-results')]:
  rs=[r for r in public['results'] if r['service_id']==service];st=summary[service]
- b=[f'<details class="myai-results two-services-results" id="{sid}"><summary><h2>{title} 잠재리스크 매핑 결과</h2><span class="source-meta">L4 매핑 {st["L4_status"].get("매핑",0)} · 휴먼 검토 {st["L4_status"].get("휴먼 검토",0)} · 미매핑 {st["L4_status"].get("미매핑",0)} | subcategory 매핑 {st["subcategory_status"].get("매핑",0)} · 휴먼 검토 {st["subcategory_status"].get("휴먼 검토",0)} · 미매핑 {st["subcategory_status"].get("미매핑",0)}</span></summary>',f'<p>기존 시나리오 {st["scenarios"]}개에서 식별한 잠재리스크의 L4 연결은 {st["links"]}개입니다. 같은 시나리오에 여러 L4가 연결될 수 있습니다. 가중치는 0~1 연결 적합도이며 3차의 5개 역할 점수를 산술평균했습니다.</p>',chart(st),'<p class="muted">GPT-6.1 Sol로 설정한 가상 전문 역할의 시뮬레이션입니다. 독립 인간 전문가 평가나 발생확률·피해 심각도 추정이 아닙니다. 극단값을 절삭하지 않았으며 이견은 점수 범위와 검토 사유에 남겼습니다.</p>','<details><summary>평가 방법과 집계 기준</summary><p>1차 독립 제안, 2차 전체 의견·점수 공유 후 재평가, 3차 최종 조율을 거쳤습니다. TF-IDF는 후보 검색 보조 점수이며 최종 가중치에 합산하지 않았습니다. 평균 0.60 이상 및 3명 이상이 0.50 이상인 연결을 채택하고, 정의의 조건·패널 상태·점수 범위에 따라 매핑과 휴먼 검토를 구분했습니다. 이 기준은 이번 파일럿의 운영 기준입니다. 제외 후보도 다운로드 기록에 포함됩니다. 화면의 사유는 패널의 판단 근거를 쉬운 말로 다듬었습니다. 원래 패널 의견과 변경 이력은 다운로드에 보존했습니다.</p></details>',f'<details class="source-detail"><summary>{len(rs)}개 시나리오의 매핑과 사유 보기</summary><div style="overflow-x:auto"><table><thead><tr><th>번호</th><th>잠재리스크시나리오</th><th>L4 매핑 여부</th><th>subcategory</th><th>매핑/미매핑 사유</th></tr></thead><tbody>']
+ b=[f'<details class="myai-results two-services-results" id="{sid}"><summary><h2>{title} 잠재리스크 매핑 결과</h2><span class="source-meta">L4 매핑 {st["L4_status"].get("매핑",0)} · 휴먼 검토 {st["L4_status"].get("휴먼 검토",0)} · 미매핑 {st["L4_status"].get("미매핑",0)} | subcategory 매핑 {st["subcategory_status"].get("매핑",0)} · 휴먼 검토 {st["subcategory_status"].get("휴먼 검토",0)} · 미매핑 {st["subcategory_status"].get("미매핑",0)}</span></summary>',f'<p>기존 시나리오 {st["scenarios"]}개에서 식별한 잠재리스크의 L4 연결은 {st["links"]}개입니다. 같은 시나리오에 여러 L4가 연결될 수 있습니다. 가중치는 0~1 연결 적합도이며 3차의 5개 역할 점수를 산술평균했습니다.</p>',chart(st),'<p class="muted">위험 단위 기준입니다. L3는 연결된 L4의 실제 상위 범주가 있는 시나리오 수로 집계합니다.</p>','<p class="muted">GPT-6.1 Sol로 설정한 가상 전문 역할의 시뮬레이션입니다. 독립 인간 전문가 평가나 발생확률·피해 심각도 추정이 아닙니다. 극단값을 절삭하지 않았으며 이견은 점수 범위와 검토 사유에 남겼습니다.</p>','<details><summary>평가 방법과 집계 기준</summary><p>1차 독립 제안, 2차 전체 의견·점수 공유 후 재평가, 3차 최종 조율을 거쳤습니다. TF-IDF는 후보 검색 보조 점수이며 최종 가중치에 합산하지 않았습니다. 평균 0.60 이상 및 3명 이상이 0.50 이상인 연결을 채택하고, 정의의 조건·패널 상태·점수 범위에 따라 매핑과 휴먼 검토를 구분했습니다. 이 기준은 이번 파일럿의 운영 기준입니다. 제외 후보도 다운로드 기록에 포함됩니다. 화면의 사유는 패널의 판단 근거를 쉬운 말로 다듬었습니다. 원래 패널 의견과 변경 이력은 다운로드에 보존했습니다.</p></details>',f'<details class="source-detail"><summary>{len(rs)}개 시나리오의 매핑과 사유 보기</summary><div style="overflow-x:auto"><table><thead><tr><th>번호</th><th>잠재리스크시나리오</th><th>L4 매핑 여부</th><th>subcategory</th><th>매핑/미매핑 사유</th></tr></thead><tbody>']
  groups={}
  for item in rs:
   for l in item['l4']:

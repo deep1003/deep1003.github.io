@@ -47,7 +47,8 @@ if plain_file.exists():
 summary={}
 for service in ['ADDR','CALL']:
  rs=[r for r in results if r['service_id']==service];ls=[x for r in rs for x in r['l4']]
- summary[service]=dict(scenarios=len(rs),links=len(ls),unique_L4=len({x['L4_ID'] for x in ls}),L4_status=dict(collections.Counter(r['l4_status'] for r in rs)),subcategory_status=dict(collections.Counter(r['subcategory']['status'] for r in rs)),mean_weight=statistics.mean(x['weight'] for x in ls) if ls else None)
+ l3_connected=sum(any(l['hierarchy']['L3']['id'] for l in r['l4']) for r in rs)
+ summary[service]=dict(scenarios=len(rs),L3_status={'매핑':l3_connected,'휴먼 검토':0,'미매핑':len(rs)-l3_connected},L3_count_basis='연결된 L4의 실제 상위 L3가 있는 시나리오 수',links=len(ls),unique_L4=len({x['L4_ID'] for x in ls}),L4_status=dict(collections.Counter(r['l4_status'] for r in rs)),subcategory_status=dict(collections.Counter(r['subcategory']['status'] for r in rs)),mean_weight=statistics.mean(x['weight'] for x in ls) if ls else None)
 (O/'summary.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2))
 fieldnames=['scenario_id','service_id','L4_ID','L4_name','status','weight','sd','min','max']+[f'P{i}' for i in range(1,6)]+['reason']
 with (O/'all_candidate_weights.csv').open('w',encoding='utf-8-sig',newline='') as f:

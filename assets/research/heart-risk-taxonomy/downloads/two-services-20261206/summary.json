@@ -1,6 +1,12 @@
 {
   "ADDR": {
     "scenarios": 8,
+    "L3_status": {
+      "매핑": 8,
+      "휴먼 검토": 0,
+      "미매핑": 0
+    },
+    "L3_count_basis": "연결된 L4의 실제 상위 L3가 있는 시나리오 수",
     "links": 34,
     "unique_L4": 27,
     "L4_status": {
@@ -15,6 +21,12 @@
   },
   "CALL": {
     "scenarios": 8,
+    "L3_status": {
+      "매핑": 8,
+      "휴먼 검토": 0,
+      "미매핑": 0
+    },
+    "L3_count_basis": "연결된 L4의 실제 상위 L3가 있는 시나리오 수",
     "links": 28,
     "unique_L4": 24,
     "L4_status": {
