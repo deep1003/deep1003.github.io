@@ -42,7 +42,7 @@ for f in (P/'08_코드').glob('*'):
 protocol=(P/'03_절차서_예외처리/분석절차서_두서비스_3차델파이_v1_20261206.md').read_text()
 (S/'analysis_protocol.md').write_text(safe(protocol))
 (S/'l4_cards.json').write_text(json.dumps(safe(read(P/'05_분석/l4_cards.json')),ensure_ascii=False,indent=2))
-(S/'README.md').write_text('# 두 서비스 매핑 결과와 재현 자료\n\n원문 영향평가서와 내부 링크·담당자 정보는 포함하지 않았다. 시나리오 발췌·매핑 결과·15개 패널 응답·분석절차·코드를 제공한다. 원문은 별도 승인된 iCloud 작업폴더에 보관한다.\n\n저장 결과 재계산은 15개 패널 응답에서 평균을 다시 산출하는 작업이다. 새 모델 평가는 같은 절차를 재실행하더라도 같은 점수를 보장하지 않는다. 각 코드의 프로젝트 상대경로는 분석절차서를 참조한다. 공개 폴더에서 python3 recompute_public_weights.py를 실행하면 원문 없이도74개 후보의 3차 평균과 상태를 재계산·대조한다. 전체 파이프라인 재실행에는 원본 입력의 승인된 사본과 해당 폴더 구조가 필요하다.\n\n매핑은 정의상 연결, 휴먼 검토는 조건 확인 후 해당 항목을 선택할 연결이다. 하위항목 후보 전체가 실제 발생했다는 의미가 아니다.\n')
+(S/'README.md').write_text('# 두 서비스 매핑 결과와 재현 자료\n\n웹 상세표는 휴먼 검토 중 가중치 0.8 이상 상위 3개(시나리오별)만 표시한다. 다운로드에는 전체 연결과 점수를 보존한다. 원문 영향평가서와 내부 링크·담당자 정보는 포함하지 않았다. 시나리오 발췌·매핑 결과·15개 패널 응답·분석절차·코드를 제공한다. 원문은 별도 승인된 iCloud 작업폴더에 보관한다.\n\n저장 결과 재계산은 15개 패널 응답에서 평균을 다시 산출하는 작업이다. 새 모델 평가는 같은 절차를 재실행하더라도 같은 점수를 보장하지 않는다. 각 코드의 프로젝트 상대경로는 분석절차서를 참조한다. 공개 폴더에서 python3 recompute_public_weights.py를 실행하면 원문 없이도74개 후보의 3차 평균과 상태를 재계산·대조한다. 전체 파이프라인 재실행에는 원본 입력의 승인된 사본과 해당 폴더 구조가 필요하다.\n\n매핑은 정의상 연결, 휴먼 검토는 조건 확인 후 해당 항목을 선택할 연결이다. 하위항목 후보 전체가 실제 발생했다는 의미가 아니다.\n')
 # Public safety checks: allow-list file extensions and scan for internal URLs and local paths.
 for f in S.iterdir():
  if f.suffix in ['.py','.mjs','.json','.md','.csv']:
@@ -78,10 +78,13 @@ for service,title,sid in [('ADDR','주소일괄변경 Agent','addr-agent-mapping
  grouphtml+='</tbody></table></div>'
  # Insert the grouped table before the collapsed detailed results.
  b.insert(-1,grouphtml)
+ b.insert(-1,'<p>상세 표의 휴먼 검토 항목은 시나리오별 가중치 0.8 이상인 상위 3개까지만 표시합니다. 매핑 확실 항목은 모두 표시합니다. 위 집계와 다운로드 자료에는 전체 연결이 포함됩니다.</p>')
  for r in rs:
-  ltext='<br><br>'.join(f'<span class="source-grade {"mapping-certain" if l["status"]=="매핑" else ""}">{"매핑 확실" if l["status"]=="매핑" else esc(l["status"])}</span> <strong>{l["weight"]:.3f}</strong><br><a href="#{l["L4_ID"]}"><code>{l["L4_ID"]}</code></a><br>{esc(l["L4_name"])}<br><small>L3 {l["hierarchy"]["L3"]["id"]} {esc(l["hierarchy"]["L3"]["name"])}</small><br><small>범위 {l["min"]:.2f}~{l["max"]:.2f}, 표준편차 {l["sd"]:.3f}</small>' for l in r['l4'])
+  review_ids={l['L4_ID'] for l in sorted([l for l in r['l4'] if l['status']=='휴먼 검토' and l['weight']>=0.8],key=lambda l:(-l['weight'],l['L4_ID']))[:3]}
+  shown=[l for l in r['l4'] if l['status']=='매핑' or l['L4_ID'] in review_ids]
+  ltext='<br><br>'.join(f'<span class="source-grade {"mapping-certain" if l["status"]=="매핑" else ""}">{"매핑 확실" if l["status"]=="매핑" else esc(l["status"])}</span> <strong>{l["weight"]:.3f}</strong><br><a href="#{l["L4_ID"]}"><code>{l["L4_ID"]}</code></a><br>{esc(l["L4_name"])}<br><small>L3 {l["hierarchy"]["L3"]["id"]} {esc(l["hierarchy"]["L3"]["name"])}</small><br><small>범위 {l["min"]:.2f}~{l["max"]:.2f}, 표준편차 {l["sd"]:.3f}</small>' for l in shown)
   sub=r['subcategory'];subtext=esc(sub['status'])+'<br>'+'<br>'.join('<code>'+x['id']+'</code> '+esc(x['name']) for x in sub['items'])
-  reasons=''.join('<details><summary>'+l['L4_ID']+' 매핑 사유</summary><p>'+esc(l['reason'])+'</p><p>'+esc(' '.join(l['conditions']))+'</p></details>' for l in r['l4'])+'<details><summary>subcategory '+('매핑' if sub['items'] else '미매핑')+' 사유</summary><p>'+esc(sub['reason'])+'</p></details>'
+  reasons=''.join('<details><summary>'+l['L4_ID']+' 매핑 사유</summary><p>'+esc(l['reason'])+'</p><p>'+esc(' '.join(l['conditions']))+'</p></details>' for l in shown)+'<details><summary>subcategory '+('매핑' if sub['items'] else '미매핑')+' 사유</summary><p>'+esc(sub['reason'])+'</p></details>'
   b.append('<tr><th scope="row">'+r['id']+'</th><td><strong>'+esc(r['name'])+'</strong><p>'+esc(r['scenario'])+'</p><details><summary>키워드와 서비스 맥락</summary><p>'+esc(', '.join(r['keywords']))+'</p><p>'+esc(r['service_context'])+'</p></details></td><td>'+ltext+'</td><td>'+subtext+'</td><td>'+reasons+'</td></tr>')
  b.append('</tbody></table></div></details>')
  base='downloads/two-services-20261206/'
