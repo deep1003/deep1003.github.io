@@ -72,7 +72,7 @@ def main(assets,figs):
    ax.scatter(q.gap,pos,facecolors=['white','#B64342'][j],edgecolors=['#808080','#8F2F30'][j],linewidths=[1.5,.8][j],marker=['D','o'][j],label=['전기(2019~2022년)','후기(2023~2026년)'][j],s=[55,36][j],zorder=4+j)
   ax.axvline(0,color='#333',lw=.9);ax.set_yticks(yy,[f'{k} {ens[k]}' for k in cats]);ax.invert_yaxis();ax.set_xlabel('한국−비교국 평균(%p)');ax.set_title(title,loc='left',weight='bold',pad=42);ax.grid(axis='x',alpha=.15);ax.legend(loc='lower center',bbox_to_anchor=(.5,1.02),ncol=2,fontsize=10);save(fig,name,['main_results.csv'])
  gapplot('functional_composition',C,'01_function_gaps','정부 기능 구성비의 상대적 격차와 95% 신뢰구간')
- gapplot('whole_corpus_attention',K,'03_direct_attention','전체 문헌 직접 관심도의 상대적 격차와 95% 신뢰구간')
+ gapplot('whole_corpus_attention',K,'03_direct_attention','전체 문헌 기준 정책 관심도의 상대적 격차와 95% 신뢰구간')
  # Strict reference for n30; legacy n95 uses available-country means and is labelled.
  fig,axes=plt.subplots(1,2,figsize=(14,6),sharey=True)
  configs=[('balanced_results.csv','표본 수 95, 비복원 추출(22개 비교국 고정)'),('balanced_results_n30_all22.csv','표본 수 30, 비복원 추출(22개 비교국 고정)'),('balanced_results_n30_bootstrap_all22.csv','표본 수 30, 복원 추출(22개 비교국 고정)')]
