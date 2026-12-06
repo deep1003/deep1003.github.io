@@ -3,14 +3,14 @@
     "figure": "01_oecd_function",
     "metric": "functional_composition",
     "categories": [
-      "C03",
-      "C05",
-      "C01",
-      "C10",
-      "C08",
-      "C02",
+      "C04",
       "C06",
-      "C04"
+      "C02",
+      "C08",
+      "C10",
+      "C01",
+      "C05",
+      "C03"
     ],
     "input_sha256": "aab24f9fa0e5f14b031204715ab64b021b75502fddc57e59970ea21aab67e266",
     "period_y_offset": [
@@ -30,7 +30,7 @@
       "#8F2F30"
     ],
     "CI_colors": [
-      "#808080",
+      null,
       "#B64342"
     ],
     "stylistic_reference": "https://github.com/ChenLiu-1996/figures4papers/tree/main/figure_ImmunoStruct",
@@ -40,12 +40,12 @@
     "figure": "03_oecd_direct",
     "metric": "whole_corpus_attention",
     "categories": [
-      "K02",
-      "K04",
-      "K06",
-      "K01",
+      "K03",
       "K05",
-      "K03"
+      "K01",
+      "K06",
+      "K04",
+      "K02"
     ],
     "input_sha256": "aab24f9fa0e5f14b031204715ab64b021b75502fddc57e59970ea21aab67e266",
     "period_y_offset": [
@@ -65,7 +65,7 @@
       "#8F2F30"
     ],
     "CI_colors": [
-      "#808080",
+      null,
       "#B64342"
     ],
     "stylistic_reference": "https://github.com/ChenLiu-1996/figures4papers/tree/main/figure_ImmunoStruct",

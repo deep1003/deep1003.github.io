@@ -48,10 +48,10 @@ def main(assets,figs):
  global C,K
  figs.mkdir(parents=True,exist_ok=True)
  ens={x['category_id']:x['name_ko'] for x in json.loads((assets/'CATEGORY_CODEBOOK_FINAL.json').read_text())};ens.update(KIM_LABELS)
- m=pd.read_csv(assets/'main_results.csv');C=m.query("metric=='functional_composition' and period=='P2'").sort_values(['gap','category']).category.tolist();K=m.query("metric=='whole_corpus_attention' and period=='P2' and category.str.startswith('K')").sort_values(['gap','category']).category.tolist();cm=pd.read_csv(assets/'country_metrics.csv');balance=assets;noise=pd.read_csv(assets/'robustness_results.csv');w=pd.read_csv(assets/'welfare_similarity.csv')
+ m=pd.read_csv(assets/'main_results.csv');C=m.query("metric=='functional_composition' and period=='P2'").sort_values(['gap','category'],ascending=[False,True]).category.tolist();K=m.query("metric=='whole_corpus_attention' and period=='P2' and category.str.startswith('K')").sort_values(['gap','category'],ascending=[False,True]).category.tolist();cm=pd.read_csv(assets/'country_metrics.csv');balance=assets;noise=pd.read_csv(assets/'robustness_results.csv');w=pd.read_csv(assets/'welfare_similarity.csv')
  manifest=[];geometry=[]
  def save(fig,name,inputs):
-  note = ('거리가 작을수록 구성이 유사함. 복지체제별 국가 동일 가중 평균. 2026년은 부분연도.\n후기만 95% 공유 군집 부트스트랩 구간을 표시함. 전기 구간은 표와 원자료에 보존함.\n후기 RMSE 오름차순 정렬. 탐색적 비교이며 복지체제 소속을 뜻하지 않음.' if name=='06_welfare_similarity' else '표본 균형 진단의 분위수 구간이며 주 분석 신뢰구간과 다름.\n한국−비교국 평균. 음수는 상대적 공백. 2026년은 부분연도.' if name=='04_balanced_sampling' else '한국−비교국 평균. 음수는 상대적 공백. 국가 동일 가중치. 2026년은 부분연도.\n후기만 95% 구간을 표시하며 전기 구간은 표와 원자료에 보존함.')
+  note = ('거리가 작을수록 구성이 유사함. 복지체제별 국가 동일 가중 평균. 2026년은 부분연도.\n후기만 95% 공유 군집 부트스트랩 구간을 표시함. 전기 구간은 표와 원자료에 보존함.\n후기 RMSE 오름차순 정렬. 탐색적 비교이며 복지체제 소속을 뜻하지 않음.' if name=='06_welfare_similarity' else '표본 균형 진단의 분위수 구간이며 주 분석 신뢰구간과 다름.\n한국−비교국 평균. 음수는 상대적 공백. 2026년은 부분연도.' if name=='04_balanced_sampling' else '한국−비교국 평균. 국가 동일 가중치. 2026년은 부분연도. 후기 격차 내림차순.\n후기만 보정 전 95% 구간 표시. Holm p<0.05 및 구간이 0 미포함: 양(+) 적색, 음(−) 청색; 그 외 회색.')
   format_axes(fig)
   fig.text(.01,.012,note,fontsize=8,color='#555')
   fig.tight_layout(rect=(0,.075,1,.96))
@@ -68,8 +68,9 @@ def main(assets,figs):
   fig,ax=plt.subplots(figsize=(11,6.5));yy=np.arange(len(cats))
   for j,t in enumerate(['P1','P2']):
    q=m[(m.metric==metric)&(m.period==t)].set_index('category').loc[cats];pos=yy
-   if j==1:ax.hlines(pos,q.lo,q.hi,color='#B64342',lw=1.4,alpha=.9,zorder=3)
-   ax.scatter(q.gap,pos,facecolors=['white','#B64342'][j],edgecolors=['#808080','#8F2F30'][j],linewidths=[1.5,.8][j],marker=['D','o'][j],label=['전기(2019~2022년)','후기(2023~2026년)'][j],s=[55,36][j],zorder=4+j)
+   colors=np.where((q.p_holm<.05)&(q.lo*q.hi>0),np.where(q.gap>0,'#B64342','#3775BA'),'#808080')
+   if j==1:ax.hlines(pos,q.lo,q.hi,color=colors,lw=1.4,alpha=.9,zorder=3)
+   ax.scatter(q.gap,pos,facecolors='white' if j==0 else colors,edgecolors='#808080' if j==0 else colors,linewidths=[1.5,.8][j],marker=['D','o'][j],label=['전기(2019~2022年)'.replace('年','년'),'후기(2023~2026년)'][j],s=[55,36][j],zorder=4+j)
   ax.axvline(0,color='#333',lw=.9);ax.set_yticks(yy,[f'{k} {ens[k]}' for k in cats]);ax.invert_yaxis();ax.set_xlabel('한국−비교국 평균(%p)');ax.set_title(title,loc='left',weight='bold',pad=42);ax.grid(axis='x',alpha=.15);ax.legend(loc='lower center',bbox_to_anchor=(.5,1.02),ncol=2,fontsize=10);save(fig,name,['main_results.csv'])
  gapplot('functional_composition',C,'01_function_gaps','정부 기능 구성비의 상대적 격차와 95% 신뢰구간')
  gapplot('whole_corpus_attention',K,'03_direct_attention','전체 문헌 기준 정책 관심도의 상대적 격차와 95% 신뢰구간')
