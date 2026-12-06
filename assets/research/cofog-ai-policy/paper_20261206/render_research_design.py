@@ -12,11 +12,11 @@ def main(out):
  font_manager.fontManager.addfont(path)
  plt.rcParams.update({'font.family':font_manager.FontProperties(fname=path).get_name(),'axes.unicode_minus':False,'svg.fonttype':'none'})
  fig,ax=plt.subplots(figsize=(11,9.5));ax.set(xlim=(0,12),ylim=(0,11));ax.axis('off')
- boxes=[(6,10,9.6,1.1,'① 국가별 AI 정책 문헌 통합 자료 구축\n23개국 · 2019~2026년 · 최종 70,456개 단위'),(6,8.1,9.6,1.1,'② 정책분류 및 정책 관심도 측정\nCOFOG 재구성 · 사회정책 6개 분야 · 연결 가중치'),(3.1,5.9,5.0,1.3,'③ 상대적 정책 관심 격차 분석\n한국−비교 국가 · 전후 변화'),(8.9,5.9,5.0,1.3,'④ 복지체제별 구성 유사도 분석\n정규화한 정책 관심 구성의 별도 비교'),(6,3.7,9.6,1.1,'⑤ 통계적 검증\n공유 군집 부트스트랩 · 다중비교 · 강건성'),(6,1.8,9.6,1.1,'⑥ 정책적 함의\n산업 혁신과 사회적 보호의 정책 목적 연결')]
+ boxes=[(3.1,9.5,5.0,1.5,'① AI 정책문헌 수집·정제\n23개국 · 2019~2026년 · 70,456개 단위'),(8.9,9.5,5.0,1.5,'② 정책 분류 매핑\nCOFOG 재구성 · 사회정책 6개 분야'),(8.9,6.5,5.0,1.5,'③ 정책 관심도 측정\n정부 기능 구성비 · 전체 문헌 기준 관심도'),(3.1,6.5,5.0,1.5,'④ 국가 간 비교\n상대적 격차 · 복지체제별 구성 유사도'),(3.1,3.5,5.0,1.5,'⑤ 통계적 검증\n군집 부트스트랩 · 다중비교 · 강건성'),(8.9,3.5,5.0,1.5,'⑥ 정책적 함의 도출\n산업 혁신과 사회적 보호의 연결')]
  for i,(x,y,w,h,t) in enumerate(boxes):
   ax.add_patch(FancyBboxPatch((x-w/2,y-h/2),w,h,boxstyle='round,pad=.06,rounding_size=.04',facecolor='#eeeeee' if i in [0,4,5] else 'white',edgecolor='#333',lw=1))
   ax.text(x,y,t,ha='center',va='center',fontsize=11.5,linespacing=1.65)
- for start,end in [((6,9.35),(6,8.75)),((4.5,7.45),(3.1,6.65)),((7.5,7.45),(8.9,6.65)),((3.1,5.15),(4.5,4.35)),((8.9,5.15),(7.5,4.35)),((6,3.05),(6,2.45))]:
+ for start,end in [((5.7,9.5),(6.3,9.5)),((8.9,8.65),(8.9,7.35)),((6.3,6.5),(5.7,6.5)),((3.1,5.65),(3.1,4.35)),((5.7,3.5),(6.3,3.5))]:
   ax.add_patch(FancyArrowPatch(start,end,arrowstyle='-|>',mutation_scale=12,lw=1,color='#333'))
  ax.text(.6,.45,'연결선은 측정·집계·비교 절차를 나타내며 인과 경로가 아니다. 분모와 표본의 구분은 본문·그림 주에 제시하였다.',ha='left',va='center',fontsize=9,color='#444')
  fig.tight_layout()
