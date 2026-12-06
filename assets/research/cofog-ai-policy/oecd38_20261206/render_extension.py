@@ -37,6 +37,7 @@ def main(data,out):
   for ax in axes:ax.set_xlim(lo,hi)
   fig.suptitle(title,fontsize=14,weight='bold',y=.99);fig.text(.01,.015,'같은 행의 마커: 전기 빈 회색 마름모, 후기 채운 적색 원.\n95% 공유 군집 부트스트랩 구간(2,000회). 2026년은 부분연도. 음수는 상대적 공백.\n구간은 다중비교 보정 전이며 Holm 보정 p값은 별도 표에 제시함.',fontsize=8,color='#555');fig.tight_layout(rect=(0,.08,1,.96))
   for ext in ['png','svg','pdf']:fig.savefig(out/f'{name}.{ext}',dpi=220,bbox_inches='tight',metadata={'Date':None} if ext=='svg' else {'CreationDate':None,'ModDate':None} if ext=='pdf' else None)
+  for svg in out.glob(name+'.svg'):svg.write_text('\n'.join(line.rstrip() for line in svg.read_text().splitlines())+'\n')
   plt.close(fig);manifest.append(dict(figure=name,metric=metric,categories=cats,input_sha256=hashlib.sha256((data/'COMPARISON_WITH_MAIN23.csv').read_bytes()).hexdigest(),period_y_offset=[0,0],markers=['D','o'],facecolors=['white','#B64342'],edgecolors=['#808080','#8F2F30'],CI_colors=['#808080','#B64342'],stylistic_reference='https://github.com/ChenLiu-1996/figures4papers/tree/main/figure_ImmunoStruct',implementation='own code; open spines and restrained palette; user-defined same-row markers'))
  (out/'FIGURE_MANIFEST.json').write_text(json.dumps(manifest,indent=2))
 if __name__=='__main__':
