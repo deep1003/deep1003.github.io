@@ -12,42 +12,7 @@
       "C06",
       "C04"
     ],
-    "input_sha256": "dd2693cffba51e7a8a244f6a53859e43ef4eec6fba971c164931fcf4301b9611",
-    "period_y_offset": [
-      0,
-      0
-    ],
-    "markers": [
-      "D",
-      "o"
-    ],
-    "facecolors": [
-      "white",
-      "#B64342"
-    ],
-    "edgecolors": [
-      "#808080",
-      "#8F2F30"
-    ],
-    "CI_colors": [
-      "#808080",
-      "#B64342"
-    ],
-    "stylistic_reference": "https://github.com/ChenLiu-1996/figures4papers/tree/main/figure_ImmunoStruct",
-    "implementation": "own code; open spines and restrained palette; user-defined same-row markers"
-  },
-  {
-    "figure": "02_oecd_social",
-    "metric": "social_composition",
-    "categories": [
-      "K02",
-      "K04",
-      "K06",
-      "K01",
-      "K03",
-      "K05"
-    ],
-    "input_sha256": "dd2693cffba51e7a8a244f6a53859e43ef4eec6fba971c164931fcf4301b9611",
+    "input_sha256": "aab24f9fa0e5f14b031204715ab64b021b75502fddc57e59970ea21aab67e266",
     "period_y_offset": [
       0,
       0
@@ -75,22 +40,14 @@
     "figure": "03_oecd_direct",
     "metric": "whole_corpus_attention",
     "categories": [
-      "C03",
-      "C05",
-      "C01",
-      "C10",
-      "C08",
-      "C02",
-      "C06",
-      "C04",
       "K02",
       "K04",
       "K06",
       "K01",
-      "K03",
-      "K05"
+      "K05",
+      "K03"
     ],
-    "input_sha256": "dd2693cffba51e7a8a244f6a53859e43ef4eec6fba971c164931fcf4301b9611",
+    "input_sha256": "aab24f9fa0e5f14b031204715ab64b021b75502fddc57e59970ea21aab67e266",
     "period_y_offset": [
       0,
       0

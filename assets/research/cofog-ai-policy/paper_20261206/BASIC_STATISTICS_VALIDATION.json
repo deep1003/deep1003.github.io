@@ -1,0 +1,151 @@
+{
+  "status": "PASS",
+  "N": 70456,
+  "period_N": {
+    "P1": 24726,
+    "P2": 45730
+  },
+  "country_N": 23,
+  "estimate_checks": [
+    {
+      "category": "C01",
+      "period": "P1",
+      "max_error": 3.552713678800501e-15
+    },
+    {
+      "category": "C02",
+      "period": "P1",
+      "max_error": 8.881784197001252e-16
+    },
+    {
+      "category": "C03",
+      "period": "P1",
+      "max_error": 7.993605777301127e-15
+    },
+    {
+      "category": "C04",
+      "period": "P1",
+      "max_error": 7.105427357601002e-15
+    },
+    {
+      "category": "C05",
+      "period": "P1",
+      "max_error": 8.881784197001252e-16
+    },
+    {
+      "category": "C06",
+      "period": "P1",
+      "max_error": 1.3322676295501878e-15
+    },
+    {
+      "category": "C08",
+      "period": "P1",
+      "max_error": 8.881784197001252e-16
+    },
+    {
+      "category": "C10",
+      "period": "P1",
+      "max_error": 1.7763568394002505e-14
+    },
+    {
+      "category": "C01",
+      "period": "P2",
+      "max_error": 3.552713678800501e-15
+    },
+    {
+      "category": "C02",
+      "period": "P2",
+      "max_error": 3.552713678800501e-15
+    },
+    {
+      "category": "C03",
+      "period": "P2",
+      "max_error": 7.105427357601002e-15
+    },
+    {
+      "category": "C04",
+      "period": "P2",
+      "max_error": 5.684341886080802e-14
+    },
+    {
+      "category": "C05",
+      "period": "P2",
+      "max_error": 5.329070518200751e-15
+    },
+    {
+      "category": "C06",
+      "period": "P2",
+      "max_error": 3.552713678800501e-15
+    },
+    {
+      "category": "C08",
+      "period": "P2",
+      "max_error": 2.6645352591003757e-15
+    },
+    {
+      "category": "C10",
+      "period": "P2",
+      "max_error": 4.973799150320701e-14
+    },
+    {
+      "category": "K01",
+      "period": "P1",
+      "max_error": 1.1102230246251565e-16
+    },
+    {
+      "category": "K02",
+      "period": "P1",
+      "max_error": 1.7763568394002505e-15
+    },
+    {
+      "category": "K03",
+      "period": "P1",
+      "max_error": 0.0
+    },
+    {
+      "category": "K04",
+      "period": "P1",
+      "max_error": 1.1102230246251565e-16
+    },
+    {
+      "category": "K05",
+      "period": "P1",
+      "max_error": 4.440892098500626e-16
+    },
+    {
+      "category": "K06",
+      "period": "P1",
+      "max_error": 5.551115123125783e-17
+    },
+    {
+      "category": "K01",
+      "period": "P2",
+      "max_error": 1.1102230246251565e-16
+    },
+    {
+      "category": "K02",
+      "period": "P2",
+      "max_error": 4.440892098500626e-16
+    },
+    {
+      "category": "K03",
+      "period": "P2",
+      "max_error": 0.0
+    },
+    {
+      "category": "K04",
+      "period": "P2",
+      "max_error": 2.220446049250313e-16
+    },
+    {
+      "category": "K05",
+      "period": "P2",
+      "max_error": 4.440892098500626e-16
+    },
+    {
+      "category": "K06",
+      "period": "P2",
+      "max_error": 9.71445146547012e-17
+    }
+  ]
+}

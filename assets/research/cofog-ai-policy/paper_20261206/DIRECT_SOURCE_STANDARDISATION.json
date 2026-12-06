@@ -1,0 +1,18 @@
+{
+  "common_sources": [
+    "oecd",
+    "policy_commons",
+    "stp",
+    "dpa_full"
+  ],
+  "fixed_pooled_source_weights": {
+    "policy_commons": 0.5214743953673214,
+    "stp": 0.2614255705688657,
+    "dpa_full": 0.20026683320086294,
+    "oecd": 0.016833200862949926
+  },
+  "method": "source-specific mean weight over all complete units; common source intersection across 23 countries x 2 periods; same pooled source weights in each cell",
+  "uncertainty": "point diagnostics only; no CI/SE/p",
+  "baseline_N": 70456,
+  "baseline_weights_match": true
+}

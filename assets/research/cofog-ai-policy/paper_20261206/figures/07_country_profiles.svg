@@ -1,0 +1,1545 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="862.275pt" height="587.166312pt" viewBox="0 0 862.275 587.166312" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 587.166312
+L 862.275 587.166312
+L 862.275 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 35.407656 563.351625
+L 389.379749 563.351625
+L 389.379749 23.351625
+L 35.407656 23.351625
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#pa8926e0ff1)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAewAAALuCAYAAABsCiX2AAAPKklEQVR4nO3Xy4plZx2HYXftVYdUV3e13el0DAajySBCQJQIzvQCBGeOvQ8n3oc3IAiCUxGcOjKThOABPAQjsdv0Mamurqq9nTXOHLjh8/14niv4sVh7v+u/+ulv/7L9Av+z77/9pdETpnBytIyeMIWHn1+MnjCF+0+ej54whauNzOzC3ugBAMB/J9gAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAELCs91ajN0zh2cVm9IQpnB57H3fh4WcXoydMYX/tfdyFa4fr0ROm4MIGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgIDl7S/eGL1hCq/ePBo9AV44Pd4fPWEK7//j0egJU3h4/nz0hCm4sAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIGD58NNHozdM4Ztv3Bw9AV54fHYxesIUbr90OHrCFO5eOxo9YQoubAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIWH7x3iejN0zhh994ffSEKaz3VqMnTOHl64ejJ0zh4edPR0+Ywlt3r4+eMAUXNgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABCzHh8voDVN4dHY5esIUbp8cjJ4wheOD9egJUzjx/7gTj/0/7oQLGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAApYP/nh/9IYprEYPgP+wv/gW5//HqzePRk+Ygl81AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQs3/r63dEbprDeW42eMIXtdjt6whTOLzejJ0zBc9yNe4/PR0+YggsbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwAClh+8c2f0himcX1yNnjCFzdEyesIUzi82oydMYTV6wCQ+fnA2esIUXNgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABCw/PpPD0ZvmML33npl9AR4Yb23Gj1hCiuPcSfuXD8cPWEKLmwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACFi999fH29EjZnC079tnF964c230hCn87f7noydM4eNHZ6MnTOHkYBk9YQoqAwABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AActPfvX70Rum8LMfvTt6Arxw89r+6AlTWK1GL5jD02eXoydMwYUNAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAHLV185Gb1hCv989Gz0hCncOjkYPWEKe6vV6AlTuNpsR0+YwksH69ETpuDCBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAgOXagWbvwmq1Gj1hCleb7egJU7i42oyeAOyYWgNAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQMDy7ddujN4whTs3DkdPgBcur7ajJ0zh74/ORk+Ywr2z89ETpuDCBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoCA5Td/fjB6wxS+88bt0ROmcHq8P3rCFJ5fbUZPmMLJ/jJ6whTefPlk9IQpuLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBgeffL10dvmML9J+ejJ0zh9Hh/9IQpPPzsYvSEKRzur0dPmMKyXo2eMAUXNgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAELLcOD0ZvmMKtE89xF7bb7egJU3jlxuHoCVP43UcPRk+YwtNnl6MnTMGFDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAcsvP7w3esMU3nntdPSEKVxttqMnTOHp+eXoCVP42u2T0ROmcLC4DXfBUwSAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgIDltdOD0RumcP1oGT1hCuu91egJUzg+WI+eMIWP/nU2esIUNtvt6AlTcGEDQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQMDy3a/cGr1hCs8vN6MnTOFw8Q25C1eb7egJU1itRi+Ywx8+fTJ6whT8OwJAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQMDy8w8+Gb1hCj++e330hCns7a1GT5jCtcNl9IQpnBx5jrvw5unJ6AlTcGEDQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQMDy7usnozdM4cmzy9ETpnDzeH/0hCk89j7uxNVmO3rCFPbXbsNd8BQBIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASDg31gWrjeR1fZaAAAAAElFTkSuQmCC" id="imagec40928dfe6" transform="scale(1 -1) translate(0 -540)" x="35.407656" y="-23.351625" width="354.24" height="540"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m091ad2e5dc" d="M 0 0
+L 0 3.5
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m091ad2e5dc" x="64.905331" y="563.351625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="64.905331" y="578.689281" transform="rotate(-0 64.905331 578.689281)">K02 보건</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m091ad2e5dc" x="123.90068" y="563.351625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="123.90068" y="578.689281" transform="rotate(-0 123.90068 578.689281)">K04 돌봄</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m091ad2e5dc" x="182.896028" y="563.351625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="182.896028" y="578.801" transform="rotate(-0 182.896028 578.801)">K06 주택</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m091ad2e5dc" x="241.891377" y="563.351625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="241.891377" y="578.801" transform="rotate(-0 241.891377 578.801)">K01 사회보장</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m091ad2e5dc" x="300.886726" y="563.351625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="300.886726" y="578.689281" transform="rotate(-0 300.886726 578.689281)">K05 교육</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m091ad2e5dc" x="359.882075" y="563.351625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="359.882075" y="578.689281" transform="rotate(-0 359.882075 578.689281)">K03 고용</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7">
+      <defs>
+       <path id="me868456b9f" d="M 0 0
+L -3.5 0
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#me868456b9f" x="35.407656" y="35.090755" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: end" x="28.407656" y="39.259584" transform="rotate(-0 28.407656 39.259584)">AUS</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#me868456b9f" x="35.407656" y="58.569016" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: end" x="28.407656" y="62.737844" transform="rotate(-0 28.407656 62.737844)">AUT</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#me868456b9f" x="35.407656" y="82.047277" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: end" x="28.407656" y="86.216105" transform="rotate(-0 28.407656 86.216105)">BEL</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#me868456b9f" x="35.407656" y="105.525538" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: end" x="28.407656" y="109.694366" transform="rotate(-0 28.407656 109.694366)">CAN</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#me868456b9f" x="35.407656" y="129.003799" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: end" x="28.407656" y="133.172627" transform="rotate(-0 28.407656 133.172627)">CHE</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#me868456b9f" x="35.407656" y="152.48206" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: end" x="28.407656" y="156.650888" transform="rotate(-0 28.407656 156.650888)">DEU</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#me868456b9f" x="35.407656" y="175.960321" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: end" x="28.407656" y="180.129149" transform="rotate(-0 28.407656 180.129149)">DNK</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#me868456b9f" x="35.407656" y="199.438582" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: end" x="28.407656" y="203.60741" transform="rotate(-0 28.407656 203.60741)">ESP</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#me868456b9f" x="35.407656" y="222.916842" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: end" x="28.407656" y="227.085671" transform="rotate(-0 28.407656 227.085671)">FIN</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#me868456b9f" x="35.407656" y="246.395103" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: end" x="28.407656" y="250.563931" transform="rotate(-0 28.407656 250.563931)">FRA</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#me868456b9f" x="35.407656" y="269.873364" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: end" x="28.407656" y="274.042192" transform="rotate(-0 28.407656 274.042192)">GBR</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#me868456b9f" x="35.407656" y="293.351625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: end" x="28.407656" y="297.520453" transform="rotate(-0 28.407656 297.520453)">GRC</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#me868456b9f" x="35.407656" y="316.829886" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: end" x="28.407656" y="320.998714" transform="rotate(-0 28.407656 320.998714)">IRL</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#me868456b9f" x="35.407656" y="340.308147" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: end" x="28.407656" y="344.476975" transform="rotate(-0 28.407656 344.476975)">ITA</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#me868456b9f" x="35.407656" y="363.786408" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: end" x="28.407656" y="367.955236" transform="rotate(-0 28.407656 367.955236)">JPN</text>
+     </g>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#me868456b9f" x="35.407656" y="387.264668" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: end" x="28.407656" y="391.433497" transform="rotate(-0 28.407656 391.433497)">KOR</text>
+     </g>
+    </g>
+    <g id="ytick_17">
+     <g id="line2d_23">
+      <g>
+       <use xlink:href="#me868456b9f" x="35.407656" y="410.742929" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: end" x="28.407656" y="414.911757" transform="rotate(-0 28.407656 414.911757)">LUX</text>
+     </g>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#me868456b9f" x="35.407656" y="434.22119" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: end" x="28.407656" y="438.390018" transform="rotate(-0 28.407656 438.390018)">NLD</text>
+     </g>
+    </g>
+    <g id="ytick_19">
+     <g id="line2d_25">
+      <g>
+       <use xlink:href="#me868456b9f" x="35.407656" y="457.699451" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: end" x="28.407656" y="461.868279" transform="rotate(-0 28.407656 461.868279)">NOR</text>
+     </g>
+    </g>
+    <g id="ytick_20">
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#me868456b9f" x="35.407656" y="481.177712" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_26">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: end" x="28.407656" y="485.34654" transform="rotate(-0 28.407656 485.34654)">NZL</text>
+     </g>
+    </g>
+    <g id="ytick_21">
+     <g id="line2d_27">
+      <g>
+       <use xlink:href="#me868456b9f" x="35.407656" y="504.655973" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_27">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: end" x="28.407656" y="508.824801" transform="rotate(-0 28.407656 508.824801)">PRT</text>
+     </g>
+    </g>
+    <g id="ytick_22">
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#me868456b9f" x="35.407656" y="528.134234" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_28">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: end" x="28.407656" y="532.303062" transform="rotate(-0 28.407656 532.303062)">SWE</text>
+     </g>
+    </g>
+    <g id="ytick_23">
+     <g id="line2d_29">
+      <g>
+       <use xlink:href="#me868456b9f" x="35.407656" y="551.612495" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_29">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: end" x="28.407656" y="555.781323" transform="rotate(-0 28.407656 555.781323)">USA</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 35.407656 563.351625
+L 35.407656 23.351625
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 35.407656 563.351625
+L 389.379749 563.351625
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="64.905331" y="38.513919" transform="rotate(-0 64.905331 38.513919)">37.38</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="123.90068" y="38.513919" transform="rotate(-0 123.90068 38.513919)">15.53</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="182.896028" y="38.513919" transform="rotate(-0 182.896028 38.513919)">0.92</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="241.891377" y="38.513919" transform="rotate(-0 241.891377 38.513919)">9.10</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="300.886726" y="38.513919" transform="rotate(-0 300.886726 38.513919)">15.81</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="359.882075" y="38.513919" transform="rotate(-0 359.882075 38.513919)">21.26</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="64.905331" y="61.99218" transform="rotate(-0 64.905331 61.99218)">50.34</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="123.90068" y="61.99218" transform="rotate(-0 123.90068 61.99218)">8.71</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="182.896028" y="61.99218" transform="rotate(-0 182.896028 61.99218)">0.00</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="241.891377" y="61.99218" transform="rotate(-0 241.891377 61.99218)">2.41</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="300.886726" y="61.99218" transform="rotate(-0 300.886726 61.99218)">14.70</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="359.882075" y="61.99218" transform="rotate(-0 359.882075 61.99218)">23.84</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="64.905331" y="85.470441" transform="rotate(-0 64.905331 85.470441)">27.32</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="123.90068" y="85.470441" transform="rotate(-0 123.90068 85.470441)">7.54</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="182.896028" y="85.470441" transform="rotate(-0 182.896028 85.470441)">1.09</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="241.891377" y="85.470441" transform="rotate(-0 241.891377 85.470441)">8.17</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="300.886726" y="85.470441" transform="rotate(-0 300.886726 85.470441)">20.67</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="359.882075" y="85.470441" transform="rotate(-0 359.882075 85.470441)">35.21</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="64.905331" y="108.948702" transform="rotate(-0 64.905331 108.948702)">44.62</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="123.90068" y="108.948702" transform="rotate(-0 123.90068 108.948702)">4.49</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="182.896028" y="108.948702" transform="rotate(-0 182.896028 108.948702)">0.78</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="241.891377" y="108.948702" transform="rotate(-0 241.891377 108.948702)">6.62</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="300.886726" y="108.948702" transform="rotate(-0 300.886726 108.948702)">21.13</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="359.882075" y="108.948702" transform="rotate(-0 359.882075 108.948702)">22.37</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="64.905331" y="132.426963" transform="rotate(-0 64.905331 132.426963)">51.20</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="123.90068" y="132.426963" transform="rotate(-0 123.90068 132.426963)">10.92</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="182.896028" y="132.426963" transform="rotate(-0 182.896028 132.426963)">2.13</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="241.891377" y="132.426963" transform="rotate(-0 241.891377 132.426963)">11.60</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="300.886726" y="132.426963" transform="rotate(-0 300.886726 132.426963)">13.64</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="359.882075" y="132.426963" transform="rotate(-0 359.882075 132.426963)">10.50</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="64.905331" y="155.905224" transform="rotate(-0 64.905331 155.905224)">30.41</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="123.90068" y="155.905224" transform="rotate(-0 123.90068 155.905224)">8.27</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="182.896028" y="155.905224" transform="rotate(-0 182.896028 155.905224)">0.75</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="241.891377" y="155.905224" transform="rotate(-0 241.891377 155.905224)">5.61</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="300.886726" y="155.905224" transform="rotate(-0 300.886726 155.905224)">28.88</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="359.882075" y="155.905224" transform="rotate(-0 359.882075 155.905224)">26.08</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="64.905331" y="179.383485" transform="rotate(-0 64.905331 179.383485)">35.58</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="123.90068" y="179.383485" transform="rotate(-0 123.90068 179.383485)">17.91</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="182.896028" y="179.383485" transform="rotate(-0 182.896028 179.383485)">0.00</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="241.891377" y="179.383485" transform="rotate(-0 241.891377 179.383485)">16.74</text>
+   </g>
+   <g id="text_70">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="300.886726" y="179.383485" transform="rotate(-0 300.886726 179.383485)">19.99</text>
+   </g>
+   <g id="text_71">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="359.882075" y="179.383485" transform="rotate(-0 359.882075 179.383485)">9.78</text>
+   </g>
+   <g id="text_72">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="64.905331" y="202.861746" transform="rotate(-0 64.905331 202.861746)">49.11</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="123.90068" y="202.861746" transform="rotate(-0 123.90068 202.861746)">7.23</text>
+   </g>
+   <g id="text_74">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="182.896028" y="202.861746" transform="rotate(-0 182.896028 202.861746)">0.05</text>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="241.891377" y="202.861746" transform="rotate(-0 241.891377 202.861746)">8.25</text>
+   </g>
+   <g id="text_76">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="300.886726" y="202.861746" transform="rotate(-0 300.886726 202.861746)">23.47</text>
+   </g>
+   <g id="text_77">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="359.882075" y="202.861746" transform="rotate(-0 359.882075 202.861746)">11.91</text>
+   </g>
+   <g id="text_78">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="64.905331" y="226.340006" transform="rotate(-0 64.905331 226.340006)">32.00</text>
+   </g>
+   <g id="text_79">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="123.90068" y="226.340006" transform="rotate(-0 123.90068 226.340006)">0.00</text>
+   </g>
+   <g id="text_80">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="182.896028" y="226.340006" transform="rotate(-0 182.896028 226.340006)">0.00</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="241.891377" y="226.340006" transform="rotate(-0 241.891377 226.340006)">5.58</text>
+   </g>
+   <g id="text_82">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="300.886726" y="226.340006" transform="rotate(-0 300.886726 226.340006)">27.98</text>
+   </g>
+   <g id="text_83">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="359.882075" y="226.340006" transform="rotate(-0 359.882075 226.340006)">34.43</text>
+   </g>
+   <g id="text_84">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="64.905331" y="249.818267" transform="rotate(-0 64.905331 249.818267)">46.02</text>
+   </g>
+   <g id="text_85">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="123.90068" y="249.818267" transform="rotate(-0 123.90068 249.818267)">10.46</text>
+   </g>
+   <g id="text_86">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="182.896028" y="249.818267" transform="rotate(-0 182.896028 249.818267)">3.38</text>
+   </g>
+   <g id="text_87">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="241.891377" y="249.818267" transform="rotate(-0 241.891377 249.818267)">8.40</text>
+   </g>
+   <g id="text_88">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="300.886726" y="249.818267" transform="rotate(-0 300.886726 249.818267)">15.97</text>
+   </g>
+   <g id="text_89">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="359.882075" y="249.818267" transform="rotate(-0 359.882075 249.818267)">15.76</text>
+   </g>
+   <g id="text_90">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="64.905331" y="273.296528" transform="rotate(-0 64.905331 273.296528)">48.74</text>
+   </g>
+   <g id="text_91">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="123.90068" y="273.296528" transform="rotate(-0 123.90068 273.296528)">10.97</text>
+   </g>
+   <g id="text_92">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="182.896028" y="273.296528" transform="rotate(-0 182.896028 273.296528)">1.80</text>
+   </g>
+   <g id="text_93">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="241.891377" y="273.296528" transform="rotate(-0 241.891377 273.296528)">6.02</text>
+   </g>
+   <g id="text_94">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="300.886726" y="273.296528" transform="rotate(-0 300.886726 273.296528)">16.37</text>
+   </g>
+   <g id="text_95">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="359.882075" y="273.296528" transform="rotate(-0 359.882075 273.296528)">16.10</text>
+   </g>
+   <g id="text_96">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="64.905331" y="296.774789" transform="rotate(-0 64.905331 296.774789)">58.54</text>
+   </g>
+   <g id="text_97">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="123.90068" y="296.774789" transform="rotate(-0 123.90068 296.774789)">0.00</text>
+   </g>
+   <g id="text_98">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="182.896028" y="296.774789" transform="rotate(-0 182.896028 296.774789)">0.00</text>
+   </g>
+   <g id="text_99">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="241.891377" y="296.774789" transform="rotate(-0 241.891377 296.774789)">6.84</text>
+   </g>
+   <g id="text_100">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="300.886726" y="296.774789" transform="rotate(-0 300.886726 296.774789)">14.07</text>
+   </g>
+   <g id="text_101">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="359.882075" y="296.774789" transform="rotate(-0 359.882075 296.774789)">20.55</text>
+   </g>
+   <g id="text_102">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="64.905331" y="320.25305" transform="rotate(-0 64.905331 320.25305)">20.18</text>
+   </g>
+   <g id="text_103">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="123.90068" y="320.25305" transform="rotate(-0 123.90068 320.25305)">15.72</text>
+   </g>
+   <g id="text_104">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="182.896028" y="320.25305" transform="rotate(-0 182.896028 320.25305)">0.00</text>
+   </g>
+   <g id="text_105">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="241.891377" y="320.25305" transform="rotate(-0 241.891377 320.25305)">14.89</text>
+   </g>
+   <g id="text_106">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="300.886726" y="320.25305" transform="rotate(-0 300.886726 320.25305)">27.24</text>
+   </g>
+   <g id="text_107">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="359.882075" y="320.25305" transform="rotate(-0 359.882075 320.25305)">21.97</text>
+   </g>
+   <g id="text_108">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="64.905331" y="343.731311" transform="rotate(-0 64.905331 343.731311)">51.05</text>
+   </g>
+   <g id="text_109">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="123.90068" y="343.731311" transform="rotate(-0 123.90068 343.731311)">5.97</text>
+   </g>
+   <g id="text_110">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="182.896028" y="343.731311" transform="rotate(-0 182.896028 343.731311)">1.23</text>
+   </g>
+   <g id="text_111">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="241.891377" y="343.731311" transform="rotate(-0 241.891377 343.731311)">6.16</text>
+   </g>
+   <g id="text_112">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="300.886726" y="343.731311" transform="rotate(-0 300.886726 343.731311)">22.59</text>
+   </g>
+   <g id="text_113">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="359.882075" y="343.731311" transform="rotate(-0 359.882075 343.731311)">13.00</text>
+   </g>
+   <g id="text_114">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="64.905331" y="367.209572" transform="rotate(-0 64.905331 367.209572)">33.28</text>
+   </g>
+   <g id="text_115">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="123.90068" y="367.209572" transform="rotate(-0 123.90068 367.209572)">11.11</text>
+   </g>
+   <g id="text_116">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="182.896028" y="367.209572" transform="rotate(-0 182.896028 367.209572)">1.52</text>
+   </g>
+   <g id="text_117">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="241.891377" y="367.209572" transform="rotate(-0 241.891377 367.209572)">7.04</text>
+   </g>
+   <g id="text_118">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="300.886726" y="367.209572" transform="rotate(-0 300.886726 367.209572)">23.01</text>
+   </g>
+   <g id="text_119">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="359.882075" y="367.209572" transform="rotate(-0 359.882075 367.209572)">24.05</text>
+   </g>
+   <g id="text_120">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="64.905331" y="390.687833" transform="rotate(-0 64.905331 390.687833)">54.59</text>
+   </g>
+   <g id="text_121">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="123.90068" y="390.687833" transform="rotate(-0 123.90068 390.687833)">7.23</text>
+   </g>
+   <g id="text_122">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="182.896028" y="390.687833" transform="rotate(-0 182.896028 390.687833)">0.59</text>
+   </g>
+   <g id="text_123">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="241.891377" y="390.687833" transform="rotate(-0 241.891377 390.687833)">3.85</text>
+   </g>
+   <g id="text_124">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="300.886726" y="390.687833" transform="rotate(-0 300.886726 390.687833)">23.40</text>
+   </g>
+   <g id="text_125">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="359.882075" y="390.687833" transform="rotate(-0 359.882075 390.687833)">10.34</text>
+   </g>
+   <g id="text_126">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="64.905331" y="414.166093" transform="rotate(-0 64.905331 414.166093)">71.32</text>
+   </g>
+   <g id="text_127">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="123.90068" y="414.166093" transform="rotate(-0 123.90068 414.166093)">8.82</text>
+   </g>
+   <g id="text_128">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="182.896028" y="414.166093" transform="rotate(-0 182.896028 414.166093)">0.00</text>
+   </g>
+   <g id="text_129">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="241.891377" y="414.166093" transform="rotate(-0 241.891377 414.166093)">0.00</text>
+   </g>
+   <g id="text_130">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="300.886726" y="414.166093" transform="rotate(-0 300.886726 414.166093)">19.85</text>
+   </g>
+   <g id="text_131">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="359.882075" y="414.166093" transform="rotate(-0 359.882075 414.166093)">0.00</text>
+   </g>
+   <g id="text_132">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="64.905331" y="437.644354" transform="rotate(-0 64.905331 437.644354)">56.34</text>
+   </g>
+   <g id="text_133">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="123.90068" y="437.644354" transform="rotate(-0 123.90068 437.644354)">9.21</text>
+   </g>
+   <g id="text_134">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="182.896028" y="437.644354" transform="rotate(-0 182.896028 437.644354)">0.00</text>
+   </g>
+   <g id="text_135">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="241.891377" y="437.644354" transform="rotate(-0 241.891377 437.644354)">2.72</text>
+   </g>
+   <g id="text_136">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="300.886726" y="437.644354" transform="rotate(-0 300.886726 437.644354)">19.77</text>
+   </g>
+   <g id="text_137">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="359.882075" y="437.644354" transform="rotate(-0 359.882075 437.644354)">11.95</text>
+   </g>
+   <g id="text_138">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="64.905331" y="461.122615" transform="rotate(-0 64.905331 461.122615)">59.67</text>
+   </g>
+   <g id="text_139">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="123.90068" y="461.122615" transform="rotate(-0 123.90068 461.122615)">1.73</text>
+   </g>
+   <g id="text_140">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="182.896028" y="461.122615" transform="rotate(-0 182.896028 461.122615)">0.58</text>
+   </g>
+   <g id="text_141">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="241.891377" y="461.122615" transform="rotate(-0 241.891377 461.122615)">7.54</text>
+   </g>
+   <g id="text_142">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="300.886726" y="461.122615" transform="rotate(-0 300.886726 461.122615)">25.78</text>
+   </g>
+   <g id="text_143">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="359.882075" y="461.122615" transform="rotate(-0 359.882075 461.122615)">4.72</text>
+   </g>
+   <g id="text_144">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="64.905331" y="484.600876" transform="rotate(-0 64.905331 484.600876)">37.53</text>
+   </g>
+   <g id="text_145">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="123.90068" y="484.600876" transform="rotate(-0 123.90068 484.600876)">0.00</text>
+   </g>
+   <g id="text_146">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="182.896028" y="484.600876" transform="rotate(-0 182.896028 484.600876)">0.00</text>
+   </g>
+   <g id="text_147">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="241.891377" y="484.600876" transform="rotate(-0 241.891377 484.600876)">17.93</text>
+   </g>
+   <g id="text_148">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="300.886726" y="484.600876" transform="rotate(-0 300.886726 484.600876)">23.21</text>
+   </g>
+   <g id="text_149">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="359.882075" y="484.600876" transform="rotate(-0 359.882075 484.600876)">21.32</text>
+   </g>
+   <g id="text_150">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="64.905331" y="508.079137" transform="rotate(-0 64.905331 508.079137)">24.68</text>
+   </g>
+   <g id="text_151">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="123.90068" y="508.079137" transform="rotate(-0 123.90068 508.079137)">0.00</text>
+   </g>
+   <g id="text_152">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="182.896028" y="508.079137" transform="rotate(-0 182.896028 508.079137)">0.00</text>
+   </g>
+   <g id="text_153">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="241.891377" y="508.079137" transform="rotate(-0 241.891377 508.079137)">10.51</text>
+   </g>
+   <g id="text_154">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="300.886726" y="508.079137" transform="rotate(-0 300.886726 508.079137)">29.75</text>
+   </g>
+   <g id="text_155">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="359.882075" y="508.079137" transform="rotate(-0 359.882075 508.079137)">35.06</text>
+   </g>
+   <g id="text_156">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="64.905331" y="531.557398" transform="rotate(-0 64.905331 531.557398)">37.39</text>
+   </g>
+   <g id="text_157">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="123.90068" y="531.557398" transform="rotate(-0 123.90068 531.557398)">11.96</text>
+   </g>
+   <g id="text_158">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="182.896028" y="531.557398" transform="rotate(-0 182.896028 531.557398)">0.72</text>
+   </g>
+   <g id="text_159">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="241.891377" y="531.557398" transform="rotate(-0 241.891377 531.557398)">18.08</text>
+   </g>
+   <g id="text_160">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="300.886726" y="531.557398" transform="rotate(-0 300.886726 531.557398)">17.69</text>
+   </g>
+   <g id="text_161">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="359.882075" y="531.557398" transform="rotate(-0 359.882075 531.557398)">14.17</text>
+   </g>
+   <g id="text_162">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="64.905331" y="555.035659" transform="rotate(-0 64.905331 555.035659)">37.95</text>
+   </g>
+   <g id="text_163">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="123.90068" y="555.035659" transform="rotate(-0 123.90068 555.035659)">8.04</text>
+   </g>
+   <g id="text_164">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="182.896028" y="555.035659" transform="rotate(-0 182.896028 555.035659)">2.18</text>
+   </g>
+   <g id="text_165">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="241.891377" y="555.035659" transform="rotate(-0 241.891377 555.035659)">9.97</text>
+   </g>
+   <g id="text_166">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="300.886726" y="555.035659" transform="rotate(-0 300.886726 555.035659)">20.29</text>
+   </g>
+   <g id="text_167">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="359.882075" y="555.035659" transform="rotate(-0 359.882075 555.035659)">21.57</text>
+   </g>
+   <g id="text_168">
+    <text style="font-size: 13.2px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="212.393703" y="17.351625" transform="rotate(-0 212.393703 17.351625)">전기(2019~2022년)</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 442.475563 563.351625
+L 796.447656 563.351625
+L 796.447656 23.351625
+L 442.475563 23.351625
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p7dcc850583)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAewAAALuCAYAAABsCiX2AAAPEklEQVR4nO3XTY5cZxmGYar7dLf/YjmOTRQHKUIMQPwJJMIIKRNG7IF1MGYAO2EXsAAEzBEhIBHCAAkncmzHdndXMfOUASW9uT9d1woeHZ1Td7273/zp48NX+L/95L0H0xOWcO/2+fSEJTx/eTU9YQkf/fvZ9IQlvOm7PoqT6QEAwP8m2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQsH3tzq3pDUu42h+mJyzh7HQ3PWEJ3sbj+Ozlq+kJS7hxdjo9YQkubAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAI2O7eOJvesIRPn11OT1jCozdvTk9YwuXVfnrCEv722fPpCUv48Xv3pycswYUNAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQAB269+9+H0hiX8+mffmp4Ar929eTY9YQkfvPdgesISTna76QlLcGEDQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQMD28x89mt6whO3Ufx++PK73h+kJS/j9J4+nJyzhpzffnp6wBJUBgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoCA7S+Pn09vWML33rk3PWEJ+/1hesIS9gfP8Rjef3R/esISnr24mp6wBBc2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAEbA9vbdMblvD0xdX0hCW8ffdiegK89uTF5fSEJXz9we3pCUtwYQNAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAwPbdh/emNyzh/p3z6Qnw2tX+MD1hCZ88fT49YQlnJ27DY/AUASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgYLu63k9vWMLLy+vpCUvY7c6mJyxhO9lNT1jCvYvz6QlLuNzrzDG4sAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIGCbHrCKk91uegK89vmLq+kJS3hw82J6whKevLqcnrAEFzYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABGzv3LsxvWEJnz67nJ6whId3L6YnLOH2xTY9YQl/+Ofj6QlLePf2rekJS3BhA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAwPbL3344vWEJv/jgG9MTlnB6spuesITzzX/xY/j+2/emJyzh1sXp9IQl+KoBIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIECwASBAsAEgQLABIGD7wbt3pjcsYbebXrCG6/1hesISLq/30xOW8OSLy+kJS7g4cxseg6cIAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQABgg0AAYINAAGCDQAB29npbnrDEk5PPMdjOBwO0xOW8PJyPz1hCTfPT6cnLMH7eBwubAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACNh++NV70xuWcHqym56wBM/xODxHvkz++K/H0xOW4MIGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgIDt70+eTW9Ywv0759MTlnC9P0xPWMJ2upuesITPX1xNT1jC++/en56wBBc2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAEbG/dOJ/esITL68P0hCWcnuymJyzhfPNf/Bg+fvp8esISHrxxMT1hCb5qAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAjYHt6+Mb1hCW/c2KYnLGF/mF6whmsP8ij++p8vpics4dsP7k5PWIILGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAArar6/30hiWcnuymJyzhcDhMT1jCi1fX0xOWcO/m6fSEJfh9PA4XNgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABAg2AAQINgAECDYABGx/fvz59IYlPHrz5vSEJVzvD9MTlnB6spuesITvvHV3esISvI/H4cIGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgADBBoAAwQaAAMEGgIDt7vk2vWEJl9f76QlLON/Opics4dnL6+kJS3h452J6whL+8enz6QlLcGEDQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0CAYANAgGADQIBgA0DAtu00+xiev7yengCv3TjzXR/DR4+fTk9YwjcfvjE9YQm+agAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAI2LaT3fSGJew8xqPYH6YXrOHV1X56whLOT900x7DzA3kU3kYACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAgQbAAIEGwACBBsAAj4L0e3rC+Jw6RmAAAAAElFTkSuQmCC" id="image68d7564406" transform="scale(1 -1) translate(0 -540)" x="442.475563" y="-23.351625" width="354.24" height="540"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_7">
+     <g id="line2d_30">
+      <g>
+       <use xlink:href="#m091ad2e5dc" x="471.973238" y="563.351625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_169">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="471.973238" y="578.689281" transform="rotate(-0 471.973238 578.689281)">K02 보건</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_31">
+      <g>
+       <use xlink:href="#m091ad2e5dc" x="530.968586" y="563.351625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_170">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="530.968586" y="578.689281" transform="rotate(-0 530.968586 578.689281)">K04 돌봄</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_32">
+      <g>
+       <use xlink:href="#m091ad2e5dc" x="589.963935" y="563.351625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_171">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="589.963935" y="578.801" transform="rotate(-0 589.963935 578.801)">K06 주택</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_33">
+      <g>
+       <use xlink:href="#m091ad2e5dc" x="648.959284" y="563.351625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_172">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="648.959284" y="578.801" transform="rotate(-0 648.959284 578.801)">K01 사회보장</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_34">
+      <g>
+       <use xlink:href="#m091ad2e5dc" x="707.954633" y="563.351625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_173">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="707.954633" y="578.689281" transform="rotate(-0 707.954633 578.689281)">K05 교육</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_35">
+      <g>
+       <use xlink:href="#m091ad2e5dc" x="766.949982" y="563.351625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_174">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="766.949982" y="578.689281" transform="rotate(-0 766.949982 578.689281)">K03 고용</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_24">
+     <g id="line2d_36">
+      <g>
+       <use xlink:href="#me868456b9f" x="442.475563" y="35.090755" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_25">
+     <g id="line2d_37">
+      <g>
+       <use xlink:href="#me868456b9f" x="442.475563" y="58.569016" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_26">
+     <g id="line2d_38">
+      <g>
+       <use xlink:href="#me868456b9f" x="442.475563" y="82.047277" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_27">
+     <g id="line2d_39">
+      <g>
+       <use xlink:href="#me868456b9f" x="442.475563" y="105.525538" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_28">
+     <g id="line2d_40">
+      <g>
+       <use xlink:href="#me868456b9f" x="442.475563" y="129.003799" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_29">
+     <g id="line2d_41">
+      <g>
+       <use xlink:href="#me868456b9f" x="442.475563" y="152.48206" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_30">
+     <g id="line2d_42">
+      <g>
+       <use xlink:href="#me868456b9f" x="442.475563" y="175.960321" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_31">
+     <g id="line2d_43">
+      <g>
+       <use xlink:href="#me868456b9f" x="442.475563" y="199.438582" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_32">
+     <g id="line2d_44">
+      <g>
+       <use xlink:href="#me868456b9f" x="442.475563" y="222.916842" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_33">
+     <g id="line2d_45">
+      <g>
+       <use xlink:href="#me868456b9f" x="442.475563" y="246.395103" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_34">
+     <g id="line2d_46">
+      <g>
+       <use xlink:href="#me868456b9f" x="442.475563" y="269.873364" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_35">
+     <g id="line2d_47">
+      <g>
+       <use xlink:href="#me868456b9f" x="442.475563" y="293.351625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_36">
+     <g id="line2d_48">
+      <g>
+       <use xlink:href="#me868456b9f" x="442.475563" y="316.829886" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_37">
+     <g id="line2d_49">
+      <g>
+       <use xlink:href="#me868456b9f" x="442.475563" y="340.308147" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_38">
+     <g id="line2d_50">
+      <g>
+       <use xlink:href="#me868456b9f" x="442.475563" y="363.786408" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_39">
+     <g id="line2d_51">
+      <g>
+       <use xlink:href="#me868456b9f" x="442.475563" y="387.264668" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_40">
+     <g id="line2d_52">
+      <g>
+       <use xlink:href="#me868456b9f" x="442.475563" y="410.742929" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_41">
+     <g id="line2d_53">
+      <g>
+       <use xlink:href="#me868456b9f" x="442.475563" y="434.22119" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_42">
+     <g id="line2d_54">
+      <g>
+       <use xlink:href="#me868456b9f" x="442.475563" y="457.699451" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_43">
+     <g id="line2d_55">
+      <g>
+       <use xlink:href="#me868456b9f" x="442.475563" y="481.177712" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_44">
+     <g id="line2d_56">
+      <g>
+       <use xlink:href="#me868456b9f" x="442.475563" y="504.655973" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_45">
+     <g id="line2d_57">
+      <g>
+       <use xlink:href="#me868456b9f" x="442.475563" y="528.134234" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_46">
+     <g id="line2d_58">
+      <g>
+       <use xlink:href="#me868456b9f" x="442.475563" y="551.612495" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="patch_6">
+    <path d="M 442.475563 563.351625
+L 442.475563 23.351625
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 442.475563 563.351625
+L 796.447656 563.351625
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_175">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="471.973238" y="38.513919" transform="rotate(-0 471.973238 38.513919)">29.23</text>
+   </g>
+   <g id="text_176">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="530.968586" y="38.513919" transform="rotate(-0 530.968586 38.513919)">16.13</text>
+   </g>
+   <g id="text_177">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="589.963935" y="38.513919" transform="rotate(-0 589.963935 38.513919)">1.40</text>
+   </g>
+   <g id="text_178">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="648.959284" y="38.513919" transform="rotate(-0 648.959284 38.513919)">8.14</text>
+   </g>
+   <g id="text_179">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="707.954633" y="38.513919" transform="rotate(-0 707.954633 38.513919)">29.70</text>
+   </g>
+   <g id="text_180">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="766.949982" y="38.513919" transform="rotate(-0 766.949982 38.513919)">15.40</text>
+   </g>
+   <g id="text_181">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="471.973238" y="61.99218" transform="rotate(-0 471.973238 61.99218)">30.40</text>
+   </g>
+   <g id="text_182">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="530.968586" y="61.99218" transform="rotate(-0 530.968586 61.99218)">16.43</text>
+   </g>
+   <g id="text_183">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="589.963935" y="61.99218" transform="rotate(-0 589.963935 61.99218)">0.55</text>
+   </g>
+   <g id="text_184">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="648.959284" y="61.99218" transform="rotate(-0 648.959284 61.99218)">5.04</text>
+   </g>
+   <g id="text_185">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="707.954633" y="61.99218" transform="rotate(-0 707.954633 61.99218)">31.94</text>
+   </g>
+   <g id="text_186">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="766.949982" y="61.99218" transform="rotate(-0 766.949982 61.99218)">15.65</text>
+   </g>
+   <g id="text_187">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="471.973238" y="85.470441" transform="rotate(-0 471.973238 85.470441)">31.58</text>
+   </g>
+   <g id="text_188">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="530.968586" y="85.470441" transform="rotate(-0 530.968586 85.470441)">11.35</text>
+   </g>
+   <g id="text_189">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="589.963935" y="85.470441" transform="rotate(-0 589.963935 85.470441)">0.63</text>
+   </g>
+   <g id="text_190">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="648.959284" y="85.470441" transform="rotate(-0 648.959284 85.470441)">8.88</text>
+   </g>
+   <g id="text_191">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="707.954633" y="85.470441" transform="rotate(-0 707.954633 85.470441)">18.32</text>
+   </g>
+   <g id="text_192">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="766.949982" y="85.470441" transform="rotate(-0 766.949982 85.470441)">29.23</text>
+   </g>
+   <g id="text_193">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="471.973238" y="108.948702" transform="rotate(-0 471.973238 108.948702)">35.93</text>
+   </g>
+   <g id="text_194">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="530.968586" y="108.948702" transform="rotate(-0 530.968586 108.948702)">8.78</text>
+   </g>
+   <g id="text_195">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="589.963935" y="108.948702" transform="rotate(-0 589.963935 108.948702)">3.49</text>
+   </g>
+   <g id="text_196">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="648.959284" y="108.948702" transform="rotate(-0 648.959284 108.948702)">8.06</text>
+   </g>
+   <g id="text_197">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="707.954633" y="108.948702" transform="rotate(-0 707.954633 108.948702)">27.35</text>
+   </g>
+   <g id="text_198">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="766.949982" y="108.948702" transform="rotate(-0 766.949982 108.948702)">16.39</text>
+   </g>
+   <g id="text_199">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="471.973238" y="132.426963" transform="rotate(-0 471.973238 132.426963)">22.08</text>
+   </g>
+   <g id="text_200">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="530.968586" y="132.426963" transform="rotate(-0 530.968586 132.426963)">8.78</text>
+   </g>
+   <g id="text_201">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="589.963935" y="132.426963" transform="rotate(-0 589.963935 132.426963)">1.95</text>
+   </g>
+   <g id="text_202">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="648.959284" y="132.426963" transform="rotate(-0 648.959284 132.426963)">9.58</text>
+   </g>
+   <g id="text_203">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="707.954633" y="132.426963" transform="rotate(-0 707.954633 132.426963)">40.10</text>
+   </g>
+   <g id="text_204">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="766.949982" y="132.426963" transform="rotate(-0 766.949982 132.426963)">17.50</text>
+   </g>
+   <g id="text_205">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="471.973238" y="155.905224" transform="rotate(-0 471.973238 155.905224)">19.94</text>
+   </g>
+   <g id="text_206">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="530.968586" y="155.905224" transform="rotate(-0 530.968586 155.905224)">10.32</text>
+   </g>
+   <g id="text_207">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="589.963935" y="155.905224" transform="rotate(-0 589.963935 155.905224)">1.34</text>
+   </g>
+   <g id="text_208">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="648.959284" y="155.905224" transform="rotate(-0 648.959284 155.905224)">5.25</text>
+   </g>
+   <g id="text_209">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="707.954633" y="155.905224" transform="rotate(-0 707.954633 155.905224)">43.84</text>
+   </g>
+   <g id="text_210">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="766.949982" y="155.905224" transform="rotate(-0 766.949982 155.905224)">19.31</text>
+   </g>
+   <g id="text_211">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="471.973238" y="179.383485" transform="rotate(-0 471.973238 179.383485)">28.55</text>
+   </g>
+   <g id="text_212">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="530.968586" y="179.383485" transform="rotate(-0 530.968586 179.383485)">17.14</text>
+   </g>
+   <g id="text_213">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="589.963935" y="179.383485" transform="rotate(-0 589.963935 179.383485)">0.46</text>
+   </g>
+   <g id="text_214">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="648.959284" y="179.383485" transform="rotate(-0 648.959284 179.383485)">3.87</text>
+   </g>
+   <g id="text_215">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="707.954633" y="179.383485" transform="rotate(-0 707.954633 179.383485)">34.46</text>
+   </g>
+   <g id="text_216">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="766.949982" y="179.383485" transform="rotate(-0 766.949982 179.383485)">15.52</text>
+   </g>
+   <g id="text_217">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="471.973238" y="202.861746" transform="rotate(-0 471.973238 202.861746)">34.38</text>
+   </g>
+   <g id="text_218">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="530.968586" y="202.861746" transform="rotate(-0 530.968586 202.861746)">14.81</text>
+   </g>
+   <g id="text_219">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="589.963935" y="202.861746" transform="rotate(-0 589.963935 202.861746)">1.89</text>
+   </g>
+   <g id="text_220">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="648.959284" y="202.861746" transform="rotate(-0 648.959284 202.861746)">6.87</text>
+   </g>
+   <g id="text_221">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="707.954633" y="202.861746" transform="rotate(-0 707.954633 202.861746)">25.72</text>
+   </g>
+   <g id="text_222">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="766.949982" y="202.861746" transform="rotate(-0 766.949982 202.861746)">16.34</text>
+   </g>
+   <g id="text_223">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="471.973238" y="226.340006" transform="rotate(-0 471.973238 226.340006)">23.79</text>
+   </g>
+   <g id="text_224">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="530.968586" y="226.340006" transform="rotate(-0 530.968586 226.340006)">11.41</text>
+   </g>
+   <g id="text_225">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="589.963935" y="226.340006" transform="rotate(-0 589.963935 226.340006)">0.40</text>
+   </g>
+   <g id="text_226">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="648.959284" y="226.340006" transform="rotate(-0 648.959284 226.340006)">8.60</text>
+   </g>
+   <g id="text_227">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="707.954633" y="226.340006" transform="rotate(-0 707.954633 226.340006)">19.50</text>
+   </g>
+   <g id="text_228">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="766.949982" y="226.340006" transform="rotate(-0 766.949982 226.340006)">36.30</text>
+   </g>
+   <g id="text_229">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="471.973238" y="249.818267" transform="rotate(-0 471.973238 249.818267)">39.24</text>
+   </g>
+   <g id="text_230">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="530.968586" y="249.818267" transform="rotate(-0 530.968586 249.818267)">12.88</text>
+   </g>
+   <g id="text_231">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="589.963935" y="249.818267" transform="rotate(-0 589.963935 249.818267)">1.87</text>
+   </g>
+   <g id="text_232">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="648.959284" y="249.818267" transform="rotate(-0 648.959284 249.818267)">10.28</text>
+   </g>
+   <g id="text_233">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="707.954633" y="249.818267" transform="rotate(-0 707.954633 249.818267)">18.93</text>
+   </g>
+   <g id="text_234">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="766.949982" y="249.818267" transform="rotate(-0 766.949982 249.818267)">16.79</text>
+   </g>
+   <g id="text_235">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="471.973238" y="273.296528" transform="rotate(-0 471.973238 273.296528)">40.39</text>
+   </g>
+   <g id="text_236">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="530.968586" y="273.296528" transform="rotate(-0 530.968586 273.296528)">14.29</text>
+   </g>
+   <g id="text_237">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="589.963935" y="273.296528" transform="rotate(-0 589.963935 273.296528)">1.34</text>
+   </g>
+   <g id="text_238">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="648.959284" y="273.296528" transform="rotate(-0 648.959284 273.296528)">6.70</text>
+   </g>
+   <g id="text_239">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="707.954633" y="273.296528" transform="rotate(-0 707.954633 273.296528)">24.13</text>
+   </g>
+   <g id="text_240">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="766.949982" y="273.296528" transform="rotate(-0 766.949982 273.296528)">13.15</text>
+   </g>
+   <g id="text_241">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="471.973238" y="296.774789" transform="rotate(-0 471.973238 296.774789)">52.49</text>
+   </g>
+   <g id="text_242">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="530.968586" y="296.774789" transform="rotate(-0 530.968586 296.774789)">15.02</text>
+   </g>
+   <g id="text_243">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="589.963935" y="296.774789" transform="rotate(-0 589.963935 296.774789)">0.00</text>
+   </g>
+   <g id="text_244">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="648.959284" y="296.774789" transform="rotate(-0 648.959284 296.774789)">4.50</text>
+   </g>
+   <g id="text_245">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="707.954633" y="296.774789" transform="rotate(-0 707.954633 296.774789)">16.65</text>
+   </g>
+   <g id="text_246">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="766.949982" y="296.774789" transform="rotate(-0 766.949982 296.774789)">11.34</text>
+   </g>
+   <g id="text_247">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="471.973238" y="320.25305" transform="rotate(-0 471.973238 320.25305)">11.06</text>
+   </g>
+   <g id="text_248">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="530.968586" y="320.25305" transform="rotate(-0 530.968586 320.25305)">19.64</text>
+   </g>
+   <g id="text_249">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="589.963935" y="320.25305" transform="rotate(-0 589.963935 320.25305)">1.54</text>
+   </g>
+   <g id="text_250">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="648.959284" y="320.25305" transform="rotate(-0 648.959284 320.25305)">7.80</text>
+   </g>
+   <g id="text_251">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="707.954633" y="320.25305" transform="rotate(-0 707.954633 320.25305)">34.09</text>
+   </g>
+   <g id="text_252">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="766.949982" y="320.25305" transform="rotate(-0 766.949982 320.25305)">25.88</text>
+   </g>
+   <g id="text_253">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="471.973238" y="343.731311" transform="rotate(-0 471.973238 343.731311)">24.01</text>
+   </g>
+   <g id="text_254">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="530.968586" y="343.731311" transform="rotate(-0 530.968586 343.731311)">11.73</text>
+   </g>
+   <g id="text_255">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="589.963935" y="343.731311" transform="rotate(-0 589.963935 343.731311)">0.54</text>
+   </g>
+   <g id="text_256">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="648.959284" y="343.731311" transform="rotate(-0 648.959284 343.731311)">12.62</text>
+   </g>
+   <g id="text_257">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="707.954633" y="343.731311" transform="rotate(-0 707.954633 343.731311)">22.99</text>
+   </g>
+   <g id="text_258">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="766.949982" y="343.731311" transform="rotate(-0 766.949982 343.731311)">28.11</text>
+   </g>
+   <g id="text_259">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="471.973238" y="367.209572" transform="rotate(-0 471.973238 367.209572)">24.03</text>
+   </g>
+   <g id="text_260">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="530.968586" y="367.209572" transform="rotate(-0 530.968586 367.209572)">12.65</text>
+   </g>
+   <g id="text_261">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="589.963935" y="367.209572" transform="rotate(-0 589.963935 367.209572)">0.73</text>
+   </g>
+   <g id="text_262">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="648.959284" y="367.209572" transform="rotate(-0 648.959284 367.209572)">6.39</text>
+   </g>
+   <g id="text_263">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="707.954633" y="367.209572" transform="rotate(-0 707.954633 367.209572)">29.86</text>
+   </g>
+   <g id="text_264">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="766.949982" y="367.209572" transform="rotate(-0 766.949982 367.209572)">26.34</text>
+   </g>
+   <g id="text_265">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="471.973238" y="390.687833" transform="rotate(-0 471.973238 390.687833)">21.74</text>
+   </g>
+   <g id="text_266">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="530.968586" y="390.687833" transform="rotate(-0 530.968586 390.687833)">9.25</text>
+   </g>
+   <g id="text_267">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="589.963935" y="390.687833" transform="rotate(-0 589.963935 390.687833)">0.93</text>
+   </g>
+   <g id="text_268">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="648.959284" y="390.687833" transform="rotate(-0 648.959284 390.687833)">8.23</text>
+   </g>
+   <g id="text_269">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="707.954633" y="390.687833" transform="rotate(-0 707.954633 390.687833)">35.07</text>
+   </g>
+   <g id="text_270">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="766.949982" y="390.687833" transform="rotate(-0 766.949982 390.687833)">24.79</text>
+   </g>
+   <g id="text_271">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="471.973238" y="414.166093" transform="rotate(-0 471.973238 414.166093)">36.82</text>
+   </g>
+   <g id="text_272">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="530.968586" y="414.166093" transform="rotate(-0 530.968586 414.166093)">18.73</text>
+   </g>
+   <g id="text_273">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="589.963935" y="414.166093" transform="rotate(-0 589.963935 414.166093)">1.13</text>
+   </g>
+   <g id="text_274">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="648.959284" y="414.166093" transform="rotate(-0 648.959284 414.166093)">6.51</text>
+   </g>
+   <g id="text_275">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="707.954633" y="414.166093" transform="rotate(-0 707.954633 414.166093)">26.42</text>
+   </g>
+   <g id="text_276">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="766.949982" y="414.166093" transform="rotate(-0 766.949982 414.166093)">10.39</text>
+   </g>
+   <g id="text_277">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="471.973238" y="437.644354" transform="rotate(-0 471.973238 437.644354)">42.09</text>
+   </g>
+   <g id="text_278">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="530.968586" y="437.644354" transform="rotate(-0 530.968586 437.644354)">12.38</text>
+   </g>
+   <g id="text_279">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="589.963935" y="437.644354" transform="rotate(-0 589.963935 437.644354)">0.96</text>
+   </g>
+   <g id="text_280">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="648.959284" y="437.644354" transform="rotate(-0 648.959284 437.644354)">6.36</text>
+   </g>
+   <g id="text_281">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="707.954633" y="437.644354" transform="rotate(-0 707.954633 437.644354)">20.04</text>
+   </g>
+   <g id="text_282">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="766.949982" y="437.644354" transform="rotate(-0 766.949982 437.644354)">18.16</text>
+   </g>
+   <g id="text_283">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="471.973238" y="461.122615" transform="rotate(-0 471.973238 461.122615)">31.29</text>
+   </g>
+   <g id="text_284">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="530.968586" y="461.122615" transform="rotate(-0 530.968586 461.122615)">12.44</text>
+   </g>
+   <g id="text_285">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="589.963935" y="461.122615" transform="rotate(-0 589.963935 461.122615)">0.00</text>
+   </g>
+   <g id="text_286">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="648.959284" y="461.122615" transform="rotate(-0 648.959284 461.122615)">5.72</text>
+   </g>
+   <g id="text_287">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="707.954633" y="461.122615" transform="rotate(-0 707.954633 461.122615)">38.32</text>
+   </g>
+   <g id="text_288">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="766.949982" y="461.122615" transform="rotate(-0 766.949982 461.122615)">12.23</text>
+   </g>
+   <g id="text_289">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="471.973238" y="484.600876" transform="rotate(-0 471.973238 484.600876)">56.82</text>
+   </g>
+   <g id="text_290">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="530.968586" y="484.600876" transform="rotate(-0 530.968586 484.600876)">14.37</text>
+   </g>
+   <g id="text_291">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="589.963935" y="484.600876" transform="rotate(-0 589.963935 484.600876)">0.00</text>
+   </g>
+   <g id="text_292">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="648.959284" y="484.600876" transform="rotate(-0 648.959284 484.600876)">4.16</text>
+   </g>
+   <g id="text_293">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="707.954633" y="484.600876" transform="rotate(-0 707.954633 484.600876)">19.08</text>
+   </g>
+   <g id="text_294">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="766.949982" y="484.600876" transform="rotate(-0 766.949982 484.600876)">5.56</text>
+   </g>
+   <g id="text_295">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="471.973238" y="508.079137" transform="rotate(-0 471.973238 508.079137)">20.22</text>
+   </g>
+   <g id="text_296">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="530.968586" y="508.079137" transform="rotate(-0 530.968586 508.079137)">21.56</text>
+   </g>
+   <g id="text_297">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="589.963935" y="508.079137" transform="rotate(-0 589.963935 508.079137)">0.00</text>
+   </g>
+   <g id="text_298">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="648.959284" y="508.079137" transform="rotate(-0 648.959284 508.079137)">11.29</text>
+   </g>
+   <g id="text_299">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="707.954633" y="508.079137" transform="rotate(-0 707.954633 508.079137)">40.37</text>
+   </g>
+   <g id="text_300">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="766.949982" y="508.079137" transform="rotate(-0 766.949982 508.079137)">6.56</text>
+   </g>
+   <g id="text_301">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="471.973238" y="531.557398" transform="rotate(-0 471.973238 531.557398)">26.35</text>
+   </g>
+   <g id="text_302">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="530.968586" y="531.557398" transform="rotate(-0 530.968586 531.557398)">12.54</text>
+   </g>
+   <g id="text_303">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="589.963935" y="531.557398" transform="rotate(-0 589.963935 531.557398)">0.58</text>
+   </g>
+   <g id="text_304">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="648.959284" y="531.557398" transform="rotate(-0 648.959284 531.557398)">8.40</text>
+   </g>
+   <g id="text_305">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="707.954633" y="531.557398" transform="rotate(-0 707.954633 531.557398)">30.58</text>
+   </g>
+   <g id="text_306">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="766.949982" y="531.557398" transform="rotate(-0 766.949982 531.557398)">21.55</text>
+   </g>
+   <g id="text_307">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="471.973238" y="555.035659" transform="rotate(-0 471.973238 555.035659)">35.54</text>
+   </g>
+   <g id="text_308">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="530.968586" y="555.035659" transform="rotate(-0 530.968586 555.035659)">11.06</text>
+   </g>
+   <g id="text_309">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="589.963935" y="555.035659" transform="rotate(-0 589.963935 555.035659)">2.95</text>
+   </g>
+   <g id="text_310">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="648.959284" y="555.035659" transform="rotate(-0 648.959284 555.035659)">7.90</text>
+   </g>
+   <g id="text_311">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="707.954633" y="555.035659" transform="rotate(-0 707.954633 555.035659)">25.67</text>
+   </g>
+   <g id="text_312">
+    <text style="font-size: 10.5px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="766.949982" y="555.035659" transform="rotate(-0 766.949982 555.035659)">16.87</text>
+   </g>
+   <g id="text_313">
+    <text style="font-size: 13.2px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="619.46161" y="17.351625" transform="rotate(-0 619.46161 17.351625)">후기(2023~2026년)</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_8">
+    <path d="M 800.983656 456.791625
+L 816.607656 456.791625
+L 816.607656 144.311625
+L 800.983656 144.311625
+z
+" style="fill: #ffffff"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAABYAAAGyCAYAAADgTjR3AAACFElEQVR4nO2cQW6EQAwEJxH//24OkWAPg3vnA30oqeoB1qhdGAPJ/vz9P88q8NsoutZaV+e8a13P6lTuRVE6cLN5pcLqFtQt1HSrWdGMgqYbLmOjCOp2FO7UddB/qemGvPI68HRzCAWebsAolrq9qFvg3fOQg76DV17orVjEbbMDTzeHUFC3oG5B3Y7CwCjU7S3sEBrULahbULdvYe95A083h1Dg6eYQCuoWerrdJd94UTjoQy+KG3jl+V16o26BlzFRN9yJb5v3ApwVtbt0ywpeFLyl8Hpw+/FdKtzUjZaxug3qdhau1AV63NzoW82rlCV67KwIxaUQ1zzedKvNCuBrBdyJfZYegLr17tLAKDqF3StCLWNi83Avm2rNI84Km/cWtnmDS2GoPUDavICcFbTm8fYKmzcg32L5OLZx0Ad1C+oW/LQZgHdpr7xB3QIvY+DHWOCgd6N/AU43P7AMQN16z9K4l//qNhB1w0XB081BP6jbWdgoNjzdbF7gNY+XsVEEnm5GEXi6GUVQt6BuAXniWmGj2BSfpUtvQoBRqNtR2Cg26hZ6Gz3wt8dsXrswLwrej/MBo/DEg7oFmxcc9MG9ol+YFwVPN2AUnnjgndixGXgnNorgoA82L1wLeOLOv1caReDphoyCd2Kbt3FWnIWNYqNuQd0CUbfWn0EAowCe2OZtnBWBl7FRBJ5uRhF4uvGi+ADCDxwgUBPyNAAAAABJRU5ErkJggg==" id="imagee77404354c" transform="scale(1 -1) translate(0 -312.48)" x="800.64" y="-144" width="15.84" height="312.48"/>
+   <g id="matplotlib.axis_5"/>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_47">
+     <g id="line2d_59">
+      <defs>
+       <path id="m84ddfc7949" d="M 0 0
+L 3.5 0
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m84ddfc7949" x="816.607656" y="456.791625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_314">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: start" x="823.607656" y="460.960453" transform="rotate(-0 823.607656 460.960453)">0</text>
+     </g>
+    </g>
+    <g id="ytick_48">
+     <g id="line2d_60">
+      <g>
+       <use xlink:href="#m84ddfc7949" x="816.607656" y="394.295625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_315">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: start" x="823.607656" y="398.464453" transform="rotate(-0 823.607656 398.464453)">20</text>
+     </g>
+    </g>
+    <g id="ytick_49">
+     <g id="line2d_61">
+      <g>
+       <use xlink:href="#m84ddfc7949" x="816.607656" y="331.799625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_316">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: start" x="823.607656" y="335.968453" transform="rotate(-0 823.607656 335.968453)">40</text>
+     </g>
+    </g>
+    <g id="ytick_50">
+     <g id="line2d_62">
+      <g>
+       <use xlink:href="#m84ddfc7949" x="816.607656" y="269.303625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_317">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: start" x="823.607656" y="273.472453" transform="rotate(-0 823.607656 273.472453)">60</text>
+     </g>
+    </g>
+    <g id="ytick_51">
+     <g id="line2d_63">
+      <g>
+       <use xlink:href="#m84ddfc7949" x="816.607656" y="206.807625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_318">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: start" x="823.607656" y="210.976453" transform="rotate(-0 823.607656 210.976453)">80</text>
+     </g>
+    </g>
+    <g id="ytick_52">
+     <g id="line2d_64">
+      <g>
+       <use xlink:href="#m84ddfc7949" x="816.607656" y="144.311625" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_319">
+      <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: start" x="823.607656" y="148.480453" transform="rotate(-0 823.607656 148.480453)">100</text>
+     </g>
+    </g>
+    <g id="text_320">
+     <text style="font-size: 11px; font-family: 'Apple SD Gothic Neo', 'DejaVu Sans'; text-anchor: middle" x="853.909688" y="300.551625" transform="rotate(-90 853.909688 300.551625)">복지체제 비교용 사회정책 구성 프로파일(%)</text>
+    </g>
+   </g>
+   <g id="LineCollection_1"/>
+   <g id="patch_9">
+    <path d="M 800.983656 456.791625
+L 808.795656 456.791625
+L 816.607656 456.791625
+L 816.607656 144.311625
+L 808.795656 144.311625
+L 800.983656 144.311625
+L 800.983656 456.791625
+z
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa8926e0ff1">
+   <rect x="35.407656" y="23.351625" width="353.972093" height="540"/>
+  </clipPath>
+  <clipPath id="p7dcc850583">
+   <rect x="442.475563" y="23.351625" width="353.972093" height="540"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -8,14 +8,6 @@
     "adaptation": "own code; restrained palette, open spines, horizontal interval markers, vector export"
   },
   {
-    "figure": "02_social_composition",
-    "inputs": [
-      "main_results.csv"
-    ],
-    "stylistic_reference": "https://github.com/ChenLiu-1996/figures4papers/tree/main/figure_ImmunoStruct",
-    "adaptation": "own code; restrained palette, open spines, horizontal interval markers, vector export"
-  },
-  {
     "figure": "03_direct_attention",
     "inputs": [
       "main_results.csv"
@@ -52,7 +44,14 @@
   {
     "figure": "07_country_profiles",
     "inputs": [
-      "country_metrics.csv"
+      "COUNTRY_WELFARE_PROFILES.csv"
     ]
+  },
+  {
+    "figure": "00_research_design",
+    "inputs": [
+      "PROCEDURE_KO.md"
+    ],
+    "non_causal": true
   }
 ]
