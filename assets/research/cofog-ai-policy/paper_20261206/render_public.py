@@ -51,7 +51,7 @@ def main(assets,figs):
  m=pd.read_csv(assets/'main_results.csv');C=m.query("metric=='functional_composition' and period=='P2'").sort_values(['gap','category']).category.tolist();K=m.query("metric=='whole_corpus_attention' and period=='P2' and category.str.startswith('K')").sort_values(['gap','category']).category.tolist();cm=pd.read_csv(assets/'country_metrics.csv');balance=assets;noise=pd.read_csv(assets/'robustness_results.csv');w=pd.read_csv(assets/'welfare_similarity.csv')
  manifest=[];geometry=[]
  def save(fig,name,inputs):
-  note = ('거리가 작을수록 구성이 유사함. 복지체제별 국가별 동일 가중 평균. 2026년은 부분연도.\n95% 공유 군집 부트스트랩 구간. 후기 RMSE 점추정 오름차순 정렬을 두 패널에 동일하게 적용.' if name=='06_welfare_similarity' else '표본 균형 진단의 분위수 구간이며 주 분석 신뢰구간과 다름.\n한국−비교 국가 평균. 비교 국가보다 낮으면 상대적 정책 공백, 높으면 상대적 정책 집중. 2026년은 부분연도.' if name=='04_balanced_sampling' else '한국−비교 국가 평균. 비교 국가보다 낮으면 상대적 정책 공백, 높으면 상대적 정책 집중. 국가별 동일 가중치. 2026년은 부분연도.\n가중치는 정책 문헌의 분야별 연결 강도를 나타냄.')
+  note = ('거리가 작을수록 구성이 유사함. 후기 RMSE 오름차순 공통 정렬. 2026년은 부분연도.\n전기: 점추정만 표시. 후기: 95% 공유 군집 구간. 전후기 전체 구간은 표 4 참조.' if name=='06_welfare_similarity' else '표본 균형 진단의 분위수 구간이며 주 분석 신뢰구간과 다름.\n한국−비교 국가 평균. 비교 국가보다 낮으면 상대적 정책 공백, 높으면 상대적 정책 집중. 2026년은 부분연도.' if name=='04_balanced_sampling' else '한국−비교 국가 평균. 비교 국가보다 낮으면 상대적 정책 공백, 높으면 상대적 정책 집중. 국가별 동일 가중치. 2026년은 부분연도.\n가중치는 정책 문헌의 분야별 연결 강도를 나타냄.')
   format_axes(fig)
   fig.text(.01,.012,note,fontsize=8,color='#555')
   fig.tight_layout(rect=(0,.075,1,.87 if name=='06_welfare_similarity' else .96))
@@ -91,7 +91,9 @@ def main(assets,figs):
  for ax,metric,label in zip(axes,['RMSE_pp','JS_distance'],['정책 관심 구성의 거리(RMSE, %p)','옌센·섀넌 거리(밑 2)']):
   q=w.query("scheme=='EastAsian_adaptation' and metric==@metric");groups=w.query("scheme=='EastAsian_adaptation' and metric=='RMSE_pp' and period=='P2'").sort_values(['point','group'])['group'].tolist()
   for j,t in enumerate(['P1','P2']):
-   z=q[q.period==t].set_index('group').loc[groups];y=np.arange(5);ax.hlines(y,z.lo,z.hi,color=['#808080','#B64342'][j],lw=[2.6,1.4][j],alpha=[.75,.9][j],zorder=2+j);ax.scatter(z.point,y,facecolors=['white','#B64342'][j],edgecolors=['#808080','#8F2F30'][j],linewidths=[1.5,.8][j],marker=['D','o'][j],label=['전기(2019~2022년)','후기(2023~2026년)'][j],s=[55,36][j],zorder=4+j)
+   z=q[q.period==t].set_index('group').loc[groups];y=np.arange(5)
+   if j==1:ax.hlines(y,z.lo,z.hi,color='#B64342',lw=1.4,alpha=.9,zorder=3)
+   ax.scatter(z.point,y,facecolors=['white','#B64342'][j],edgecolors=['#808080','#8F2F30'][j],linewidths=[1.5,.8][j],marker=['D','o'][j],label=['전기(2019~2022년)','후기(2023~2026년)'][j],s=[55,36][j],zorder=4+j)
   ax.set_yticks(range(5),[REGIME_LABELS[g] for g in groups]);ax.invert_yaxis();ax.set_xlabel(label);ax.set_xlim(left=0);ax.grid(axis='x',alpha=.15)
  fig.legend(*axes[0].get_legend_handles_labels(),loc='upper center',bbox_to_anchor=(.5,.94),ncol=2,fontsize=10)
  fig.suptitle('한국과 복지체제별 정책 관심 구성의 거리',weight='bold');save(fig,'06_welfare_similarity',['welfare_similarity.csv'])
