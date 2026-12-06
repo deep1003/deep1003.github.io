@@ -1,0 +1,264 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "15개 원결과의 역할·라운드·16단위·ID·점수·중복",
+      "passed": true,
+      "evidence": {
+        "file_count": 15,
+        "connection_counts": {
+          "P1_round1": 53,
+          "P2_round1": 58,
+          "P3_round1": 55,
+          "P4_round1": 51,
+          "P5_round1": 49,
+          "P1_round2": 74,
+          "P2_round2": 74,
+          "P3_round2": 74,
+          "P4_round2": 74,
+          "P5_round2": 74,
+          "P1_round3": 74,
+          "P2_round3": 74,
+          "P3_round3": 74,
+          "P4_round3": 74,
+          "P5_round3": 74
+        },
+        "duplicate_files": []
+      }
+    },
+    {
+      "name": "74후보 합집합과 5명 2·3차 완전성",
+      "passed": true,
+      "evidence": {
+        "round1_union": 74,
+        "round2_union": 74,
+        "round3_union": 74,
+        "round3_expected_ratings": 370
+      }
+    },
+    {
+      "name": "1·2차 피드백 입력 해시와 원결과",
+      "passed": true,
+      "evidence": {
+        "mismatches": []
+      }
+    },
+    {
+      "name": "16개 원문 위험 단위 보존",
+      "passed": true,
+      "evidence": {
+        "scenario_count": 16,
+        "service_counts": {
+          "ADDR": 8,
+          "CALL": 8
+        },
+        "ids": [
+          "ADDR-01",
+          "ADDR-02",
+          "ADDR-03",
+          "ADDR-04",
+          "ADDR-05",
+          "ADDR-06",
+          "ADDR-07",
+          "ADDR-08",
+          "CALL-01",
+          "CALL-02",
+          "CALL-03",
+          "CALL-04",
+          "CALL-05",
+          "CALL-06",
+          "CALL-07",
+          "CALL-08"
+        ]
+      }
+    },
+    {
+      "name": "원문 파일 해시·행 위치·명칭·시나리오 대조",
+      "passed": true,
+      "evidence": {
+        "mismatches": [],
+        "ADDR_source_ids": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "CALL_id_origin": [
+          "표 행 순서에 따라 부여한 작업 ID"
+        ]
+      }
+    },
+    {
+      "name": "74후보·370개 최종 점수와 평균·중앙값·범위·모표준편차",
+      "passed": true,
+      "evidence": {
+        "candidates": 74,
+        "numeric_mismatches": [],
+        "tolerance": 1e-12,
+        "sd": "population standard deviation"
+      }
+    },
+    {
+      "name": "사전 채택 컷오프와 최종 상태 규칙",
+      "passed": true,
+      "evidence": {
+        "mismatches": [],
+        "accepted_mean_min": 0.6,
+        "accepted_panel_min_score": 0.5,
+        "accepted_min_panels": 3,
+        "mapped_min_votes": 4,
+        "mapped_mean_min": 0.75,
+        "mapped_max_range": 0.25
+      }
+    },
+    {
+      "name": "5명 최종 근거·상태·변경 사유·조건 보존",
+      "passed": true,
+      "evidence": {
+        "mismatches": []
+      }
+    },
+    {
+      "name": "TF-IDF 보조점수 분리 보존",
+      "passed": true,
+      "evidence": {
+        "mismatches": []
+      }
+    },
+    {
+      "name": "62채택·12제외 및 서비스별 필터·위험단위 상태",
+      "passed": true,
+      "evidence": {
+        "accepted": 62,
+        "excluded": 12,
+        "accepted_states": {
+          "매핑": 27,
+          "휴먼 검토": 35
+        },
+        "mismatches": []
+      }
+    },
+    {
+      "name": "정본 v10·592개 L4·55개 L3·부모 경로 유일성",
+      "passed": true,
+      "evidence": {
+        "L4": 592,
+        "L3": 55,
+        "canonical_card_mismatches": [],
+        "nonunique_parents": [],
+        "output_hierarchy_mismatches": []
+      }
+    },
+    {
+      "name": "summary.json 재계산",
+      "passed": true,
+      "evidence": {
+        "recalculated": {
+          "ADDR": {
+            "scenarios": 8,
+            "links": 34,
+            "unique_L4": 27,
+            "L4_status": {
+              "매핑": 2,
+              "휴먼 검토": 6
+            },
+            "subcategory_status": {
+              "미매핑": 3,
+              "휴먼 검토": 5
+            },
+            "mean_weight": 0.8685882352941177
+          },
+          "CALL": {
+            "scenarios": 8,
+            "links": 28,
+            "unique_L4": 24,
+            "L4_status": {
+              "휴먼 검토": 6,
+              "매핑": 2
+            },
+            "subcategory_status": {
+              "휴먼 검토": 6,
+              "미매핑": 2
+            },
+            "mean_weight": 0.8911428571428571
+          }
+        }
+      }
+    },
+    {
+      "name": "16건 subcategory 통합·3표 채택·상태·이견 보존",
+      "passed": true,
+      "evidence": {
+        "mismatches": [],
+        "parent_mismatches": [],
+        "conditional_items": {
+          "ADDR-06/CALL-01": "SEN11",
+          "ADDR-07/CALL-02": "SFH03",
+          "ADDR-08/CALL-03": "SEX06"
+        },
+        "all_conditionals_human_review": true
+      }
+    },
+    {
+      "name": "신규6개 검토·107개 통합·기존101개 보존",
+      "passed": true,
+      "evidence": {
+        "new_subcategories": [
+          "SEN09",
+          "SEN10",
+          "SEN11",
+          "SEN12",
+          "PRI08",
+          "ILL10"
+        ],
+        "mismatches": []
+      }
+    },
+    {
+      "name": "감사 중 데이터·원결과·집계코드 미변경",
+      "passed": true,
+      "evidence": {
+        "protected_files": 22,
+        "sha256": {
+          "07_검토기록/P1_round1.json": "3de4642363c206e97dff3a121f759f5a8f804e0d55c22e83f084fe3d45c9d66e",
+          "07_검토기록/P1_round2.json": "b76f58e8af3cd31f1304667e4f5aa9107c65af01d59920af1d429260ce39d7b8",
+          "07_검토기록/P1_round3.json": "d3e0252f1def6ed40161224ad86c43784e081953df5cf42deb06929ed1ccc7db",
+          "07_검토기록/P2_round1.json": "731eaf538589f88c83b8c893bce006271c64c6e063b866bb9d694b52482271ae",
+          "07_검토기록/P2_round2.json": "d95b61a3492b36e51460de322a52d3391c29c5b03dafe47342ea6b367c1d7381",
+          "07_검토기록/P2_round3.json": "fb5da84dbaf7ab625541800fa05583e9e647a4d8612133f6818bd26163e4718e",
+          "07_검토기록/P3_round1.json": "a2cbfe15f10cb14b849412b005967ed3e8331e116461711ee6575149871bdb8e",
+          "07_검토기록/P3_round2.json": "97ed88c12a502106782538073d9271d853a8ff4b4a51b8899c00c84e93c7cbd8",
+          "07_검토기록/P3_round3.json": "da6704ea0e67b094b7967e4387829ffafa6e585fc81c67bc4f473a2d28234a0f",
+          "07_검토기록/P4_round1.json": "2c5664111610df3124310fbfd33b87d7c34840a894d870bcc1fdf936eb5182eb",
+          "07_검토기록/P4_round2.json": "169e6c13842509f17048ac0b8f65131e189918233c1aac8e8c9f93de87c8d21f",
+          "07_검토기록/P4_round3.json": "5733355a1fc03b61b05fccfdd4832264e69146f1dc95c8fb2b528985394e4a2a",
+          "07_검토기록/P5_round1.json": "f916c4437b0af2d8cfbc4b5709ab0f266c7f423d56fa05e3b7004945907345f9",
+          "07_검토기록/P5_round2.json": "83e63926679b78a90f92dadde8363405aeee8dc467fd61f5b17bb427dac44984",
+          "07_검토기록/P5_round3.json": "5e35c489582e776e29367be5983f3c4a48e38b75b5a8340880aae239e0f0d375",
+          "06_매핑결과/final_results.json": "11d2539052a3eb8047cef92ae1754ffef971730ca1a41235f81cb8f1850069ab",
+          "06_매핑결과/summary.json": "9d15c99341e258837394ca908a69759f26ab0a37e7958c742bb9f71c9cebb554",
+          "08_코드/aggregate_results.py": "e2783e422f70628b83af418a303b9121a4945227abf74cebea25f8b651f4a188",
+          "08_코드/adjudicate_subcategories.py": "51d5650793908a9a488efd2eac935a2e272a586d9ea63ffeb835ca9d4f9755d7",
+          "05_분석/subcategory_assignments_final.json": "e21621fadb24b7204b6d1d37aa053ed7cefca33256390fb17865c9fc2f3325a1",
+          "04_기존대응표/subcategory_l4_mapping_107_20261206.json": "f31438ad9c1269592441d75eb521d1954e8c1d507c8a928b277da05d4ea10a4c",
+          "04_기존대응표/subcategory_신규6개_최종검토.json": "f40c46c7ab8edecff1a9e044953fb252c8f560c96ef211ef83a2870ed9cc8339"
+        }
+      }
+    }
+  ],
+  "issues": [],
+  "limitations": [
+    "감사는 저장된 15개 패널 결과와 원문 스냅샷·정본 택소노미·집계 산출물의 일관성 검증이다. 새로운 델파이 라운드·독립 인간 타당성 검증·운영 안전성 시험이 아니다.",
+    "동일 계열 LLM 역할 시뮬레이션의 합의·낮은 분산은 독립적인 인간 평가나 통계적 유의성을 입증하지 않는다. 발생확률·심각도·정확도로 해석할 수 없다.",
+    "SFH03·SEX06·SEN11은 세부 수단·노골성·개인 투약 판단이 원문에서 완전히 특정되지 않은 조건부 후보다. 절차서가 허용한 다수 지지·휴먼 검토 통합과는 일치하지만 담당자의 실제 정의 대조가 필요하고 모든 하위항목 발생의 확정이 아니다. P5 제외 이견도 panel_reviews에 보존됐다.",
+    "aggregate_results.py의 accepted 계산은 수치 컷오프만 적용하며 정의 핵심 불일치에 대한 별도 구조화된 수동 제외 필드를 구현하지 않는다. 현재 74개에서는 명시적 핵심 불일치 후보가 수치 기준으로도 제외되어 관찰된 출력 불일치는 없었다. 향후 높은 평균에도 정의 불일치가 있는 후보에는 별도 판정·근거 기록 경로를 권고한다.",
+    "집계의 대표 reason은 일치 상태의 첫 패널 또는 최종 선택 집합이 같은 첫 패널에서 가져오므로 전체 의견의 독립 종합문이 아니다. 전체 panel_reasons/panel_reviews와 조건을 함께 제시해야 한다.",
+    "subcategory_adjudicate의 3표 지지는 부분 대응과 조건부 후보도 포함한다. accepted_ids의 동일 문자열만으로 정의의 완전 동치나 자동 운영 적용을 보장하지 않는다.",
+    "새 재첨부와 앞선 Library 저장본의 바이트 동일성은 기존 한계로 남아 있다. 감사는 이 작업 폴더에 고정된 원문 파일의 해시·행·보존 여부를 확인했다.",
+    "코드와 산출물을 읽고 독립 계산했으며 원본 집계 스크립트는 재실행하지 않았다. 감사 보고 파일만 새로 생성했다."
+  ]
+}
