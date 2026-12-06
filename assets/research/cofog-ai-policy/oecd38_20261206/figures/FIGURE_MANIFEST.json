@@ -3,14 +3,14 @@
     "figure": "01_oecd_function",
     "metric": "functional_composition",
     "categories": [
-      "C01",
-      "C02",
       "C03",
-      "C04",
       "C05",
-      "C06",
+      "C01",
+      "C10",
       "C08",
-      "C10"
+      "C02",
+      "C06",
+      "C04"
     ],
     "input_sha256": "dd2693cffba51e7a8a244f6a53859e43ef4eec6fba971c164931fcf4301b9611",
     "period_y_offset": [
@@ -40,12 +40,12 @@
     "figure": "02_oecd_social",
     "metric": "social_composition",
     "categories": [
-      "K01",
       "K02",
-      "K03",
       "K04",
-      "K05",
-      "K06"
+      "K06",
+      "K01",
+      "K03",
+      "K05"
     ],
     "input_sha256": "dd2693cffba51e7a8a244f6a53859e43ef4eec6fba971c164931fcf4301b9611",
     "period_y_offset": [
@@ -75,20 +75,20 @@
     "figure": "03_oecd_direct",
     "metric": "whole_corpus_attention",
     "categories": [
-      "C01",
-      "C02",
       "C03",
-      "C04",
       "C05",
-      "C06",
-      "C08",
+      "C01",
       "C10",
-      "K01",
+      "C08",
+      "C02",
+      "C06",
+      "C04",
       "K02",
-      "K03",
       "K04",
-      "K05",
-      "K06"
+      "K06",
+      "K01",
+      "K03",
+      "K05"
     ],
     "input_sha256": "dd2693cffba51e7a8a244f6a53859e43ef4eec6fba971c164931fcf4301b9611",
     "period_y_offset": [

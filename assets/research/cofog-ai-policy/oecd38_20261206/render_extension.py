@@ -22,7 +22,8 @@ def korean_font():
 plt.rcParams['font.family']=[korean_font(),'DejaVu Sans']
 
 def main(data,out):
- out.mkdir(parents=True,exist_ok=True);a=pd.read_csv(data/'COMPARISON_WITH_MAIN23.csv');names={x['category_id']:x['name_ko'] for x in json.loads(((data/'CATEGORY_CODEBOOK_FINAL.json') if (data/'CATEGORY_CODEBOOK_FINAL.json').exists() else O/'00_spec/CATEGORY_CODEBOOK_FINAL.json').read_text())};names.update(KIM_LABELS);manifest=[]
+ global C,K
+ out.mkdir(parents=True,exist_ok=True);a=pd.read_csv(data/'COMPARISON_WITH_MAIN23.csv');C=a.query("metric=='functional_composition' and period=='P2'").sort_values(['gap_welfare23','category']).category.tolist();K=a.query("metric=='social_composition' and period=='P2'").sort_values(['gap_welfare23','category']).category.tolist();names={x['category_id']:x['name_ko'] for x in json.loads(((data/'CATEGORY_CODEBOOK_FINAL.json') if (data/'CATEGORY_CODEBOOK_FINAL.json').exists() else O/'00_spec/CATEGORY_CODEBOOK_FINAL.json').read_text())};names.update(KIM_LABELS);manifest=[]
  for metric,cats,name,title in [('functional_composition',C,'01_oecd_function','정부 기능 구성비'),('social_composition',K,'02_oecd_social','사회정책 내부 구성비'),('whole_corpus_attention',C+K,'03_oecd_direct','전체 문헌 직접 관심도')]:
   fig,axes=plt.subplots(1,2,figsize=(14,7 if len(cats)<=8 else 10),sharey=True)
   for ax,suffix,label in zip(axes,['welfare23','OECD38'],['주 분석: 23개국(비교국 22개)','확장 분석: 38개국(비교국 37개)']):
