@@ -1,12 +1,18 @@
 (() => {
 'use strict';
 const radius = frequency => frequency > 0 ? 4 * Math.sqrt(frequency) : 3;
+// Blend the two risks' stable semantic colors, then soften with white.
+const edgeColor = (a,b) => {
+ const rgb = hex => [1,3,5].map(i=>parseInt(hex.slice(i,i+2),16));
+ const first=rgb(a),second=rgb(b);
+ return '#'+first.map((v,i)=>Math.round(((v+second[i])/2)*.55+255*.45).toString(16).padStart(2,'0')).join('');
+};
 const project = points => {
  const xs=points.map(p=>p.x),ys=points.map(p=>p.y),minX=Math.min(...xs),maxX=Math.max(...xs),minY=Math.min(...ys),maxY=Math.max(...ys);
  const scale=Math.min(900/(maxX-minX),550/(maxY-minY));
  return points.map(p=>({...p,px:500+(p.x-(minX+maxX)/2)*scale,py:325-(p.y-(minY+maxY)/2)*scale}));
 };
-if(typeof module!=='undefined')module.exports={radius,project};
+if(typeof module!=='undefined')module.exports={radius,project,edgeColor};
 if(typeof document==='undefined')return;
 const host=document.getElementById('kt-risk-network');if(!host)return;
 const svg=host.querySelector('svg'),status=host.querySelector('[data-network-status]'),detail=host.querySelector('[data-network-detail]');
@@ -61,7 +67,7 @@ async function load(){
   const response=await fetch('kt-risk-network.json?v=20261207-network4');if(!response.ok)throw Error('네트워크 데이터를 불러오지 못했습니다.');
   const data=await response.json(),points=project(data.points),lookup=new Map(points.map(p=>[p.id,p]));renderLegend(data);
   const fragment=document.createDocumentFragment();layer=make('g',{'data-network-layer':''});const edges=make('g',{'class':'kt-network-edges','aria-hidden':'true'});
-  for(const[a,b]of data.edges){const p=lookup.get(a),q=lookup.get(b);if(!p||!q)throw Error('연결 ID가 일치하지 않습니다.');edges.append(make('line',{x1:p.px,y1:p.py,x2:q.px,y2:q.py}));}
+  for(const[a,b]of data.edges){const p=lookup.get(a),q=lookup.get(b);if(!p||!q)throw Error('연결 ID가 일치하지 않습니다.');edges.append(make('line',{x1:p.px,y1:p.py,x2:q.px,y2:q.py,style:`stroke:${edgeColor(p.color,q.color)}`}));}
   layer.append(edges);const nodes=make('g',{'class':'kt-network-nodes'}),colors=data.colors;
   for(const p of points.sort((a,b)=>Number(a.frequency>0)-Number(b.frequency>0))){
    const active=p.frequency>0,node=make('circle',{cx:p.px,cy:p.py,r:radius(p.frequency),fill:active?p.color:'#FFFFFF',class:active?'kt-node active':'kt-node inactive','data-risk-id':p.id,'data-frequency':p.frequency,tabindex:0,role:'button','aria-label':`${p.name}, ${p.id}, 연결 ${p.frequency}건${active?'':' (비활성)'}`});
