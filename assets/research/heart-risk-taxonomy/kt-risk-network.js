@@ -25,13 +25,13 @@ function show(p,data,node){
 async function load(){
  if(loaded||loading)return;loading=true;status.textContent='네트워크를 불러오는 중…';
  try{
-  const response=await fetch('kt-risk-network.json?v=20261207-network1');if(!response.ok)throw Error('네트워크 데이터를 불러오지 못했습니다.');
+  const response=await fetch('kt-risk-network.json?v=20261207-network2');if(!response.ok)throw Error('네트워크 데이터를 불러오지 못했습니다.');
   const data=await response.json(),points=project(data.points),lookup=new Map(points.map(p=>[p.id,p]));
   const fragment=document.createDocumentFragment();layer=make('g',{'data-network-layer':''});const edges=make('g',{'class':'kt-network-edges','aria-hidden':'true'});
   for(const[a,b]of data.edges){const p=lookup.get(a),q=lookup.get(b);if(!p||!q)throw Error('연결 ID가 일치하지 않습니다.');edges.append(make('line',{x1:p.px,y1:p.py,x2:q.px,y2:q.py}));}
-  layer.append(edges);const nodes=make('g',{'class':'kt-network-nodes'}),colors={L1_G:'#377F9B',L1_A:'#D58C50',L1_P:'#4A9569'};
+  layer.append(edges);const nodes=make('g',{'class':'kt-network-nodes'}),colors=data.colors;
   for(const p of points.sort((a,b)=>Number(a.frequency>0)-Number(b.frequency>0))){
-   const active=p.frequency>0,node=make('circle',{cx:p.px,cy:p.py,r:radius(p.frequency),fill:active?colors[p.l1]:'#FFFFFF',class:active?'kt-node active':'kt-node inactive','data-risk-id':p.id,'data-frequency':p.frequency,tabindex:0,role:'button','aria-label':`${p.name}, ${p.id}, 연결 ${p.frequency}건${active?'':' (비활성)'}`});
+   const active=p.frequency>0,node=make('circle',{cx:p.px,cy:p.py,r:radius(p.frequency),fill:active?p.color:'#FFFFFF',class:active?'kt-node active':'kt-node inactive','data-risk-id':p.id,'data-frequency':p.frequency,tabindex:0,role:'button','aria-label':`${p.name}, ${p.id}, 연결 ${p.frequency}건${active?'':' (비활성)'}`});
    const tip=make('title');tip.textContent=`${p.name}\n${p.id}\n연결 ${p.frequency}건`;node.append(tip);
    node.addEventListener('click',()=>{if(drag?.moved)return;show(p,data,node);});node.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show(p,data,node);}});nodes.append(node);
   }
