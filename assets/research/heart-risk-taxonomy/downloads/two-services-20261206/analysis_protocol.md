@@ -101,3 +101,7 @@ L3/L4 매핑 요약은 시나리오별 한 행이며 L3에는 화면에 표시�
 ### 최종 동기화: 홈페이지와 모든 결과 파일
 최신 사용자 지시에 따라 화면에만 적용하던 최대 3개 규칙을 최종 Excel·CSV·JSON·Markdown 및 집계에도 적용한다. `python3 08_코드/sync_results.py`가 원래 `final_results.json`을 보존한 채 `selected_results.json`과 `selected_summary.json`을 생성한다. 모든 최종 산출물은 이 단일 선택 데이터를 사용한다. 실행 순서는 원래 평가 집계 → sync_results.py → build_workbooks.mjs → Excel 저장 검증 → build_public_release.py다.
 전체 62개 채택·12개 제외 후보와 원점수는 `audit_full_results.json`, 원래 집계는 `audit_full_summary.json`, 후보 점수는 `all_candidate_weights.csv`에 보존한다. 이 파일들과 15개 패널 응답은 감사 기록이며 최종 선택 결과와 구분한다. 과거 절의 전체 다운로드 보존·화면 전용 제한이라는 설명은 이 동기화 규칙으로 대체한다.
+
+
+### 2026-12-07 요약표 컬럼 통합
+두 서비스의 L3/L4 매핑 요약은 번호·시나리오·L3 매핑·L4 매핑·subcategory (기존)의 5개 컬럼으로 표시한다. 최종 선택한 확실·검토 L4를 L4 매핑에 모두 통합하며 확실 항목은 명칭만, 검토 항목은 `명칭 (휴먼검토)`로 적는다. 기존 기타 컬럼은 KT subcategory 코드·명칭과 검토 상태를 제시하는 컬럼으로 대체한다. 항목이 없으면 미매핑이다. 점수·최종 선택 결과·시나리오별 최대 3개 규칙은 변경하지 않는다.
