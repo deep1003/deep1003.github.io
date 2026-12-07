@@ -60,8 +60,8 @@ with zipfile.ZipFile(S/'two_services_reproducibility_20261206.zip','w',zipfile.Z
 esc=html.escape
 def piecharts(service):
  base='downloads/pies-20261207/'
- figure=f'<figure class="risk-pie-figure paired-pies" style="margin:1.5rem 0"><a href="{base}{service}_paired_pies.png?v=20261207-paired" target="_blank" rel="noopener"><img src="{base}{service}_paired_pies.png?v=20261207-paired" alt="{service} 잠재리스크 L3·L4, 좌우 파이차트와 하단 범례" style="display:block;width:100%;height:auto" loading="lazy"></a></figure>'
- return '<div class="risk-pies">'+figure+'<p class="graph-download" style="margin:.35rem 0 1.25rem"><a href="downloads/coverage-20261207/all_graphs.zip?v=20261207-paired" download style="font-size:12px;font-weight:400;padding:0;background:none;border:0;display:inline;text-decoration:underline;color:#526b7d">다운로드</a></p></div>'
+ figure=f'<figure class="risk-pie-figure paired-pies" style="margin:1.5rem 0"><a href="{base}{service}_paired_pies.png?v=20261207-compact" target="_blank" rel="noopener"><img src="{base}{service}_paired_pies.png?v=20261207-compact" alt="{service} 잠재리스크 L3·L4, 좌우 파이차트와 하단 범례" style="display:block;width:100%;height:auto" loading="lazy"></a></figure>'
+ return '<div class="risk-pies">'+figure+'<p class="graph-download" style="margin:.35rem 0 1.25rem"><a href="downloads/coverage-20261207/all_graphs.zip?v=20261207-compact" download style="font-size:12px;font-weight:400;padding:0;background:none;border:0;display:inline;text-decoration:underline;color:#526b7d">다운로드</a></p></div>'
 def chart(st,service):
  base='downloads/coverage-20261207/'
  return f'<figure class="coverage-figure" style="margin:1.5rem 0"><a href="{base}{service}_coverage.png?v=20261207-clean" target="_blank" rel="noopener"><img src="{base}{service}_coverage.png?v=20261207-clean" alt="{service} 서비스 잠재리스크 L3·L4 비율과 서비스 평균" style="display:block;width:100%;height:auto" loading="lazy"></a></figure>'+piecharts(service)
