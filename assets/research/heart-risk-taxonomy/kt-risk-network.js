@@ -1,0 +1,49 @@
+(() => {
+'use strict';
+const radius = frequency => frequency > 0 ? 4 * Math.sqrt(frequency) : 3;
+const project = points => {
+ const xs=points.map(p=>p.x),ys=points.map(p=>p.y),minX=Math.min(...xs),maxX=Math.max(...xs),minY=Math.min(...ys),maxY=Math.max(...ys);
+ const scale=Math.min(900/(maxX-minX),550/(maxY-minY));
+ return points.map(p=>({...p,px:500+(p.x-(minX+maxX)/2)*scale,py:325-(p.y-(minY+maxY)/2)*scale}));
+};
+if(typeof module!=='undefined')module.exports={radius,project};
+if(typeof document==='undefined')return;
+const host=document.getElementById('kt-risk-network');if(!host)return;
+const svg=host.querySelector('svg'),status=host.querySelector('[data-network-status]'),detail=host.querySelector('[data-network-detail]');
+const NS='http://www.w3.org/2000/svg';let loading=false,loaded=false,zoom=1,pan={x:0,y:0},drag=null,selected=null,layer;
+const make=(tag,attrs={})=>{const e=document.createElementNS(NS,tag);for(const[k,v]of Object.entries(attrs))e.setAttribute(k,v);return e;};
+function transform(){if(layer)layer.setAttribute('transform',`translate(${pan.x} ${pan.y}) translate(500 325) scale(${zoom}) translate(-500 -325)`);}
+function changeZoom(factor){zoom=Math.max(.5,Math.min(6,zoom*factor));transform();}
+function show(p,data,node){
+ if(selected)selected.classList.remove('selected');selected=node;node.classList.add('selected');detail.replaceChildren();
+ const title=document.createElement('strong');title.textContent=p.name;detail.append(title);
+ const meta=document.createElement('p');meta.textContent=`${p.id} · ${p.l3} · 연결 ${p.frequency}건`;detail.append(meta);
+ const definition=document.createElement('p');definition.textContent=p.definition;detail.append(definition);
+ if(p.frequency){const services=document.createElement('p');services.textContent=Object.entries(p.by_service).map(([s,n])=>`${data.services[s]} ${n}건`).join(' · ');detail.append(services);}
+ const link=document.createElement('a');link.href='#'+p.id;link.textContent='리스크 정의 보기';detail.append(link);detail.hidden=false;
+}
+async function load(){
+ if(loaded||loading)return;loading=true;status.textContent='네트워크를 불러오는 중…';
+ try{
+  const response=await fetch('kt-risk-network.json?v=20261207-network1');if(!response.ok)throw Error('네트워크 데이터를 불러오지 못했습니다.');
+  const data=await response.json(),points=project(data.points),lookup=new Map(points.map(p=>[p.id,p]));
+  const fragment=document.createDocumentFragment();layer=make('g',{'data-network-layer':''});const edges=make('g',{'class':'kt-network-edges','aria-hidden':'true'});
+  for(const[a,b]of data.edges){const p=lookup.get(a),q=lookup.get(b);if(!p||!q)throw Error('연결 ID가 일치하지 않습니다.');edges.append(make('line',{x1:p.px,y1:p.py,x2:q.px,y2:q.py}));}
+  layer.append(edges);const nodes=make('g',{'class':'kt-network-nodes'}),colors={L1_G:'#377F9B',L1_A:'#D58C50',L1_P:'#4A9569'};
+  for(const p of points.sort((a,b)=>Number(a.frequency>0)-Number(b.frequency>0))){
+   const active=p.frequency>0,node=make('circle',{cx:p.px,cy:p.py,r:radius(p.frequency),fill:active?colors[p.l1]:'#FFFFFF',class:active?'kt-node active':'kt-node inactive','data-risk-id':p.id,'data-frequency':p.frequency,tabindex:0,role:'button','aria-label':`${p.name}, ${p.id}, 연결 ${p.frequency}건${active?'':' (비활성)'}`});
+   const tip=make('title');tip.textContent=`${p.name}\n${p.id}\n연결 ${p.frequency}건`;node.append(tip);
+   node.addEventListener('click',()=>{if(drag?.moved)return;show(p,data,node);});node.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show(p,data,node);}});nodes.append(node);
+  }
+  layer.append(nodes);fragment.append(layer);svg.replaceChildren(fragment);transform();loaded=true;
+  status.textContent=`전체 ${data.counts.nodes}개 · 활성 ${data.counts.active}개 · 연결 빈도 ${data.counts.connections}건`;
+  svg.setAttribute('aria-label',`KT 잠재리스크 공간. 전체 ${data.counts.nodes}개 중 ${data.counts.active}개 활성. 의미 유사도 링크 ${data.counts.semantic_links}개.`);
+ }catch(error){status.textContent=error.message;status.setAttribute('role','alert');}finally{loading=false;}
+}
+host.addEventListener('toggle',()=>{if(host.open)load();});if(host.open)load();
+host.querySelector('[data-zoom-in]').addEventListener('click',()=>changeZoom(1.25));host.querySelector('[data-zoom-out]').addEventListener('click',()=>changeZoom(.8));host.querySelector('[data-zoom-reset]').addEventListener('click',()=>{zoom=1;pan={x:0,y:0};transform();});
+svg.addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.metaKey)return;e.preventDefault();changeZoom(e.deltaY<0?1.12:1/1.12);},{passive:false});
+svg.addEventListener('pointerdown',e=>{if(e.button!==0)return;drag={x:e.clientX,y:e.clientY,px:pan.x,py:pan.y,moved:false};});
+window.addEventListener('pointermove',e=>{if(!drag||e.buttons!==1)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;if(Math.hypot(dx,dy)>4)drag.moved=true;if(drag.moved){const bounds=svg.getBoundingClientRect();pan={x:drag.px+dx*1000/bounds.width,y:drag.py+dy*650/bounds.height};transform();}});
+window.addEventListener('pointerup',()=>{if(drag)setTimeout(()=>{drag=null;},0);});
+})();

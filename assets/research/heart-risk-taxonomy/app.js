@@ -24,4 +24,4 @@ window.addEventListener('hashchange', revealHash);
 revealHash();
 
 // HEART source-taxonomy crosswalk candidates and conservative selection rules.
-{const script=document.createElement("script");script.src="mapping-tags.js?v=20261112-cautious-r11";document.head.append(script);}
+{const script=document.createElement("script");script.src="mapping-tags.js?v=20261207-network1";document.head.append(script);}
