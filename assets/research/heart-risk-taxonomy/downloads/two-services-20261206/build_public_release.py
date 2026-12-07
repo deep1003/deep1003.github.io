@@ -58,9 +58,13 @@ with zipfile.ZipFile(S/'two_services_reproducibility_20261206.zip','w',zipfile.Z
  for entry in manifest:z.write(S/entry['name'],entry['name'])
  z.write(S/'public_manifest.json','public_manifest.json')
 esc=html.escape
+def piecharts(service):
+ base='downloads/pies-20261207/'
+ figures=''.join(f'<figure class="risk-pie-figure" style="margin:1.5rem 0"><a href="{base}{service}_L{lv}_pie.png" target="_blank" rel="noopener"><img src="{base}{service}_L{lv}_pie.png" alt="{service} L{lv} 잠재리스크 Top 10 및 기타, 중복 포함" style="display:block;width:100%;height:auto" loading="lazy"></a></figure>' for lv in [3,4])
+ return '<div class="risk-pies">'+figures+f'<p class="myai-download"><a href="{base}four_services_top10_pies.pdf" download>L3·L4 파이차트 PDF</a> · <a href="{base}top10_pies.zip" download>파이차트·집계 데이터 ZIP</a></p></div>'
 def chart(st,service):
  base='downloads/coverage-20261207/'
- return f'<figure class="coverage-figure" style="margin:1.5rem 0"><a href="{base}{service}_coverage.png" target="_blank" rel="noopener"><img src="{base}{service}_coverage.png" alt="{service} 서비스 잠재리스크 L3·L4 비율과 서비스 평균" style="display:block;width:100%;height:auto" loading="lazy"></a></figure><p class="myai-download"><a href="{base}{service}_coverage.png" download>그래프 PNG 다운로드</a> · <a href="{base}four_services_coverage.pdf" download>4개 서비스 그래프 PDF</a> · <a href="{base}coverage_charts.zip" download>전체 그래프 다운로드</a></p>'
+ return f'<figure class="coverage-figure" style="margin:1.5rem 0"><a href="{base}{service}_coverage.png" target="_blank" rel="noopener"><img src="{base}{service}_coverage.png" alt="{service} 서비스 잠재리스크 L3·L4 비율과 서비스 평균" style="display:block;width:100%;height:auto" loading="lazy"></a></figure><p class="myai-download"><a href="{base}{service}_coverage.png" download>그래프 PNG 다운로드</a> · <a href="{base}four_services_coverage.pdf" download>4개 서비스 그래프 PDF</a> · <a href="{base}coverage_charts.zip" download>전체 그래프 다운로드</a></p>'+piecharts(service)
 def display_links(item):
  ranked=lambda xs:sorted(xs,key=lambda l:(-l['weight'],l['L4_ID']))
  certain=ranked([l for l in item['l4'] if l['status']=='매핑'])[:3]
