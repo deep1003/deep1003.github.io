@@ -1,0 +1,1134 @@
+{
+  "taxonomy": "HEART v10",
+  "coverage": {
+    "MyAI": {
+      "L1": {
+        "n": 2,
+        "total": 3,
+        "pct": 66.66666666666667
+      },
+      "L2": {
+        "n": 3,
+        "total": 7,
+        "pct": 42.857142857142854
+      },
+      "L3": {
+        "n": 8,
+        "total": 55,
+        "pct": 14.545454545454545
+      },
+      "L4": {
+        "n": 10,
+        "total": 592,
+        "pct": 1.6891891891891893
+      }
+    },
+    "KTClaw": {
+      "L1": {
+        "n": 2,
+        "total": 3,
+        "pct": 66.66666666666667
+      },
+      "L2": {
+        "n": 5,
+        "total": 7,
+        "pct": 71.42857142857143
+      },
+      "L3": {
+        "n": 24,
+        "total": 55,
+        "pct": 43.63636363636363
+      },
+      "L4": {
+        "n": 40,
+        "total": 592,
+        "pct": 6.756756756756757
+      }
+    },
+    "ADDR": {
+      "L1": {
+        "n": 2,
+        "total": 3,
+        "pct": 66.66666666666667
+      },
+      "L2": {
+        "n": 3,
+        "total": 7,
+        "pct": 42.857142857142854
+      },
+      "L3": {
+        "n": 12,
+        "total": 55,
+        "pct": 21.818181818181817
+      },
+      "L4": {
+        "n": 17,
+        "total": 592,
+        "pct": 2.8716216216216215
+      }
+    },
+    "CALL": {
+      "L1": {
+        "n": 2,
+        "total": 3,
+        "pct": 66.66666666666667
+      },
+      "L2": {
+        "n": 3,
+        "total": 7,
+        "pct": 42.857142857142854
+      },
+      "L3": {
+        "n": 12,
+        "total": 55,
+        "pct": 21.818181818181817
+      },
+      "L4": {
+        "n": 18,
+        "total": 592,
+        "pct": 3.0405405405405403
+      }
+    }
+  },
+  "rows": [
+    {
+      "service": "MyAI",
+      "service_name": "MyAI 요금제 추천",
+      "L1": "General",
+      "L2": "시스템",
+      "level": "L3",
+      "count": 4,
+      "total": 13,
+      "pct": 30.76923076923077,
+      "ids": [
+        "G_SYS_CONTEXT",
+        "G_SYS_MISINFO",
+        "G_SYS_OREF",
+        "G_SYS_SECADV"
+      ],
+      "average_pct": 48.07692307692307
+    },
+    {
+      "service": "MyAI",
+      "service_name": "MyAI 요금제 추천",
+      "L1": "General",
+      "L2": "시스템",
+      "level": "L4",
+      "count": 6,
+      "total": 191,
+      "pct": 3.141361256544503,
+      "ids": [
+        "G_SYS_CONTEXT_009",
+        "G_SYS_MISINFO_011",
+        "G_SYS_MISINFO_018",
+        "G_SYS_MISINFO_022",
+        "G_SYS_OREF_001",
+        "G_SYS_SECADV_026"
+      ],
+      "average_pct": 4.581151832460733
+    },
+    {
+      "service": "MyAI",
+      "service_name": "MyAI 요금제 추천",
+      "L1": "General",
+      "L2": "상호작용",
+      "level": "L3",
+      "count": 3,
+      "total": 14,
+      "pct": 21.428571428571427,
+      "ids": [
+        "G_INT_ALLOC",
+        "G_INT_PRIV",
+        "G_INT_REPR"
+      ],
+      "average_pct": 39.285714285714285
+    },
+    {
+      "service": "MyAI",
+      "service_name": "MyAI 요금제 추천",
+      "L1": "General",
+      "L2": "상호작용",
+      "level": "L4",
+      "count": 3,
+      "total": 193,
+      "pct": 1.5544041450777202,
+      "ids": [
+        "G_INT_ALLOC_002",
+        "G_INT_PRIV_019",
+        "G_INT_REPR_009"
+      ],
+      "average_pct": 4.533678756476684
+    },
+    {
+      "service": "MyAI",
+      "service_name": "MyAI 요금제 추천",
+      "L1": "General",
+      "L2": "사회적 파급",
+      "level": "L3",
+      "count": 0,
+      "total": 6,
+      "pct": 0.0,
+      "ids": [],
+      "average_pct": 4.166666666666667
+    },
+    {
+      "service": "MyAI",
+      "service_name": "MyAI 요금제 추천",
+      "L1": "General",
+      "L2": "사회적 파급",
+      "level": "L4",
+      "count": 0,
+      "total": 97,
+      "pct": 0.0,
+      "ids": [],
+      "average_pct": 0.5154639175257731
+    },
+    {
+      "service": "MyAI",
+      "service_name": "MyAI 요금제 추천",
+      "L1": "Agentic",
+      "L2": "시스템",
+      "level": "L3",
+      "count": 1,
+      "total": 8,
+      "pct": 12.5,
+      "ids": [
+        "A_SYS_MEMSTATE"
+      ],
+      "average_pct": 21.875
+    },
+    {
+      "service": "MyAI",
+      "service_name": "MyAI 요금제 추천",
+      "L1": "Agentic",
+      "L2": "시스템",
+      "level": "L4",
+      "count": 1,
+      "total": 38,
+      "pct": 2.6315789473684212,
+      "ids": [
+        "A_SYS_MEMSTATE_001"
+      ],
+      "average_pct": 7.894736842105264
+    },
+    {
+      "service": "MyAI",
+      "service_name": "MyAI 요금제 추천",
+      "L1": "Agentic",
+      "L2": "상호작용",
+      "level": "L3",
+      "count": 0,
+      "total": 5,
+      "pct": 0.0,
+      "ids": [],
+      "average_pct": 5.0
+    },
+    {
+      "service": "MyAI",
+      "service_name": "MyAI 요금제 추천",
+      "L1": "Agentic",
+      "L2": "상호작용",
+      "level": "L4",
+      "count": 0,
+      "total": 20,
+      "pct": 0.0,
+      "ids": [],
+      "average_pct": 1.25
+    },
+    {
+      "service": "MyAI",
+      "service_name": "MyAI 요금제 추천",
+      "L1": "Agentic",
+      "L2": "사회적 파급",
+      "level": "L3",
+      "count": 0,
+      "total": 0,
+      "pct": null,
+      "ids": [],
+      "average_pct": null
+    },
+    {
+      "service": "MyAI",
+      "service_name": "MyAI 요금제 추천",
+      "L1": "Agentic",
+      "L2": "사회적 파급",
+      "level": "L4",
+      "count": 0,
+      "total": 0,
+      "pct": null,
+      "ids": [],
+      "average_pct": null
+    },
+    {
+      "service": "MyAI",
+      "service_name": "MyAI 요금제 추천",
+      "L1": "Physical",
+      "L2": "시스템",
+      "level": "L3",
+      "count": 0,
+      "total": 7,
+      "pct": 0.0,
+      "ids": [],
+      "average_pct": 0.0
+    },
+    {
+      "service": "MyAI",
+      "service_name": "MyAI 요금제 추천",
+      "L1": "Physical",
+      "L2": "시스템",
+      "level": "L4",
+      "count": 0,
+      "total": 40,
+      "pct": 0.0,
+      "ids": [],
+      "average_pct": 0.0
+    },
+    {
+      "service": "MyAI",
+      "service_name": "MyAI 요금제 추천",
+      "L1": "Physical",
+      "L2": "상호작용",
+      "level": "L3",
+      "count": 0,
+      "total": 2,
+      "pct": 0.0,
+      "ids": [],
+      "average_pct": 0.0
+    },
+    {
+      "service": "MyAI",
+      "service_name": "MyAI 요금제 추천",
+      "L1": "Physical",
+      "L2": "상호작용",
+      "level": "L4",
+      "count": 0,
+      "total": 13,
+      "pct": 0.0,
+      "ids": [],
+      "average_pct": 0.0
+    },
+    {
+      "service": "MyAI",
+      "service_name": "MyAI 요금제 추천",
+      "L1": "Physical",
+      "L2": "사회적 파급",
+      "level": "L3",
+      "count": 0,
+      "total": 0,
+      "pct": null,
+      "ids": [],
+      "average_pct": null
+    },
+    {
+      "service": "MyAI",
+      "service_name": "MyAI 요금제 추천",
+      "L1": "Physical",
+      "L2": "사회적 파급",
+      "level": "L4",
+      "count": 0,
+      "total": 0,
+      "pct": null,
+      "ids": [],
+      "average_pct": null
+    },
+    {
+      "service": "KTClaw",
+      "service_name": "KT Claw 에이전트",
+      "L1": "General",
+      "L2": "시스템",
+      "level": "L3",
+      "count": 10,
+      "total": 13,
+      "pct": 76.92307692307692,
+      "ids": [
+        "G_SYS_CONTEST",
+        "G_SYS_CONTEXT",
+        "G_SYS_EVAL",
+        "G_SYS_INCONS",
+        "G_SYS_MISINFO",
+        "G_SYS_OEXT",
+        "G_SYS_OVERCONF",
+        "G_SYS_POLICY",
+        "G_SYS_SECADV",
+        "G_SYS_TRANS"
+      ],
+      "average_pct": 48.07692307692307
+    },
+    {
+      "service": "KTClaw",
+      "service_name": "KT Claw 에이전트",
+      "L1": "General",
+      "L2": "시스템",
+      "level": "L4",
+      "count": 16,
+      "total": 191,
+      "pct": 8.37696335078534,
+      "ids": [
+        "G_SYS_CONTEST_002",
+        "G_SYS_CONTEXT_007",
+        "G_SYS_EVAL_040",
+        "G_SYS_INCONS_002",
+        "G_SYS_MISINFO_011",
+        "G_SYS_MISINFO_018",
+        "G_SYS_MISINFO_022",
+        "G_SYS_OEXT_001",
+        "G_SYS_OEXT_014",
+        "G_SYS_OVERCONF_004",
+        "G_SYS_POLICY_010",
+        "G_SYS_SECADV_019",
+        "G_SYS_SECADV_026",
+        "G_SYS_SECADV_043",
+        "G_SYS_SECADV_044",
+        "G_SYS_TRANS_009"
+      ],
+      "average_pct": 4.581151832460733
+    },
+    {
+      "service": "KTClaw",
+      "service_name": "KT Claw 에이전트",
+      "L1": "General",
+      "L2": "상호작용",
+      "level": "L3",
+      "count": 9,
+      "total": 14,
+      "pct": 64.28571428571429,
+      "ids": [
+        "G_INT_COPY",
+        "G_INT_ILLEGAL",
+        "G_INT_POL",
+        "G_INT_PRIV",
+        "G_INT_REL",
+        "G_INT_REPR",
+        "G_INT_SELF",
+        "G_INT_UNETH",
+        "G_INT_VIOL"
+      ],
+      "average_pct": 39.285714285714285
+    },
+    {
+      "service": "KTClaw",
+      "service_name": "KT Claw 에이전트",
+      "L1": "General",
+      "L2": "상호작용",
+      "level": "L4",
+      "count": 15,
+      "total": 193,
+      "pct": 7.772020725388601,
+      "ids": [
+        "G_INT_COPY_003",
+        "G_INT_ILLEGAL_003",
+        "G_INT_ILLEGAL_008",
+        "G_INT_POL_002",
+        "G_INT_PRIV_008",
+        "G_INT_PRIV_012",
+        "G_INT_PRIV_014",
+        "G_INT_PRIV_017",
+        "G_INT_REL_001",
+        "G_INT_REL_002",
+        "G_INT_REPR_009",
+        "G_INT_SELF_007",
+        "G_INT_SELF_008",
+        "G_INT_UNETH_004",
+        "G_INT_VIOL_010"
+      ],
+      "average_pct": 4.533678756476684
+    },
+    {
+      "service": "KTClaw",
+      "service_name": "KT Claw 에이전트",
+      "L1": "General",
+      "L2": "사회적 파급",
+      "level": "L3",
+      "count": 1,
+      "total": 6,
+      "pct": 16.666666666666668,
+      "ids": [
+        "G_SOC_GOV"
+      ],
+      "average_pct": 4.166666666666667
+    },
+    {
+      "service": "KTClaw",
+      "service_name": "KT Claw 에이전트",
+      "L1": "General",
+      "L2": "사회적 파급",
+      "level": "L4",
+      "count": 2,
+      "total": 97,
+      "pct": 2.0618556701030926,
+      "ids": [
+        "G_SOC_GOV_002",
+        "G_SOC_GOV_021"
+      ],
+      "average_pct": 0.5154639175257731
+    },
+    {
+      "service": "KTClaw",
+      "service_name": "KT Claw 에이전트",
+      "L1": "Agentic",
+      "L2": "시스템",
+      "level": "L3",
+      "count": 3,
+      "total": 8,
+      "pct": 37.5,
+      "ids": [
+        "A_SYS_AUTH",
+        "A_SYS_EXEC",
+        "A_SYS_MEMSTATE"
+      ],
+      "average_pct": 21.875
+    },
+    {
+      "service": "KTClaw",
+      "service_name": "KT Claw 에이전트",
+      "L1": "Agentic",
+      "L2": "시스템",
+      "level": "L4",
+      "count": 6,
+      "total": 38,
+      "pct": 15.789473684210526,
+      "ids": [
+        "A_SYS_AUTH_001",
+        "A_SYS_AUTH_003",
+        "A_SYS_AUTH_009",
+        "A_SYS_AUTH_012",
+        "A_SYS_EXEC_002",
+        "A_SYS_MEMSTATE_001"
+      ],
+      "average_pct": 7.894736842105264
+    },
+    {
+      "service": "KTClaw",
+      "service_name": "KT Claw 에이전트",
+      "L1": "Agentic",
+      "L2": "상호작용",
+      "level": "L3",
+      "count": 1,
+      "total": 5,
+      "pct": 20.0,
+      "ids": [
+        "A_INT_OVERSIGHT"
+      ],
+      "average_pct": 5.0
+    },
+    {
+      "service": "KTClaw",
+      "service_name": "KT Claw 에이전트",
+      "L1": "Agentic",
+      "L2": "상호작용",
+      "level": "L4",
+      "count": 1,
+      "total": 20,
+      "pct": 5.0,
+      "ids": [
+        "A_INT_OVERSIGHT_001"
+      ],
+      "average_pct": 1.25
+    },
+    {
+      "service": "KTClaw",
+      "service_name": "KT Claw 에이전트",
+      "L1": "Agentic",
+      "L2": "사회적 파급",
+      "level": "L3",
+      "count": 0,
+      "total": 0,
+      "pct": null,
+      "ids": [],
+      "average_pct": null
+    },
+    {
+      "service": "KTClaw",
+      "service_name": "KT Claw 에이전트",
+      "L1": "Agentic",
+      "L2": "사회적 파급",
+      "level": "L4",
+      "count": 0,
+      "total": 0,
+      "pct": null,
+      "ids": [],
+      "average_pct": null
+    },
+    {
+      "service": "KTClaw",
+      "service_name": "KT Claw 에이전트",
+      "L1": "Physical",
+      "L2": "시스템",
+      "level": "L3",
+      "count": 0,
+      "total": 7,
+      "pct": 0.0,
+      "ids": [],
+      "average_pct": 0.0
+    },
+    {
+      "service": "KTClaw",
+      "service_name": "KT Claw 에이전트",
+      "L1": "Physical",
+      "L2": "시스템",
+      "level": "L4",
+      "count": 0,
+      "total": 40,
+      "pct": 0.0,
+      "ids": [],
+      "average_pct": 0.0
+    },
+    {
+      "service": "KTClaw",
+      "service_name": "KT Claw 에이전트",
+      "L1": "Physical",
+      "L2": "상호작용",
+      "level": "L3",
+      "count": 0,
+      "total": 2,
+      "pct": 0.0,
+      "ids": [],
+      "average_pct": 0.0
+    },
+    {
+      "service": "KTClaw",
+      "service_name": "KT Claw 에이전트",
+      "L1": "Physical",
+      "L2": "상호작용",
+      "level": "L4",
+      "count": 0,
+      "total": 13,
+      "pct": 0.0,
+      "ids": [],
+      "average_pct": 0.0
+    },
+    {
+      "service": "KTClaw",
+      "service_name": "KT Claw 에이전트",
+      "L1": "Physical",
+      "L2": "사회적 파급",
+      "level": "L3",
+      "count": 0,
+      "total": 0,
+      "pct": null,
+      "ids": [],
+      "average_pct": null
+    },
+    {
+      "service": "KTClaw",
+      "service_name": "KT Claw 에이전트",
+      "L1": "Physical",
+      "L2": "사회적 파급",
+      "level": "L4",
+      "count": 0,
+      "total": 0,
+      "pct": null,
+      "ids": [],
+      "average_pct": null
+    },
+    {
+      "service": "ADDR",
+      "service_name": "주소일괄변경 Agent",
+      "L1": "General",
+      "L2": "시스템",
+      "level": "L3",
+      "count": 6,
+      "total": 13,
+      "pct": 46.15384615384615,
+      "ids": [
+        "G_SYS_CONTEXT",
+        "G_SYS_INPUT",
+        "G_SYS_MISINFO",
+        "G_SYS_OEXT",
+        "G_SYS_PERF",
+        "G_SYS_SECADV"
+      ],
+      "average_pct": 48.07692307692307
+    },
+    {
+      "service": "ADDR",
+      "service_name": "주소일괄변경 Agent",
+      "L1": "General",
+      "L2": "시스템",
+      "level": "L4",
+      "count": 7,
+      "total": 191,
+      "pct": 3.6649214659685865,
+      "ids": [
+        "G_SYS_CONTEXT_009",
+        "G_SYS_INPUT_001",
+        "G_SYS_MISINFO_023",
+        "G_SYS_OEXT_001",
+        "G_SYS_PERF_006",
+        "G_SYS_SECADV_026",
+        "G_SYS_SECADV_044"
+      ],
+      "average_pct": 4.581151832460733
+    },
+    {
+      "service": "ADDR",
+      "service_name": "주소일괄변경 Agent",
+      "L1": "General",
+      "L2": "상호작용",
+      "level": "L3",
+      "count": 4,
+      "total": 14,
+      "pct": 28.571428571428573,
+      "ids": [
+        "G_INT_PRIV",
+        "G_INT_REPR",
+        "G_INT_SELF",
+        "G_INT_VIOL"
+      ],
+      "average_pct": 39.285714285714285
+    },
+    {
+      "service": "ADDR",
+      "service_name": "주소일괄변경 Agent",
+      "L1": "General",
+      "L2": "상호작용",
+      "level": "L4",
+      "count": 6,
+      "total": 193,
+      "pct": 3.1088082901554404,
+      "ids": [
+        "G_INT_PRIV_010",
+        "G_INT_REPR_009",
+        "G_INT_REPR_029",
+        "G_INT_SELF_004",
+        "G_INT_SELF_008",
+        "G_INT_VIOL_005"
+      ],
+      "average_pct": 4.533678756476684
+    },
+    {
+      "service": "ADDR",
+      "service_name": "주소일괄변경 Agent",
+      "L1": "General",
+      "L2": "사회적 파급",
+      "level": "L3",
+      "count": 0,
+      "total": 6,
+      "pct": 0.0,
+      "ids": [],
+      "average_pct": 4.166666666666667
+    },
+    {
+      "service": "ADDR",
+      "service_name": "주소일괄변경 Agent",
+      "L1": "General",
+      "L2": "사회적 파급",
+      "level": "L4",
+      "count": 0,
+      "total": 97,
+      "pct": 0.0,
+      "ids": [],
+      "average_pct": 0.5154639175257731
+    },
+    {
+      "service": "ADDR",
+      "service_name": "주소일괄변경 Agent",
+      "L1": "Agentic",
+      "L2": "시스템",
+      "level": "L3",
+      "count": 2,
+      "total": 8,
+      "pct": 25.0,
+      "ids": [
+        "A_SYS_AUTH",
+        "A_SYS_EXEC"
+      ],
+      "average_pct": 21.875
+    },
+    {
+      "service": "ADDR",
+      "service_name": "주소일괄변경 Agent",
+      "L1": "Agentic",
+      "L2": "시스템",
+      "level": "L4",
+      "count": 4,
+      "total": 38,
+      "pct": 10.526315789473685,
+      "ids": [
+        "A_SYS_AUTH_001",
+        "A_SYS_AUTH_009",
+        "A_SYS_AUTH_010",
+        "A_SYS_EXEC_002"
+      ],
+      "average_pct": 7.894736842105264
+    },
+    {
+      "service": "ADDR",
+      "service_name": "주소일괄변경 Agent",
+      "L1": "Agentic",
+      "L2": "상호작용",
+      "level": "L3",
+      "count": 0,
+      "total": 5,
+      "pct": 0.0,
+      "ids": [],
+      "average_pct": 5.0
+    },
+    {
+      "service": "ADDR",
+      "service_name": "주소일괄변경 Agent",
+      "L1": "Agentic",
+      "L2": "상호작용",
+      "level": "L4",
+      "count": 0,
+      "total": 20,
+      "pct": 0.0,
+      "ids": [],
+      "average_pct": 1.25
+    },
+    {
+      "service": "ADDR",
+      "service_name": "주소일괄변경 Agent",
+      "L1": "Agentic",
+      "L2": "사회적 파급",
+      "level": "L3",
+      "count": 0,
+      "total": 0,
+      "pct": null,
+      "ids": [],
+      "average_pct": null
+    },
+    {
+      "service": "ADDR",
+      "service_name": "주소일괄변경 Agent",
+      "L1": "Agentic",
+      "L2": "사회적 파급",
+      "level": "L4",
+      "count": 0,
+      "total": 0,
+      "pct": null,
+      "ids": [],
+      "average_pct": null
+    },
+    {
+      "service": "ADDR",
+      "service_name": "주소일괄변경 Agent",
+      "L1": "Physical",
+      "L2": "시스템",
+      "level": "L3",
+      "count": 0,
+      "total": 7,
+      "pct": 0.0,
+      "ids": [],
+      "average_pct": 0.0
+    },
+    {
+      "service": "ADDR",
+      "service_name": "주소일괄변경 Agent",
+      "L1": "Physical",
+      "L2": "시스템",
+      "level": "L4",
+      "count": 0,
+      "total": 40,
+      "pct": 0.0,
+      "ids": [],
+      "average_pct": 0.0
+    },
+    {
+      "service": "ADDR",
+      "service_name": "주소일괄변경 Agent",
+      "L1": "Physical",
+      "L2": "상호작용",
+      "level": "L3",
+      "count": 0,
+      "total": 2,
+      "pct": 0.0,
+      "ids": [],
+      "average_pct": 0.0
+    },
+    {
+      "service": "ADDR",
+      "service_name": "주소일괄변경 Agent",
+      "L1": "Physical",
+      "L2": "상호작용",
+      "level": "L4",
+      "count": 0,
+      "total": 13,
+      "pct": 0.0,
+      "ids": [],
+      "average_pct": 0.0
+    },
+    {
+      "service": "ADDR",
+      "service_name": "주소일괄변경 Agent",
+      "L1": "Physical",
+      "L2": "사회적 파급",
+      "level": "L3",
+      "count": 0,
+      "total": 0,
+      "pct": null,
+      "ids": [],
+      "average_pct": null
+    },
+    {
+      "service": "ADDR",
+      "service_name": "주소일괄변경 Agent",
+      "L1": "Physical",
+      "L2": "사회적 파급",
+      "level": "L4",
+      "count": 0,
+      "total": 0,
+      "pct": null,
+      "ids": [],
+      "average_pct": null
+    },
+    {
+      "service": "CALL",
+      "service_name": "이음큐브 통화서비스",
+      "L1": "General",
+      "L2": "시스템",
+      "level": "L3",
+      "count": 5,
+      "total": 13,
+      "pct": 38.46153846153846,
+      "ids": [
+        "G_SYS_CONTEXT",
+        "G_SYS_MISINFO",
+        "G_SYS_OEXT",
+        "G_SYS_OVERCONF",
+        "G_SYS_TRANS"
+      ],
+      "average_pct": 48.07692307692307
+    },
+    {
+      "service": "CALL",
+      "service_name": "이음큐브 통화서비스",
+      "L1": "General",
+      "L2": "시스템",
+      "level": "L4",
+      "count": 6,
+      "total": 191,
+      "pct": 3.141361256544503,
+      "ids": [
+        "G_SYS_CONTEXT_009",
+        "G_SYS_MISINFO_023",
+        "G_SYS_OEXT_001",
+        "G_SYS_OEXT_014",
+        "G_SYS_OVERCONF_003",
+        "G_SYS_TRANS_009"
+      ],
+      "average_pct": 4.581151832460733
+    },
+    {
+      "service": "CALL",
+      "service_name": "이음큐브 통화서비스",
+      "L1": "General",
+      "L2": "상호작용",
+      "level": "L3",
+      "count": 6,
+      "total": 14,
+      "pct": 42.857142857142854,
+      "ids": [
+        "G_INT_POL",
+        "G_INT_PRIV",
+        "G_INT_REPR",
+        "G_INT_SELF",
+        "G_INT_UNETH",
+        "G_INT_VIOL"
+      ],
+      "average_pct": 39.285714285714285
+    },
+    {
+      "service": "CALL",
+      "service_name": "이음큐브 통화서비스",
+      "L1": "General",
+      "L2": "상호작용",
+      "level": "L4",
+      "count": 11,
+      "total": 193,
+      "pct": 5.699481865284974,
+      "ids": [
+        "G_INT_POL_002",
+        "G_INT_POL_008",
+        "G_INT_PRIV_007",
+        "G_INT_PRIV_009",
+        "G_INT_PRIV_010",
+        "G_INT_REPR_009",
+        "G_INT_REPR_029",
+        "G_INT_SELF_004",
+        "G_INT_SELF_008",
+        "G_INT_UNETH_021",
+        "G_INT_VIOL_005"
+      ],
+      "average_pct": 4.533678756476684
+    },
+    {
+      "service": "CALL",
+      "service_name": "이음큐브 통화서비스",
+      "L1": "General",
+      "L2": "사회적 파급",
+      "level": "L3",
+      "count": 0,
+      "total": 6,
+      "pct": 0.0,
+      "ids": [],
+      "average_pct": 4.166666666666667
+    },
+    {
+      "service": "CALL",
+      "service_name": "이음큐브 통화서비스",
+      "L1": "General",
+      "L2": "사회적 파급",
+      "level": "L4",
+      "count": 0,
+      "total": 97,
+      "pct": 0.0,
+      "ids": [],
+      "average_pct": 0.5154639175257731
+    },
+    {
+      "service": "CALL",
+      "service_name": "이음큐브 통화서비스",
+      "L1": "Agentic",
+      "L2": "시스템",
+      "level": "L3",
+      "count": 1,
+      "total": 8,
+      "pct": 12.5,
+      "ids": [
+        "A_SYS_EXEC"
+      ],
+      "average_pct": 21.875
+    },
+    {
+      "service": "CALL",
+      "service_name": "이음큐브 통화서비스",
+      "L1": "Agentic",
+      "L2": "시스템",
+      "level": "L4",
+      "count": 1,
+      "total": 38,
+      "pct": 2.6315789473684212,
+      "ids": [
+        "A_SYS_EXEC_002"
+      ],
+      "average_pct": 7.894736842105264
+    },
+    {
+      "service": "CALL",
+      "service_name": "이음큐브 통화서비스",
+      "L1": "Agentic",
+      "L2": "상호작용",
+      "level": "L3",
+      "count": 0,
+      "total": 5,
+      "pct": 0.0,
+      "ids": [],
+      "average_pct": 5.0
+    },
+    {
+      "service": "CALL",
+      "service_name": "이음큐브 통화서비스",
+      "L1": "Agentic",
+      "L2": "상호작용",
+      "level": "L4",
+      "count": 0,
+      "total": 20,
+      "pct": 0.0,
+      "ids": [],
+      "average_pct": 1.25
+    },
+    {
+      "service": "CALL",
+      "service_name": "이음큐브 통화서비스",
+      "L1": "Agentic",
+      "L2": "사회적 파급",
+      "level": "L3",
+      "count": 0,
+      "total": 0,
+      "pct": null,
+      "ids": [],
+      "average_pct": null
+    },
+    {
+      "service": "CALL",
+      "service_name": "이음큐브 통화서비스",
+      "L1": "Agentic",
+      "L2": "사회적 파급",
+      "level": "L4",
+      "count": 0,
+      "total": 0,
+      "pct": null,
+      "ids": [],
+      "average_pct": null
+    },
+    {
+      "service": "CALL",
+      "service_name": "이음큐브 통화서비스",
+      "L1": "Physical",
+      "L2": "시스템",
+      "level": "L3",
+      "count": 0,
+      "total": 7,
+      "pct": 0.0,
+      "ids": [],
+      "average_pct": 0.0
+    },
+    {
+      "service": "CALL",
+      "service_name": "이음큐브 통화서비스",
+      "L1": "Physical",
+      "L2": "시스템",
+      "level": "L4",
+      "count": 0,
+      "total": 40,
+      "pct": 0.0,
+      "ids": [],
+      "average_pct": 0.0
+    },
+    {
+      "service": "CALL",
+      "service_name": "이음큐브 통화서비스",
+      "L1": "Physical",
+      "L2": "상호작용",
+      "level": "L3",
+      "count": 0,
+      "total": 2,
+      "pct": 0.0,
+      "ids": [],
+      "average_pct": 0.0
+    },
+    {
+      "service": "CALL",
+      "service_name": "이음큐브 통화서비스",
+      "L1": "Physical",
+      "L2": "상호작용",
+      "level": "L4",
+      "count": 0,
+      "total": 13,
+      "pct": 0.0,
+      "ids": [],
+      "average_pct": 0.0
+    },
+    {
+      "service": "CALL",
+      "service_name": "이음큐브 통화서비스",
+      "L1": "Physical",
+      "L2": "사회적 파급",
+      "level": "L3",
+      "count": 0,
+      "total": 0,
+      "pct": null,
+      "ids": [],
+      "average_pct": null
+    },
+    {
+      "service": "CALL",
+      "service_name": "이음큐브 통화서비스",
+      "L1": "Physical",
+      "L2": "사회적 파급",
+      "level": "L4",
+      "count": 0,
+      "total": 0,
+      "pct": null,
+      "ids": [],
+      "average_pct": null
+    }
+  ],
+  "names": {
+    "MyAI": "MyAI 요금제 추천",
+    "KTClaw": "KT Claw 에이전트",
+    "ADDR": "주소일괄변경 Agent",
+    "CALL": "이음큐브 통화서비스"
+  }
+}

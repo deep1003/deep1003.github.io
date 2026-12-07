@@ -1,0 +1,73 @@
+﻿service,service_name,L1,L2,level,count,total,pct,average_pct
+MyAI,MyAI 요금제 추천,General,시스템,L3,4,13,30.76923076923077,48.07692307692307
+MyAI,MyAI 요금제 추천,General,시스템,L4,6,191,3.141361256544503,4.581151832460733
+MyAI,MyAI 요금제 추천,General,상호작용,L3,3,14,21.428571428571427,39.285714285714285
+MyAI,MyAI 요금제 추천,General,상호작용,L4,3,193,1.5544041450777202,4.533678756476684
+MyAI,MyAI 요금제 추천,General,사회적 파급,L3,0,6,0.0,4.166666666666667
+MyAI,MyAI 요금제 추천,General,사회적 파급,L4,0,97,0.0,0.5154639175257731
+MyAI,MyAI 요금제 추천,Agentic,시스템,L3,1,8,12.5,21.875
+MyAI,MyAI 요금제 추천,Agentic,시스템,L4,1,38,2.6315789473684212,7.894736842105264
+MyAI,MyAI 요금제 추천,Agentic,상호작용,L3,0,5,0.0,5.0
+MyAI,MyAI 요금제 추천,Agentic,상호작용,L4,0,20,0.0,1.25
+MyAI,MyAI 요금제 추천,Agentic,사회적 파급,L3,0,0,,
+MyAI,MyAI 요금제 추천,Agentic,사회적 파급,L4,0,0,,
+MyAI,MyAI 요금제 추천,Physical,시스템,L3,0,7,0.0,0.0
+MyAI,MyAI 요금제 추천,Physical,시스템,L4,0,40,0.0,0.0
+MyAI,MyAI 요금제 추천,Physical,상호작용,L3,0,2,0.0,0.0
+MyAI,MyAI 요금제 추천,Physical,상호작용,L4,0,13,0.0,0.0
+MyAI,MyAI 요금제 추천,Physical,사회적 파급,L3,0,0,,
+MyAI,MyAI 요금제 추천,Physical,사회적 파급,L4,0,0,,
+KTClaw,KT Claw 에이전트,General,시스템,L3,10,13,76.92307692307692,48.07692307692307
+KTClaw,KT Claw 에이전트,General,시스템,L4,16,191,8.37696335078534,4.581151832460733
+KTClaw,KT Claw 에이전트,General,상호작용,L3,9,14,64.28571428571429,39.285714285714285
+KTClaw,KT Claw 에이전트,General,상호작용,L4,15,193,7.772020725388601,4.533678756476684
+KTClaw,KT Claw 에이전트,General,사회적 파급,L3,1,6,16.666666666666668,4.166666666666667
+KTClaw,KT Claw 에이전트,General,사회적 파급,L4,2,97,2.0618556701030926,0.5154639175257731
+KTClaw,KT Claw 에이전트,Agentic,시스템,L3,3,8,37.5,21.875
+KTClaw,KT Claw 에이전트,Agentic,시스템,L4,6,38,15.789473684210526,7.894736842105264
+KTClaw,KT Claw 에이전트,Agentic,상호작용,L3,1,5,20.0,5.0
+KTClaw,KT Claw 에이전트,Agentic,상호작용,L4,1,20,5.0,1.25
+KTClaw,KT Claw 에이전트,Agentic,사회적 파급,L3,0,0,,
+KTClaw,KT Claw 에이전트,Agentic,사회적 파급,L4,0,0,,
+KTClaw,KT Claw 에이전트,Physical,시스템,L3,0,7,0.0,0.0
+KTClaw,KT Claw 에이전트,Physical,시스템,L4,0,40,0.0,0.0
+KTClaw,KT Claw 에이전트,Physical,상호작용,L3,0,2,0.0,0.0
+KTClaw,KT Claw 에이전트,Physical,상호작용,L4,0,13,0.0,0.0
+KTClaw,KT Claw 에이전트,Physical,사회적 파급,L3,0,0,,
+KTClaw,KT Claw 에이전트,Physical,사회적 파급,L4,0,0,,
+ADDR,주소일괄변경 Agent,General,시스템,L3,6,13,46.15384615384615,48.07692307692307
+ADDR,주소일괄변경 Agent,General,시스템,L4,7,191,3.6649214659685865,4.581151832460733
+ADDR,주소일괄변경 Agent,General,상호작용,L3,4,14,28.571428571428573,39.285714285714285
+ADDR,주소일괄변경 Agent,General,상호작용,L4,6,193,3.1088082901554404,4.533678756476684
+ADDR,주소일괄변경 Agent,General,사회적 파급,L3,0,6,0.0,4.166666666666667
+ADDR,주소일괄변경 Agent,General,사회적 파급,L4,0,97,0.0,0.5154639175257731
+ADDR,주소일괄변경 Agent,Agentic,시스템,L3,2,8,25.0,21.875
+ADDR,주소일괄변경 Agent,Agentic,시스템,L4,4,38,10.526315789473685,7.894736842105264
+ADDR,주소일괄변경 Agent,Agentic,상호작용,L3,0,5,0.0,5.0
+ADDR,주소일괄변경 Agent,Agentic,상호작용,L4,0,20,0.0,1.25
+ADDR,주소일괄변경 Agent,Agentic,사회적 파급,L3,0,0,,
+ADDR,주소일괄변경 Agent,Agentic,사회적 파급,L4,0,0,,
+ADDR,주소일괄변경 Agent,Physical,시스템,L3,0,7,0.0,0.0
+ADDR,주소일괄변경 Agent,Physical,시스템,L4,0,40,0.0,0.0
+ADDR,주소일괄변경 Agent,Physical,상호작용,L3,0,2,0.0,0.0
+ADDR,주소일괄변경 Agent,Physical,상호작용,L4,0,13,0.0,0.0
+ADDR,주소일괄변경 Agent,Physical,사회적 파급,L3,0,0,,
+ADDR,주소일괄변경 Agent,Physical,사회적 파급,L4,0,0,,
+CALL,이음큐브 통화서비스,General,시스템,L3,5,13,38.46153846153846,48.07692307692307
+CALL,이음큐브 통화서비스,General,시스템,L4,6,191,3.141361256544503,4.581151832460733
+CALL,이음큐브 통화서비스,General,상호작용,L3,6,14,42.857142857142854,39.285714285714285
+CALL,이음큐브 통화서비스,General,상호작용,L4,11,193,5.699481865284974,4.533678756476684
+CALL,이음큐브 통화서비스,General,사회적 파급,L3,0,6,0.0,4.166666666666667
+CALL,이음큐브 통화서비스,General,사회적 파급,L4,0,97,0.0,0.5154639175257731
+CALL,이음큐브 통화서비스,Agentic,시스템,L3,1,8,12.5,21.875
+CALL,이음큐브 통화서비스,Agentic,시스템,L4,1,38,2.6315789473684212,7.894736842105264
+CALL,이음큐브 통화서비스,Agentic,상호작용,L3,0,5,0.0,5.0
+CALL,이음큐브 통화서비스,Agentic,상호작용,L4,0,20,0.0,1.25
+CALL,이음큐브 통화서비스,Agentic,사회적 파급,L3,0,0,,
+CALL,이음큐브 통화서비스,Agentic,사회적 파급,L4,0,0,,
+CALL,이음큐브 통화서비스,Physical,시스템,L3,0,7,0.0,0.0
+CALL,이음큐브 통화서비스,Physical,시스템,L4,0,40,0.0,0.0
+CALL,이음큐브 통화서비스,Physical,상호작용,L3,0,2,0.0,0.0
+CALL,이음큐브 통화서비스,Physical,상호작용,L4,0,13,0.0,0.0
+CALL,이음큐브 통화서비스,Physical,사회적 파급,L3,0,0,,
+CALL,이음큐브 통화서비스,Physical,사회적 파급,L4,0,0,,
