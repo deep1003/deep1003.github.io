@@ -1,0 +1,100 @@
+{
+  "release": "2026-12-08-cross-document-audit",
+  "base_site_commit": "2d50d36bc2aa4e0ede73e9a8c58264ef86ca2d14",
+  "scope": "Submitted estimates, post-submission common-slope explorer, and monthly insurance analyses are separate specifications. Synchronization preserves those identities rather than equating estimates across specifications.",
+  "submitted_panel": {
+    "curve": "model-specific METR horizons and slopes",
+    "occupations": 33,
+    "waves": 26,
+    "years": [
+      2013,
+      2025
+    ],
+    "pooled_input_records": 6249345,
+    "beta_all": -4.305051613567942,
+    "beta_under30": -6.47,
+    "korea_cv_error_reduction_pct_display": 5.3,
+    "us_cv_error_reduction_pct_display": 8.2,
+    "cv_reference": "THAIE versus Eloundou beta; controls-only error is lower than both exposure models"
+  },
+  "common_slope_explorer": {
+    "kappa": 0.5778794231711414,
+    "curves": {
+      "gpt4_2023": {
+        "model": "GPT-4 0314",
+        "h50": 3.6608387602478047,
+        "task_error": 4.999815999585933e-10,
+        "occupation_error": 1.7726900503056697e-10
+      },
+      "claude37_2025": {
+        "model": "Claude 3.7 Sonnet (Inspect)",
+        "h50": 60.200216918359864,
+        "task_error": 4.999983760356486e-10,
+        "occupation_error": 2.4059126912945317e-10
+      },
+      "gpt5_2025": {
+        "model": "GPT-5 (Inspect)",
+        "h50": 202.82167138805585,
+        "task_error": 4.999933800320377e-10,
+        "occupation_error": 2.0681778511999482e-10
+      },
+      "opus46_2026": {
+        "model": "Claude Opus 4.6 (Inspect)",
+        "h50": 497.7152485381776,
+        "task_error": 4.999798075555617e-10,
+        "occupation_error": 1.8618473429654614e-10
+      }
+    },
+    "files": {
+      "tasks.json": {
+        "sha256": "d5bcd407fdfaf62b7d0d873d6a7af3b047535fcae9bd1e414d5fbb133f65d800",
+        "bytes": 10905984
+      },
+      "occupations.json": {
+        "sha256": "9ba160c2786548c9f6d39a14fc4e837c20a904e293f467bb3e36a8a9fc5ba55f",
+        "bytes": 79043
+      },
+      "metadata.json": {
+        "sha256": "20c0d0f26785ef368e0dc6a15cf151e69efa48bc131b51b89c61d6f16843d0b3",
+        "bytes": 4957
+      },
+      "radar_four_generations/thaie_four_generations.png": {
+        "sha256": "9f614278d3b781ed131409d1b36a59e6585d89be786fb55d0bfe102f86c084b2",
+        "bytes": 824437
+      }
+    },
+    "tasks": 39102,
+    "occupations": 162,
+    "point_validation": "Four task-score series independently reconstructed; maximum error below 5.1e-10. Occupational means match the frozen F1.1 C0 package within 2.5e-10.",
+    "not_claimed": "Submitted employment coefficients and CV results were not replaced by explorer scores."
+  },
+  "insurance_descriptive": {
+    "source": "KEIS native EIS v011",
+    "period": [
+      "2019-01",
+      "2026-10"
+    ],
+    "months": 94,
+    "grouping": "33 KECO middle groups; under-30 native bins, not exact ages 15-29",
+    "reference": "2022 monthly mean = 100",
+    "october2026_changes_pct": {
+      "Q1": 3.5197673,
+      "Q2": 4.436972,
+      "Q3": -12.0841076,
+      "Q4": -13.5414673,
+      "Q5": -21.0280391
+    },
+    "q5_age_changes_pct": {
+      "under30": -21.0280391,
+      "30_54": 10.3582849,
+      "55plus": 40.6328239
+    },
+    "missing_native_youth_insured_cells": 13792,
+    "inference": "Aggregate Q5-versus-Q1+Q2 trend-adjusted index-gap p=.014754 and log-ratio p=.068674; other website panels use different samples and outcomes."
+  },
+  "limits": [
+    "Corrected employment-status panel is a distinct input version, not silently substituted for submitted estimates.",
+    "Some archived exhibits and the full upstream raw-source pipeline remain unverified; this is not an all-statistics validation certificate.",
+    "The submitted manuscript and reproducibility archive remain immutable historical releases."
+  ]
+}
