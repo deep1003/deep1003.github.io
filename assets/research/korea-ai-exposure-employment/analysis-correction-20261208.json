@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-08",
+  "supersedes": "2026-12-08-cross-document-audit",
+  "reason": "The 2013 and 2014 H2 employment-status fields were not recognized by the original builder. 44,423 non-employed records were included. Corrected employed-only panel and confirmed task links replace these inputs. This is a correction, not an interchangeable model version.",
+  "corrected_panel": {
+    "pooled_employed_records": 6204922,
+    "occupations": 33,
+    "years": [
+      2013,
+      2025
+    ],
+    "all_age_log_points": -4.881387737686051,
+    "under30_log_points": -7.155807053135235,
+    "40plus_log_points": -3.9310641182945214,
+    "curve": "Original model-specific GPT-4 horizon",
+    "joint_indicator_contrast_p": 0.06250939346045477,
+    "age_contrast_p": 0.10208437399642978,
+    "exposed_employment_growth2013_2025_pct": 19.885999194,
+    "panel_sha256": "31b141dbdc26c0566968b43c512487bedd1c5b133b43f844a814effdc19ed203",
+    "score_sha256": "511aa319cc52b99bc45e88d25431b475c122f59aca2629370e1125e4f1051555"
+  },
+  "prediction_comparison": {
+    "Korea_reduction_pct_display": 5.3,
+    "US_reduction_pct_display": 8.2,
+    "unaffected_by_H2_filter_error": true,
+    "comparison": "THAIE versus beta in the reported high-exposure CV split; controls-only error is lower than both."
+  },
+  "insurance_correction": {
+    "invalid_old_grouping": "Recovered middle-group totals combined Q4, Q5 and unresolved occupations; counts matching a workbook did not validate quintile assignments.",
+    "new_grouping": "Direct single-quintile links; fixed occupations present in all 94 months, 2019-01 to 2026-10.",
+    "occupation_counts_Q1_to_Q5": [
+      17,
+      23,
+      30,
+      15,
+      20
+    ],
+    "Q5_oct2026_vs2022mean_pct": {
+      "under30": -23.859043611479358,
+      "30_54": 13.46259180628746,
+      "55plus": 61.23831034237624
+    },
+    "limits": "Available native-cell totals with missing cells, not exact ages15-29. Historical label bridge remains uncertified. No causal or independent robustness interpretation."
+  },
+  "scope": "The current presentation is corrected. Historical submitted manuscripts and all accumulated website analyses have not been rewritten or certified by this correction."
+}

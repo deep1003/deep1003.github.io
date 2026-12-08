@@ -15,7 +15,8 @@
     "beta_under30": -6.47,
     "korea_cv_error_reduction_pct_display": 5.3,
     "us_cv_error_reduction_pct_display": 8.2,
-    "cv_reference": "THAIE versus Eloundou beta; controls-only error is lower than both exposure models"
+    "cv_reference": "THAIE versus Eloundou beta; controls-only error is lower than both exposure models",
+    "status": "historical_input_error_not_current_validated_estimate"
   },
   "common_slope_explorer": {
     "kappa": 0.5778794231711414,
@@ -90,11 +91,14 @@
       "55plus": 40.6328239
     },
     "missing_native_youth_insured_cells": 13792,
-    "inference": "Aggregate Q5-versus-Q1+Q2 trend-adjusted index-gap p=.014754 and log-ratio p=.068674; other website panels use different samples and outcomes."
+    "inference": "Aggregate Q5-versus-Q1+Q2 trend-adjusted index-gap p=.014754 and log-ratio p=.068674; other website panels use different samples and outcomes.",
+    "status": "old_middle_group_assignment_not_validated_exposure_quintiles"
   },
   "limits": [
     "Corrected employment-status panel is a distinct input version, not silently substituted for submitted estimates.",
     "Some archived exhibits and the full upstream raw-source pipeline remain unverified; this is not an all-statistics validation certificate.",
     "The submitted manuscript and reproducibility archive remain immutable historical releases."
-  ]
+  ],
+  "status": "superseded_by_source_correction",
+  "correction": "analysis-correction-20261208.json"
 }
