@@ -22,17 +22,17 @@ numeric=[]
 def row(label,values,key,unit,definition):
  rows.append((label,values))
  for (group,t),v in zip([(g,t) for g in ['Korea','Reference22'] for t in ['P1','P2']],values):numeric.append(dict(variable=key,group=group,period=t,display=v,unit=unit,definition=definition))
-row('분석 단위 수',cellgroups(lambda g,_,t:f'{len(g):,}'),'analysis_units','개','공통 완결 정책·문서 기간 단위 수의 합계')
+row('관측치의 수',cellgroups(lambda g,_,t:f'{len(g):,}'),'analysis_units','행','최종 정책·문서 기간 관측치 수의 합계')
 row('국가 수',cellgroups(lambda g,_,t:f'{g.country.nunique():,}'),'countries','개국','집단에 포함된 국가 수')
 size_details=[]
 def size(g,group,t):
  n=g.groupby('country').size();mean=n.mean();sd=n.std(ddof=1);size_details.append(dict(group=group,period=t,mean=float(mean),sd=None if pd.isna(sd) else float(sd),median=float(n.median()),min=int(n.min()),max=int(n.max()),total=int(n.sum())));return f'{mean:,.2f}'+(f' ({sd:,.2f})' if len(n)>1 else '')
-row('국가별 단위 수 평균 (국가 간 표준편차)',cellgroups(size),'country_size_mean_sd','개','국가별 단위 수의 평균 및 국가 간 표준편차; 한국은 1개국이므로 SD 미산출')
-row('국가별 단위 수 중앙값 [최소, 최대]',cellgroups(lambda g,_,t:f'{g.groupby("country").size().median():,.2f} [{g.groupby("country").size().min():,}, {g.groupby("country").size().max():,}]'),'country_size_median_range','개','국가별 단위 수의 중앙값과 범위')
-row('C10 미진입 구조적 0 단위 수',cellgroups(lambda g,_,t:f'{g.C10.eq(0).sum():,}'),'structural_K_zero','개','상위 C10=0으로 K6 구조적 0이 된 완결 단위 수')
-row('C10 양성 단위 수',cellgroups(lambda g,_,t:f'{g.C10.gt(0).sum():,}'),'C10_positive','개','상위 C10 연결 강도가 0보다 큰 완결 단위 수')
+row('국가별 관측치의 수 평균 (국가 간 표준편차)',cellgroups(size),'country_size_mean_sd','행','국가별 관측치 수의 평균 및 국가 간 표준편차; 한국은 1개국이므로 SD 미산출')
+row('국가별 관측치의 수 중앙값 [최소, 최대]',cellgroups(lambda g,_,t:f'{g.groupby("country").size().median():,.2f} [{g.groupby("country").size().min():,}, {g.groupby("country").size().max():,}]'),'country_size_median_range','행','국가별 관측치 수의 중앙값과 범위')
+row('C10 미진입 구조적 0 관측치의 수',cellgroups(lambda g,_,t:f'{g.C10.eq(0).sum():,}'),'structural_K_zero','행','상위 C10=0으로 K6 구조적 0이 된 완결 관측치의 수')
+row('C10 양성 관측치의 수',cellgroups(lambda g,_,t:f'{g.C10.gt(0).sum():,}'),'C10_positive','행','상위 C10 연결 강도가 0보다 큰 완결 관측치의 수')
 source_ids=sorted(u.dataset_id.unique())
-for source in source_ids:row('출처별 단위 수 · '+{'dpa_full':'DPA','oecd':'OECD.AI','policy_commons':'Policy Commons','stp':'STP'}.get(source,source),cellgroups(lambda g,_,t:f'{g.dataset_id.eq(source).sum():,}'),'source_'+source,'개','출처별 분석 단위 수의 합계이며 국가 동일 가중 평균이 아님')
+for source in source_ids:row('출처별 관측치의 수 · '+{'dpa_full':'DPA','oecd':'OECD.AI','policy_commons':'Policy Commons','stp':'STP'}.get(source,source),cellgroups(lambda g,_,t:f'{g.dataset_id.eq(source).sum():,}'),'source_'+source,'행','출처별 관측치 수의 합계이며 국가 동일 가중 평균이 아님')
 measurements=[]
 for k in K+C:
  vals=[]
@@ -60,7 +60,7 @@ for t in list(s.select('#methods table')):
 for det in list(s.select('#methods details')):
  if not det.find('table'):det.decompose()
 head='<tr><th rowspan="2" scope="col">구분·변수</th><th colspan="2" scope="colgroup">한국</th><th colspan="2" scope="colgroup">비교국 22개국</th></tr><tr><th scope="col">전기</th><th scope="col">후기</th><th scope="col">전기</th><th scope="col">후기</th></tr>'
-basic=make_table('표 2. 분석자료의 기초통계량','단위는 변수명·주석에 명시',head,rows,['분석단위 수는 국가별 합계다. 전기 한국·비교국 합계는 24,726개, 후기는 45,730개이며 총 70,456개다.','분야별 지표는 먼저 국가별 가중 평균 또는 기능 구성비를 산출한 뒤 국가를 동일하게 가중하였다. 비교국 괄호는 22개 국가 간 표준편차(자유도 21)다. 한국은 1개국이므로 국가 간 표준편차를 산출하지 않았다.','출처 구성과 구조적 0은 단위 수 합계다. 국가별 규모 평균·중앙값은 건수 그 자체와 구별되는 요약 통계다. 판단 불능은 공통 완결 표본에 포함하지 않았다.'],source)
+basic=make_table('표 2. 분석자료의 기초통계량','단위는 변수명·주석에 명시',head,rows,['분석관측치의 수는 국가별 합계다. 전기 한국·비교국 합계는 24,726개 관측치, 후기는 45,730개 관측치이며 총 70,456개 관측치다.','분야별 지표는 먼저 국가별 가중 평균 또는 기능 구성비를 산출한 뒤 국가를 동일하게 가중하였다. 비교국 괄호는 22개 국가 간 표준편차(자유도 21)다. 한국은 1개국이므로 국가 간 표준편차를 산출하지 않았다.','출처 구성과 구조적 0은 관측치의 수 합계다. 국가별 규모 평균·중앙값은 건수 그 자체와 구별되는 요약 통계다. 판단 불능은 최종 표본에 포함하지 않았다.'],source)
 sec=s.select_one('#methods');first=sec.find('h3');first.insert_before(basic)
 # Unified first inferential table with all periods, intervals and adjusted probabilities.
 resultrows=[]
@@ -72,7 +72,7 @@ for panel,cats,metric in [('패널 A · 사회정책 전체 문헌 직접 관심
    q=z.loc[t0];pv='p<0.001' if q.p_holm<.0005 else f'{q.p_holm:.3f}';vals.extend([f'{q.gap:.2f}',f'[{q.lo:.2f}, {q.hi:.2f}]',pv])
   resultrows.append((k+' '+labels[k],vals))
 head='<tr><th rowspan="2" scope="col">분야</th><th colspan="3" scope="colgroup">전기(2019~2022년)</th><th colspan="3" scope="colgroup">후기(2023~2026년)</th><th colspan="3" scope="colgroup">전후 변화</th></tr><tr>'+''.join('<th scope="col">'+x+'</th>' for x in ['격차 G (%p)','95% 신뢰구간 (%p)','Holm 보정 유의확률']*2+['변화 ΔG (%p)','95% 신뢰구간 (%p)','Holm 보정 유의확률'])+'</tr>'
-core=make_table('표 3. 사회정책 직접 관심도와 정부 기능 구성비의 상대적 격차 추정','격차·변화: %p',head,resultrows,['N=70,456개 공통 완결 정책·문서 기간 단위다. 격차는 한국−22개국 동일 가중 평균, 변화는 후기−전기다.','95% 신뢰구간은 공유 문서·정책 군집 부트스트랩 2,000회에 따른 다중비교 보정 전 구간이다. 유의확률은 Holm 보정값이며 구간과 동일한 판정 기준이 아니다.','직접 관심도의 보정군은 기간·변화별 C8+K6의 14개, 정부 기능 구성비는 C8의 8개다. 별표와 부트스트랩 표준오차는 사용하지 않았다.','각 패널의 범주 순서는 해당 지표의 후기 주 분석 격차를 반올림 전 값으로 오름차순 정렬한 서술적 순위다.'],source)
+core=make_table('표 3. 사회정책 직접 관심도와 정부 기능 구성비의 상대적 격차 추정','격차·변화: %p',head,resultrows,['N=70,456개 관측치 최종 정책·문서 기간 단위다. 격차는 한국−22개국 동일 가중 평균, 변화는 후기−전기다.','95% 신뢰구간은 공유 문서·정책 군집 부트스트랩 2,000회에 따른 다중비교 보정 전 구간이다. 유의확률은 Holm 보정값이며 구간과 동일한 판정 기준이 아니다.','직접 관심도의 보정군은 기간·변화별 C8+K6의 14개, 정부 기능 구성비는 C8의 8개다. 별표와 부트스트랩 표준오차는 사용하지 않았다.','각 패널의 범주 순서는 해당 지표의 후기 주 분석 격차를 반올림 전 값으로 오름차순 정렬한 서술적 순위다.'],source)
 # Replace separate inferential tables, put K first and all estimates before the result graphs.
 res=s.select_one('#results');h2=res.h2.extract();pars=[p for p in res.find_all('p',recursive=False) if 'category-order-note' not in p.get('class',[])];cpara=next(p.extract() for p in pars if 'C10 사회정책의 한국' in p.get_text());kpara=next(p.extract() for p in pars if '전체 문헌 직접 관심도의 후기' in p.get_text());figs={('C' if '01_function' in fig.img['src'] else 'K'):fig.extract() for fig in res.select('figure')};res.clear();res.append(h2);res.append(core)
 for num,key,title,p0 in [(1,'K','사회정책 분야별 전체 문헌 직접 관심도',kpara),(2,'C','정부 기능 구성비에서 사회정책의 위치',cpara)]:

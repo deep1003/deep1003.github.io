@@ -25,7 +25,7 @@ for metric,label in [('RMSE_pp','대륙형 · RMSE (%p)'),('JS_distance','대륙
   q=z.loc[t];vals.append(f'{q.point:.2f} [{q.lo:.2f}, {q.hi:.2f}]')
  rows.append((label,vals))
 head='<tr><th scope="col">비교 참조집단·거리 지표</th><th scope="col">국가 수</th><th scope="col">전기 점추정 [95% 신뢰구간]</th><th scope="col">후기 점추정 [95% 신뢰구간]</th><th scope="col">변화 점추정 [95% 신뢰구간]</th></tr>'
-new=table('표 4. 복지체제 참조집단과의 구성 유사도 탐색 분석',head,rows,['별도 사회정책 양성·완결 16,246개 단위의 정규화 프로파일이다. 전체 문헌 직접 관심도 주 분석의 분모와 다르며 내부 구성비 상대격차를 추정한 표가 아니다.','점추정과 보정 전 95% 공유 군집 부트스트랩 구간을 제시하였다. 변화는 후기−전기이며 두 거리는 작을수록 유사하다. 구간은 다중비교 보정 전 탐색적 결과로 유의확률·별표를 사용하지 않았다.','패널 C는 일본을 원 문헌의 대륙형 참조집단에 포함한 대안이며 다른 세 집단은 패널 A·B와 동일하다. 일본 단독국 비교를 다국가 체제 평균과 같은 수준으로 일반화하거나 체제 전환·인과효과로 해석하지 않는다.'],source+' 복지체제 구분은 Santos와 Simões(2021)를 바탕으로 구성.')
+new=table('표 4. 복지체제 참조집단과의 구성 유사도 탐색 분석',head,rows,['별도 사회정책 양성·분류값이 있는 16,246개 관측치의 정규화 프로파일이다. 전체 문헌 직접 관심도 주 분석의 분모와 다르며 내부 구성비 상대격차를 추정한 표가 아니다.','점추정과 보정 전 95% 공유 군집 부트스트랩 구간을 제시하였다. 변화는 후기−전기이며 두 거리는 작을수록 유사하다. 구간은 다중비교 보정 전 탐색적 결과로 유의확률·별표를 사용하지 않았다.','패널 C는 일본을 원 문헌의 대륙형 참조집단에 포함한 대안이며 다른 세 집단은 패널 A·B와 동일하다. 일본 단독국 비교를 다국가 체제 평균과 같은 수준으로 일반화하거나 체제 전환·인과효과로 해석하지 않는다.'],source+' 복지체제 구분은 Santos와 Simões(2021)를 바탕으로 구성.')
 s.select_one('#welfare table').parent.replace_with(new)
 # Robustness synthesis: all six domains, all configurations, no fabricated uncertainties.
 m=pd.read_csv(A/'main_results.csv');noise=pd.read_csv(A/'robustness_results.csv');ext=pd.read_csv(A.parent/'oecd38_20261206/results.csv');r=[]
@@ -55,7 +55,7 @@ rs=[]
 for test in source_names:
  for t0 in ['P1','P2','change']:
   q=source_sens.query('test==@test and period==@t0').set_index('category');rs.append((source_names[test]+' · '+{'P1':'전기','P2':'후기','change':'후기−전기'}[t0],[f'{q.loc[k,"gap"]:.2f}' for k in K]))
-detail=table('부표. 사회정책 직접 관심도의 연도·출처 민감도',head,rs,['전체 문헌을 분모로 하며 국가 동일 가중 기준을 유지하였다. 각 행은 점추정 진단이다.','표준화 출처 비중은 전체 완결 표본의 공통 출처 비중으로 고정하였다. 출처별 문헌의 질이나 수집 편향을 제거했다는 의미는 아니다.'],source);intro.insert_after(detail)
+detail=table('부표. 사회정책 직접 관심도의 연도·출처 민감도',head,rs,['전체 문헌을 분모로 하며 국가 동일 가중 기준을 유지하였다. 각 관측치는 점추정 진단이다.','표준화 출처 비중은 전체 완결 표본의 공통 출처 비중으로 고정하였다. 출처별 문헌의 질이나 수집 편향을 제거했다는 의미는 아니다.'],source);intro.insert_after(detail)
 for name in ['DIRECT_SOURCE_SENSITIVITY.csv','DIRECT_SOURCE_SENSITIVITY_COVERAGE.csv','DIRECT_SOURCE_STANDARDISATION.json']:
  shutil.copy2(P/name,A/name)
 shutil.copy2(O/'scripts/direct_source_sensitivity.py',A/'direct_source_sensitivity.py');shutil.copy2(O/'scripts/build_core_tables.py',A/'build_core_tables.py')
