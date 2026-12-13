@@ -1,0 +1,50 @@
+{
+  "policy_commons_observed_query_terms": [
+    "AI agent",
+    "AI governance",
+    "AI regulation",
+    "AI safety",
+    "agentic AI",
+    "algorithmic decision",
+    "artificial intelligence",
+    "automated decision-making",
+    "autonomous system",
+    "computational intelligence",
+    "computer vision",
+    "deep learning",
+    "expert system",
+    "facial recognition",
+    "foundation model",
+    "generative AI",
+    "intelligent system",
+    "knowledge-based system",
+    "large language model",
+    "machine learning",
+    "machine translation",
+    "multimodal model",
+    "natural language processing",
+    "neural network",
+    "pattern recognition",
+    "recommender system",
+    "reinforcement learning",
+    "robotics",
+    "speech recognition",
+    "transformer model"
+  ],
+  "policy_commons_multilingual_executed_config": {
+    "query": "인공지능 OR 人工智能 OR 人工知能 OR \"intelligence artificielle\" OR \"inteligencia artificial\" OR \"Künstliche Intelligenz\"",
+    "modules": [
+      "POCO_ALL",
+      "POCO_PCWL",
+      "POCO_POGO",
+      "POCO_POHE",
+      "POCO_PSPL"
+    ],
+    "years": [
+      1950,
+      2026
+    ],
+    "sort": "date_desc",
+    "artifact_type": "document:Document"
+  }
+}
