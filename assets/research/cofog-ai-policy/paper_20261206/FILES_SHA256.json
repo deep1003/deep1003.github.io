@@ -1,77 +1,426 @@
-{
-  "render_research_design.py": "a3a337f4e92d8e56966af2c182662af288ccd18b233b0f3d9b8980cf40035269",
-  "DIRECT_SOURCE_SENSITIVITY.csv": "5463b23598efa8ba45e384da5185bb161587ca19ecc2e92b69af478a6c1eaa83",
-  "legacy_sensitivity_all.csv": "6545ab05b416fe07432c3a291af3ac037561a15a558bba669983cf2505983494",
-  "TABLE1_FLOW_BY_SOURCE.csv": "4cfd56a56fa13f540acafbd9297e4d393f34dba1cedc7ba3ca3e499b108b1fda",
-  "coverage.csv": "8d9d86e567a9515374ef1f3ab41c6b6124840f6d0b9390f67deb3443839f49e9",
-  "MULTIPLICITY_FAMILY_DIRECT_P.csv": "83c029cacefdc0cdbfbc2642bbb932fd9471e2e2fd2dec0646ad473fc7eda0f2",
-  "TABLE1_SOURCE_COMPOSITION.csv": "427c5c09549d749b1fab8956d4557c9cb27a91831d5c356317fdaf53b2f72534",
-  "DIRECT_SOURCE_STANDARDISATION.json": "e8ef91c86304149b93d69faab8bb8e31b91cd12895f5e95a2036d279d887110d",
-  "arithmetic_checks.json": "ef01b1cea95d9ea1d0d851251a8a7e5582fe738a844f117c047b5023599b128f",
-  "BASIC_STATISTICS_COUNTRY_SIZE.csv": "875b14a4fa81419c8817f5ae7b94c328ecf985f639793502d739c5d46f4c3350",
-  "render_public.py": "4cf669e042b7497bd4dff084b90c13a2508449e3932e018bbcad34a3bf9f86da",
-  "profiles.csv": "19a62b3accf3dfb28d73658cee6048a31b2d5062f355cffc245c6c14a8feed27",
-  "COUNTRY_MEASUREMENTS_RECALCULATED.csv": "d7f229007086064ec897557e2103e49d66f95412e452df6785e04dc0c54af624",
-  "COUNTRY_SELECTION_EVIDENCE.json": "4a436f5dc46479d3f5543beab4c2dee3da6d38683906822db2054752c2eadf3c",
-  "BASIC_STATISTICS_DISPLAY.csv": "395743d214a8844c30a561b021fa3039d8fc6eda4b306815d5fc1b96ceb0425b",
-  "build_core_tables.py": "9d0ab2e665bc0b040b46b6c2957a57ce60d235d2240c6ac4160cd4bc6fded32e",
-  "balanced_results_n30.csv": "4d9cb19482dc2480e4f9d26f56ff73c1571695cb72b994f37d8197af2560491b",
-  "CATEGORY_CODEBOOK_FINAL.json": "794034d92246701524c54d813a72c1ef873db64afaf333210d30f6e0767bc242",
-  "WELFARE_DISTANCE_POINT_RECALCULATION.json": "c8415263a1032f94722ee87595d7b13a291d36bb5eb06a26b360b4780c385d40",
-  "project_analysis_scope.py": "f316de9b6f784d30816d222ee641dd8d94e0d483b91f7a77b93b002aac4df89b",
-  "country_metrics.csv": "d01b751e3061476e83f0657483459848ae40c8e6b131697c5c5dfe9011ae194e",
-  "PROMPT_ROUND1_FINAL.txt": "813cdc36a62cfb1fdd7a6c60fa59f9e1ffe1975147efb47ed13e48dfa53110a7",
-  "DIRECT_SOURCE_SENSITIVITY_COVERAGE.csv": "99e88092b9a111815b0ae70a6b6d7f9f03e7ba3773a2dc4d573d1df549a22867",
-  "BASIC_STATISTICS_VALIDATION.json": "d6aafe821fb8038d82e346a4d6a2e98786ba706ee54125894f71e24f7cc81db0",
-  "BEFORE_AFTER_KO.md": "fe6beaf62363a039a0fc55e09dfb75542f359a1a95d2454f2b79304899658fe9",
-  "build_exploratory_robustness_tables.py": "1e5f23c94da5de78674178bd7f291f07ee065620c0e8955baedbcede2e08e581",
-  "balanced_results_n30_all22.csv": "4d9cb19482dc2480e4f9d26f56ff73c1571695cb72b994f37d8197af2560491b",
-  "README_KO.md": "db0669e4381d79a6ebdf4f8899ecbc3d47421feae0734c48c177fa3714dcc7b3",
-  "disagreement_counts.csv": "bd0c6d60895914f3d41fd55e7c4dae54a1426b84377b862890c1b5560eb3cf3f",
-  "COUNTRY_WELFARE_PROFILES.csv": "f575922e756fc48f99170e3720936cc34663cc8aeb5f32b6dc8a8825bffbadfb",
-  "05_round1_gaps_reader_agreement.csv": "aeaeaf235d53eb0f6593d08cacd480c176d7f06b7f7e5023a7050c3aa801bf7b",
-  "robustness_results.csv": "16f5710e679cf4ce54813c32aa28e09b5b396811505fc0985345ed17ee38107b",
-  "PROMPT_ROUND2_FINAL.txt": "77366a5dbf60995bce23310af0a2a8f2818d407d76bf03f0bbcf9471f8cb35d3",
-  "PROCEDURE_KO.md": "42fd05ed9383cdc757af77c69e67e8b37f04727410c8a8f049aa73c100daf098",
-  "figure_manifest.json": "27dec16cd8af26adf63db8d641251ea8332f1c70d815d61130ca5a7664298b20",
-  "balanced_results_n30_bootstrap_all22.csv": "74df34fc1dd11479f52fdada7d722fd15745fef337df18e14d20a22fbd5bacf6",
-  "extension_comparisons.json": "903392f9bd2258ee8b50c5dd21777c604b6f729fdc8818a208545ccbfd7c9a00",
-  "PUBLIC_SCOPE_VALIDATION.json": "f776d6731fe13de204f21be5f66525651abf0df34880897759dc4f088313ac19",
-  "sample_counts.csv": "06cf0fddd30bf4262d33ec0b485f45ce6e65059af8a54bb1aa6b244476a5d719",
-  "nearest_rank_bootstrap.csv": "f7a5b78f406bdf34ffb2440101fdafd25e1d27086725813a7785141be0fdfb08",
-  "build_source_composition.py": "0c8216601b5a50de5b57e57cd90447684d53ba3c2f38f078810eaefe0b3574e0",
-  "welfare_similarity.csv": "03683b666bc0f9e216670f7b2c4c9ecd0a1dfd23d1e2cea00506365ea681ac0e",
-  "BASIC_STATISTICS_MEASURES.csv": "41a0e011c4e43c60abc16463acc1bed785ea3d7c34464dbba1cc5206131f0ac8",
-  "direct_source_sensitivity.py": "2725b16d8cb0882c1f433fae1086cadaddec7dda74efb4138b8b424a06640e9b",
-  "VALIDATION_REPORT_KO.md": "4cb2e6ba32ae85e3ba5e85a1a58774c4aab4ac762c6805f1b3393d0c8fc3ac41",
-  "07_round2_gaps_reader_agreement.csv": "6dc20b3aa5c3dac2b8cf873f41a7c21a7a7d30eb192aa0b5225665a7569aa2fd",
-  "input_hashes.json": "639d62bb4661a0ba13aa28e0321aa4bd1145eb36810d3fab0a335051a8a49837",
-  "environment.json": "41d154a083b28f73e1c1391075ff6e400e087f27b39f7f01ff83c6d082f9ec15",
-  "WELFARE_PROFILE_ALIGNMENT.json": "336b6035bf384e52a95ac4286d71ab3aebe8ebe72fd9d7fb0c7cf18ad0b11c4b",
-  "input_quality.csv": "7f52c56eda65e29faae088bbe03d86693f6aa762d1e18cd1830bd07e984f7f23",
-  "balanced_results.csv": "b6acf623fc546def29a3328989798985ce2943e9ed006843db975f0a0bc03229",
-  "main_results.csv": "0a02034ff2afd05454ce8b0cb9f8baeab54ac3d2c1afaa155e5392189674f30a",
-  "__pycache__/render_research_design.cpython-313.pyc": "cc880032489a3bee3e50b551fb662a47b9e088f4a563876191697ecba2f854a3",
-  "figures/06_welfare_similarity.svg": "a4363fdfa030c23185636d215c0b086a9fd9faec266da55f4c51a74df397cf11",
-  "figures/00_research_design.png": "4c0bf53b60b5adcead33dff57a82c1e513710e09c491621d4bdc06559d6c02b7",
-  "figures/00_research_design.pdf": "7141fb23cd7d6c4bf143fedef781821bf9324efc8c8a126fa75450aa07b6fe3a",
-  "figures/07_country_profiles.svg": "3208ec3563fddb569f916ec44cb97e6ac61f835dad27fa12314c2fc3467e0f7a",
-  "figures/07_country_profiles.png": "401cdf693d58a41aa095338eedff1fd4a3504993517b7be5aaa0e77fa17f7bbf",
-  "figures/07_country_profiles.pdf": "9a821fa7035afa20a9e165947d7b44b50789dcc8f89832d92ed0b1806c09dcc2",
-  "figures/06_welfare_similarity.pdf": "a430553048fc9cb34407620702d6cb53a2ce9f3403f83aed9815908c706d0c87",
-  "figures/00_research_design.svg": "ae498d20f5377e652f1a151d1c1f1a529566255e01aadcee15ae379b3fd595b4",
-  "figures/06_welfare_similarity.png": "bf63526a2f4c7b4917d4263a594fb97bfd7f202fdca3049b9b49f7494983badc",
-  "figures/01_function_gaps.pdf": "e047375d41e18d1c5b18cf0b02a1f9f04ba13fb1f123160b032c25e665461c40",
-  "figures/01_function_gaps.png": "0dc3a2eed770799a1540c88bc2e8010c3abfee9b9c7ccc40cb0b60c1dbfa6b25",
-  "figures/03_direct_attention.svg": "e2bae487719945a062e789557e15c5bf2115a86d271315e8b92252c3f3074556",
-  "figures/05_robustness.pdf": "9691cf58b2b54de6cdde270a33507f16cb26424e59c977fd81b110201f125642",
-  "figures/05_robustness.png": "cfa562eb82c599d9caa7182657cbf3ca5ab07e619b81a1e7b4fad6d2bad1b0cd",
-  "figures/04_balanced_sampling.svg": "43672a7f4d61b2efcaee53b898d3f58e648f49fce55a1db17a4cb9b709352d3b",
-  "figures/04_balanced_sampling.png": "86c81d620fcbf3f7221b93c5473b40d252b638b8646f56b5e67b8f14a840b887",
-  "figures/DISPLAY_GEOMETRY.json": "ecbfd63448cc1b10dc9b972fa11cce7dae043e7e9896512f1385d931deab2372",
-  "figures/05_robustness.svg": "14395e5b7b4d2dc57b6d75d21e9ad809d12c4ac46d0bdaf1edcab8316b6b4e85",
-  "figures/04_balanced_sampling.pdf": "d9fa4345c9cf9da89d807cd2ac2c15fbbd77ec614612a7e8f11d0aa7a161883a",
-  "figures/01_function_gaps.svg": "fb1e262f6564426372066554b8cd11ddeff5a58888d81669cbd98e513d5ff468",
-  "figures/03_direct_attention.png": "720c4fa767f305575f1dd31c1421ded62989b25a8f9b173e16b039b96d183a81",
-  "figures/03_direct_attention.pdf": "e84e5d69a8a70e0de65ae6329fde6fa834441d9f0ae50358df97032d1ad51add"
-}
+[
+  {
+    "file": "05_round1_gaps_reader_agreement.csv",
+    "sha256": "aeaeaf235d53eb0f6593d08cacd480c176d7f06b7f7e5023a7050c3aa801bf7b"
+  },
+  {
+    "file": "07_round2_gaps_reader_agreement.csv",
+    "sha256": "6dc20b3aa5c3dac2b8cf873f41a7c21a7a7d30eb192aa0b5225665a7569aa2fd"
+  },
+  {
+    "file": "BASIC_STATISTICS_COUNTRY_SIZE.csv",
+    "sha256": "875b14a4fa81419c8817f5ae7b94c328ecf985f639793502d739c5d46f4c3350"
+  },
+  {
+    "file": "BASIC_STATISTICS_DISPLAY.csv",
+    "sha256": "395743d214a8844c30a561b021fa3039d8fc6eda4b306815d5fc1b96ceb0425b"
+  },
+  {
+    "file": "BASIC_STATISTICS_MEASURES.csv",
+    "sha256": "41a0e011c4e43c60abc16463acc1bed785ea3d7c34464dbba1cc5206131f0ac8"
+  },
+  {
+    "file": "BASIC_STATISTICS_VALIDATION.json",
+    "sha256": "d6aafe821fb8038d82e346a4d6a2e98786ba706ee54125894f71e24f7cc81db0"
+  },
+  {
+    "file": "BEFORE_AFTER_KO.md",
+    "sha256": "fe6beaf62363a039a0fc55e09dfb75542f359a1a95d2454f2b79304899658fe9"
+  },
+  {
+    "file": "CATEGORY_CODEBOOK_FINAL.json",
+    "sha256": "794034d92246701524c54d813a72c1ef873db64afaf333210d30f6e0767bc242"
+  },
+  {
+    "file": "COUNTRY_MEASUREMENTS_RECALCULATED.csv",
+    "sha256": "d7f229007086064ec897557e2103e49d66f95412e452df6785e04dc0c54af624"
+  },
+  {
+    "file": "COUNTRY_SELECTION_EVIDENCE.json",
+    "sha256": "4a436f5dc46479d3f5543beab4c2dee3da6d38683906822db2054752c2eadf3c"
+  },
+  {
+    "file": "COUNTRY_WELFARE_PROFILES.csv",
+    "sha256": "f575922e756fc48f99170e3720936cc34663cc8aeb5f32b6dc8a8825bffbadfb"
+  },
+  {
+    "file": "DIRECT_SOURCE_SENSITIVITY.csv",
+    "sha256": "5463b23598efa8ba45e384da5185bb161587ca19ecc2e92b69af478a6c1eaa83"
+  },
+  {
+    "file": "DIRECT_SOURCE_SENSITIVITY_COVERAGE.csv",
+    "sha256": "99e88092b9a111815b0ae70a6b6d7f9f03e7ba3773a2dc4d573d1df549a22867"
+  },
+  {
+    "file": "DIRECT_SOURCE_STANDARDISATION.json",
+    "sha256": "e8ef91c86304149b93d69faab8bb8e31b91cd12895f5e95a2036d279d887110d"
+  },
+  {
+    "file": "MULTIPLICITY_FAMILY_DIRECT_P.csv",
+    "sha256": "83c029cacefdc0cdbfbc2642bbb932fd9471e2e2fd2dec0646ad473fc7eda0f2"
+  },
+  {
+    "file": "PROCEDURE_KO.md",
+    "sha256": "dec49d47b163b92d0902561c0f3fc9c1940c149ddfe67f2aeb81205834e2f937"
+  },
+  {
+    "file": "PROMPT_ROUND1_FINAL.txt",
+    "sha256": "813cdc36a62cfb1fdd7a6c60fa59f9e1ffe1975147efb47ed13e48dfa53110a7"
+  },
+  {
+    "file": "PROMPT_ROUND2_FINAL.txt",
+    "sha256": "77366a5dbf60995bce23310af0a2a8f2818d407d76bf03f0bbcf9471f8cb35d3"
+  },
+  {
+    "file": "PUBLIC_SCOPE_VALIDATION.json",
+    "sha256": "f776d6731fe13de204f21be5f66525651abf0df34880897759dc4f088313ac19"
+  },
+  {
+    "file": "README_KO.md",
+    "sha256": "db0669e4381d79a6ebdf4f8899ecbc3d47421feae0734c48c177fa3714dcc7b3"
+  },
+  {
+    "file": "TABLE1_FLOW_BY_SOURCE.csv",
+    "sha256": "4cfd56a56fa13f540acafbd9297e4d393f34dba1cedc7ba3ca3e499b108b1fda"
+  },
+  {
+    "file": "TABLE1_SOURCE_COMPOSITION.csv",
+    "sha256": "427c5c09549d749b1fab8956d4557c9cb27a91831d5c356317fdaf53b2f72534"
+  },
+  {
+    "file": "VALIDATION_REPORT_KO.md",
+    "sha256": "4cb2e6ba32ae85e3ba5e85a1a58774c4aab4ac762c6805f1b3393d0c8fc3ac41"
+  },
+  {
+    "file": "WELFARE_DISTANCE_POINT_RECALCULATION.json",
+    "sha256": "c8415263a1032f94722ee87595d7b13a291d36bb5eb06a26b360b4780c385d40"
+  },
+  {
+    "file": "WELFARE_PROFILE_ALIGNMENT.json",
+    "sha256": "336b6035bf384e52a95ac4286d71ab3aebe8ebe72fd9d7fb0c7cf18ad0b11c4b"
+  },
+  {
+    "file": "arithmetic_checks.json",
+    "sha256": "ef01b1cea95d9ea1d0d851251a8a7e5582fe738a844f117c047b5023599b128f"
+  },
+  {
+    "file": "balanced_results.csv",
+    "sha256": "b6acf623fc546def29a3328989798985ce2943e9ed006843db975f0a0bc03229"
+  },
+  {
+    "file": "balanced_results_n30.csv",
+    "sha256": "4d9cb19482dc2480e4f9d26f56ff73c1571695cb72b994f37d8197af2560491b"
+  },
+  {
+    "file": "balanced_results_n30_all22.csv",
+    "sha256": "4d9cb19482dc2480e4f9d26f56ff73c1571695cb72b994f37d8197af2560491b"
+  },
+  {
+    "file": "balanced_results_n30_bootstrap_all22.csv",
+    "sha256": "74df34fc1dd11479f52fdada7d722fd15745fef337df18e14d20a22fbd5bacf6"
+  },
+  {
+    "file": "build_core_tables.py",
+    "sha256": "9d0ab2e665bc0b040b46b6c2957a57ce60d235d2240c6ac4160cd4bc6fded32e"
+  },
+  {
+    "file": "build_exploratory_robustness_tables.py",
+    "sha256": "1e5f23c94da5de78674178bd7f291f07ee065620c0e8955baedbcede2e08e581"
+  },
+  {
+    "file": "build_source_composition.py",
+    "sha256": "0c8216601b5a50de5b57e57cd90447684d53ba3c2f38f078810eaefe0b3574e0"
+  },
+  {
+    "file": "code/render_annual_government.py",
+    "sha256": "79555f6369d1ed72bb8a4c31ef939ccb0e9a3807f600459fcec0984ea3b45695"
+  },
+  {
+    "file": "code/render_annual_government_welfare.py",
+    "sha256": "e5bae782eb915a20e0fff1f9526b10bd10aa46711623e499fd9836ed91b842f9"
+  },
+  {
+    "file": "code/render_annual_group_counts.py",
+    "sha256": "07492561a6129ece964588fe2d9c0e89e4607a320127035edfcc7a15153f22f7"
+  },
+  {
+    "file": "code/render_annual_welfare.py",
+    "sha256": "40d97ce7f473b8fb04ee0a0cd061612ce491bc0cfc60757d784527ebb85c93e0"
+  },
+  {
+    "file": "country_metrics.csv",
+    "sha256": "d01b751e3061476e83f0657483459848ae40c8e6b131697c5c5dfe9011ae194e"
+  },
+  {
+    "file": "coverage.csv",
+    "sha256": "8d9d86e567a9515374ef1f3ab41c6b6124840f6d0b9390f67deb3443839f49e9"
+  },
+  {
+    "file": "data/absolute_gaps_20261213.csv",
+    "sha256": "b07bb67fd679c29c62ca29e9f7d39896d09ba346cd2d0d4784b5d98c82d54755"
+  },
+  {
+    "file": "data/annual_country_counts_OECD38.csv",
+    "sha256": "54faf012feb39aa7f9a564490220d3457f3adb6364ea54946ac124f867865ddb"
+  },
+  {
+    "file": "data/annual_government/ANNUAL_LEVELS.csv",
+    "sha256": "1647d97f18c059cabc3cb221f1c8049633d9e3dc6f5c20b6eca3ddfb420c3959"
+  },
+  {
+    "file": "data/annual_government/COUNTRY_YEAR_COUNTS.csv",
+    "sha256": "76172f3fb5262a80a778eb75ed890086deea1fbaa0cdd1ffd67f433082db749d"
+  },
+  {
+    "file": "data/annual_government/GROUPS.json",
+    "sha256": "ff0098163b9590e4fa32bc6e1486b55fb9cc091eee06acd4083034d120a957c3"
+  },
+  {
+    "file": "data/annual_government_welfare/ANNUAL_WELFARE_COUNTS.csv",
+    "sha256": "e58e654372aeab13f9559a51dd4f456a72fee95141f552f4bec822b3cd90a4cc"
+  },
+  {
+    "file": "data/annual_government_welfare/COUNTRY_YEAR_COUNTS.csv",
+    "sha256": "bffea0ba95c275a4a8b7739ca21ca67a996de6b65c87a4004c8baced17a59cf7"
+  },
+  {
+    "file": "data/annual_government_welfare/GROUPS.json",
+    "sha256": "7d742295b50613b69b3c2cdab6dba6345846a94c4101339bbab80dc18206a538"
+  },
+  {
+    "file": "data/annual_group_means.csv",
+    "sha256": "fb4bbb299a018a0203524f4b14d75c7b14144910e87bf6cb170e7d6b1ba65927"
+  },
+  {
+    "file": "data/annual_group_membership.json",
+    "sha256": "ff0098163b9590e4fa32bc6e1486b55fb9cc091eee06acd4083034d120a957c3"
+  },
+  {
+    "file": "data/annual_reference22_CI.csv",
+    "sha256": "760b85b6238bdb7dc162e96d40dc6aab96ca3e7b83cc07f33ab65a1f07d6ecbb"
+  },
+  {
+    "file": "data/annual_welfare/ANNUAL_WELFARE_COUNTS.csv",
+    "sha256": "5a108399d46113455ff3e51e5c748f356e1a48338cfa7781d1afc9eced443b43"
+  },
+  {
+    "file": "data/annual_welfare/COUNTRY_YEAR_COUNTS.csv",
+    "sha256": "b355f072b6a18b754b57431d453b9a49525b5ab96a115c6e66afdd6fdd3fa9ca"
+  },
+  {
+    "file": "data/annual_welfare/GROUPS.json",
+    "sha256": "7d742295b50613b69b3c2cdab6dba6345846a94c4101339bbab80dc18206a538"
+  },
+  {
+    "file": "data/balanced_sampling_20261213.csv",
+    "sha256": "43eeec35e81fcfa220d80bb769ee9bbeb37b382a1e0e9ffb06fe3fdda56ec556"
+  },
+  {
+    "file": "direct_source_sensitivity.py",
+    "sha256": "2725b16d8cb0882c1f433fae1086cadaddec7dda74efb4138b8b424a06640e9b"
+  },
+  {
+    "file": "disagreement_counts.csv",
+    "sha256": "bd0c6d60895914f3d41fd55e7c4dae54a1426b84377b862890c1b5560eb3cf3f"
+  },
+  {
+    "file": "environment.json",
+    "sha256": "41d154a083b28f73e1c1391075ff6e400e087f27b39f7f01ff83c6d082f9ec15"
+  },
+  {
+    "file": "extension_comparisons.json",
+    "sha256": "903392f9bd2258ee8b50c5dd21777c604b6f729fdc8818a208545ccbfd7c9a00"
+  },
+  {
+    "file": "figure_manifest.json",
+    "sha256": "27dec16cd8af26adf63db8d641251ea8332f1c70d815d61130ca5a7664298b20"
+  },
+  {
+    "file": "figures/00_research_design.pdf",
+    "sha256": "7141fb23cd7d6c4bf143fedef781821bf9324efc8c8a126fa75450aa07b6fe3a"
+  },
+  {
+    "file": "figures/00_research_design.png",
+    "sha256": "4c0bf53b60b5adcead33dff57a82c1e513710e09c491621d4bdc06559d6c02b7"
+  },
+  {
+    "file": "figures/00_research_design.svg",
+    "sha256": "ae498d20f5377e652f1a151d1c1f1a529566255e01aadcee15ae379b3fd595b4"
+  },
+  {
+    "file": "figures/01_function_gaps.pdf",
+    "sha256": "e047375d41e18d1c5b18cf0b02a1f9f04ba13fb1f123160b032c25e665461c40"
+  },
+  {
+    "file": "figures/01_function_gaps.png",
+    "sha256": "0dc3a2eed770799a1540c88bc2e8010c3abfee9b9c7ccc40cb0b60c1dbfa6b25"
+  },
+  {
+    "file": "figures/01_function_gaps.svg",
+    "sha256": "fb1e262f6564426372066554b8cd11ddeff5a58888d81669cbd98e513d5ff468"
+  },
+  {
+    "file": "figures/03_direct_attention.pdf",
+    "sha256": "e84e5d69a8a70e0de65ae6329fde6fa834441d9f0ae50358df97032d1ad51add"
+  },
+  {
+    "file": "figures/03_direct_attention.png",
+    "sha256": "720c4fa767f305575f1dd31c1421ded62989b25a8f9b173e16b039b96d183a81"
+  },
+  {
+    "file": "figures/03_direct_attention.svg",
+    "sha256": "e2bae487719945a062e789557e15c5bf2115a86d271315e8b92252c3f3074556"
+  },
+  {
+    "file": "figures/04_balanced_sampling.pdf",
+    "sha256": "d9fa4345c9cf9da89d807cd2ac2c15fbbd77ec614612a7e8f11d0aa7a161883a"
+  },
+  {
+    "file": "figures/04_balanced_sampling.png",
+    "sha256": "86c81d620fcbf3f7221b93c5473b40d252b638b8646f56b5e67b8f14a840b887"
+  },
+  {
+    "file": "figures/04_balanced_sampling.svg",
+    "sha256": "43672a7f4d61b2efcaee53b898d3f58e648f49fce55a1db17a4cb9b709352d3b"
+  },
+  {
+    "file": "figures/05_robustness.pdf",
+    "sha256": "9691cf58b2b54de6cdde270a33507f16cb26424e59c977fd81b110201f125642"
+  },
+  {
+    "file": "figures/05_robustness.png",
+    "sha256": "cfa562eb82c599d9caa7182657cbf3ca5ab07e619b81a1e7b4fad6d2bad1b0cd"
+  },
+  {
+    "file": "figures/05_robustness.svg",
+    "sha256": "14395e5b7b4d2dc57b6d75d21e9ad809d12c4ac46d0bdaf1edcab8316b6b4e85"
+  },
+  {
+    "file": "figures/06_welfare_similarity.pdf",
+    "sha256": "a430553048fc9cb34407620702d6cb53a2ce9f3403f83aed9815908c706d0c87"
+  },
+  {
+    "file": "figures/06_welfare_similarity.png",
+    "sha256": "bf63526a2f4c7b4917d4263a594fb97bfd7f202fdca3049b9b49f7494983badc"
+  },
+  {
+    "file": "figures/06_welfare_similarity.svg",
+    "sha256": "a4363fdfa030c23185636d215c0b086a9fd9faec266da55f4c51a74df397cf11"
+  },
+  {
+    "file": "figures/07_country_profiles.pdf",
+    "sha256": "9a821fa7035afa20a9e165947d7b44b50789dcc8f89832d92ed0b1806c09dcc2"
+  },
+  {
+    "file": "figures/07_country_profiles.png",
+    "sha256": "401cdf693d58a41aa095338eedff1fd4a3504993517b7be5aaa0e77fa17f7bbf"
+  },
+  {
+    "file": "figures/07_country_profiles.svg",
+    "sha256": "3208ec3563fddb569f916ec44cb97e6ac61f835dad27fa12314c2fc3467e0f7a"
+  },
+  {
+    "file": "figures/DISPLAY_GEOMETRY.json",
+    "sha256": "ecbfd63448cc1b10dc9b972fa11cce7dae043e7e9896512f1385d931deab2372"
+  },
+  {
+    "file": "figures/annual_domain_counts_groups.pdf",
+    "sha256": "2d74c39cb79baa272adb549c1b051449b3ea8ae06109a901d9f3d66b9bfd0bba"
+  },
+  {
+    "file": "figures/annual_domain_counts_groups.png",
+    "sha256": "abb9621631c022718e781b2776f02f71857271e9bb857c32d4c4d355c1ac747b"
+  },
+  {
+    "file": "figures/annual_domain_counts_groups.svg",
+    "sha256": "0adf2cb323dde3aa45e2737a7c44ed35c7ce688bcfc308343ea7331f9c1b854b"
+  },
+  {
+    "file": "figures/annual_government_function_counts.pdf",
+    "sha256": "6439cb72425449f11b131ae06f29cb9d7210dc9f1cebf71cf67586b3f601237d"
+  },
+  {
+    "file": "figures/annual_government_function_counts.png",
+    "sha256": "32a74070f3297f9a6c15c0fa2666cb181c72fcd973d431b430d7124ede27d8ad"
+  },
+  {
+    "file": "figures/annual_government_function_counts.svg",
+    "sha256": "88c2f17a39d22fab10e9a1387804baf9b54f211d9f9b3b708e4d5e815fddd290"
+  },
+  {
+    "file": "figures/annual_government_welfare_counts.pdf",
+    "sha256": "67d5c9086688bf9788e53a2edbf6df80f28d60f32f73b4b74435ef2282f1ebc4"
+  },
+  {
+    "file": "figures/annual_government_welfare_counts.png",
+    "sha256": "2227d55cce8c0fa21f085113e0a7d08a00a94a706251c966f0492b0c6c42ea6b"
+  },
+  {
+    "file": "figures/annual_government_welfare_counts.svg",
+    "sha256": "7790a9847f58dcc9995027094f8f2082f4791d8fc890ea93953547be0fc29468"
+  },
+  {
+    "file": "figures/annual_welfare_group_counts.pdf",
+    "sha256": "a3c8179131b5ae71a5710f4f12c7526b4ad13eb437f22beffa1f2c05f66dc3c7"
+  },
+  {
+    "file": "figures/annual_welfare_group_counts.png",
+    "sha256": "413a07dc4dd76f294b7a8ab950482bfbaf54648522472e4a72739dbd8b60335a"
+  },
+  {
+    "file": "figures/annual_welfare_group_counts.svg",
+    "sha256": "2b5a5a8b2b74289e99d44119f3565c8e013c5f52442bf69696193e45750c7cde"
+  },
+  {
+    "file": "input_hashes.json",
+    "sha256": "639d62bb4661a0ba13aa28e0321aa4bd1145eb36810d3fab0a335051a8a49837"
+  },
+  {
+    "file": "input_quality.csv",
+    "sha256": "7f52c56eda65e29faae088bbe03d86693f6aa762d1e18cd1830bd07e984f7f23"
+  },
+  {
+    "file": "legacy_sensitivity_all.csv",
+    "sha256": "6545ab05b416fe07432c3a291af3ac037561a15a558bba669983cf2505983494"
+  },
+  {
+    "file": "main_results.csv",
+    "sha256": "0a02034ff2afd05454ce8b0cb9f8baeab54ac3d2c1afaa155e5392189674f30a"
+  },
+  {
+    "file": "nearest_rank_bootstrap.csv",
+    "sha256": "f7a5b78f406bdf34ffb2440101fdafd25e1d27086725813a7785141be0fdfb08"
+  },
+  {
+    "file": "profiles.csv",
+    "sha256": "19a62b3accf3dfb28d73658cee6048a31b2d5062f355cffc245c6c14a8feed27"
+  },
+  {
+    "file": "project_analysis_scope.py",
+    "sha256": "f316de9b6f784d30816d222ee641dd8d94e0d483b91f7a77b93b002aac4df89b"
+  },
+  {
+    "file": "render_public.py",
+    "sha256": "4cf669e042b7497bd4dff084b90c13a2508449e3932e018bbcad34a3bf9f86da"
+  },
+  {
+    "file": "render_research_design.py",
+    "sha256": "a3a337f4e92d8e56966af2c182662af288ccd18b233b0f3d9b8980cf40035269"
+  },
+  {
+    "file": "requirements_render.txt",
+    "sha256": "916e32e7e699e99b0ac71c49a0fd48bc794ea40bcdcbde0f3553c6d2ae56624a"
+  },
+  {
+    "file": "robustness_results.csv",
+    "sha256": "16f5710e679cf4ce54813c32aa28e09b5b396811505fc0985345ed17ee38107b"
+  },
+  {
+    "file": "sample_counts.csv",
+    "sha256": "06cf0fddd30bf4262d33ec0b485f45ce6e65059af8a54bb1aa6b244476a5d719"
+  },
+  {
+    "file": "welfare_similarity.csv",
+    "sha256": "03683b666bc0f9e216670f7b2c4c9ecd0a1dfd23d1e2cea00506365ea681ac0e"
+  }
+]
