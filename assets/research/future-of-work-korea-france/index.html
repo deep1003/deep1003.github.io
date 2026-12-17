@@ -17,6 +17,8 @@
 @media(max-width:500px){.wrap{width:calc(100% - 1.55rem)}.steps,.paired{grid-template-columns:1fr}.top .wrap{font-size:.9rem}.step{padding:.62rem .72rem}}
 @page{size:A4;margin:17mm 20mm 17mm}
 @media print{body{background:white;color:#171a1c;font:10.3pt/1.33 Georgia,"Times New Roman",serif}.wrap{width:100%}.top,.toc,.actions,.foot,.question .ko,.question .fr,.language-label{display:none}.hero{padding:0 0 8pt}.hero h1{font-size:25pt;max-width:none;margin-bottom:4pt}.hero .subtitle{font-size:14pt;margin-bottom:4pt}.byline,.eyebrow{font-size:9pt;margin-bottom:5pt}.layout{display:block;border:0;padding:0}.proposal{max-width:none}.proposal h2{font-size:15pt;margin-bottom:4pt}.proposal h3{font-size:10.3pt}.proposal p{margin-bottom:6pt}.proposal section+section{margin-top:10pt;padding-top:7pt}.question,.paired,.steps,.step,.case,.plan li{break-inside:avoid}.question{margin:6pt 0;padding:4pt 7pt}.steps{margin:5pt 0 0;grid-template-columns:repeat(3,minmax(0,1fr));gap:5pt}.step,.case{padding:5pt}.step span,.case p{font-size:9.5pt}.step small{font-size:8pt}.paired{margin:5pt 0;gap:5pt;grid-template-columns:repeat(2,minmax(0,1fr))}.proposal #cooperation{break-before:page;margin:0;padding:0;border:0}.sources{margin-top:3pt;font-size:9.5pt}.sources li{margin:2pt 0}.plan li{padding:1pt 0}a{color:#194e52;text-decoration:underline}}
+.translation{border:1px solid var(--line);border-radius:.3rem;background:var(--white);margin:.75rem 0;overflow:hidden}.translation summary{cursor:pointer;padding:.83rem .95rem;color:var(--teal);font-weight:700;overflow-wrap:anywhere}.translation summary span{margin-inline-start:.35rem;color:var(--muted);font-size:.86rem;font-weight:450}.translation summary:hover,.translation[open]>summary{background:var(--wash)}.translation summary:focus-visible{outline:2px solid var(--teal);outline-offset:-3px}.translation-body{padding:1rem clamp(.85rem,3vw,1.4rem);border-top:1px solid var(--line);overflow-wrap:anywhere}.translation-body[lang=ko],.translation[lang=ko] .translation-body{word-break:keep-all}.translation-title{font:1.45rem/1.25 Georgia,"Times New Roman",serif}.translation[lang=ko] .translation-title{font-family:inherit;font-weight:650}.translation-body h3{color:var(--teal);margin-top:1.1rem}.translation-list{margin:.6rem 0 .9rem;padding-inline-start:1.3rem}.translation-list li{margin:.33rem 0}
+@media print{#translations{display:none}}
 </style>
 </head>
 <body>
@@ -39,7 +41,7 @@
 <nav class="toc" aria-label="On this page">
   <p class="eyebrow">On this page</p>
   <a href="#question">Research question</a><a href="#evidence">Existing evidence</a><a href="#design">Research design</a>
-  <a href="#cooperation">Why Korea and France?</a><a href="#work-plan">Work plan</a><a href="#sources">Sources</a>
+  <a href="#cooperation">Why Korea and France?</a><a href="#work-plan">Work plan</a><a href="#sources">Sources</a><a href="#translations">Français / 한국어</a>
 </nav>
 <article class="proposal" aria-label="Research proposal">
 <section id="question">
@@ -93,6 +95,99 @@
     <li><a href="https://www.banque-france.fr/en/publications-and-statistics/publications/generative-ai-first-changes-labour-market-are-affecting-young-people">Generative AI: the first changes in the labour market are affecting young people</a> (Banque de France and LIFT, 2026).</li>
     <li><a href="https://www.ifo.de/en/cesifo/publications/2026/working-paper/task-expansion-generative-ai-experimental-evidence-middle-skilled">Task Expansion with Generative AI</a> (Brosch and colleagues, CESifo Working Paper 13045, 2026).</li>
   </ul>
+</section>
+<section id="translations" aria-labelledby="translations-heading">
+  <h2 id="translations-heading">Full proposal in French and Korean</h2>
+<details class="translation" lang="fr">
+  <summary>Français <span>Proposition de recherche intégrale</span></summary>
+  <div class="translation-body">
+    <p class="translation-title">L’avenir du travail en Corée et en France</p>
+    <p class="muted">Compétences des jeunes et parcours d’apprentissage à l’ère de l’IA · Youngsam Chun, PhD · UNIST · décembre 2026</p>
+
+    <h3>1. Question de recherche</h3>
+    <p>C’est souvent dans un premier emploi que l’on apprend à repérer des erreurs, à traiter des cas inhabituels et à justifier ses décisions. L’IA générative peut prendre en charge des tâches qui permettaient aux débutants de s’exercer. Avec un accompagnement, elle peut aussi leur donner accès à des tâches jusque-là confiées à des collègues plus expérimentés.</p>
+    <p><strong>À mesure que l’IA transforme le travail et l’apprentissage en situation de travail, quelles compétences les jeunes doivent-ils acquérir, et comment les employeurs et les acteurs locaux peuvent-ils repenser les dispositifs de formation et d’accompagnement pour aider les jeunes à développer ces compétences&nbsp;?</strong></p>
+
+    <h3>2. Ce que montrent les premiers travaux</h3>
+    <p>Mes travaux sur la <a href="../time-horizon-ai-exposure/" lang="en-GB">Time-Horizon AI Exposure (THAIE)</a> mesurent l’exposition potentielle à l’échelle des tâches. Les tendances de l’emploi varient selon l’âge et la spécification statistique. En France, les chercheurs de <a href="https://www.banque-france.fr/en/publications-and-statistics/publications/generative-ai-first-changes-labour-market-are-affecting-young-people">Banque de France et LIFT</a> ont observé, après la fin de 2022, une baisse plus marquée des embauches en contrat à durée indéterminée (CDI) des 21–29 ans dans les métiers les plus exposés. Aucun de ces résultats ne démontre que l’IA a causé une baisse de l’emploi. Une <a href="https://www.ifo.de/en/cesifo/publications/2026/working-paper/task-expansion-generative-ai-experimental-evidence-middle-skilled">expérience allemande auprès d’apprentis en informatique</a> montre que l’IA peut aider les débutants à accomplir des tâches plus difficiles. On ne sait pas encore si ce gain perdure sans l’outil.</p>
+
+    <h3>3. Méthode</h3>
+    <p><strong>Mesurer l’entrée dans la vie active.</strong> Dans chaque pays, comparer les tendances par âge et niveau d’exposition à l’IA avant et après la fin de 2022. Retenir les 21–29 ans lorsque les données isolent cette tranche, signaler les autres tranches utilisées et vérifier la robustesse aux tendances antérieures et aux choix de correspondance entre nomenclatures professionnelles. Analyser séparément les entrées dans l’assurance-emploi coréenne, les embauches françaises en CDI et les effectifs en emploi. Aucun de ces indicateurs ne permet d’identifier directement le tout premier emploi. La première analyse repose sur les résultats accessibles et les données agrégées publiées. Les <a href="../european-regions-ai-exposure/">travaux sur l’exposition à l’IA dans les régions européennes</a> orienteront le volet régional, sans accès préalable obligatoire aux microdonnées à diffusion restreinte.</p>
+    <p><strong>Cartographier les possibilités d’apprentissage dans deux familles de métiers comparables.</strong> Appliquer des définitions bilingues à des descriptions publiques de métiers, à des offres d’emploi et à des documents de formation. Pour chaque tâche de débutant, relever ce que l’IA change, quel retour sur le travail aide à acquérir la compétence pertinente et qui pourrait encadrer la pratique.</p>
+    <ul class="translation-list">
+      <li><strong>Occasions de pratique perdues.</strong> Si l’IA prépare les feuilles de calcul courantes, un analyste débutant peut avoir moins d’occasions de s’exercer à repérer des incohérences.</li>
+      <li><strong>Nouvelles occasions de pratique.</strong> Un tuteur peut lui demander de retrouver l’origine d’écarts plus difficiles à expliquer dans des rapports produits par l’IA.</li>
+    </ul>
+    <p>Une étude ultérieure pourrait vérifier si, après un délai, la personne sait repérer et expliquer seule un nouvel écart. Le séjour proposé servira à concevoir cette évaluation, sans prévoir de la réaliser. Un travail effectué plus rapidement avec l’IA ne suffit pas à établir un apprentissage durable.</p>
+
+    <h3>4. Pourquoi comparer la Corée et la France&nbsp;?</h3>
+    <p>Une même tâche de débutant peut être enseignée par une entreprise dans un pays et par un organisme de formation travaillant avec des employeurs dans l’autre. La comparaison permet de distinguer les occasions d’apprentissage qui dépendent d’institutions locales de celles qui pourraient être transposées. L’équipe coréenne apporte la mesure de l’exposition à l’échelle des tâches et l’analyse du marché du travail. La collaboration en France aiderait à interpréter les données d’embauche et à valider la comparaison des parcours de formation.</p>
+    <p>Le dispositif coréen <a href="https://www.hrdkorea.or.kr/1/1/2/4" lang="en-GB">Work–Learning Dual System</a> et le <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2918">contrat d’apprentissage français</a> offrent un point de départ. Comparer les conditions d’accès, le moment de l’entrée dans l’emploi, l’encadrement de la pratique et le maintien chez le même employeur après la formation. Les deux dispositifs remplissent des fonctions comparables, sans que leurs contrats ni leurs conditions d’accès soient équivalents. Avant de conclure, vérifier lesquels couvrent effectivement les métiers du projet pilote.</p>
+
+    <h3>5. Programme de travail et résultats attendus</h3>
+    <p>Le séjour de recherche proposé, d’une durée de dix semaines, porte sur une étude pilote réalisable à partir de sources publiques. Le programme <a href="https://kr.ambafrance-culture.org/evenement/sejours-scientifiques-de-haut-niveau-2027-un-programme-de-mobilite-scientifique-vers-la-france/">SSHN</a> de l’Ambassade de France constitue une piste de financement. L’accueil, les dates et le financement restent à confirmer.</p>
+    <ol class="translation-list">
+      <li><strong>Semaines 1–3 : harmoniser les mesures.</strong> Vérifier les indicateurs d’entrée dans la vie active et choisir deux familles de métiers pour lesquelles des données existent dans les deux pays.</li>
+      <li><strong>Semaines 4–6 : comparer les parcours d’apprentissage.</strong> Recenser les tâches de débutants, le tutorat et l’appui des employeurs, ainsi que les formations proposées localement.</li>
+      <li><strong>Semaines 7–10 : vérifier et restituer.</strong> Tester la robustesse, documenter ce qui peut être comparé et rédiger le document de travail ainsi qu’une note de synthèse.</li>
+    </ol>
+    <p><strong>Livrables.</strong> Des comparaisons reproductibles sur l’entrée dans la vie active, accompagnées d’une note bilingue sur les mesures et leurs limites ; une cartographie des tâches de débutants, des compétences et des parcours de formation à destination des employeurs et des organismes de formation locaux ; enfin, un document de travail comparatif et un protocole pour vérifier ultérieurement la rétention des compétences.</p>
+    <p>L’<a href="https://www.aom.org/event/careers-division-car-call-for-submissions-scholarly-program/" lang="en-GB">Academy of Management Careers Division</a> est la première cible de présentation. Une éventuelle soumission s’appuierait sur les données disponibles avant la date limite. Les résultats comparatifs prévus dans le cadre du séjour sont indépendants de la sélection par la conférence.</p>
+
+    <h3>Sources et travaux antérieurs</h3>
+    <ul class="translation-list">
+      <li><a href="https://deep1003.github.io/assets/research/time-horizon-ai-exposure/" lang="en-GB">Time-Horizon AI Exposure: A Task-Based Measure with Evidence from Korea’s Labor Market</a> (Chun, 2026 ; <span lang="en-GB">KOSIME Outstanding Paper Award, General Division</span>).</li>
+      <li><a href="https://deep1003.github.io/assets/research/european-regions-ai-exposure/" lang="en-GB">European regional AI exposure research</a> et <a href="https://heclift.github.io/website/ai-trackers/metiers-exposes/index.html" lang="en-GB">public French occupational exposure and hiring tracker</a>.</li>
+      <li><a href="https://www.banque-france.fr/en/publications-and-statistics/publications/generative-ai-first-changes-labour-market-are-affecting-young-people" lang="en-GB">Generative AI: the first changes in the labour market are affecting young people</a> (Banque de France et LIFT, 2026).</li>
+      <li><a href="https://www.ifo.de/en/cesifo/publications/2026/working-paper/task-expansion-generative-ai-experimental-evidence-middle-skilled" lang="en-GB">Task Expansion with Generative AI</a> (Brosch et al., <span lang="en-GB">CESifo Working Paper 13045</span>, 2026).</li>
+    </ul>
+  </div>
+</details>
+<details class="translation" lang="ko">
+  <summary>한국어 <span>연구제안서 전문</span></summary>
+  <div class="translation-body">
+    <p class="translation-title">일의 미래: 한국과 프랑스</p>
+    <p class="muted">AI 시대 청년 역량과 학습 경로 · 천영삼 박사 · UNIST · 2026년 12월</p>
+
+    <h3>1. 연구 질문</h3>
+    <p>첫 일자리는 많은 사람이 오류를 찾아내고, 예외에 대처하고, 판단의 근거를 설명하는 법을 배우는 곳이다. 생성형 AI가 초급 과업을 대신하면 신입이 직접 해보며 익힐 기회가 줄어들 수 있다. 반대로 지도와 피드백이 있다면 신입도 예전에는 경력자에게 맡겼던 어려운 과업을 경험할 수 있다.</p>
+    <p><strong>AI가 일과 일터에서 배우는 방식을 바꿀 때, 청년은 어떤 역량을 길러야 하며 기업과 지역사회는 그 역량을 기를 수 있도록 교육·훈련과 지원 체계를 어떻게 바꿔야 하는가?</strong></p>
+
+    <h3>2. 지금까지 확인한 근거</h3>
+    <p>천영삼의 <a href="../time-horizon-ai-exposure/" lang="en-GB">Time-Horizon AI Exposure (THAIE)</a> 연구는 과업 단위에서 잠재적 AI 노출도를 측정했다. 고용 추이는 연령대와 분석 모형에 따라 달랐다. 프랑스에서는 <a href="https://www.banque-france.fr/en/publications-and-statistics/publications/generative-ai-first-changes-labour-market-are-affecting-young-people">Banque de France와 LIFT</a>가 2022년 말 이후 AI 노출도가 높은 직종에서 21–29세의 무기계약(CDI) 신규 채용이 더 크게 줄었다고 보고했다. 두 결과 모두 AI가 고용 감소를 일으켰다는 인과적 증거는 아니다. 한편 <a href="https://www.ifo.de/en/cesifo/publications/2026/working-paper/task-expansion-generative-ai-experimental-evidence-middle-skilled">독일 IT 도제훈련생을 대상으로 한 실험</a>에서는 AI를 사용한 초급 인력이 더 어려운 과업을 수행할 수 있었다. 도구 없이도 그 성과가 유지되는지는 확인되지 않았다.</p>
+
+    <h3>3. 연구 설계</h3>
+    <p><strong>경력 진입을 측정한다.</strong> 두 나라에서 각각 2022년 말 전후의 연령대별·노출도별 추이를 비교한다. 자료가 허용하면 21–29세를 사용하고, 다른 연령 구간은 명시한다. 사전 추세와 직업분류 매핑을 바꿨을 때 결과가 유지되는지 확인한다. 한국의 고용보험 취득, 프랑스의 무기계약 신규 채용, 재직자 수는 별개 지표로 본다. 어느 것도 생애 첫 취업을 직접 식별하지 못한다. 우선 확보한 근거와 공개 집계자료를 활용한다. 지역 분석은 <a href="../european-regions-ai-exposure/">유럽 지역별 AI 노출 연구</a>에서 출발하되, 접근이 제한된 마이크로데이터를 전제로 하지 않는다.</p>
+    <p><strong>비교 가능한 두 직무군의 학습 기회를 파악한다.</strong> 공개 직업 설명, 채용 공고, 훈련 자료에 양국 공통 정의를 적용한다. 초급 과업마다 AI 도입 시 무엇이 달라지는지, 어떤 피드백이 해당 역량을 키우는지, 누가 지도하며 실습을 제공할 수 있는지 기록한다.</p>
+    <ul class="translation-list">
+      <li><strong>줄어드는 실습.</strong> AI가 일상적인 스프레드시트 작업을 대신하면 신입 분석가가 수치 불일치를 반복해서 찾아볼 기회가 줄어들 수 있다.</li>
+      <li><strong>새로 생기는 실습.</strong> 멘토와 함께 AI가 작성한 보고서에서 더 복잡한 불일치를 찾아내고 그 원인을 설명하는 과업을 해볼 수 있다.</li>
+    </ul>
+    <p>후속 연구에서는 일정 시간이 지난 뒤 AI 없이 새로운 불일치를 찾아 설명할 수 있는지 검증할 수 있다. 이번 방문에서는 그 평가를 설계하되 실행까지 약속하지 않는다. AI를 사용해 빨리 일하는 것과 역량이 오래 남는 것은 구분한다.</p>
+
+    <h3>4. 왜 한국과 프랑스인가?</h3>
+    <p>같은 초급 과업을 한 나라에서는 기업이 가르치고, 다른 나라에서는 기업과 협력하는 훈련기관이 맡을 수 있다. 두 나라를 비교하면 어떤 학습 기회가 현지 제도에 의존하고 어떤 방식이 다른 나라에도 적용될 수 있는지 구분할 수 있다. 한국 측은 과업별 AI 노출 측정과 노동시장 분석을 맡고, 프랑스와의 협력은 채용 지표의 해석과 훈련 경로 비교의 타당성을 높이는 데 기여할 수 있다.</p>
+    <p>비교의 출발점으로 <a href="https://www.hrdkorea.or.kr/1/1/2/4">한국 일학습병행</a>(<span lang="en-GB">Work–Learning Dual System</span>)과 <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F2918">프랑스 도제계약</a>을 본다. 누가 참여할 수 있는지, 고용관계가 언제 시작되는지, 누가 실습을 지도하는지, 훈련 후에도 같은 기업에서 일하는지를 비교한다. 두 제도는 기능상 비교할 수 있지만 계약과 참여 자격이 같지는 않다. 결론을 내리기 전에 각 제도가 비교 대상 직무군을 실제로 포괄하는지 확인한다.</p>
+
+    <h3>5. 연구 일정과 산출물</h3>
+    <p>10주간의 연구 방문은 공개 자료로 수행할 수 있는 시범연구에 집중한다. 주한 프랑스대사관의 <a href="https://kr.ambafrance-culture.org/evenement/sejours-scientifiques-de-haut-niveau-2027-un-programme-de-mobilite-scientifique-vers-la-france/">SSHN</a> 펠로십은 검토 중인 재원이다. 호스트, 방문 일정, 지원 여부는 확정되지 않았다.</p>
+    <ol class="translation-list">
+      <li><strong>1–3주차: 측정 기준 정리.</strong> 경력 진입 지표를 검토하고 두 나라 모두에서 근거를 확보할 수 있는 직무군 두 개를 고른다.</li>
+      <li><strong>4–6주차: 학습 경로 비교.</strong> 초급 과업, 기업 내 지도와 지원, 지역 훈련기관의 프로그램을 파악한다.</li>
+      <li><strong>7–10주차: 검증과 결과 정리.</strong> 분석의 강건성을 확인하고 비교의 범위와 한계를 명시한 뒤 워킹페이퍼 및 요약 자료를 작성한다.</li>
+    </ol>
+    <p><strong>산출물.</strong> 재현 가능한 경력 진입 비교 결과와 지표·자료 한계를 설명하는 한불 병기 해설서; 기업과 지역 훈련기관을 위한 초급 과업·역량·학습 경로 지도; 한불 비교 워킹페이퍼와 역량 유지 여부를 확인하는 후속 연구 설계.</p>
+    <p>첫 발표 목표는 <a href="https://www.aom.org/event/careers-division-car-call-for-submissions-scholarly-program/" lang="en-GB">Academy of Management Careers Division</a>이다. 투고한다면 제출 기한까지 확보한 근거만 사용한다. 방문 연구의 한불 비교 산출물은 학회 채택과 별개로 추진한다.</p>
+
+    <h3>출처와 선행 연구</h3>
+    <ul class="translation-list">
+      <li><a href="https://deep1003.github.io/assets/research/time-horizon-ai-exposure/" lang="en-GB">Time-Horizon AI Exposure: A Task-Based Measure with Evidence from Korea’s Labor Market</a> (Chun, 2026; <span lang="en-GB">KOSIME Outstanding Paper Award, General Division</span>).</li>
+      <li><a href="https://deep1003.github.io/assets/research/european-regions-ai-exposure/" lang="en-GB">European regional AI exposure research</a>와 <a href="https://heclift.github.io/website/ai-trackers/metiers-exposes/index.html" lang="en-GB">public French occupational exposure and hiring tracker</a>.</li>
+      <li><a href="https://www.banque-france.fr/en/publications-and-statistics/publications/generative-ai-first-changes-labour-market-are-affecting-young-people" lang="en-GB">Generative AI: the first changes in the labour market are affecting young people</a> (Banque de France and LIFT, 2026).</li>
+      <li><a href="https://www.ifo.de/en/cesifo/publications/2026/working-paper/task-expansion-generative-ai-experimental-evidence-middle-skilled" lang="en-GB">Task Expansion with Generative AI</a> (Brosch et al., <span lang="en-GB">CESifo Working Paper 13045</span>, 2026).</li>
+    </ul>
+  </div>
+</details>
 </section>
 </article>
 </div>
