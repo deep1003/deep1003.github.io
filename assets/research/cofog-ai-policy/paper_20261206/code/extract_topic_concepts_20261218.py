@@ -7,7 +7,7 @@ SRC='/Users/deep1003/cofog_main_v24_20261218/source_run_41_r2'
 k=pd.read_parquet(f'{SRC}/06_round2_mapping/KOREA_MAPPING_LONG.parquet')
 r=pd.read_parquet(f'{SRC}/01_input_registry/SOURCE_ROW_REGISTRY.parquet',columns=['source_row_index','country','title','abstract'])
 r=r[r.country=='KOR']
-pos=k[(k.weight>0)&k.category_id.isin(['K01','K02','K03'])][['source_row_index','period','category_id','weight']]
+pos=k[(k.weight>0)&k.category_id.isin(['K01','K02','K03','K04','K05','K06'])][['source_row_index','period','category_id','weight']]
 m=pos.merge(r,on='source_row_index')
 kiwi=Kiwi()
 STOP=set(open(sys.argv[1],encoding='utf-8').read().split())

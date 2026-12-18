@@ -20,8 +20,8 @@ T=T[~T.term.isin(PSTOP)]
 JOIN={'개인 정보':'개인정보','개인 정보 보호':'개인정보 보호','개인 정보 침해':'개인정보 침해','식품 의약품':'식품의약품','의료 기기':'의료기기','사회 안전망':'사회안전망','노동 시장':'노동시장','사회 보장':'사회보장','고용 서비스':'고용서비스','직업 훈련':'직업훈련','교육 훈련':'교육훈련','건강 보험':'건강보험','인력 양성':'인력 양성','한국판 뉴딜':'한국판 뉴딜','마이 데이터':'마이데이터','자율 주행':'자율주행','복지 사각지대':'복지 사각지대','사이버 보안':'사이버보안','만성 질환':'만성질환','신약 개발':'신약 개발','보건 의료':'보건의료','보건 복지':'보건복지','사회 복지':'사회복지','인권 침해':'인권 침해'}
 def label(t): return JOIN.get(t,t)
 NPH=26; NUNI=8
-def pick(w,p,dcol):
-    c=w[w[dcol]>=3].sort_values(p,ascending=False)
+def pick(w,p,dcol,mind=3):
+    c=w[w[dcol]>=mind].sort_values(p,ascending=False)
     ph=[]
     for t,x in c[c.n_words>=2].iterrows():
         # drop a phrase nested in / containing an already chosen one unless clearly distinct
@@ -57,14 +57,15 @@ def layout(ax,fig,items,W=10,H=6.4):
         res.append((term,ok))
     return res
 rows=[]
-for k in ['K03','K01','K02']:
+for k in ['K03','K05','K01','K06','K04','K02']:
     g=T[T.category==k].copy(); g['share']=g.score/g.n_docs_period
     n=g.groupby('period').n_docs_period.first(); n1,n2=int(n.P1),int(n.P2)
     w=g.pivot_table(index='term',columns='period',values='share',fill_value=0)
     dc=g.pivot_table(index='term',columns='period',values='docs',fill_value=0)
     w['d1']=dc.P1; w['d2']=dc.P2; w['z']=logodds(w)
     w['n_words']=w.index.str.count(' ')+1
-    sel={'P1':pick(w,'P1','d1'),'P2':pick(w,'P2','d2')}
+    md=2 if n1<30 else 3  # housing (K06): 10 and 20 docs
+    sel={'P1':pick(w,'P1','d1',md),'P2':pick(w,'P2','d2',md)}
     mx=max(sel['P1'].P1.max(),sel['P2'].P2.max())
     fig,axs=plt.subplots(1,2,figsize=(15,7.6),dpi=200)
     for ax,p,col,lab,nn in [(axs[0],'P1',BLUE,'전기(2019~2022년)',n1),(axs[1],'P2',RED,'후기(2023~2026년)',n2)]:
