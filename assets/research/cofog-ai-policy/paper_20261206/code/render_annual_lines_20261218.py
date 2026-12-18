@@ -1,0 +1,74 @@
+"""Figure 2 (total AI policy documents) and figure 5 (six social policy domains), 2026-12-18 user request.
+Lines: Korea, 22-country mean (+95% band), G20 mean (in-sample members excl. Korea), Liberal regime mean (6 countries),
+individual comparison countries including the USA. The y axis is capped from the non-USA series; USA values above the cap
+are clipped and marked at the top edge with their values. No EU, OECD or G7 lines. Public aggregates only."""
+from pathlib import Path
+import json,numpy as np,pandas as pd,matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+from matplotlib import ticker
+from matplotlib.lines import Line2D
+from matplotlib.patches import Patch
+P=Path(__file__).resolve().parents[1];R=P.parent
+plt.rcParams.update({'font.family':'AppleGothic','axes.unicode_minus':False,'font.size':11,'axes.titlesize':14,'axes.spines.top':False,'axes.spines.right':False,'axes.edgecolor':'#555555','pdf.fonttype':42,'svg.fonttype':'none','svg.hashsalt':'cofog-annual-lines-20261218','savefig.facecolor':'white'})
+C={'korea':'#bd4448','ref':'#444444','g20':'#5b8fc7','lib':'#2e8b57','usa':'#8c8c8c','country':'#c8c8c8'}
+years=list(range(2019,2027));K=[f'K{i:02}' for i in range(1,7)];KL=['사회보장','보건','고용','돌봄','교육','주택']
+cp=pd.read_csv(R/'annual_20261213'/'COUNTRY_YEAR_AGGREGATES.csv').set_index(['country','year'])
+ref22=json.loads((P/'data'/'annual_group_membership.json').read_text())['reference22']
+LIB=json.loads((P/'data'/'annual_welfare'/'GROUPS.json').read_text())['Liberal']
+G20_ALL=['ARG','AUS','BRA','CAN','CHN','FRA','DEU','IND','IDN','ITA','JPN','KOR','MEX','RUS','SAU','ZAF','TUR','GBR','USA']
+G20=sorted(set(G20_ALL)&set(ref22))
+assert len(ref22)==22 and G20==['AUS','CAN','DEU','FRA','GBR','ITA','JPN','USA'] and LIB==['AUS','CAN','GBR','IRL','NZL','USA']
+tot=pd.read_csv(R/'annual_20261213'/'ANNUAL_TOTAL_COUNTS.csv');lev=pd.read_csv(R/'annual_20261213'/'ANNUAL_LEVELS.csv')
+def series(col,members):return np.array([cp.loc[[(c,y) for c in members],col].mean() for y in years])
+def ser1(col,c):return np.array([cp.loc[(c,y),col] for y in years],float)
+out=[]
+def panel(ax,col,kr,mean,lo,hi,label_fs):
+ ax.axvspan(2025.5,2026.3,color='#f2f2f2',zorder=0);ax.axvline(2022.5,color='#999999',ls=':',lw=.8,zorder=0)
+ others=[c for c in ref22 if c!='USA']
+ for c in others:ax.plot(years,ser1(col,c),color=C['country'],alpha=.45,lw=.7,zorder=1)
+ g20=series(col,G20);lib=series(col,LIB);usa=ser1(col,'USA')
+ top=max(np.max(kr),np.max(hi),g20.max(),lib.max(),max(ser1(col,c).max() for c in others))*1.15
+ ax.fill_between(years,lo,hi,color=C['ref'],alpha=.13,lw=0,zorder=3)
+ ax.plot(years,np.minimum(usa,top*1.5),color=C['usa'],lw=1.1,ls='-',zorder=2,clip_on=True)
+ for y,v in zip(years,usa):
+  if v>top:
+   ax.plot(y,top,marker='^',color=C['usa'],ms=5,clip_on=False,zorder=7)
+   ax.annotate(f'{v:,.0f}',(y,top),xytext=(0,5),textcoords='offset points',ha='center',fontsize=label_fs,color='#666666',annotation_clip=False)
+ ax.plot(years,lib,color=C['lib'],lw=1.6,ls='--',zorder=4)
+ ax.plot(years,g20,color=C['g20'],lw=1.6,zorder=4)
+ ax.plot(years,mean,color=C['ref'],lw=1.8,marker='s',ms=3.5,zorder=5)
+ ax.plot(years,kr,color=C['korea'],lw=2,marker='o',ms=4,zorder=6)
+ ax.set_ylim(0,top);ax.set_xlim(2018.7,2026.45);ax.set_xticks(years);ax.grid(axis='y',color='#e3e3e3',lw=.5);ax.set_axisbelow(True)
+ ax.yaxis.set_major_formatter(ticker.StrMethodFormatter('{x:,.0f}'))
+ out.append(dict(series=col,**{f'{y}':None for y in []}))
+ return g20,lib,usa
+def handles():
+ return [Line2D([],[],color=C['korea'],marker='o',lw=2,label='한국'),Line2D([],[],color=C['ref'],marker='s',lw=1.8,label='22개 비교국 평균'),Patch(facecolor=C['ref'],alpha=.13,label='22개국 평균의 95% 신뢰구간'),Line2D([],[],color=C['g20'],lw=1.6,label='G20 평균(표본 내 8개국)'),Line2D([],[],color=C['lib'],ls='--',lw=1.6,label='자유주의형 평균(6개국)'),Line2D([],[],color=C['usa'],lw=1.1,label='미국(▲ 축 위로 잘린 값)'),Line2D([],[],color=C['country'],alpha=.7,lw=.7,label='개별 비교국')]
+NOTE1='평균은 국가 동일 가중. G20은 표본 내 회원국 8개국(호주·캐나다·독일·프랑스·영국·이탈리아·일본·미국), 자유주의형은 호주·캐나다·영국·아일랜드·뉴질랜드·미국.'
+NOTE2='세로축은 미국을 뺀 선의 최댓값에 맞춤. 미국이 그 위로 넘는 연도는 상단 ▲와 실제 값으로 표시. 띠는 22개국 평균의 보정 전 95% 군집 부트스트랩 구간. 2026년은 부분연도.'
+rows=[]
+# Figure 2
+fig,ax=plt.subplots(figsize=(11,6.2));fig.subplots_adjust(top=.80,bottom=.25,left=.09,right=.98)
+g20,lib,usa=panel(ax,'documents',tot.korea_documents.values,tot.reference_mean_documents.values,tot.reference_ci_low.values,tot.reference_ci_high.values,8.5)
+for y,v in zip(years,tot.korea_documents):ax.annotate(f'{v:,}',(y,v),xytext=(0,8),textcoords='offset points',ha='center',fontsize=9,color=C['korea'])
+ax.set_xlabel('연도');ax.set_ylabel('전체 AI 정책 문헌 수(건)')
+fig.legend(handles=handles(),loc='upper center',bbox_to_anchor=(.53,.985),ncol=4,frameon=False,fontsize=9.2,handlelength=2.2,columnspacing=1.3,labelspacing=.9)
+fig.text(.09,.09,NOTE1,fontsize=8.6,color='#555555');fig.text(.09,.045,NOTE2,fontsize=8.6,color='#555555')
+for ext in ['png','pdf','svg']:fig.savefig(R/'annual_20261213'/'figures'/f'annual_total_counts.{ext}',dpi=230)
+plt.close(fig)
+rows+= [dict(figure='2',series='documents',year=y,korea=k,mean22=m,g20=a,liberal=b,usa=u) for y,k,m,a,b,u in zip(years,tot.korea_documents,tot.reference_mean_documents,g20,lib,usa)]
+# Figure 5
+fig,axs=plt.subplots(3,2,figsize=(11.5,11.8),sharex=True);fig.subplots_adjust(top=.85,bottom=.12,left=.08,right=.97,wspace=.2,hspace=.48)
+for j,ax in enumerate(axs.flat):
+ k=K[j];q=lev[lev.category.eq(k)].sort_values('year')
+ g20,lib,usa=panel(ax,f'{k}_count',q.korea_count.values,q.reference_mean_count.values,q.count_lo.values,q.count_hi.values,7.5)
+ ax.set_title(f'{k} {KL[j]}',loc='left',pad=14);ax.tick_params(labelbottom=True,labelsize=9);ax.set_ylabel('문헌 수(건)');ax.yaxis.set_major_locator(ticker.MaxNLocator(nbins=5,integer=True))
+ rows+= [dict(figure='5',series=k,year=y,korea=a,mean22=b,g20=c,liberal=d,usa=e) for y,a,b,c,d,e in zip(years,q.korea_count,q.reference_mean_count,g20,lib,usa)]
+fig.legend(handles=handles(),loc='upper center',bbox_to_anchor=(.53,.99),ncol=4,frameon=False,fontsize=9.2,handlelength=2.2,columnspacing=1.3,labelspacing=.9)
+fig.text(.08,.06,'연결 가중치가 0보다 큰 문헌을 분야별 1건으로 집계. 분야별 세로축 범위가 다름. '+NOTE1[:NOTE1.index('G20')],fontsize=8.6,color='#555555')
+fig.text(.08,.04,NOTE1[NOTE1.index('G20'):],fontsize=8.6,color='#555555');fig.text(.08,.02,NOTE2,fontsize=8.6,color='#555555')
+for ext in ['png','pdf','svg']:fig.savefig(P/'figures'/f'annual_domain_counts_groups.{ext}',dpi=230)
+plt.close(fig)
+pd.DataFrame(rows).to_csv(P/'data'/'annual_lines_20261218.csv',index=False)
+print(pd.DataFrame(rows).query("figure=='2'").round(1).to_string(index=False))
