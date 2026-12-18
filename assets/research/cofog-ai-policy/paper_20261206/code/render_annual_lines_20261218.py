@@ -48,13 +48,29 @@ def handles():
 NOTE1='평균은 국가 동일 가중. G20은 표본 내 회원국 8개국(호주·캐나다·독일·프랑스·영국·이탈리아·일본·미국), 자유주의형은 호주·캐나다·영국·아일랜드·뉴질랜드·미국.'
 NOTE2='세로축은 미국을 뺀 선의 최댓값에 맞춤. 미국이 그 위로 넘는 연도는 상단 ▲와 실제 값으로 표시. 띠는 22개국 평균의 보정 전 95% 군집 부트스트랩 구간. 2026년은 부분연도.'
 rows=[]
-# Figure 2
-fig,ax=plt.subplots(figsize=(11,6.2));fig.subplots_adjust(top=.80,bottom=.25,left=.09,right=.98)
+# Figure 2: broken y axis. Lower panel (80% of height) keeps the common scale; upper panel (20%) shows the USA line.
+fig=plt.figure(figsize=(11,6.6));gs=fig.add_gridspec(2,1,height_ratios=[1,4],hspace=.06);fig.subplots_adjust(top=.80,bottom=.24,left=.09,right=.98)
+axu=fig.add_subplot(gs[0]);ax=fig.add_subplot(gs[1],sharex=axu)
 g20,lib,usa=panel(ax,'documents',tot.korea_documents.values,tot.reference_mean_documents.values,tot.reference_ci_low.values,tot.reference_ci_high.values,8.5)
+for ln in list(ax.texts):ln.remove()
+for ln in [l for l in ax.lines if l.get_marker()=='^']:ln.remove()
+top=ax.get_ylim()[1]
+axu.axvspan(2025.5,2026.3,color='#f2f2f2',zorder=0);axu.axvline(2022.5,color='#999999',ls=':',lw=.8,zorder=0)
+axu.plot(years,usa,color=C['usa'],lw=1.4,marker='o',ms=3,zorder=3)
+for y,v in zip(years,usa):axu.annotate(f'{v:,.0f}',(y,v),xytext=(0,6),textcoords='offset points',ha='center',fontsize=8.5,color='#555555')
+lo_u=np.floor(usa.min()*0.8/500)*500;axu.set_ylim(lo_u,usa.max()*1.18);axu.yaxis.set_major_locator(ticker.MaxNLocator(nbins=2,integer=True));axu.yaxis.set_major_formatter(ticker.StrMethodFormatter('{x:,.0f}'))
+axu.spines['bottom'].set_visible(False);axu.tick_params(axis='x',bottom=False,labelbottom=False);axu.grid(axis='y',color='#e3e3e3',lw=.5)
+axu.text(2018.75,usa.max()*1.12,'미국',fontsize=9.5,color='#555555',va='center')
+d=.006
+for yy,axx in [(0,axu),(1,ax)]:
+ kw=dict(transform=axx.transAxes,color='#555555',clip_on=False,lw=1)
+ y0=0 if axx is axu else 1
+ axx.plot((-d,+d),(y0-d*4,y0+d*4),**kw)
+ax.set_xlabel('연도');ax.set_ylabel('전체 AI 정책 문헌 수(건)');ax.yaxis.set_label_coords(-.065,.6)
 for y,v in zip(years,tot.korea_documents):ax.annotate(f'{v:,}',(y,v),xytext=(0,8),textcoords='offset points',ha='center',fontsize=9,color=C['korea'])
-ax.set_xlabel('연도');ax.set_ylabel('전체 AI 정책 문헌 수(건)')
-fig.legend(handles=handles(),loc='upper center',bbox_to_anchor=(.53,.985),ncol=4,frameon=False,fontsize=9.2,handlelength=2.2,columnspacing=1.3,labelspacing=.9)
-fig.text(.09,.09,NOTE1,fontsize=8.6,color='#555555');fig.text(.09,.045,NOTE2,fontsize=8.6,color='#555555')
+H=handles();H[5]=Line2D([],[],color=C['usa'],lw=1.4,marker='o',ms=3,label='미국(상단 분리 축)')
+fig.legend(handles=H,loc='upper center',bbox_to_anchor=(.53,.985),ncol=4,frameon=False,fontsize=9.2,handlelength=2.2,columnspacing=1.3,labelspacing=.9)
+fig.text(.09,.09,NOTE1,fontsize=8.6,color='#555555');fig.text(.09,.045,'세로축은 분리 축. 아래 80%는 미국을 뺀 선의 범위, 위 20%는 미국 값 범위를 다른 눈금으로 표시. 띠는 22개국 평균의 보정 전 95% 군집 부트스트랩 구간. 2026년은 부분연도.',fontsize=8.6,color='#555555')
 for ext in ['png','pdf','svg']:fig.savefig(R/'annual_20261213'/'figures'/f'annual_total_counts.{ext}',dpi=230)
 plt.close(fig)
 rows+= [dict(figure='2',series='documents',year=y,korea=k,mean22=m,g20=a,liberal=b,usa=u) for y,k,m,a,b,u in zip(years,tot.korea_documents,tot.reference_mean_documents,g20,lib,usa)]
