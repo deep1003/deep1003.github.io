@@ -1,61 +1,90 @@
-"""Korea topic contrast clouds for K01/K02/K03: 2019-2022 vs 2023-2026.
-Input: data/topic_cloud_terms_20261218.csv (from extract_topic_terms_20261218.py).
-share = term score / number of domain documents in the period (score = sum of domain link
-weights of Korean documents whose Korean title/abstract contains the noun).
-x = log2((share_P2+e)/(share_P1+e)), size = share_P1+share_P2."""
+"""Korea topic clouds for K03/K01/K02: 2019-2022 (left) vs 2023-2026 (right).
+Input: data/topic_cloud_concepts_20261218.csv (extract_topic_concepts_20261218.py): noun phrases of 1-3 nouns.
+Per period: top 30 multi-word concepts + top 10 single-word concepts not already inside a shown phrase.
+Size: per-document share = (sum of domain link weights of Korean documents containing the noun)
+      / (number of domain documents in the period); one size scale shared by both panels.
+Contrast: log-odds ratio of each noun's share of all noun occurrences in the period, with an informative Dirichlet prior from the pooled counts
+      (Monroe, Colaresi and Quinn 2008, Political Analysis 16(4)); |z|>=1.96 marks a term as
+      distinctive for the period it favours. Other terms are drawn in one shared colour in both panels."""
 import pandas as pd, numpy as np, matplotlib
 matplotlib.use('Agg'); import matplotlib.pyplot as plt
-from matplotlib.colors import LinearSegmentedColormap, TwoSlopeNorm
 from pathlib import Path
+from matplotlib.font_manager import FontProperties
+FD=Path('/Users/deep1003/Library/Fonts')
+FP={w:FontProperties(fname=str(FD/f'NotoSansCJKkr-{w}.otf')) for w in ['Black','Bold','Regular','Light']}
 B=Path(__file__).resolve().parents[1]
 plt.rcParams.update({'font.family':'AppleGothic','pdf.fonttype':42,'svg.fonttype':'none','savefig.facecolor':'white','svg.hashsalt':'cofog-topic-20261218'})
-T=pd.read_csv(B/'data/topic_cloud_terms_20261218.csv')
-NAME={'K01':'사회보장','K02':'보건','K03':'고용'}
-BLUE='#2F6DB5'; RED='#B63A3A'; CMAP=LinearSegmentedColormap.from_list('d',[BLUE,'#8f8f8f',RED])
-EPS=0.01
-rows=[]
-TH=0.5; NSIDE=22; NCOM=12
-def cloud(ax,fig,items,x0,x1,y0,y1,placed):
-    r=fig.canvas.get_renderer(); inv=ax.transData.inverted(); cx=(x0+x1)/2; cy=(y0+y1)/2; out=[]
-    for term,fs,col in items:
-        t=ax.text(cx,cy,term,fontsize=fs,color=col,ha='center',va='center',weight='bold' if fs>=24 else 'normal'); ok=False
-        for i in range(5000):
-            a=0.33*i**0.5*np.pi; rad=0.045*i**0.5
-            t.set_position((cx+rad*np.cos(a)*1.25,cy+rad*np.sin(a)))
-            bb=t.get_window_extent(r).expanded(1.04,1.06)
-            (a0,b0),(a1,b1)=inv.transform([[bb.x0,bb.y0],[bb.x1,bb.y1]])
-            if a0<x0 or a1>x1 or b0<y0 or b1>y1: continue
-            if all(a1<p0 or a0>p1 or b1<q0 or b0>q1 for p0,q0,p1,q1 in placed): placed.append((a0,b0,a1,b1)); ok=True; break
+T=pd.read_csv(B/'data/topic_cloud_concepts_20261218.csv')
+PSTOP=set(l.strip() for l in open(B/'code/topic_phrase_stop_ko_20261218.txt',encoding='utf-8') if l.strip())
+T=T[~T.term.isin(PSTOP)]
+JOIN={'개인 정보':'개인정보','개인 정보 보호':'개인정보 보호','개인 정보 침해':'개인정보 침해','식품 의약품':'식품의약품','의료 기기':'의료기기','사회 안전망':'사회안전망','노동 시장':'노동시장','사회 보장':'사회보장','고용 서비스':'고용서비스','직업 훈련':'직업훈련','교육 훈련':'교육훈련','건강 보험':'건강보험','인력 양성':'인력 양성','한국판 뉴딜':'한국판 뉴딜','마이 데이터':'마이데이터','자율 주행':'자율주행','복지 사각지대':'복지 사각지대','사이버 보안':'사이버보안','만성 질환':'만성질환','신약 개발':'신약 개발','보건 의료':'보건의료','보건 복지':'보건복지','사회 복지':'사회복지','인권 침해':'인권 침해'}
+def label(t): return JOIN.get(t,t)
+NPH=26; NUNI=8
+def pick(w,p,dcol):
+    c=w[w[dcol]>=3].sort_values(p,ascending=False)
+    ph=[]
+    for t,x in c[c.n_words>=2].iterrows():
+        # drop a phrase nested in / containing an already chosen one unless clearly distinct
+        if any((t in q or q in t) for q in ph): continue
+        ph.append(t)
+        if len(ph)==NPH: break
+    comps=set(' '.join(ph).split())
+    uni=[t for t in c[c.n_words==1].index if t not in comps][:NUNI]
+    return c.loc[ph+uni]
+BLUE='#0B3D91'; RED='#8E1B1B'; GREY='#6b6b6b'
+STRONG={'P1':'#0B3D91','P2':'#8E1B1B'}; MID={'P1':'#4F86C6','P2':'#CF5C5C'}; TOP=40; K0=10; ZC=1.96
+def logodds(w,a0=500):
+    # Monroe, Colaresi and Quinn (2008): multinomial log-odds with informative Dirichlet prior
+    n1,n2=w.d1.sum(),w.d2.sum(); a=a0*(w.d1+w.d2)/(n1+n2)
+    d=np.log((w.d2+a)/(n2+a0-w.d2-a))-np.log((w.d1+a)/(n1+a0-w.d1-a))
+    return d/np.sqrt(1/(w.d2+a)+1/(w.d1+a))
+def layout(ax,fig,items,W=10,H=6.4):
+    ax.set_xlim(0,W);ax.set_ylim(0,H);ax.axis('off')
+    r=fig.canvas.get_renderer();inv=ax.transData.inverted();placed=[];res=[]
+    for term,fs,col,emph in items:
+        wt='Black' if col in STRONG.values() else 'Bold' if col in MID.values() else 'Regular' if col=='#6e6e6e' else 'Light'
+        kw=dict(fontsize=fs,color=col,ha='center',va='center',fontproperties=FP[wt])
+        if emph and col in STRONG.values(): kw['bbox']=dict(boxstyle='round,pad=0.2',fc=col,ec='none',alpha=0.12)
+        t=ax.text(W/2,H/2,term,**kw); ok=False
+        for i in range(6000):
+            a=0.35*i**0.5*np.pi; rad=0.05*i**0.5
+            t.set_position((W/2+rad*np.cos(a)*1.45,H/2+rad*np.sin(a)))
+            bb=t.get_window_extent(r).expanded(1.03,1.06)
+            (x0,y0),(x1,y1)=inv.transform([[bb.x0,bb.y0],[bb.x1,bb.y1]])
+            if x0<0.05 or x1>W-0.05 or y0<0.05 or y1>H-0.05: continue
+            if all(x1<p0 or x0>p1 or y1<q0 or y0>q1 for p0,q0,p1,q1 in placed): placed.append((x0,y0,x1,y1)); ok=True; break
         if not ok: t.remove()
-        out.append((term,ok))
-    return out
+        res.append((term,ok))
+    return res
+rows=[]
 for k in ['K03','K01','K02']:
     g=T[T.category==k].copy(); g['share']=g.score/g.n_docs_period
+    n=g.groupby('period').n_docs_period.first(); n1,n2=int(n.P1),int(n.P2)
     w=g.pivot_table(index='term',columns='period',values='share',fill_value=0)
     dc=g.pivot_table(index='term',columns='period',values='docs',fill_value=0)
-    n=g.groupby('period').n_docs_period.first()
-    w['d1']=dc.P1; w['d2']=dc.P2
-    w['lr']=np.log2((w.P2+EPS)/(w.P1+EPS)); w['tot']=w.P1+w.P2
-    L=w[(w.lr<-TH)&(w.d1>=3)].nlargest(NSIDE,'P1'); Rr=w[(w.lr>TH)&(w.d2>=3)].nlargest(NSIDE,'P2'); C=w[(w.lr.abs()<=TH)&(w.d1>=3)&(w.d2>=3)].nlargest(NCOM,'tot')
-    fig,ax=plt.subplots(figsize=(15,7.4),dpi=200); ax.set_xlim(0,15); ax.set_ylim(0,7.4); ax.axis('off')
-    ax.add_patch(plt.Rectangle((0.05,0.05),5.55,6.6,color=BLUE,alpha=.08,lw=0)); ax.add_patch(plt.Rectangle((9.4,0.05),5.55,6.6,color=RED,alpha=.08,lw=0))
-    ax.text(2.83,7.0,'전기(2019~2022년)에 두드러진 토픽',ha='center',fontsize=15,color=BLUE,weight='bold')
-    ax.text(12.17,7.0,'후기(2023~2026년)에 두드러진 토픽',ha='center',fontsize=15,color=RED,weight='bold')
-    ax.text(7.5,7.0,'두 기간 공통 토픽',ha='center',fontsize=13,color='#555555',weight='bold')
-    ax.text(2.83,6.72,f'문헌 {int(n.P1):,}건',ha='center',fontsize=10.5,color=BLUE); ax.text(12.17,6.72,f'문헌 {int(n.P2):,}건',ha='center',fontsize=10.5,color=RED)
-    ax.annotate('',xy=(9.25,0.35),xytext=(5.75,0.35),arrowprops=dict(arrowstyle='-|>',color='#999999',lw=1.4,mutation_scale=16))
-    ax.text(7.5,0.5,'2019~2022년 → 2023~2026년',ha='center',fontsize=10,color='#777777')
-    placed=[]
-    def sz(v,m): return 15+33*np.sqrt(v/m)
-    mL=max(L.P1.max(),Rr.P2.max()); 
-    res=cloud(ax,fig,[(t,sz(x.P1,mL),BLUE) for t,x in L.iterrows()],0.15,5.5,0.15,6.55,placed)
-    res+=cloud(ax,fig,[(t,sz(x.P2,mL),RED) for t,x in Rr.iterrows()],9.5,14.85,0.15,6.55,placed)
-    mC=C.tot.max() if len(C) else 1
-    res+=cloud(ax,fig,[(t,13+22*np.sqrt(x.tot/mC),'#5a5a5a') for t,x in C.iterrows()],5.75,9.25,0.8,6.55,placed)
-    fig.subplots_adjust(left=0,right=1,top=1,bottom=0)
+    w['d1']=dc.P1; w['d2']=dc.P2; w['z']=logodds(w)
+    w['n_words']=w.index.str.count(' ')+1
+    sel={'P1':pick(w,'P1','d1'),'P2':pick(w,'P2','d2')}
+    mx=max(sel['P1'].P1.max(),sel['P2'].P2.max())
+    fig,axs=plt.subplots(1,2,figsize=(15,7.6),dpi=200)
+    for ax,p,col,lab,nn in [(axs[0],'P1',BLUE,'전기(2019~2022년)',n1),(axs[1],'P2',RED,'후기(2023~2026년)',n2)]:
+        s=sel[p]; items=[]
+        for term,x in s.iterrows():
+            zz=-x.z if p=='P1' else x.z
+            rel=x[p]/mx; fs=7+40*rel**0.9
+            shared=term in sel['P2' if p=='P1' else 'P1'].index
+            if not shared and zz>=ZC: c,e=STRONG[p],True; fs=max(fs,17)
+            elif not shared and zz>=1.0: c,e=MID[p],True; fs=max(fs,13)
+            elif rel>=0.25: c,e='#6e6e6e',False
+            else: c,e='#b9b9b9',False
+            items.append((label(term),fs,c,e))
+        res=layout(ax,fig,items)
+        ax.set_title(f'{lab}  ·  문헌 {nn:,}건',fontsize=16,color=col,fontproperties=FP['Bold'],pad=8); ax.title.set_fontsize(17)
+        for (term,ok),(orig,x) in zip(res,s.iterrows()): rows.append((k,p,term,x[p],x.z,ok))
+    fig.add_artist(plt.Line2D([.5,.5],[.07,.9],color='#c8c8c8',lw=1))
+    fig.text(.5,.025,'짙은 색·굵은 글씨·색 상자: 한 기간에만 나타나며 그 기간을 대표하는 개념(로그 오즈비 z≥1.96)     중간 색·굵은 글씨: 한 기간에만 나타나며 상대적으로 많은 개념(1≤z<1.96)     회색: 두 기간 모두에 나타난 개념(짙을수록 비중이 큼)     옅은 회색: 주변 개념',ha='center',fontsize=10,color='#555555',fontproperties=FP['Regular']).set_fontsize(10)
+    fig.subplots_adjust(left=.01,right=.99,top=.92,bottom=.06,wspace=.04)
     out=B/f'figures/topic_cloud_{k}_20261218'
     for ext in ['png','pdf','svg']: fig.savefig(f'{out}.{ext}',dpi=200)
-    plt.close(fig); drop=[t for t,o in res if not o]; print(k,'dropped',drop)
-    for grp,d in [('전기 우세',L),('후기 우세',Rr),('공통',C)]:
-        for t,x in d.iterrows(): rows.append((k,grp,t,x.P1,x.P2,x.lr,t not in drop))
-pd.DataFrame(rows,columns=['category','group','term','share_P1','share_P2','log2_ratio','shown']).to_csv(B/'data/topic_cloud_contrast_20261218.csv',index=False)
+    plt.close(fig); print(k,'dropped',[r[2] for r in rows if r[0]==k and not r[5]])
+pd.DataFrame(rows,columns=['category','period','term','share','z_log_odds_P2_vs_P1','shown']).to_csv(B/'data/topic_cloud_contrast_20261218.csv',index=False)
