@@ -1,0 +1,563 @@
+ID,KO,EN,정의,Definition,source,C01,C02,C03,C04,C05,C06,C08,C10,K01,K02,K03,K04,K05,K06
+G001,국가안보,National security,국가의 주권과 국민의 안전을 위협하는 위험을 관리한다.,It addresses threats to national sovereignty and public safety.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G002,경제안보,Economic security,외부 충격에도 핵심 경제활동이 유지되도록 한다.,It protects essential economic activity against external shocks.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G003,디지털 주권,Digital sovereignty,데이터와 디지털 기반시설에 대한 자율적 통제권을 확보한다.,It concerns control over data and digital infrastructure.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G004,디지털 전략,Digital strategy,디지털 기술의 도입 목표와 자원 배분 방향을 정한다.,It sets priorities and allocates resources for digital adoption.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G005,디지털 전환,Digital transformation,디지털 기술을 활용해 조직의 업무와 서비스 방식을 바꾼다.,It redesigns organisational processes and services using digital technology.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G006,공공행정,Public administration,정부기관이 공적 업무를 조직하고 정책을 집행한다.,It covers how public bodies organise their work and implement policy.,v0.3,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+G007,공공서비스,Public services,정부가 주민의 필요를 충족하기 위해 서비스를 제공한다.,It covers services that governments provide to meet residents’ needs.,v0.3,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+G008,공공조달,Public procurement,공공기관이 재화와 서비스를 구매하는 절차와 조건을 정한다.,It governs how public bodies purchase goods and services.,v0.3,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+G009,정보공개,Freedom of information,시민이 공공기관의 기록에 접근할 권리와 예외를 정한다.,It defines public access rights to government records and their exceptions.,v0.3,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+G010,예산 요구,Budget request,기관이 사업 수행에 필요한 재원을 산정해 배정을 요청한다.,It specifies the funding an agency seeks for its programmes.,v0.3,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+G011,재정정책,Fiscal policy,조세와 정부지출을 조정해 경제에 영향을 준다.,It uses taxation and public expenditure to influence economic activity.,v0.3,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+G012,규제영향평가,Regulatory impact assessment,규제 도입에 따른 비용과 편익 및 대안을 사전에 검토한다.,"It examines costs, benefits and alternatives before a regulation is adopted.",v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G013,위험평가,Risk assessment,위험이 발생할 가능성과 예상 피해 규모를 평가한다.,It assesses the likelihood and consequences of harm.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G014,위험관리,Risk management,위험을 식별하고 대응책을 정한 뒤 그 효과를 점검한다.,"It identifies risks, selects responses and monitors their effectiveness.",v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G015,인권,Human rights,모든 사람에게 보장되는 기본적 자유와 권리를 다룬다.,It concerns the freedoms and entitlements that belong to everyone.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G016,시민권적 자유,Civil liberties,정부의 부당한 개입으로부터 개인의 자유를 보호한다.,It protects individual freedoms from unwarranted state interference.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G017,표현의 자유,Freedom of expression,개인이 의견과 정보를 전달하고 받아들일 권리를 보장한다.,It protects the right to communicate and receive opinions and information.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G018,차별 금지,Non-discrimination,개인의 특성을 이유로 부당하게 다르게 대우하는 행위를 제한한다.,It prohibits unjustified unequal treatment based on personal characteristics.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G019,법 집행,Law enforcement,공공기관이 법 위반을 조사하고 법적 조치를 취한다.,It concerns how authorities investigate violations and enforce the law.,v0.3,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+G020,형사사법,Criminal justice,범죄 수사와 기소 및 재판에서 형 집행에 이르는 제도를 다룬다.,"It covers criminal investigation, prosecution, trial and sentencing.",v0.3,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+G021,민관협력,Public-private partnerships,정부와 민간이 공공사업의 재원과 책임을 분담한다.,It allocates financing and responsibilities for public projects between public and private partners.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G022,국제협력,International cooperation,여러 국가가 공동의 문제를 해결하기 위해 정책과 자원을 조율한다.,It coordinates national policies and resources to address shared problems.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G023,국제표준,International standards,여러 국가에서 함께 사용할 기술과 절차의 공통 기준을 정한다.,It sets common technical and procedural requirements across countries.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G024,자유무역,Free trade,국가 간 상품과 서비스 교역을 제한하는 장벽을 낮춘다.,It reduces barriers to trade in goods and services between countries.,v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+G025,디지털 무역,Digital trade,디지털 방식으로 주문하거나 제공하는 상품과 서비스의 국제거래를 다룬다.,It covers international trade in digitally ordered or delivered goods and services.,v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+G026,공급망,Supply chains,원료 조달에서 최종 공급까지 재화와 정보의 흐름을 관리한다.,It covers the flow of goods and information from sourcing to delivery.,v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+G027,산업정책,Industrial policy,정부가 산업의 구조와 생산 역량을 변화시키기 위해 개입한다.,It uses government measures to shape industrial structure and productive capacity.,v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+G028,경제성장,Economic growth,경제가 생산하는 재화와 서비스의 실질 규모가 확대되는 과정을 다룬다.,It concerns growth in the real output of goods and services.,v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+G029,노동생산성,Labour productivity,노동 투입 한 단위당 생산되는 산출량을 측정한다.,It measures output per unit of labour input.,v0.3,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+G030,중소기업,Small and medium-sized enterprises,기업 규모에 따른 자금과 인력 및 시장 접근의 제약을 다룬다.,"It examines financing, staffing and market access constraints facing smaller firms.",v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+G031,창업기업,Start-ups,신생 기업이 사업모델을 검증하고 성장하는 조건을 다룬다.,It concerns how new firms validate business models and grow.,v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+G032,벤처투자,Venture capital,성장 잠재력이 높은 초기 기업에 지분 투자를 제공한다.,It provides equity financing to young firms with high growth potential.,v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+G033,연구개발,Research and development,새로운 지식과 응용방법을 체계적으로 개발한다.,It systematically develops new knowledge and applications.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G034,기술이전,Technology transfer,연구 성과와 기술 지식을 다른 조직이 활용할 수 있게 이전한다.,It enables other organisations to use research results and technical knowledge.,v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+G035,지식재산권,Intellectual property rights,창작물과 발명에 관한 법적 권리의 범위를 정한다.,It defines legal rights over creative works and inventions.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G036,특허,Patents,발명을 공개하는 대가로 일정 기간 발명에 대한 배타적 권리를 부여한다.,It grants time-limited exclusive rights in exchange for disclosure of inventions.,v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+G037,저작권,Copyright,창작물의 복제와 배포 등 이용을 통제할 권리를 정한다.,"It defines rights over the reproduction, distribution and other uses of creative works.",v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G038,시장경쟁,Market competition,사업자 간 경쟁과 신규 사업자의 진입 조건을 다룬다.,It examines rivalry among firms and conditions for market entry.,v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+G039,반독점 규제,Antitrust,담합과 시장지배력 남용 등 경쟁 제한 행위를 규제한다.,It restricts collusion and abuse of market power.,v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+G040,소비자 보호,Consumer protection,거래 과정에서 소비자의 안전과 선택권 및 피해구제 권리를 보호한다.,"It protects consumer safety, choice and access to remedies.",v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+G041,전자상거래,Electronic commerce,전자적 방식으로 재화와 서비스를 거래하는 조건을 다룬다.,It governs transactions in goods and services conducted electronically.,v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+G042,금융서비스,Financial services,결제와 신용 및 자산관리 서비스를 제공하는 체계를 다룬다.,"It covers the provision of payments, credit and asset management.",v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+G043,금융안정,Financial stability,금융체계가 충격에도 핵심 기능을 유지할 수 있도록 한다.,It concerns the ability of the financial system to maintain core functions under stress.,v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+G044,중앙은행 디지털화폐,Central bank digital currency,중앙은행이 직접 발행하는 디지털 형태의 화폐를 다룬다.,It concerns digital money issued directly by a central bank.,v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+G045,디지털 자산,Digital assets,전자적으로 기록되고 이전되는 가치나 권리의 관리 방식을 다룬다.,It concerns the management of digitally recorded and transferable value or rights.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G046,자금세탁 방지,Anti-money laundering,불법 자금의 출처를 숨기는 행위를 탐지하고 예방한다.,It detects and prevents the concealment of illicit proceeds.,v0.3,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+G047,노동시장,Labour market,노동의 수요와 공급이 고용과 임금에 미치는 영향을 다룬다.,It examines how labour supply and demand shape employment and wages.,v0.3,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+G048,노동의 미래,Future of work,기술과 사회 변화가 직업과 일하는 방식을 어떻게 바꾸는지 살핀다.,It examines how technological and social change reshape jobs and working arrangements.,v0.3,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+G049,직업훈련,Vocational training,특정 직무를 수행하는 데 필요한 지식과 기술을 교육한다.,It develops the knowledge and skills required for particular occupations.,v0.3,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+G050,산업안전보건,Occupational safety and health,일터에서 발생하는 사고와 직업성 질환을 예방한다.,It prevents workplace injuries and occupational illnesses.,v0.3,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+G051,사회보장,Social security,실업과 질병 및 노령에 따른 소득 상실과 생활 위험을 완화한다.,"It protects people against income loss and hardship due to unemployment, illness or old age.",v0.3,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+G052,사회보호,Social protection,사회적 위험에 노출된 사람에게 급여와 서비스를 제공한다.,It provides benefits and services to people exposed to social risks.,v0.3,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+G053,아동복지,Child welfare,아동의 안전과 성장 및 가족의 돌봄 여건을 지원한다.,"It supports children’s safety, development and family care.",v0.3,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+G054,장기요양,Long-term care,지속적인 도움이 필요한 사람에게 일상생활 지원을 제공한다.,It provides ongoing assistance with daily activities to people with lasting care needs.,v0.3,0,0,0,0,0,0,0,1,0,0,0,1,0,0
+G055,사회적 돌봄,Social care,개인이 지역사회에서 독립적으로 생활하도록 일상과 관계 형성을 지원한다.,It helps people manage daily life and maintain relationships in their communities.,v0.3,0,0,0,0,0,0,0,1,0,0,0,1,0,0
+G056,주거정책,Housing policy,주택의 공급과 비용 및 배분 조건을 조정한다.,"It shapes housing supply, affordability and allocation.",v0.3,0,0,0,0,0,0,0,1,0,0,0,0,0,1
+G057,노숙 문제,Homelessness,안정적인 거처가 없는 사람의 주거 확보와 생활 회복을 다룬다.,It addresses access to stable housing and support for people without a permanent home.,v0.3,0,0,0,0,0,0,0,1,0,0,0,0,0,1
+G058,고등교육,Higher education,대학 등 고등교육기관의 교육과 연구 및 진학 기회를 다룬다.,"It covers teaching, research and access to tertiary institutions.",v0.3,0,0,0,0,0,0,0,1,0,0,0,0,1,0
+G059,교사교육,Teacher education,교원이 수업을 설계하고 학습을 지원하는 역량을 기른다.,It prepares teachers to design instruction and support learning.,v0.3,0,0,0,0,0,0,0,1,0,0,0,0,1,0
+G060,디지털 교육,Digital education,디지털 기술을 활용해 수업과 학습 환경을 구성한다.,It uses digital technologies to organise teaching and learning.,v0.3,0,0,0,0,0,0,0,1,0,0,0,0,1,0
+G061,컴퓨터과학 교육,Computer science education,계산 원리와 프로그래밍 및 문제 해결 방법을 가르친다.,"It teaches computational principles, programming and problem solving.",v0.3,0,0,0,0,0,0,0,1,0,0,0,0,1,0
+G062,미디어 리터러시,Media literacy,다양한 매체의 정보 출처와 신뢰성을 비판적으로 판단하는 능력을 기른다.,It develops the ability to assess media sources and credibility critically.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G063,학문적 진실성,Academic integrity,학습과 연구에서 정직한 저작과 출처 표시의 기준을 정한다.,It establishes standards for honest authorship and attribution in education and research.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G064,규제 혁신,Regulatory innovation,새로운 제도와 실험을 통해 규제의 설계와 집행 방식을 개선한다.,It improves how rules are designed and enforced through new approaches and experimentation.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G065,규제 샌드박스,Regulatory sandbox,한정된 기간과 범위에서 규제 특례를 허용해 새로운 서비스를 시험한다.,It permits controlled trials of new services under temporary regulatory arrangements.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G066,규제 개혁,Regulatory reform,기존 규정의 필요성과 효과를 재검토해 제도를 변경한다.,It revises existing rules after reassessing their necessity and effectiveness.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G067,공공데이터,Public sector data,공공기관이 업무 중 생산하거나 취득한 데이터를 다룬다.,It covers data created or acquired by public bodies in their work.,v0.3,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+G068,공공데이터 개방,Open government data,정부 보유 데이터를 누구나 재사용할 수 있도록 제공한다.,It makes government data available for public reuse.,v0.3,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+G069,데이터,Data,관찰과 측정 또는 활동의 결과를 기록한 정보를 뜻한다.,"It refers to recorded observations, measurements or activities.",v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G070,데이터 품질,Data quality,데이터의 정확성과 완전성 및 목적 적합성을 평가한다.,"It measures the accuracy, completeness and fitness of data for a given purpose.",v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G071,데이터 거버넌스,Data governance,데이터의 수집과 이용 및 관리에 관한 권한과 책임을 정한다.,"It allocates authority and accountability for collecting, using and managing data.",v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G072,데이터 공유,Data sharing,조직이나 개인이 다른 주체에 데이터 이용 권한을 제공한다.,It enables individuals or organisations to grant others access to data.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G073,개인정보,Personal data,식별된 개인이나 식별할 수 있는 개인과 관련된 정보를 뜻한다.,It refers to information relating to an identified or identifiable person.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G074,데이터 보호,Data protection,데이터의 부당한 처리와 유출을 방지하기 위한 제도를 다룬다.,It covers safeguards against misuse and unauthorised disclosure of data.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G075,데이터센터,Data centres,데이터를 처리하고 저장하는 서버와 전력 및 냉각 설비를 갖춘 시설이다.,"These facilities house computing, storage, power and cooling equipment.",v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G076,클라우드 컴퓨팅,Cloud computing,네트워크를 통해 필요할 때 컴퓨팅 자원을 이용하는 방식이다.,It provides computing resources on demand over a network.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G077,디지털 인프라,Digital infrastructure,디지털 서비스의 기반이 되는 통신망과 연산 및 저장 설비를 다룬다.,"It covers networks, computing and storage facilities that support digital services.",v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+G078,통신망,Telecommunications networks,정보를 원거리로 전달하는 연결망과 설비를 다룬다.,It covers networks and facilities that transmit information over distances.,v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+G079,광대역 인터넷,Broadband,높은 전송 용량을 갖춘 인터넷 접속 서비스의 보급과 이용을 다룬다.,It covers the provision and use of high-capacity internet connections.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G080,디지털 격차,Digital divide,계층과 지역별로 디지털 기술에 접근하고 활용하는 능력의 차이를 다룬다.,It examines disparities in access to and use of digital technologies across groups and regions.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G081,디지털 경제,Digital economy,디지털 기술과 데이터에 기반한 생산과 교환 및 소비를 다룬다.,"It covers production, exchange and consumption enabled by digital technologies and data.",v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+G082,플랫폼,Platforms,여러 참여자가 상호작용하거나 자원을 공유하도록 연결하는 공통 기반이다.,A platform is a shared structure that enables participants to interact or share resources.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G083,디지털 플랫폼,Digital platforms,온라인에서 이용자 간 거래와 정보 교환을 중개하는 서비스다.,These services mediate transactions and information exchange between users online.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G084,플랫폼 경제,Platform economy,플랫폼을 통해 상품과 서비스 및 노동이 거래되는 경제활동이다.,"It covers economic activity in which platforms mediate trade in goods, services and labour.",v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G085,플랫폼 노동,Platform work,디지털 플랫폼이 일감의 배정이나 거래를 중개하는 노동 형태다.,It is work arranged or allocated through digital platforms.,v0.3,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+G086,플랫폼 노동자,Platform workers,디지털 플랫폼을 통해 일감을 받아 대가를 받고 일하는 사람이다.,These workers obtain paid tasks through digital platforms.,v0.3,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+G087,노동자,Workers,임금이나 그 밖의 보상을 받고 노동을 제공하는 사람이다.,Workers provide labour in exchange for wages or other compensation.,v0.3,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+G088,노동,Labour,재화나 서비스를 생산하기 위해 사람이 수행하는 활동이다.,It refers to human activity that produces goods or services.,v0.3,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+G089,고용,Employment,사람이 임금이나 수익을 목적으로 일하는 상태를 뜻한다.,It describes work undertaken for pay or profit.,v0.3,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+G090,고용안정,Job security,일자리를 지속적으로 유지할 수 있는 여건을 다룬다.,It concerns the conditions under which people can retain their jobs.,v0.3,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+G091,실업,Unemployment,일할 수 있고 구직 중이지만 일자리가 없는 상태다.,It describes people who are available for and seeking work but have no job.,v0.3,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+G092,임금,Wages,근로의 대가로 지급하는 금전적 보수를 뜻한다.,It refers to monetary compensation paid for work.,v0.3,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+G093,임금격차,Wage gap,집단 사이의 임금 수준 차이를 측정한다.,It measures differences in earnings between groups.,v0.3,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+G094,최저임금,Minimum wage,고용주가 근로자에게 지급해야 하는 임금의 하한이다.,It is the lowest wage an employer is legally required to pay.,v0.3,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+G095,근로시간,Working hours,업무에 투입되는 시간의 길이와 배분을 다룬다.,It covers the duration and scheduling of work.,v0.3,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+G096,노동조합,Trade unions,근로자가 근로조건과 권익을 공동으로 개선하기 위해 결성한 조직이다.,These organisations represent workers collectively to improve their rights and working conditions.,v0.3,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+G097,단체교섭,Collective bargaining,노동자 대표와 사용자가 임금과 근로조건을 협상하는 절차다.,It is negotiation between worker representatives and employers over pay and working conditions.,v0.3,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+G098,원격근무,Remote work,사업장 밖에서 통신기술을 활용해 업무를 수행한다.,It involves working away from the employer’s premises using communication technologies.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G099,인력 양성,Workforce development,산업과 사회에 필요한 인재를 교육하고 직무 역량을 기른다.,It prepares people for occupations and builds capabilities required by industry and society.,v0.3,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+G100,숙련,Skills,과업을 수행하는 데 필요한 지식과 실천 능력을 뜻한다.,Skills are the knowledge and practical abilities needed to perform tasks.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G101,숙련 불일치,Skills mismatch,노동자가 가진 역량과 직무에서 요구하는 역량 사이의 차이다.,It is the gap between workers’ skills and job requirements.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G102,평생학습,Lifelong learning,생애 전반에 걸쳐 지식과 역량을 지속적으로 개발한다.,It is the continuing development of knowledge and skills throughout life.,v0.3,0,0,0,0,0,0,0,1,0,0,0,0,1,0
+G103,복지,Welfare,사람의 생활 안정과 삶의 질을 높이기 위한 지원과 여건을 다룬다.,It concerns support and conditions that promote living standards and well-being.,v0.3,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+G104,빈곤,Poverty,기본적 생활에 필요한 자원과 기회가 부족한 상태다.,It is a lack of resources and opportunities needed for basic living standards.,v0.3,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+G105,소득불평등,Income inequality,개인이나 가구 간 소득 분포의 차이를 다룬다.,It examines how unevenly income is distributed among people or households.,v0.3,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+G106,기본소득,Basic income,일정한 집단 구성원에게 소득과 근로 여부에 관계없이 정기적으로 지급하는 현금이다.,It is a regular cash payment made without income or work requirements.,v0.3,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+G107,연금,Pensions,노후 등의 소득 보장을 위해 정기적으로 지급하는 급여다.,"Pensions are regular payments that provide income security, particularly in retirement.",v0.3,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+G108,인구 고령화,Population ageing,전체 인구에서 고령층이 차지하는 비중이 커지는 현상이다.,It is an increase in the share of older people in a population.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G109,장애,Disability,개인의 기능적 제약과 환경적 장벽이 상호작용해 사회참여를 제한하는 상황을 다룬다.,It concerns participation restrictions arising from the interaction of impairments and environmental barriers.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G110,성평등,Gender equality,성별에 관계없이 동등한 권리와 기회를 보장한다.,It concerns equal rights and opportunities regardless of gender.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G111,이주,Migration,사람이 거주지를 다른 지역이나 국가로 옮기는 현상이다.,It is the movement of people to live in another region or country.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G112,보건의료,Health care,질병을 예방하고 건강을 회복하거나 유지하는 서비스를 다룬다.,It covers services that prevent illness and restore or maintain health.,v0.3,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+G113,공중보건,Public health,집단의 건강을 보호하고 증진하기 위한 공동의 활동을 다룬다.,It covers collective efforts to protect and improve population health.,v0.3,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+G114,의료기술,Medical technology,질환의 예방과 진단 및 치료에 쓰이는 기술과 장비를 다룬다.,"It covers technologies and equipment for prevention, diagnosis and treatment.",v0.3,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+G115,의료기기,Medical devices,의료 목적으로 사용하는 기구와 장치 및 소프트웨어를 다룬다.,"It covers instruments, equipment and software intended for medical purposes.",v0.3,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+G116,생체신호,Physiological signals,심박과 뇌파 등 신체 기능의 변화를 측정해 얻는 신호다.,These signals record changes in bodily functions such as heart or brain activity.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G117,생체인식,Biometrics,신체적 특성이나 행동 특성을 활용해 개인을 식별하거나 확인한다.,It uses physical or behavioural characteristics to identify people or verify identity.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G118,웨어러블 기기,Wearable devices,몸에 착용해 정보를 측정하거나 전달하는 전자장치다.,These are electronic devices worn on the body to collect or convey information.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G119,디지털 헬스,Digital health,보건의료와 건강관리에 디지털 기술을 적용하는 활동이다.,It applies digital technologies to health services and personal health management.,v0.3,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+G120,원격의료,Telemedicine,통신기술을 통해 떨어져 있는 환자에게 진료를 제공한다.,It provides clinical services to patients at a distance through telecommunications.,v0.3,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+G121,전자건강기록,Electronic health records,환자의 건강과 진료 이력을 디지털 방식으로 관리하는 기록이다.,These records store a patient’s health and clinical history digitally.,v0.3,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+G122,정신건강,Mental health,정서적 안녕과 심리적 기능 및 관련 지원을 다룬다.,"It concerns emotional well-being, psychological functioning and related support.",v0.3,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+G123,건강 형평성,Health equity,집단 간 피할 수 있는 불공정한 건강 격차를 줄인다.,It addresses avoidable and unfair differences in health between groups.,v0.3,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+G124,건강보험,Health insurance,보험을 통해 의료비 부담의 위험을 분담한다.,It pools the financial risks of healthcare expenses.,v0.3,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+G125,임상시험,Clinical trials,사람을 대상으로 의료 개입의 효과와 안전성을 평가하는 연구다.,These studies evaluate the effects and safety of health interventions in people.,v0.3,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+G126,의료영상,Medical imaging,인체 구조와 기능을 영상으로 나타내는 기술을 다룬다.,It covers techniques for visualising structures and functions within the body.,v0.3,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+G127,암,Cancer,비정상 세포가 통제되지 않고 증식하는 질환군을 다룬다.,It refers to diseases involving uncontrolled growth of abnormal cells.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G128,감염병,Infectious diseases,병원체에 의해 발생하는 질환과 그 사회적 영향을 다룬다.,It covers diseases caused by pathogens and their social consequences.,v0.3,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+G129,코로나19,COVID-19,코로나19 유행과 그에 따른 보건 및 사회 변화를 다룬다.,It covers the COVID-19 pandemic and its health and social consequences.,v0.3,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+G130,기후변화,Climate change,기온과 강수 등 장기간의 기후 양상 변화를 다룬다.,"It concerns long-term changes in temperature, precipitation and other climate patterns.",v0.3,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+G131,지속가능발전,Sustainable development,미래 세대의 필요를 해치지 않으면서 현재의 필요를 충족하는 발전이다.,It meets present needs without compromising the ability of future generations to meet theirs.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G132,탄소중립,Carbon neutrality,탄소 배출과 제거의 균형을 맞춰 순배출량을 영으로 만든다.,It balances carbon emissions and removals to reach net zero.,v0.3,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+G133,온실가스,Greenhouse gases,대기 중에서 열을 가두는 기체와 그 배출을 다룬다.,It covers gases that trap heat in the atmosphere and their emissions.,v0.3,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+G134,에너지 전환,Energy transition,에너지의 생산과 공급 및 소비 체계가 구조적으로 바뀌는 과정이다.,"It is a structural shift in how energy is produced, supplied and consumed.",v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+G135,재생에너지,Renewable energy,햇빛과 바람처럼 자연적으로 보충되는 자원에서 얻는 에너지다.,It is energy from naturally replenished sources such as sunlight and wind.,v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+G136,에너지 효율,Energy efficiency,같은 기능을 더 적은 에너지로 수행하는 정도를 다룬다.,It measures how little energy is needed to deliver a given service.,v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+G137,전력망,Power grid,발전소에서 이용자에게 전기를 전달하는 설비망이다.,It is the network that delivers electricity from generators to users.,v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+G138,대기오염,Air pollution,대기에 존재하는 유해 물질과 그 영향을 다룬다.,It concerns harmful substances in the air and their effects.,v0.3,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+G139,수자원 관리,Water management,물의 공급과 이용 및 보전을 조율한다.,"It coordinates water supply, use and conservation.",v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G140,농업,Agriculture,작물 재배와 축산 등 농산물 생산 활동을 다룬다.,"It covers crop cultivation, livestock farming and related production.",v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+G141,식량안보,Food security,모든 사람이 충분하고 안전한 식품에 안정적으로 접근하는 상태다.,It means reliable access to sufficient and safe food for all.,v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+G142,식품안전,Food safety,식품 섭취로 인한 건강 피해를 예방한다.,It concerns preventing harm caused by consuming food.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G143,도시계획,Urban planning,도시의 토지 이용과 시설 및 공간 배치를 계획한다.,"It organises land use, infrastructure and the spatial development of cities.",v0.3,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+G144,스마트시티,Smart cities,디지털 기술을 활용해 도시 운영과 주민 서비스를 개선한다.,It uses digital technologies to improve urban management and public services.,v0.3,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+G145,대중교통,Public transport,일반인이 함께 이용하는 여객 운송 서비스를 다룬다.,It covers shared passenger transport services available to the public.,v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+G146,전기자동차,Electric vehicles,전동기로 운행하는 차량과 관련 기반시설을 다룬다.,It covers vehicles powered by electric motors and their infrastructure.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G147,도로안전,Road safety,도로 이용자의 사고와 부상을 예방한다.,It concerns preventing crashes and injuries among road users.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G148,재난관리,Disaster management,재난의 예방과 대비 및 대응과 복구를 조직한다.,"It organises disaster prevention, preparedness, response and recovery.",v0.3,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+G149,문화유산,Cultural heritage,세대 간 전승되는 문화적 자산과 관습을 다룬다.,It covers cultural assets and practices passed between generations.,v0.3,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+G150,창조산업,Creative industries,창작 활동을 기반으로 문화 상품과 서비스를 생산하는 산업이다.,These industries produce goods and services through creative activity.,v0.3,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+G151,언론,Journalism,공적 관심사를 취재하고 검증해 전달하는 활동이다.,"It involves gathering, verifying and reporting information of public interest.",v0.3,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+G152,소셜미디어,Social media,사용자가 콘텐츠를 만들고 공유하며 소통하는 온라인 매체다.,"These online media enable users to create, share and discuss content.",v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G153,온라인 안전,Online safety,온라인 활동에서 발생하는 피해를 예방하고 줄인다.,It concerns preventing and reducing harms arising from online activity.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G154,연령 확인,Age verification,이용자가 연령 요건을 충족하는지 확인하는 절차다.,It checks whether users meet age requirements.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G155,콘텐츠 관리,Content moderation,서비스 규칙에 따라 이용자 게시물의 허용 여부와 노출을 결정한다.,It determines which user content a service permits and displays under its rules.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G156,허위정보,Disinformation,사람을 오도할 목적으로 퍼뜨리는 거짓 정보를 뜻한다.,It is false information deliberately spread to mislead people.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G157,오정보,Misinformation,전달자의 의도와 무관하게 잘못된 정보를 뜻한다.,It is inaccurate information regardless of the intent of the person sharing it.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G158,선거,Elections,유권자가 투표를 통해 대표자나 공직자를 선출하는 절차다.,These processes allow voters to select representatives or officeholders.,v0.3,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+G159,민주주의,Democracy,시민이 정치적 의사결정에 참여하고 권력에 책임을 묻는 제도다.,It enables citizens to participate in political decisions and hold those in power accountable.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G160,공공협의,Public consultation,공공기관이 정책을 결정하기 전에 이해관계자의 의견을 수렴하는 과정이다.,It gathers stakeholder views before a public authority makes a policy decision.,v0.3,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+G161,투명성,Transparency,의사결정 과정과 근거를 외부에서 확인할 수 있게 한다.,It makes decision processes and their rationale visible to others.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G162,책임성,Accountability,결정을 내린 주체가 결과를 설명하고 책임지도록 한다.,It requires decision makers to explain and answer for outcomes.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G163,윤리,Ethics,행위의 옳고 그름을 판단하는 원칙과 기준을 다룬다.,It examines principles for judging right and wrong conduct.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G164,보안,Security,사람과 자산 및 시스템을 위협과 피해로부터 보호한다.,"It concerns protecting people, assets and systems from threats and harm.",v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G165,사이버보안,Cybersecurity,디지털 시스템과 정보의 안전한 이용을 보호한다.,It safeguards digital systems and information.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G166,핵심 인프라,Critical infrastructure,마비될 경우 필수 서비스에 중대한 차질을 초래하는 시설과 시스템이다.,It comprises assets and systems whose disruption would seriously affect essential services.,v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+G167,프라이버시,Privacy,개인의 사생활과 정보에 대한 부당한 간섭을 제한한다.,It limits unwarranted interference with personal life and information.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G168,감시,Surveillance,개인이나 집단의 행동과 활동을 지속적으로 관찰하는 행위다.,It is the systematic observation of people or groups and their activities.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G169,기술혁신,Technological innovation,새로운 기술을 개발하거나 기존 기술을 개선해 실제로 적용하는 과정이다.,It involves developing and applying new or improved technologies.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G170,신흥기술,Emerging technologies,발전 초기 단계에 있으며 파급효과가 불확실한 기술을 뜻한다.,These are developing technologies whose wider effects remain uncertain.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G171,반도체,Semiconductors,전기전도성을 제어할 수 있는 재료와 이를 활용한 전자 부품을 다룬다.,It covers materials with controllable electrical conductivity and the devices based on them.,v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+G172,양자컴퓨팅,Quantum computing,양자 상태의 특성을 이용해 정보를 처리하는 계산 방식이다.,It processes information using properties of quantum states.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G173,오픈소스,Open source,이용과 수정 및 재배포를 허용하는 조건으로 소스 코드를 공개하는 방식이다.,"It makes source code available under terms allowing use, modification and redistribution.",v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G174,로봇공학,Robotics,물리적 작업을 수행하는 로봇의 설계와 활용을 다룬다.,It covers the design and use of robots to perform physical tasks.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G175,자동화,Automation,사람이 수행하던 과업을 기계나 소프트웨어가 수행하도록 한다.,It enables machines or software to perform tasks previously carried out by people.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G176,디지털 트윈,Digital twins,현실의 대상이나 과정을 데이터로 연결한 가상 모형이다.,These are virtual models linked by data to physical objects or processes.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G177,사물인터넷,Internet of things,물리적 사물이 네트워크를 통해 데이터를 주고받는 체계다.,It connects physical objects through networks to exchange data.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G178,센서,Sensors,물리적 변화를 감지해 측정 가능한 신호로 변환하는 장치다.,These devices convert physical changes into measurable signals.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G179,신호처리,Signal processing,측정 신호를 변환하거나 분석해 유용한 정보를 추출한다.,It transforms or analyses signals to extract information.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G180,빅데이터,Big data,규모나 복잡성 때문에 특별한 처리 방식이 필요한 데이터다.,It refers to datasets whose scale or complexity calls for specialised processing.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G181,데이터 과학,Data science,통계와 계산 기법을 활용해 데이터에서 지식을 도출한다.,It combines statistics and computation to derive knowledge from data.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G182,알고리즘,Algorithms,문제 해결이나 계산을 위해 명시한 일련의 절차다.,These are specified sequences of steps for computation or problem solving.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G183,자동화된 의사결정,Automated decision-making,시스템이 입력 정보를 처리해 판단이나 결정을 산출한다.,It uses systems to process inputs and produce decisions.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G184,알고리즘 편향,Algorithmic bias,알고리즘의 결과가 특정 방향이나 집단에 체계적으로 치우치는 현상이다.,It is a systematic skew in algorithmic outcomes across groups or directions.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G185,인공지능,Artificial intelligence,입력에서 추론해 예측과 콘텐츠 또는 결정을 생성하는 시스템을 다룬다.,"It concerns systems that infer how to produce predictions, content or decisions from inputs.",v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G186,기계학습,Machine learning,데이터에서 패턴을 학습해 새로운 사례에 적용하는 방법이다.,It learns patterns from data and applies them to new cases.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G187,딥러닝,Deep learning,여러 층으로 구성된 신경망을 이용하는 기계학습 방법이다.,It is machine learning using neural networks with multiple layers.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G188,신경망,Neural networks,연결된 계산 단위의 가중치를 조정해 패턴을 학습하는 모형이다.,These models learn patterns by adjusting weights between connected computational units.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G189,자연어 처리,Natural language processing,컴퓨터로 사람의 언어를 분석하고 생성하는 분야다.,It concerns computational analysis and generation of human language.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G190,컴퓨터 비전,Computer vision,이미지와 영상에서 정보를 추출하고 해석하는 분야다.,It extracts and interprets information from images and video.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G191,생성형 AI,Generative AI,학습된 패턴을 활용해 텍스트와 이미지 등 새로운 콘텐츠를 생성한다.,It generates new content such as text and images from learned patterns.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G192,언어모델,Language models,언어 단위의 확률적 관계를 학습해 문장을 예측하거나 생성하는 모형이다.,These models learn statistical relationships among linguistic units to predict or generate text.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G193,대규모 언어모델,Large language models,대규모 언어 자료를 학습해 여러 언어 과업에 활용되는 대형 모형이다.,These large models learn from extensive text collections to perform multiple language tasks.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+G194,기반모델,Foundation models,폭넓은 데이터로 학습한 뒤 다양한 과업에 맞게 조정할 수 있는 모형이다.,These models are trained on broad datasets and can be adapted to many tasks.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T001,국가 AI 전략,National AI strategy,"정부가 국가 차원의 AI 발전 목표와 우선 투자 분야, 부처별 이행 과제를 정하는 정책이다.","A national AI strategy sets out the government’s goals for AI development, investment priorities and implementation tasks for each ministry.",v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T002,AI 감독체계,AI oversight framework,AI 정책을 결정하고 집행하는 기관 사이의 권한과 책임 및 감독 절차를 정하는 제도다.,"An AI oversight framework specifies the powers, responsibilities and oversight procedures of the institutions that formulate and implement AI policy.",v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T003,AI 법제화,AI legislation,AI 개발자와 이용자의 법적 의무 및 위반 시 제재를 법률로 정하는 정책이다.,AI legislation establishes legal duties for AI developers and users and sets penalties for breaches.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T004,유럽연합 AI법 이행,Implementation of the EU AI Act,유럽연합 AI법에 따라 위험 등급별 의무를 해석하고 회원국의 집행체계를 마련하는 정책이다.,Implementation of the EU AI Act involves interpreting obligations by risk category and establishing enforcement arrangements in EU Member States.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T005,AI 윤리 원칙,AI ethics principles,AI의 개발과 이용 과정에서 존중해야 할 인권과 공정성 및 책임의 기준을 제시하는 정책이다.,"AI ethics principles set standards for respecting human rights, ensuring fairness and upholding accountability when developing and using AI.",v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T006,조직의 책임 있는 AI 이용,Responsible use of AI in organisations,조직이 AI 도입을 승인하고 사용 내역을 기록하며 결과를 사람이 감독하도록 정한 내부 운영 기준이다.,"Internal rules for responsible AI use govern how organisations approve AI adoption, document its use and ensure human oversight of outputs.",v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T007,생성형 AI 이용 지침,Guidance on generative AI use,생성형 AI 사용자가 민감정보 입력을 제한하고 산출물의 정확성을 검증하며 사용 사실을 밝히도록 하는 지침이다.,"Guidance on generative AI use advises users to restrict sensitive inputs, verify the accuracy of outputs and disclose their use of AI.",v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T008,공공부문 AI 도입,Public sector AI adoption,정부기관이 행정업무와 대민 서비스에 AI를 도입할 때 필요한 절차와 책임을 정하는 정책이다.,Public sector AI adoption policies define procedures and responsibilities for introducing AI into government operations and public services.,v0.3,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+T009,AI 위험관리,AI risk management,AI가 초래할 수 있는 피해를 식별하고 발생 가능성과 심각도에 따라 예방 및 완화 조치를 정하는 정책이다.,AI risk management policies identify potential harms from AI and specify preventive and mitigating measures according to their likelihood and severity.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T010,AI 시스템 보안,AI system security,AI 모델과 학습데이터를 보호하고 보안 사고에 대응하기 위한 관리 기준을 정하는 정책이다.,AI system security policies set standards for protecting AI models and training data and responding to security incidents.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T011,사이버 복원력,Cyber resilience,정부와 주요 기관이 사이버 사고에 대비하고 필수 서비스의 연속성을 확보하도록 하는 정책이다.,Cyber resilience policies help governments and key institutions prepare for cyber incidents and maintain essential services.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T012,개인정보 보호,Personal data protection,개인정보의 수집과 이용 및 제삼자 제공에 필요한 법적 근거와 정보주체의 권리를 정하는 제도다.,"Personal data protection rules establish the legal grounds for collecting, using and disclosing personal data to third parties and define the rights of data subjects.",v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T013,개인정보 침해 조사와 제재,Investigation and enforcement of data protection law,감독기관이 개인정보 처리 과정의 위법 여부를 조사하고 시정명령이나 제재를 부과하는 활동이다.,Data protection authorities investigate suspected breaches in personal data processing and issue corrective orders or impose sanctions.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T014,데이터 접근과 공유,Data access and sharing,기관과 기업이 보유한 데이터를 누가 어떤 조건에서 공유하고 재사용할 수 있는지 정하는 정책이다.,Data access and sharing policies specify who may share and reuse data held by institutions and businesses and under what conditions.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T015,국경 간 데이터 이전,Cross-border data transfers,국가 간 데이터 이동을 허용하는 조건과 이전된 정보의 보호 의무를 정하는 제도다.,Cross-border data transfer rules specify when data may move between countries and how recipients must protect transferred information.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T016,AI 학습과 저작권,Copyright and AI training,저작물을 AI 학습에 이용할 때 권리자의 허락과 보상 및 이용 예외를 어떻게 적용할지 다루는 정책이다.,Copyright policies for AI training determine when the use of protected works requires permission or compensation and when exceptions apply.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T017,AI 생성물의 권리 귀속,Ownership of AI-generated works,AI가 생성한 결과물에 저작권을 인정할 조건과 권리 귀속 주체를 정하는 제도다.,Rules on AI-generated works determine when outputs qualify for copyright protection and who holds those rights.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T018,딥페이크와 합성물 표시,Deepfakes and synthetic media labelling,AI로 변형하거나 생성한 영상과 음성의 출처를 밝히고 기만적 유통을 제한하는 정책이다.,Policies on deepfakes and synthetic media require disclosure of the origin of AI-generated or altered video and audio and restrict deceptive distribution.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T019,선거 허위정보 대응,Electoral disinformation,선거 과정에서 유권자의 판단을 왜곡하는 허위정보의 확산을 예방하고 피해를 구제하는 정책이다.,Policies on electoral disinformation aim to prevent the spread of false information that distorts voters’ judgement and provide remedies for resulting harm.,v0.3,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+T020,온라인 아동 보호,Online child protection,온라인 서비스가 아동의 연령과 취약성을 고려해 유해 콘텐츠 노출과 개인정보 침해를 방지하도록 하는 정책이다.,Online child protection policies require services to account for children’s age and vulnerability when preventing exposure to harmful content and violations of privacy.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T021,플랫폼 콘텐츠 관리,Platform content moderation,온라인 플랫폼이 게시물을 삭제하거나 노출을 제한할 때 적용할 기준과 이용자의 이의제기 절차를 정하는 제도다.,Platform content moderation rules specify when platforms may remove posts or limit their visibility and how users can appeal.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T022,디지털 시장 경쟁,Competition in digital markets,디지털 플랫폼과 AI 기업의 시장지배력 남용을 규제하고 신규 사업자의 시장 진입을 보장하는 정책이다.,Digital competition policies curb abuses of market dominance by platforms and AI firms and safeguard market access for new entrants.,v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+T023,디지털 소비자 보호,Digital consumer protection,디지털 서비스의 기만적 표시와 불공정 거래를 규제하고 소비자 피해를 구제하는 정책이다.,Digital consumer protection policies regulate misleading claims and unfair commercial practices in digital services and provide remedies for consumers.,v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+T024,자동화와 고용 전환,Automation and employment transitions,AI와 자동화가 직무 구성과 일자리 수요를 바꾸는 과정에서 노동자의 고용과 직무 전환을 지원하는 정책이다.,Employment transition policies help workers retain employment or move to new roles as AI and automation change job tasks and labour demand.,v0.3,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+T025,알고리즘 노동관리,Algorithmic management of labour,채용과 업무 배정 및 성과평가에 사용되는 알고리즘을 감독하고 노동자의 권리를 보호하는 제도다.,"Rules on algorithmic management oversee the use of algorithms in recruitment, task allocation and performance appraisal to protect workers’ rights.",v0.3,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+T026,디지털 재교육과 숙련 전환,Digital skills and reskilling,노동자가 기술 변화에 대응할 수 있도록 디지털 직무교육과 재훈련 기회를 제공하는 정책이다.,Digital skills policies provide job-related training and retraining to help workers adapt to technological change.,v0.3,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+T027,교육에서의 AI 활용,AI use in education,학교와 대학이 수업과 학습 지원 및 평가에 AI를 도입할 때 적용할 기준을 마련하는 정책이다.,"Education policies set standards for schools and universities to introduce AI into teaching, learning support and assessment.",v0.3,0,0,0,0,0,0,0,1,0,0,0,0,1,0
+T028,AI 리터러시 교육,AI literacy education,학습자가 AI의 작동 원리와 한계를 이해하고 결과를 비판적으로 판단하는 역량을 기르도록 하는 교육정책이다.,"AI literacy policies help learners understand how AI works, recognise its limitations and assess its outputs critically.",v0.3,0,0,0,0,0,0,0,1,0,0,0,0,1,0
+T029,교원의 AI 역량,Teachers’ AI competencies,교사가 AI 도구를 평가하고 수업에 활용할 수 있도록 연수와 교수 지원을 제공하는 정책이다.,Policies on teachers’ AI competencies provide professional development and instructional support so teachers can evaluate AI tools and use them in class.,v0.3,0,0,0,0,0,0,0,1,0,0,0,0,1,0
+T030,의료 AI 도입,AI adoption in healthcare,의료기관이 진단과 치료 및 환자 관리에 AI를 안전하게 도입할 조건과 책임을 정하는 정책이다.,"Healthcare AI policies define the conditions and responsibilities for introducing AI safely into diagnosis, treatment and patient management.",v0.3,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+T031,AI 의료기기 규제,Regulation of AI medical devices,AI 기반 의료기기의 허가와 성능 검증 및 출시 후 안전관리에 필요한 요건을 정하는 제도다.,"Regulation of AI medical devices sets requirements for authorisation, performance validation and safety monitoring after market entry.",v0.3,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+T032,보건의료 데이터 활용,Use of health data,환자의 권리를 보호하면서 진료기록과 보건 데이터를 연구 및 의료서비스 개선에 활용하도록 하는 정책이다.,Health data policies enable the use of clinical records and public health data for research and service improvement while protecting patients’ rights.,v0.3,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+T033,국방 AI 거버넌스,Defence AI governance,국방기관의 AI 이용에 관한 법적 책임과 윤리 원칙 및 인간의 감독 기준을 정하는 정책이다.,"Defence AI governance establishes legal accountability, ethical principles and standards for human oversight of AI use by defence institutions.",v0.3,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+T034,안면인식과 기본권,Facial recognition and fundamental rights,안면인식 기술의 사용 범위와 승인 절차를 제한해 사생활과 시민의 권리를 보호하는 제도다.,Facial recognition policies protect privacy and civil rights by limiting permitted uses and requiring authorisation.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T035,자율주행 교통안전,Road safety and automated driving,자율주행차의 시험과 도로 운행을 허용하는 조건 및 사고 책임을 정하는 교통정책이다.,Automated driving policies specify when autonomous vehicles may undergo testing or operate on public roads and determine liability for accidents.,v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+T036,금융 AI 감독,Supervision of AI in finance,금융기관의 AI 활용에 따른 신용평가와 금융소비자 보호 및 시스템 위험을 감독하는 정책이다.,Financial supervisors oversee how institutions use AI in credit assessment and manage risks to consumers and the financial system.,v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+T037,환경 관측과 AI,AI for environmental monitoring,공공기관이 환경오염이나 생태계 변화를 관측하고 관리하는 데 AI를 활용하는 정책이다.,Environmental monitoring policies guide public agencies in using AI to track and manage pollution and ecosystem change.,v0.3,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+T038,AI와 에너지 수요,AI and energy demand,AI 연산과 데이터센터가 전력 수요에 미치는 영향을 평가하고 에너지 공급과 효율 기준을 조정하는 정책이다.,AI energy policies assess how AI computing and data centres affect electricity demand and adjust energy supply and efficiency standards accordingly.,v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+T039,기업의 AI 도입 지원,Support for business adoption of AI,기업이 업무와 생산 공정에 AI를 적용하도록 자금과 기술 자문 및 실증 기회를 제공하는 정책이다.,"Business adoption policies provide funding, technical advice and opportunities to pilot AI in business operations and production processes.",v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+T040,AI 연산 인프라,AI computing infrastructure,연구기관과 기업이 AI 개발에 필요한 컴퓨팅 자원을 확보하고 공동 이용하도록 지원하는 정책이다.,AI infrastructure policies help research institutions and businesses secure and share the computing resources needed to develop AI.,v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+T041,AI 연구개발 지원,Support for AI research and development,정부가 AI 연구의 투자 우선순위와 연구비 배분 및 연구기관 지원 방식을 정하는 정책이다.,"AI research and development policies set government investment priorities, funding allocations and forms of support for research institutions.",v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T042,대규모 언어모델 평가,Large language model evaluation,언어모델의 성능과 신뢰성 및 잠재적 피해를 비교할 평가 기준과 검증 절차를 정하는 정책이다.,"Large language model evaluation policies establish criteria and procedures for comparing models’ performance, reliability and potential harms.",v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T043,첨단기술 수출통제,Export controls on advanced technologies,국가안보와 기술 보호를 위해 첨단 반도체와 AI 관련 기술의 해외 이전 조건을 정하는 정책이다.,Export controls set conditions for transferring advanced semiconductors and AI technologies abroad to safeguard national security and protect technology.,v0.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+T044,AI 국제협력,International cooperation on AI,여러 국가가 AI 연구와 안전기준 및 제도 정비에 공동으로 참여하는 협력체계를 구축하는 정책이다.,"International cooperation policies establish arrangements for countries to work together on AI research, safety standards and regulatory frameworks.",v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T045,사회보장 행정과 AI,AI in social security administration,사회보장기관이 급여 신청과 자격 심사 및 부정수급 점검에 AI를 활용할 때 수급자의 권리를 보호하는 정책이다.,"Social security policies protect claimants’ and beneficiaries’ rights when agencies use AI to process claims, assess eligibility and detect benefit fraud.",v0.3,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+T046,돌봄 서비스와 AI,AI in social care,돌봄기관이 이용자의 안전과 자율성을 지키면서 일상 지원과 돌봄 업무에 AI를 활용하도록 하는 정책이다.,Social care policies guide providers in using AI for daily living assistance and care work while safeguarding service users’ safety and autonomy.,v0.3,0,0,0,0,0,0,0,1,0,0,0,1,0,0
+T047,주택 배정과 차별 방지,Housing allocation and non-discrimination,주택 공급과 임대 심사 과정에서 알고리즘이 초래하는 차별을 방지하고 공정한 주거 기회를 보장하는 정책이다.,Housing policies prevent algorithmic discrimination in housing provision and tenant screening to ensure fair access to housing.,v0.3,0,0,0,0,0,0,0,1,0,0,0,0,0,1
+T048,장애 포용과 AI 접근성,Disability inclusion and AI accessibility,장애인이 AI 서비스에 접근하고 동등하게 이용할 수 있도록 설계와 평가 기준을 마련하는 정책이다.,AI accessibility policies establish design and evaluation standards to ensure that persons with disabilities can access and use AI services on equal terms.,v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+T049,디지털 포용,Digital inclusion,디지털 기기와 통신망 및 이용 능력의 격차로 발생하는 공공서비스 접근 불평등을 줄이는 정책이다.,"Digital inclusion policies reduce inequalities in access to public services arising from disparities in digital devices, connectivity and skills.",v0.3,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N001,AI 보증,AI assurance,AI 시스템의 요구사항 충족 여부를 증거로 평가하는 과정이다.,AI assurance evaluates evidence that a system meets specified requirements.,v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N002,AI 거버넌스,AI governance,AI의 개발과 이용을 규율하는 의사결정 구조와 규칙 및 감독 절차다.,"AI governance comprises the rules, decisions and oversight governing AI development and use.",v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N003,AI 리터러시,AI literacy,AI의 원리와 한계를 이해하고 결과를 비판적으로 활용하는 역량이다.,AI literacy is the ability to understand AI and critically assess its outputs.,v0.5,0,0,0,0,0,0,0,1,0,0,0,0,1,0
+N004,자율 에이전트,Autonomous agents,목표 달성을 위해 환경을 관찰하고 행동을 선택하는 시스템이다.,Autonomous agents observe their environment and select actions to pursue goals.,v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N005,데이터 이타주의,Data altruism,공익을 위해 자발적으로 데이터 이용을 허용하는 행위다.,Data altruism permits the voluntary use of data for public benefit.,v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N006,디지털 신원,Digital identity,온라인에서 개인이나 조직을 식별하는 속성과 증명의 집합이다.,Digital identity comprises attributes and credentials identifying a person or organisation online.,v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N007,디지털 권리,Digital rights,디지털 환경에서 보장받는 접근과 표현 및 사생활 보호 등의 권리다.,"Digital rights include access, expression and privacy in digital environments.",v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N008,고용 영향,Employment impacts,기술이나 제도 변화가 일자리 수와 구성 및 질에 미치는 효과다.,"Employment impacts are effects on the number, composition or quality of jobs.",v0.5,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+N009,환경 지속가능성,Environmental sustainability,생태계의 장기적인 유지 능력을 보전하면서 자원을 이용하는 상태다.,Environmental sustainability means using resources without undermining ecosystems over time.,v0.5,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+N010,인간의 행위주체성,Human agency,자신의 목표를 정하고 선택한 행동을 실행할 수 있는 능력이다.,Human agency is the capacity to set goals and act on choices.,v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N011,정보 무결성,Information integrity,정보의 생산과 유통 과정에서 정확성과 신뢰성이 유지되는 성질이다.,Information integrity preserves accuracy and reliability as information is produced and shared.,v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N012,법적 확실성,Legal certainty,법의 적용과 행위의 법적 결과를 예측할 수 있는 상태다.,Legal certainty allows people to anticipate how laws apply and what consequences follow.,v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N013,공적 책임성,Public accountability,공적 권한을 행사하는 주체가 결정과 결과를 시민에게 설명하고 책임지는 의무다.,Public accountability requires public authorities to explain decisions and answer for outcomes.,v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N014,공공안전,Public safety,사고와 범죄 및 재난으로부터 공동체 구성원을 보호하는 활동이다.,"Public safety protects communities from accidents, crime and disasters.",v0.5,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+N015,규제 역량,Regulatory capacity,규제기관이 규칙을 설계하고 집행하며 효과를 점검하는 능력이다.,"Regulatory capacity is the ability to design, enforce and evaluate rules.",v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N016,책임 있는 혁신,Responsible innovation,혁신의 사회적 영향을 검토하고 이해관계자의 의견에 따라 개발 방향을 조정하는 접근이다.,Responsible innovation anticipates social effects and adapts development to stakeholder input.,v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N017,이해관계자 참여,Stakeholder participation,결정의 영향을 받는 주체가 심의와 평가에 관여하는 과정이다.,Stakeholder participation involves affected parties in deliberation and evaluation.,v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N018,투명성 의무,Transparency obligations,기관이나 기업이 정해진 정보를 공개하거나 당사자에게 알릴 의무다.,Transparency obligations require organisations to disclose specified information or notify affected parties.,v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N019,취약집단,Vulnerable groups,사회적 조건이나 자원 제약으로 위험에 더 크게 노출되는 집단이다.,Vulnerable groups face greater risks because of social conditions or limited resources.,v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N020,정책,Policy,조직이 반복되는 의사결정에서 따르는 목표와 행동 방침이다.,A policy sets objectives and guides recurring decisions within an organisation.,v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N021,경제,Economy,재화와 서비스를 생산하고 분배하며 소비하는 활동의 체계다.,"An economy comprises the production, distribution and consumption of goods and services.",v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N022,교육,Education,학습을 통해 지식과 역량을 기르는 과정이다.,Education develops knowledge and capabilities through learning.,v0.5,0,0,0,0,0,0,0,1,0,0,0,0,1,0
+N023,산업,Industry,유사한 재화나 서비스를 생산하는 경제활동의 분야다.,An industry is a branch of economic activity producing related goods or services.,v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N024,기술,Technology,실용적 목적에 적용하는 지식과 도구 및 방법이다.,"Technology comprises knowledge, tools and methods applied to practical purposes.",v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N025,혁신,Innovation,새롭거나 크게 개선된 제품과 절차를 실제로 도입하는 활동이다.,Innovation introduces new or substantially improved products or processes into use.,v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N026,규제,Regulation,행위를 허용하거나 제한하기 위해 공적 규칙을 정하고 적용하는 활동이다.,Regulation establishes and applies public rules governing conduct.,v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N027,거버넌스,Governance,여러 주체가 공동의 문제에 관한 결정을 내리고 집행하는 체계다.,Governance is the system through which participants make and implement collective decisions.,v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N028,시장,Market,거래 당사자가 재화나 서비스를 교환하는 구조다.,A market is an arrangement through which parties exchange goods or services.,v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N029,투자,Investment,미래의 편익을 위해 현재의 자원을 투입하는 행위다.,Investment commits resources today to obtain future benefits.,v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N030,위험,Risk,불확실한 사건의 피해와 발생 가능성을 뜻한다.,Risk concerns potential harm from an uncertain event and its likelihood.,v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N031,안전,Safety,사고나 위해 발생 위험을 허용 가능한 수준으로 관리하는 상태다.,Safety is a condition in which risks of harm are kept within acceptable limits.,v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N032,정보,Information,대상이나 현상에 의미를 부여하는 사실과 지식이다.,Information consists of facts and knowledge that convey meaning about a subject.,v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N033,노동권,Labour rights,노동자에게 보장되는 법적·사회적 권리다.,Labour rights are the legal and social entitlements of workers.,v0.5,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+N034,배달 노동자,Delivery workers,상품이나 음식을 수령인에게 전달하는 일을 하는 사람이다.,Delivery workers transport goods or meals to recipients.,v0.5,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+N035,근로조건,Working conditions,근무시간과 보수 및 작업환경 등 노동을 제공하는 조건이다.,"Working conditions include hours, pay and the environment in which people work.",v0.5,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+N036,고용상 지위,Employment status,계약 관계와 업무상 독립성에 따른 종사 형태다.,Employment status classifies workers by contractual relationship and independence at work.,v0.5,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+N037,긱 경제,Gig economy,단기 과업이나 개별 계약을 중심으로 노동을 거래하는 경제활동이다.,The gig economy organises work around short tasks or individual contracts.,v0.5,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+N038,사회,Society,사람들이 관계와 제도를 통해 형성하는 공동체다.,Society is a community formed through social relationships and institutions.,v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N039,에너지,Energy,일을 하거나 열을 전달할 수 있는 물리량이다.,Energy is a physical quantity that can be transferred as work or heat.,v0.5,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+N040,환경,Environment,생물과 인간의 활동을 둘러싼 자연적·물리적 조건이다.,The environment comprises natural and physical conditions surrounding organisms and human activity.,v0.5,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+N041,인구,Population,일정한 시점에 특정 지역에 거주하는 사람들의 집합이다.,A population consists of people living in a given area at a given time.,v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N042,소득,Income,개인이나 가구가 일정 기간에 얻는 수입이다.,"Income comprises earnings, asset returns and transfers received over a period.",v0.5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+N043,건강,Health,신체적·정신적 기능과 안녕의 상태다.,Health concerns physical and mental functioning and well-being.,v0.5,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+N044,돌봄,Care,일상생활과 건강 유지에 필요한 지원을 제공하는 활동이다.,Care provides support for daily living and maintaining health.,v0.5,0,0,0,0,0,0,0,1,0,0,0,1,0,0
+POLICY-REF-0004,적응형 거버넌스,Adaptive Governance,신기술의 불확실성과 동적 변화에 대응하여 규제 구조를 유연하고 반복적으로 수정 및 보완하는 관리 방식이다.,Adaptive governance refers to a mode of regulation in which regulatory structures are flexibly and iteratively revised and supplemented in response to the uncertainty and dynamic change associated with emerging technologies.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0018,AI 윤리,AI ethics,AI의 개발·사용에 관한 도덕적 원칙과 가치를 다루는 영역이다.,AI ethics refers to the field concerned with the moral principles and values governing the development and use of artificial intelligence.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0026,AI 투자,AI investment,AI 연구·인프라·인력에 대한 투자다.,"AI investment refers to investment directed toward artificial intelligence research, infrastructure, and human capital.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0033,AI 안전성,AI safety,AI 시스템이 의도치 않은 해를 끼치지 않도록 보장하는 연구·실무 영역이다.,AI safety denotes the field of research and practice concerned with ensuring that AI systems do not cause unintended harm.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0038,알고리즘 책임성,algorithmic accountability,알고리즘 결과에 대해 책임 주체를 규명·부과하는 원칙이다.,Algorithmic accountability refers to the principle of identifying and assigning responsible parties for the outcomes produced by algorithms.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0042,알고리즘 차별,Algorithmic discrimination,"시스템의 예측이나 분류 결과가 인종, 성별 등 사회적 취약 계층에게 불리한 처우를 유발하는 구체적 행위이다.",Algorithmic discrimination refers to the concrete practice whereby a system's predictions or classification outcomes give rise to disadvantageous treatment of socially vulnerable groups defined by attributes such as race or gender.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0044,알고리즘 공정성,algorithmic fairness,알고리즘 공정성은 AI 시스템이 집단 또는 개인 간에 정당화되지 않는 격차를 초래하지 않도록 보장하기 위한 정책 원칙과 평가 실무를 포괄하는 영역이다.,Algorithmic fairness encompasses policy principles and assessment practices for ensuring that AI systems do not create unjustified disparities across groups or individuals.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0047,알고리즘 투명성,Algorithmic transparency,"알고리즘의 입력 데이터, 논리 구조, 의사결정 경로를 외부에 공개하거나 설명 가능한 상태로 유지하는 성질이다.","Algorithmic transparency refers to the property whereby an algorithm's input data, logical structure, and decision-making pathways are disclosed externally or maintained in an explainable state.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0048,가치 정렬 문제,Alignment Problem,"인공지능 시스템의 목표와 행위 양식이 인간의 복지, 도덕적 가치, 사회적 규범과 일치하지 않는 기술적·윤리적 한계이다.","The alignment problem refers to the technical and ethical limitation whereby the objectives and behavioural patterns of an artificial intelligence system fail to correspond to human welfare, moral values, and social norms.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0051,예견적 거버넌스,anticipatory governance,기술의 미래 영향을 선제적으로 예측해 대응하는 거버넌스 방식이다.,Anticipatory governance denotes a mode of governance that preemptively forecasts the future impacts of technology and responds accordingly.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0052,반독점 집행,antitrust enforcement,독과점·반경쟁 행위에 대한 규제 집행이다.,Antitrust enforcement refers to the regulatory enforcement directed at monopolistic and anti-competitive conduct.,STPI 검토 후보,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0072,역량 평가,capability evaluation,"역량 평가(capability evaluation)는 위험하거나 이중용도적 능력을 포함하여 AI 모델이 무엇을 할 수 있고 할 수 없는지를 배포 전후에 체계적으로 측정하는 활동으로서, 안전성 주장과 위험관리 의사결정의 증거 기반이 되는 영역이다.","Capability evaluation refers to the systematic assessment of what an AI model can and cannot do, including dangerous or dual-use capabilities, conducted before and after deployment as an evidentiary basis for safety claims and risk management decisions.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0074,역량 강화,capacity building,"역량 강화(capacity building)는 행위자들이 AI 거버넌스에 참여하고 이를 이행하는 데 필요한 기술적·제도적·인적 자원을 강화하는 조치를 가리키며, 자원이 부족한 국가와 과소대표된 이해관계자 집단에 특히 주목하는 영역이다.","Capacity building refers to measures that strengthen the technical, institutional, and human resources needed for actors to participate in and implement AI governance, with particular emphasis on lower-resourced jurisdictions and underrepresented stakeholder groups.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0076,파국적 위험,catastrophic risk,광범위하고 회복 불가능한 대규모 피해를 초래하는 위험이다.,Catastrophic risk denotes risk that would result in large-scale harm that is both widespread and irreversible.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0087,인지적 자동화,Cognitive Automation,"인지적 자동화(cognitive automation)는 종래 인간의 지각, 언어 이해, 판단을 필요로 하던 업무를 기계 시스템에 위임하는 것을 가리키며, 능력의 경계, 실질적 인간 통제, 자동화된 판단에 대한 책임이라는 책임 있는 AI 고유의 쟁점을 제기하는 영역이다.","Cognitive automation refers to the delegation to machine systems of tasks previously requiring human perception, language comprehension, or judgment, and it raises distinctive responsible-AI questions about competence boundaries, meaningful human control, and accountability for automated judgment.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0088,인지적 자유,Cognitive Liberty,인공지능 기반의 뇌-컴퓨터 인터페이스나 심리 프로파일링 기술로부터 개인의 정신적 자율성과 내면의 자유를 보호하려는 개념이다.,Cognitive liberty refers to the concept of protecting an individual's mental autonomy and inner freedom against AI-based brain-computer interfaces and psychological profiling technologies.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0094,컴퓨팅 접근성,compute access,"컴퓨팅 접근성은 AI 개발, 평가 및 공익적 연구에 필요한 첨단 컴퓨팅 자원에 대한 접근을 규율하는 정책을 다루는 영역이다.","Compute access concerns policies governing access to advanced computing resources needed for AI development, evaluation, and public-interest research.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0096,적합성 평가,conformity assessment,제품·시스템이 규제 요건에 부합하는지 검증하는 적합성 평가 절차다.,Conformity assessment denotes the procedure for verifying whether a product or system conforms to regulatory requirements.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0101,지속적 모니터링,Continuous Monitoring,"시장에 배포된 인공지능 시스템의 성능 저하, 데이터 드리프트, 신규 리스크 발생 여부를 실시간으로 상시 감시하는 체계이다.","Continuous monitoring denotes a system of ongoing, real-time surveillance of deployed artificial intelligence systems for performance degradation, data drift, and the emergence of new risks.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0116,데이터 익명화,data anonymization,"데이터 익명화는 AI 개발, 평가 또는 배포에 사용되는 데이터의 식별 가능성을 낮추기 위한 정책과 기법을 포괄하는 영역이다.","Data anonymization encompasses policies and techniques for reducing identifiability in data used for AI development, evaluation, or deployment.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0117,데이터 식민주의,Data colonialism,"데이터 식민주의는 데이터 추출과 AI 개발이 국가, 공동체 또는 기업 간의 불평등한 권력관계를 재생산한다는 정책적 문제의식을 지칭하는 개념이다.","Data colonialism names the policy concern that data extraction and AI development reproduce unequal power relations across countries, communities, or firms.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0121,데이터 현지화,Data localisation,국가 안보와 자국민의 프라이버시 보호를 위해 데이터의 물리적 저장 위치를 자국 영토 내로 제한하는 법적 규제이다.,Data localisation denotes legal regulation restricting the physical storage location of data to within a state's own territory for the sake of national security and the privacy of its citizens.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0125,데이터 프라이버시,Data Privacy,"인공지능의 무분별한 데이터 학습 과정에서 개인이 자신의 개인정보에 대한 수집, 노출, 활용을 통제할 수 있는 법적 권리이다.","Data privacy refers to the legal right of individuals to control the collection, exposure, and use of their personal information amid the indiscriminate data-training processes of artificial intelligence.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0135,딥페이크,deepfakes,"딥페이크(deepfakes)는 기계학습을 이용해 실재하는 인물이 하지 않은 말이나 행동을 한 것처럼 생성하거나 변형한 음성·이미지·영상 산출물을 가리키며, 정보 무결성, 비동의 성적 이미지, 선거 조작 문제의 핵심 대상이 되는 개념이다.","Deepfakes refers to synthetic audio, image, or video artefacts generated or altered by machine learning so as to depict real persons saying or doing things they did not, and they constitute a central object of concern for information integrity, non-consensual imagery, and electoral manipulation.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0146,디지털 리터러시,digital literacy,디지털·AI를 이해하고 활용하는 시민 역량이다.,Digital literacy denotes the civic capacity to understand and make use of digital technologies and artificial intelligence.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0169,선거 무결성,election integrity,AI 영향으로부터 선거의 공정성을 보호하는 문제다.,Election integrity refers to the problem of protecting the fairness of elections from the effects of artificial intelligence.,STPI 검토 후보,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0179,기회균등,Equal opportunity,"고용, 교육, 금융 등의 부문에서 사용되는 알고리즘이 과거의 누적된 차별적 데이터를 답습하지 않고 모든 지원자에게 공정한 시작선을 제공하는 원칙이다.","Equal opportunity refers to the principle that algorithms used in domains such as employment, education, and finance do not reproduce historically accumulated discriminatory data and instead afford all applicants a fair starting point.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0183,윤리적 인공지능,Ethical AI,"인간의 기본권 보장, 정의 구현, 사회적 웰빙 증진 등 보편타당한 도덕적 가치 기준을 명확히 준수하며 작동하는 인공지능 시스템이다.","Ethical AI refers to artificial intelligence systems that operate in explicit conformity with universally defensible moral standards, such as the guarantee of fundamental human rights, the realisation of justice, and the promotion of social wellbeing.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0184,윤리적 설계,Ethical Design,개발 단계에서부터 편향 완화 알고리즘을 탑재하고 인간의 자율성을 존중하도록 시스템 메커니즘을 내재화하여 구현하는 엔지니어링 방법론이다.,Ethical design denotes an engineering methodology that implements systems by embedding bias-mitigation algorithms from the development stage onward and by internalising system mechanisms that respect human autonomy.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0186,윤리 원칙,ethical principles,AI 거버넌스의 토대가 되는 공정·투명·책임 등의 규범적 원칙이다.,"Ethical principles refer to the normative principles, such as fairness, transparency, and accountability, that form the foundation of AI governance.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0193,사전 규제,ex ante regulation,위해 발생 이전에 사전적으로 개입하는 규제다.,"Ex ante regulation refers to regulation that intervenes in advance, before harm occurs.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0195,실존적 위험,existential risk,인류의 존속 자체를 위협할 수 있는 극단적 위험이다.,Existential risk refers to extreme risk capable of threatening the continued survival of humanity itself.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0197,설명가능성,explainability,AI의 결정 근거를 인간이 이해할 수 있게 설명하는 능력이다.,Explainability denotes the capacity to account for the grounds of an AI decision in terms comprehensible to humans.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0198,설명가능 AI,Explainable AI,인공지능 시스템이 도출한 최종 산출물이나 예측 결과의 도출 논리를 인간이 이해할 수 있는 형태로 재구성하여 제시할 수 있는 능력이다.,"Explainable AI denotes the capacity to reconstruct and present, in a form intelligible to humans, the reasoning by which an artificial intelligence system arrived at its final outputs or predictions.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0199,수출통제,export controls,"수출통제란 지정된 기술·부품·소프트웨어·기술자료의 국외 이전을 법령과 행정조치로 제한하는 것을 가리키며, AI 분야에서는 첨단 반도체, 제조 장비, 모델 가중치 등에 적용된다.","Export controls refer to statutory and administrative restrictions on the transfer abroad of designated technologies, components, software, and technical data, applied in the AI domain to advanced semiconductors, manufacturing equipment, and model weights.",STPI 검토 후보,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0207,공정성,fairness,사람과 집단을 대우하고 기회를 배분할 때 부당한 차별을 피하는 원칙이다.,Fairness is the principle of avoiding unjustified differences in treatment and opportunity.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0216,기본권,fundamental rights,헌법·국제규범이 보장하는 기본적 인권이다.,Fundamental rights denote the basic human rights guaranteed by constitutional and international norms.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0219,젠더 편향,Gender bias,과거의 성차별적 데이터나 언어 관행을 학습한 인공지능이 성별에 따른 고정관념을 고착화하거나 고용 등에서 여성에게 불리한 결과를 내는 현상이다.,Gender bias refers to the phenomenon whereby artificial intelligence trained on historically sexist data or linguistic conventions entrenches gender stereotypes or produces outcomes disadvantageous to women in contexts such as employment.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0222,범용 AI,General-purpose AI,여러 과업과 응용 분야에 사용할 수 있도록 설계한 인공지능이다.,General-purpose AI can perform a range of tasks across different applications.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0232,거버넌스 역량,governance capacity,거버넌스를 실행할 수 있는 제도적·인적 역량이다.,Governance capacity denotes the institutional and human capacity required to implement governance.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0243,인간 자율성,Human autonomy,"알고리즘의 기만적인 넛지, 중독성 추천 시스템, 지속적 감시로부터 인간 스스로 주체적으로 판단하고 행동할 자유를 수호하는 원칙이다.","Human autonomy refers to the principle of safeguarding people's freedom to judge and act as independent agents against deceptive algorithmic nudges, addictive recommender systems, and persistent surveillance.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0247,인간 존엄성,Human dignity,인공지능 시스템이 인간을 단순한 데이터 포인트나 정량적 수치로 환원하여 도구화하지 않고 하나의 인격체로서 존중해야 한다는 절대적 윤리적 마지노선이다.,Human dignity refers to the absolute ethical bottom line holding that artificial intelligence systems must respect human beings as persons rather than instrumentalising them by reducing them to mere data points or quantitative values.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0251,인간 감독,human oversight,인간이 AI 작동을 감독·개입할 수 있도록 보장하는 장치다.,Human oversight denotes the arrangements that ensure humans are able to supervise and intervene in the operation of artificial intelligence.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0256,영향평가,impact assessment,"영향평가란 시스템, 정책, 배포가 권리·안전·영향집단에 미칠 것으로 예상되는 효과를 시행 이전에 식별·문서화·완화하는 구조화된 사전 절차를 가리키며, 통상 검토와 공개 절차를 수반한다.","Impact assessment refers to a structured ex ante procedure in which the anticipated effects of a system, policy, or deployment on rights, safety, and affected populations are identified, documented, and mitigated before implementation, often with provision for review and publication.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0257,사고 보고,incident reporting,AI 관련 사고·오작동을 당국·이해관계자에 보고하는 제도다.,Incident reporting refers to institutional arrangements for reporting AI-related incidents and malfunctions to authorities and stakeholders.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0259,포용적 인공지능,Inclusive AI,"설계 과정에서부터 다양한 계층의 의견을 수렴하고, 언어적·신체적 취약성에 관계없이 누구나 공평하게 기술의 편익을 누릴 수 있도록 개발된 인공지능이다.","Inclusive AI denotes artificial intelligence developed so that the views of diverse social groups are gathered from the design process onward and so that anyone may enjoy the benefits of the technology equitably, regardless of linguistic or physical vulnerability.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0260,포용적 혁신,Inclusive innovation,"기술 발전의 과실이 소수 대기업과 자본가에게 집중되지 않고, 사회 전체의 지속 가능한 균형 발전과 불평등 해소에 기여하도록 유도하는 국가 혁신 정책이다.","Inclusive innovation refers to national innovation policy that seeks to ensure that the fruits of technological advance are not concentrated among a small number of large firms and capital holders, but instead contribute to sustainable and balanced development of society as a whole and to the reduction of inequality.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0264,충분한 고지와 동의,informed consent,충분한 정보를 바탕으로 데이터 처리에 동의하는 절차다.,Informed consent denotes the procedure by which consent to data processing is given on the basis of sufficient information.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0265,혁신 정책,innovation policy,혁신을 촉진하기 위한 정책이다.,Innovation policy refers to policy intended to promote innovation.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0279,해석가능성,interpretability,모델 내부 작동을 해석할 수 있는 정도다.,Interpretability refers to the degree to which the internal workings of a model can be interpreted.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0281,일자리 대체,job displacement,기술이나 조직의 변화로 기존 일자리의 수요가 사라지는 현상이다.,Job displacement occurs when technological or organisational change removes demand for existing jobs.,STPI 검토 후보,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+POLICY-REF-0289,법인격,legal personhood,AI에 법적 권리·의무 주체성을 부여할지에 관한 쟁점이다.,Legal personhood denotes the question of whether artificial intelligence should be granted status as a bearer of legal rights and obligations.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0297,시장 집중,market concentration,소수 기업으로 시장 지배력이 집중되는 현상이다.,Market concentration denotes the phenomenon whereby market power becomes concentrated in a small number of firms.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0303,모델 평가,model evaluation,"모델 평가란 벤치마크, 레드티밍, 표적 시험을 통해 AI 모델의 역량, 견고성, 실패 양상을 내부적으로 또는 제3자에 의해 체계적·경험적으로 평가하는 것을 가리킨다.","Model evaluation refers to the systematic empirical assessment of an AI model's capabilities, robustness, and failure modes through benchmarks, red-teaming, and targeted testing, whether conducted internally or by third parties.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0309,도덕적 책임,moral responsibility,AI 행위의 결과에 대한 도덕적 책임 귀속 문제다.,Moral responsibility denotes the question of how moral responsibility for the consequences of artificial intelligence conduct is to be attributed.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0333,사전예방 원칙,precautionary principle,과학적 불확실성이 있어도 잠재적 중대 피해를 예방하도록 신중히 행동하는 원칙이다.,The precautionary principle denotes the principle of acting with caution to prevent potentially serious harm even where scientific uncertainty persists.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0334,예측 치안,predictive policing,"예측 치안은 정책 영역으로서, 예측 치안 시스템의 공정성, 적법성, 책임성 및 권리 영향을 규율하는 정책으로 구성된다.","Predictive policing, as a policy domain, comprises policies governing fairness, legality, accountability, and rights impacts of predictive policing systems.",STPI 검토 후보,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0340,제조물 책임,product liability,결함 있는 제품으로 인한 피해에 대한 제조자 책임이다.,Product liability denotes the responsibility of manufacturers for harm caused by defective products.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0342,생산성 향상,productivity growth,같은 양의 자원으로 더 많은 산출물을 생산하는 변화다.,Productivity growth is an increase in output per unit of input.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0346,공공 참여,public engagement,정책 형성에 대중을 참여시키는 활동이다.,Public engagement denotes activity that involves the public in policy formation.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0352,공공 신뢰,public trust,AI와 그 거버넌스에 대한 대중의 신뢰다.,Public trust denotes public confidence in artificial intelligence and its governance.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0357,레드팀 테스트,red-teaming,의도적으로 시스템의 취약점·오용 가능성을 탐색하는 적대적 시험이다.,Red-teaming refers to adversarial testing that deliberately probes a system for vulnerabilities and possibilities of misuse.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0370,책임 있는 AI,responsible AI,윤리·법·사회적 책임을 통합해 AI를 개발·운영하는 접근이다.,"Responsible AI denotes an approach to developing and operating AI systems that integrates ethical, legal, and social responsibilities.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0380,위험 완화,risk mitigation,"위험 완화는 위험의 식별과 평가에 이어, 확인된 위험의 발생 가능성이나 심각성을 수용 가능한 수준으로 낮추기 위해 채택되는 기술적·조직적·절차적 조치의 총체를 지칭한다.","Risk mitigation refers to the set of technical, organizational, and procedural measures adopted to reduce the likelihood or severity of identified risks to a level deemed acceptable, following risk identification and assessment.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0387,안전성 입증 문서,safety case,시스템이 충분히 안전하다는 근거를 구조적으로 제시하는 문서다.,"A safety case refers to a document that presents, in structured form, the evidence that a system is sufficiently safe.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0397,자율규제,self-regulation,산업계가 스스로 규범을 제정하고 준수를 관리하는 자율 규제다.,Self-regulation refers to voluntary regulation in which industry actors establish their own norms and administer compliance with them.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0400,민감정보,sensitive data,"민감정보는 처리 시 차별이나 피해의 위험이 특히 높은 개인정보의 범주, 즉 건강, 생체·유전 식별자, 인종·민족적 출신, 정치적 견해, 종교적 신념, 성적 지향, 범죄경력 등을 드러내는 정보를 지칭하며, 이에 따라 보다 엄격한 법적 요건의 적용을 받는다.",Sensitive data are personal data that require stronger safeguards because processing them may increase the risk of harm or discrimination.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0405,사회적 점수화,social scoring,사회적 점수화는 규제 범주로서 개인이나 집단을 평가하여 권리 또는 서비스 접근에 영향을 미치는 AI 기반 점수화 시스템을 제한하거나 금지하는 정책을 포괄하는 영역이다.,"Social scoring, as a regulatory category, covers policies restricting or prohibiting AI-enabled scoring systems that evaluate people or groups in ways that affect rights or access to services.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0411,소버린 인공지능,Sovereign AI,"외세 대형 테크 기업의 독점을 극복하기 위해 국가가 자국의 고유한 문화, 언어 데이터, 자본, 국산 반도체 인프라를 활용하여 독자적으로 보유하는 주권형 자체 파운데이션 모델이다.","Sovereign AI refers to a state's own independently held foundation model, developed by drawing on the country's distinctive culture, language data, capital, and domestic semiconductor infrastructure in order to overcome the dominance of foreign big tech firms.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0418,전략적 자율성,strategic autonomy,핵심 기술에 대한 대외 의존을 줄이려는 전략적 자율성이다.,Strategic autonomy denotes the strategic pursuit of reduced external dependence with respect to core technologies.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0419,무과실 책임,strict liability,과실 여부와 무관하게 부과되는 무과실 책임이다.,Strict liability denotes no-fault liability imposed irrespective of negligence.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0428,지속 가능한 인공지능,Sustainable AI,"생태학적 한계를 고려한 친환경 하드웨어 운용과 더불어, 세대 간 정의와 장기적인 사회 구조적 안정성을 해치지 않도록 기술 발전의 속도와 방향을 조율하는 정책 이념이다.",Sustainable AI refers to a policy ideal that combines environmentally sound hardware operation attentive to ecological limits with the calibration of the pace and direction of technological development so as not to compromise intergenerational justice or long-term structural stability of society.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0429,합성 데이터,synthetic data,"합성 데이터는 통계 모형, 시뮬레이션 또는 생성 모델을 통해 인위적으로 생성되어 실제 데이터셋의 구조와 통계적 속성을 재현하되 실재하는 개인이나 사건에 직접 대응하지 않는 데이터를 지칭한다.","Synthetic data refers to data generated artificially by statistical models, simulations, or generative systems so as to reproduce the structure and statistical properties of real datasets without corresponding directly to actual individuals or events.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0433,시스템적 위험,systemic risk,개별 시스템을 넘어 사회·경제 전반에 파급되는 구조적 위험이다.,Systemic risk refers to structural risk that propagates beyond individual systems to society and the economy as a whole.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0435,기술문서,Technical documentation,"기술문서는 시스템의 설계, 개발 과정, 학습·검증 데이터, 성능 특성, 알려진 한계, 위험관리 조치에 관한 구조화된 기록으로서, 적용 요건에 대한 적합성을 감독당국에 입증할 수 있도록 작성·보관되는 문서를 지칭한다.","Technical documentation refers to the structured record of a system's design, development process, training and validation data, performance characteristics, known limitations, and risk-management measures, compiled and maintained so that conformity with applicable requirements can be demonstrated to authorities.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0437,기술 민족주의,techno-nationalism,기술 우위를 국가 안보·경쟁력의 핵심으로 보는 정책 기조다.,Techno-nationalism refers to a policy orientation that treats technological superiority as central to national security and competitiveness.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0438,기술 결정론,Technological Determinism,"기술 결정론은 기술 변화가 자율적인 내적 논리에 따라 전개되며 사회적·제도적 변형의 일차적 원인으로 작용하여, 사회는 이를 주도하기보다 적응할 수밖에 없다고 보는 입장을 지칭한다.","Technological Determinism denotes the position that technological change follows an autonomous internal logic and acts as the primary cause of social and institutional transformation, leaving societies to adapt to rather than direct it.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0439,기술주권,Technological sovereignty,"해외 핵심 기술 인프라에 대한 국가적 의존성을 탈피하고, 독자적인 인공지능 핵심 소스코드, 플랫폼, 제조 가속기를 자국 영토 내에서 스스로 생산 및 통제할 수 있는 기술적 자주권이다.","Technological sovereignty refers to a state's technological self-determination in escaping national dependence on foreign core technology infrastructure and in independently producing and controlling essential artificial intelligence source code, platforms, and manufacturing accelerators within its own territory.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0459,신뢰할 수 있는 AI,trustworthy AI,합법성·윤리성·견고성을 갖춰 신뢰할 수 있는 AI다.,"Trustworthy AI refers to AI that warrants confidence by virtue of being lawful, ethical, and technically robust.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0461,허용 불가 위험,unacceptable risk,사회적으로 용인될 수 없어 금지 대상이 되는 위험 범주다.,Unacceptable risk denotes a category of risk that is socially intolerable and therefore subject to prohibition.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+POLICY-REF-0464,가치 정렬,value alignment,AI의 목표·행동을 인간의 가치와 일치시키는 정책적 과제다.,Value alignment denotes the policy challenge of bringing the objectives and behaviour of AI systems into correspondence with human values.,STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+EDU-REF-0005,자동화된 평가,Automated assessment,"AI를 이용한 채점·평가·입학전형 자동화에 관한 정책 영역으로, EU AI Act가 교육 분야의 평가·입학 AI를 고위험으로 분류하고 공정성 검증과 인간 감독을 요구하는 규제 대상 영역이다.","Automated assessment refers to the policy domain concerning the automation of grading, evaluation, and admissions selection using AI, an area subject to regulation in that the EU AI Act classifies educational assessment and admissions AI as high-risk and requires fairness verification and human oversight.",STPI 검토 후보,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X001,정부,Government,공적 권한을 행사하고 정책을 수립·집행하는 기관의 체계다.,Government comprises institutions that exercise public authority and implement policy.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X002,국가,State,일정한 영토와 주민에 대해 통치권을 행사하는 정치 공동체다.,A state is a political community exercising authority over a territory and its population.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X003,전략,Strategy,목표를 달성하기 위해 우선순위와 자원 배분 방향을 정한 계획이다.,A strategy sets priorities and allocates resources to achieve objectives.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X004,기업,Enterprise,재화나 서비스를 생산하고 공급하는 경제 조직이다.,An enterprise is an organisation producing and supplying goods or services.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X005,공공부문,Public sector,정부와 정부가 지배하는 공공기관의 경제·사회 활동 영역이다.,The public sector comprises government and publicly controlled organisations.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X006,민간부문,Private sector,정부의 지배를 받지 않는 민간 조직의 경제활동 영역이다.,The private sector covers economic activities of privately controlled organisations.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X007,시민사회,Civil society,시민이 공동의 관심사를 위해 자발적으로 조직하고 참여하는 영역이다.,Civil society consists of voluntary collective action around shared interests.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X008,지역사회,Local community,일정한 지역에서 생활하며 사회적 관계를 형성하는 집단이다.,A local community comprises people connected by social ties in a particular place.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X009,이해관계자,Stakeholder,결정에 영향을 주거나 그 결과의 영향을 받는 개인이나 조직이다.,A stakeholder is a person or organisation that affects or is affected by a decision.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X010,국제기구,International organisation,여러 국가의 참여를 바탕으로 공동의 목적을 수행하는 조직이다.,An international organisation pursues shared objectives across participating countries.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X011,의사결정,Decision-making,여러 대안의 결과를 고려해 행동 방침을 선택하는 과정이다.,Decision-making selects a course of action after considering alternatives.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X012,공공정책,Public policy,정부가 사회적 문제에 대응하기 위해 채택하는 행동 방침이다.,Public policy is a course of action adopted by government to address a public issue.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X013,정책평가,Policy evaluation,정책의 실행 과정과 성과를 기준에 따라 판단하는 활동이다.,Policy evaluation assesses implementation and outcomes against stated criteria.,v1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+X014,규제기관,Regulatory authority,특정 활동에 적용되는 규칙을 집행하고 준수 여부를 감독하는 공공기관이다.,A regulatory authority enforces rules and supervises compliance in a field.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X015,법률,Legislation,입법 절차를 거쳐 제정된 구속력 있는 규범이다.,Legislation comprises binding rules enacted through a legislative process.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X016,공공재정,Public finance,정부가 재원을 조달하고 배분하며 지출을 관리하는 활동이다.,"Public finance covers how governments raise, allocate and spend funds.",v1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+X017,정부지출,Government expenditure,정부가 공적 목적을 위해 재원을 사용하는 활동이다.,Government expenditure is the use of public funds for public purposes.,v1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+X018,조세,Taxation,정부가 공공재원을 확보하기 위해 법에 따라 부담금을 징수하는 제도다.,Taxation raises public revenue through compulsory levies established by law.,v1,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+X019,통화정책,Monetary policy,중앙은행이 금리와 유동성을 조절해 경제에 영향을 미치는 정책이다.,Monetary policy influences economic conditions through interest rates and liquidity.,v1,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+X020,물가상승,Inflation,경제 전반의 물가 수준이 지속적으로 상승하는 현상이다.,Inflation is a sustained increase in the general price level.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X021,금융,Finance,자금을 조달하고 배분하며 위험을 관리하는 활동이다.,Finance concerns raising and allocating funds and managing risk.,v1,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+X022,무역,Trade,지역이나 국가 사이에서 재화와 서비스를 교환하는 활동이다.,Trade exchanges goods and services across regions or countries.,v1,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+X023,생산성,Productivity,투입한 자원에 비해 산출물이 얼마나 생산되는지 나타내는 지표다.,Productivity measures output relative to inputs.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X024,제조업,Manufacturing,원료나 부품을 가공해 제품을 생산하는 산업이다.,Manufacturing transforms materials or components into products.,v1,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+X025,공급망 회복력,Supply chain resilience,공급 중단을 견디고 필요한 물자의 흐름을 회복하는 능력이다.,Supply chain resilience is the capacity to withstand disruption and restore supply flows.,v1,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+X026,사업모델,Business model,조직이 가치를 만들고 전달하며 수익이나 자원을 확보하는 방식이다.,"A business model describes how an organisation creates, delivers and captures value.",v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X027,기업가정신,Entrepreneurship,사업 기회를 발견하고 자원을 결합해 새로운 사업을 만드는 활동이다.,Entrepreneurship identifies opportunities and combines resources to create ventures.,v1,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+X028,노동력,Labour force,취업자와 일자리를 찾고 있는 실업자를 합한 인구다.,The labour force comprises employed people and unemployed people seeking work.,v1,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+X029,직업,Occupation,수행하는 과업과 필요한 역량이 유사한 일자리의 유형이다.,An occupation groups jobs involving similar tasks and skills.,v1,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+X030,고용주,Employer,근로자를 고용해 업무를 맡기고 보수를 지급하는 개인이나 조직이다.,An employer hires and pays people to perform work.,v1,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+X031,직무 자동화,Task automation,직무를 구성하는 개별 과업을 기계나 소프트웨어가 수행하도록 전환하는 과정이다.,Task automation transfers individual job tasks to machines or software.,v1,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+X032,재교육,Reskilling,새로운 직무로 이동하는 데 필요한 역량을 습득하는 과정이다.,Reskilling develops capabilities for a different job.,v1,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+X033,숙련 향상,Upskilling,현재 직무에서 더 높은 수준의 업무를 수행하도록 역량을 높이는 과정이다.,Upskilling strengthens capabilities for more advanced work in an existing role.,v1,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+X034,디지털 역량,Digital skills,디지털 도구와 정보를 활용해 과업을 수행하는 능력이다.,Digital skills enable people to perform tasks using digital tools and information.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X035,청년,Youth,아동기에서 성인기로 이행하는 생애 단계의 인구집단이다.,Youth refers to people transitioning from childhood to adulthood.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X036,아동,Children,발달 단계상 성인기에 이르지 않은 사람들이다.,Children are people who have not yet reached adulthood.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X037,사회서비스,Social services,개인과 가족의 생활상 어려움을 완화하는 상담과 지원 등의 서비스다.,Social services help individuals and families manage difficulties in daily life.,v1,0,0,0,0,0,0,0,1,1,0,0,0,0,0
+X038,실업보험,Unemployment insurance,실직으로 인한 소득 손실을 일정 기간 보전하는 보험제도다.,Unemployment insurance temporarily replaces income lost through unemployment.,v1,0,0,0,0,0,0,0,1,0,0,1,0,0,0
+X039,주택,Housing,사람이 거주하는 공간과 그 공급 및 이용 여건을 뜻한다.,Housing encompasses dwellings and the conditions of their provision and use.,v1,0,0,0,0,0,0,0,1,0,0,0,0,0,1
+X040,주거비 부담 능력,Housing affordability,가구가 필수 생활비를 유지하면서 주거비를 지불할 수 있는 정도다.,Housing affordability measures whether households can pay for housing while meeting other essential needs.,v1,0,0,0,0,0,0,0,1,0,0,0,0,0,1
+X041,보건의료 서비스,Health services,질병 예방과 진단 및 치료를 위해 제공하는 전문 서비스다.,"Health services provide professional prevention, diagnosis and treatment.",v1,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+X042,환자,Patient,질병이나 건강 문제로 의료서비스를 이용하는 사람이다.,A patient is a person receiving medical care.,v1,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+X043,정밀의료,Precision medicine,개인의 유전적·환경적 특성을 고려해 예방과 치료를 조정하는 접근이다.,Precision medicine adapts prevention and treatment to individual characteristics.,v1,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+X044,맞춤의료,Personalised medicine,개별 환자의 상태와 필요에 맞게 진료를 구성하는 접근이다.,Personalised medicine tailors clinical care to the needs of each patient.,v1,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+X045,건강데이터,Health data,개인의 건강 상태나 의료서비스 이용에 관한 정보다.,Health data describe health status or the use of health services.,v1,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+X046,보건기술평가,Health technology assessment,의료기술의 임상 효과와 비용 및 사회적 영향을 체계적으로 평가하는 과정이다.,"Health technology assessment examines the clinical, economic and social effects of health technologies.",v1,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+X047,감염병 대유행,Pandemic,감염병이 여러 국가나 대륙에 걸쳐 광범위하게 유행하는 현상이다.,A pandemic is a widespread outbreak of disease across countries or continents.,v1,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+X048,생물다양성,Biodiversity,유전자와 생물종 및 생태계 수준에서 나타나는 생물의 다양성이다.,"Biodiversity is the variety of life across genes, species and ecosystems.",v1,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+X049,기후변화 적응,Climate adaptation,현재 또는 예상되는 기후변화에 맞춰 사회와 자연의 대응 방식을 바꾸는 과정이다.,Climate adaptation adjusts natural and human systems to observed or expected climate change.,v1,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+X050,기후변화 완화,Climate mitigation,온실가스 배출을 줄이거나 흡수를 늘려 기후변화를 제한하는 활동이다.,Climate mitigation limits climate change by reducing emissions or enhancing removals.,v1,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+X051,에너지 안보,Energy security,필요한 에너지를 감당할 수 있는 비용으로 안정적으로 확보하는 상태다.,Energy security is reliable access to energy at affordable prices.,v1,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+X052,전력,Electric power,단위 시간에 생산되거나 소비되는 전기에너지의 양이다.,Electric power is the rate of production or consumption of electrical energy.,v1,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+X053,태양에너지,Solar energy,태양 복사에서 얻는 에너지다.,Solar energy is energy derived from sunlight.,v1,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+X054,풍력에너지,Wind energy,바람의 운동을 활용해 얻는 에너지다.,Wind energy is energy obtained from moving air.,v1,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+X055,순환경제,Circular economy,재사용과 수리 및 재활용을 통해 자원의 가치를 오래 유지하는 경제체계다.,"A circular economy retains resource value through reuse, repair and recycling.",v1,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+X056,정보기술,Information technology,정보를 처리하고 저장하며 전달하는 기술이다.,"Information technology processes, stores and transmits information.",v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X057,디지털 기술,Digital technologies,정보를 디지털 형태로 처리하는 장치와 소프트웨어를 뜻한다.,Digital technologies process information in digital form.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X058,데이터 수집,Data collection,분석이나 서비스에 필요한 정보를 확보하고 기록하는 절차다.,Data collection gathers and records information for analysis or service delivery.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X059,데이터 처리,Data processing,데이터의 정리와 변환 및 이용을 포함하는 작업이다.,"Data processing organises, transforms or uses data.",v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X060,데이터 관리,Data management,데이터를 생성부터 폐기까지 체계적으로 유지하고 운영하는 활동이다.,Data management organises and maintains data throughout their life cycle.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X061,데이터 분석,Data analytics,데이터를 조사해 패턴과 관계를 찾아내는 과정이다.,Data analytics examines data to identify patterns and relationships.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X062,데이터 보안,Data security,데이터의 무단 접근과 변경 및 손실을 방지하는 조치다.,"Data security protects data against unauthorised access, alteration and loss.",v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X063,데이터 이동권,Data portability,이용자가 자신의 데이터를 다른 서비스로 옮겨 재사용할 수 있는 권리다.,Data portability enables users to transfer and reuse their data across services.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X064,데이터 접근,Data access,데이터를 열람하거나 이용할 수 있는 권한과 수단이다.,Data access provides permission and means to consult or use data.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X065,디지털 서비스,Digital services,네트워크와 소프트웨어를 통해 제공되는 서비스다.,Digital services are delivered through software and networks.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X066,서비스 제공자,Service providers,이용자에게 서비스를 제공하는 개인이나 조직이다.,Service providers are individuals or organisations that deliver services to users.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X068,개인정보 침해,Personal data breach,개인정보가 권한 없이 공개되거나 변경 또는 손실되는 사건이다.,"A personal data breach involves unauthorised disclosure, alteration or loss of personal data.",v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X069,컴퓨터과학,Computer science,계산과 정보 처리의 원리 및 구현을 연구하는 학문이다.,Computer science studies the principles and implementation of computation and information processing.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X070,소프트웨어,Software,컴퓨터가 작업을 수행하도록 구성한 프로그램과 관련 자료의 집합이다.,Software comprises programs and associated resources that direct computer operations.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X071,하드웨어,Hardware,컴퓨터나 전자시스템을 구성하는 물리적 장치다.,Hardware comprises the physical components of computing and electronic systems.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X072,로봇,Robots,프로그램에 따라 물리적 작업을 수행하는 기계다.,Robots are programmable machines that carry out physical tasks.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X073,컴퓨팅 자원,Computing resources,연산과 데이터 처리에 필요한 처리장치와 메모리 및 저장공간이다.,"Computing resources comprise processing capacity, memory and storage.",v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X074,인공지능 시스템,AI systems,입력에서 추론해 실질적인 환경에 영향을 주는 출력을 생성하는 시스템이다.,AI systems infer outputs from inputs that can influence physical or digital environments.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X075,AI 모델,AI models,입력과 출력의 관계를 표현해 예측이나 생성을 수행하는 계산 모형이다.,AI models represent relationships between inputs and outputs to make predictions or generate content.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X076,AI 도입,AI adoption,조직이나 개인이 실제 업무와 생활에 AI를 사용하기 시작하는 과정이다.,AI adoption is the process of introducing AI into work or daily life.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X077,AI 개발,AI development,AI 시스템을 설계하고 구현하며 성능을 시험하는 과정이다.,"AI development involves designing, building and testing AI systems.",v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X078,AI 규제,AI regulation,AI 개발과 이용에 적용되는 의무와 제한을 정하는 제도다.,AI regulation sets obligations and restrictions on AI development and use.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X079,AI 전략,AI strategy,AI를 활용하기 위한 조직 또는 국가의 목표와 우선순위를 정하는 계획이다.,An AI strategy sets organisational or national objectives and priorities for AI.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X080,생성 콘텐츠,Generated content,자동화된 시스템이 생성한 텍스트와 이미지 및 음성 등의 결과물이다.,"Generated content consists of outputs such as text, images and audio produced by automated systems.",v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X081,추천시스템,Recommender systems,이용자에게 적합할 것으로 예상되는 항목을 선택해 제시하는 시스템이다.,Recommender systems select and present items predicted to suit a user.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X082,예측분석,Predictive analytics,관측된 데이터의 패턴으로 미래 또는 미관측 결과를 추정하는 분석이다.,Predictive analytics estimates future or unobserved outcomes from observed patterns.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X083,강화학습,Reinforcement learning,행동 결과에 따른 보상을 바탕으로 의사결정 방식을 학습하는 방법이다.,Reinforcement learning learns how to choose actions from the rewards they produce.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X084,지도학습,Supervised learning,정답이 표시된 사례로 입력에서 출력을 예측하는 규칙을 학습하는 방법이다.,Supervised learning uses labelled examples to learn how to predict outputs from inputs.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X085,비지도학습,Unsupervised learning,정답 표시 없이 데이터에서 구조와 패턴을 찾는 방법이다.,Unsupervised learning identifies structure in data without labelled examples.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X086,음성인식,Speech recognition,사람이 발화한 말을 문자나 명령으로 변환하는 기술이다.,Speech recognition converts spoken language into text or commands.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X087,기계번역,Machine translation,컴퓨터가 한 언어의 표현을 다른 언어로 옮기는 기술이다.,Machine translation converts text or speech from one language into another.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+X088,챗봇,Chatbots,사용자와 자연어로 대화하는 소프트웨어다.,Chatbots are software systems that converse with users in natural language.,v1,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y001,정보화,Informatisation,조직과 사회의 활동에 정보통신기술을 도입해 정보의 처리와 활용 방식을 바꾸는 과정이다.,Informatisation changes how organisations and societies process and use information through digital technology.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y002,전자정부,E-government,정보통신기술을 통해 행정과 대민 서비스를 제공하는 정부 운영 방식이다.,E-government delivers public administration and services through digital technology.,v2,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y003,거시건전성 정책,Macroprudential policy,금융시스템 전반의 위험이 확대되는 것을 억제하는 정책이다.,Macroprudential policy aims to limit risks across the financial system.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y004,보조공학,Assistive technology,신체적 또는 인지적 기능을 지원해 일상생활과 사회참여를 돕는 기술이다.,Assistive technology supports functioning and participation in daily life.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y005,연구 독점,Research monopolisation,소수 주체가 연구 자원이나 지식에 대한 접근을 통제하는 현상이다.,Research monopolisation concentrates control over research resources or knowledge among a few actors.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y006,기술혁명,Technological revolution,새로운 기술이 산업과 사회의 작동 방식을 근본적으로 바꾸는 변화다.,A technological revolution transforms how industries and societies operate.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y007,원주민 권리,Indigenous rights,원주민의 토지와 문화 및 자치에 관한 권리다.,"Indigenous rights protect land, cultural identity and self-government.",v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y008,장학 지원,Scholarships,학업이나 연구에 필요한 재원을 학생에게 지원하는 제도다.,Scholarships provide financial support for study or research.,v2,0,0,0,0,0,0,0,1,0,0,0,0,1,0
+Y009,과학기술 정책,Science and technology policy,과학 연구와 기술 발전의 방향과 지원 수단을 결정하는 정책이다.,Science and technology policy sets priorities and support instruments for research and technological progress.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y010,인공지능 표준화,AI standardisation,AI 개발과 평가에 적용하는 공통 규격과 절차를 정하는 과정이다.,AI standardisation establishes common specifications and procedures for developing and evaluating AI.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y011,과학소설,Science fiction,과학과 기술의 가능성을 상상해 사회와 인간의 변화를 탐색하는 문학이다.,Science fiction explores human and social change through imagined scientific or technological possibilities.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y012,정보 추출,Information extraction,비정형 자료에서 개체와 관계 등 구조화된 정보를 찾아내는 작업이다.,Information extraction identifies entities and relationships in unstructured material.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y013,국방정책,Defence policy,정부가 국가 방위의 목표와 조직 및 자원 배분을 정하는 정책이다.,"Defence policy sets national defence objectives, institutional responsibilities and resource priorities.",v2,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Y014,공직윤리,Public sector ethics,공직자가 공적 권한을 행사할 때 지켜야 할 청렴성과 이해충돌 방지 원칙이다.,Public sector ethics sets standards for integrity and managing conflicts of interest in public office.,v2,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y015,지역사,Local history,특정 지역의 사회와 문화가 변화해 온 과정을 다룬다.,Local history examines social and cultural change within a particular place.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y016,정책 변경,Policy change,정부가 기존 정책의 목표나 수단 및 적용 범위를 조정하는 과정이다.,"Policy change revises the goals, instruments or scope of existing policies.",v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y017,산업개발,Industrial development,산업의 생산 기반과 기술 역량을 확대하는 과정이다.,Industrial development expands productive capacity and technological capabilities.,v2,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Y018,재난 대비,Disaster preparedness,재난 발생에 앞서 대응 역량과 자원을 갖추는 활동이다.,Disaster preparedness builds capacities and resources before emergencies occur.,v2,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+Y019,식량정책,Food policy,식품의 생산과 유통 및 접근에 영향을 주는 공적 결정이다.,"Food policy governs food production, distribution and access.",v2,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Y020,국제관계,International relations,국가와 국제기구 등이 국경을 넘어 상호작용하는 양상을 다룬다.,International relations examines interactions among states and other actors across borders.,v2,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y021,국제개발,International development,국가 간 협력을 통해 사회와 경제의 발전을 지원하는 활동이다.,International development supports social and economic progress through cooperation across countries.,v2,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y022,인도적 지원,Humanitarian aid,분쟁이나 재난의 피해자에게 생존과 보호에 필요한 자원을 제공한다.,Humanitarian aid provides essential assistance to people affected by conflict or disaster.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y023,지역개발,Regional development,지역 간 격차를 줄이고 지역의 경제와 생활 여건을 개선하는 활동이다.,Regional development improves local economies and living conditions while addressing territorial disparities.,v2,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+Y024,농촌개발,Rural development,농촌 주민의 생활환경과 경제활동 기반을 개선한다.,Rural development improves living conditions and livelihoods in rural areas.,v2,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+Y025,국제외교,Diplomacy,국가가 대화와 협상을 통해 대외 관계를 조정하는 활동이다.,Diplomacy manages external relations through dialogue and negotiation.,v2,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y026,국제분쟁,International conflict,국가 등 국제 행위자 사이에 이해관계가 충돌하는 상황이다.,International conflict arises when the interests of international actors clash.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y027,평화구축,Peacebuilding,갈등의 원인을 완화하고 폭력의 재발을 막을 제도를 마련하는 과정이다.,Peacebuilding addresses causes of conflict and develops institutions to prevent renewed violence.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y028,난민,Refugees,박해나 분쟁을 피해 국경을 넘어 보호를 구하는 사람들이다.,Refugees seek protection across borders from persecution or conflict.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y029,출입국 관리,Immigration control,국경을 넘는 입국과 체류에 적용되는 조건과 절차를 관리한다.,Immigration control administers conditions for entry and residence.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y030,대외원조,Foreign aid,국가나 국제기관이 다른 국가에 재정과 기술 등을 지원하는 활동이다.,Foreign aid transfers resources or technical assistance to another country.,v2,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y031,국제금융,International finance,국경을 넘는 자본 이동과 금융거래를 다룬다.,International finance concerns cross-border capital flows and financial transactions.,v2,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Y032,차관,Development loans,개발사업의 재원을 확보하기 위해 상환 조건으로 조달하는 자금이다.,Development loans provide repayable financing for development projects.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y033,정부예산,Government budget,정부가 일정 기간의 수입과 지출을 계획한 재정 운용안이다.,A government budget sets planned public revenues and expenditure for a period.,v2,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y034,사업평가,Programme evaluation,사업의 시행 과정과 목표 달성 정도를 평가한다.,Programme evaluation examines implementation and progress towards programme objectives.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y035,성과관리,Performance management,목표와 지표를 정하고 성과를 점검해 운영에 반영한다.,Performance management uses targets and monitoring to improve operations.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y036,행정감독,Administrative oversight,행정기관과 공공사업의 적법성 및 책임 이행을 점검한다.,Administrative oversight checks whether agencies and programmes meet their legal and public duties.,v2,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y037,감사,Auditing,기록과 절차를 독립적으로 확인해 정확성과 기준 준수 여부를 평가한다.,Auditing independently examines records and procedures for accuracy and compliance.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y038,회계,Accounting,조직의 거래를 기록하고 재무 상태를 보고하는 체계다.,Accounting records transactions and reports an organisation’s financial position.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y039,조세제도,Tax system,조세의 종류와 세율 및 징수 절차를 정하는 제도다.,"A tax system determines tax bases, rates and collection procedures.",v2,1,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y040,금융기관,Financial institutions,예금과 대출 및 투자 등 금융중개 서비스를 제공하는 조직이다.,"Financial institutions provide services such as deposits, credit and investment.",v2,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Y041,통계,Statistics,관측 자료를 수집하고 요약해 현상의 특성과 변화를 나타내는 방법이다.,Statistics uses observations to describe patterns and changes in phenomena.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y042,경제전망,Economic outlook,경제활동의 향후 추세와 위험을 예측하고 해석한다.,An economic outlook assesses likely economic trends and risks.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y043,국제통상,Trade policy,국가 간 교역 조건에 영향을 주는 관세와 협정 및 제도를 다룬다.,"Trade policy shapes international exchange through tariffs, agreements and rules.",v2,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Y044,수출,Exports,국내에서 생산한 재화와 서비스를 외국에 공급하는 거래다.,Exports are goods and services supplied to foreign markets.,v2,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Y045,교통,Transport,사람과 물자의 이동을 가능하게 하는 수단과 체계다.,Transport moves people and goods through networks and services.,v2,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Y046,항공,Aviation,항공기를 이용하는 운송과 관련 산업을 다룬다.,Aviation covers air transport and associated activities.,v2,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Y047,해양,Marine environment,바다와 연안의 자연환경과 인간의 이용을 다룬다.,The marine environment comprises ocean and coastal ecosystems and their human uses.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y048,수산업,Fisheries,수산자원의 어획과 양식 및 관리를 다룬다.,"Fisheries covers harvesting, cultivation and management of aquatic resources.",v2,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Y049,산림,Forests,나무가 밀집한 생태계와 산림자원의 관리 및 보전을 다룬다.,Forests are tree-dominated ecosystems subject to management and conservation.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y050,자원관리,Natural resource management,자연 자원의 사용과 보전을 조율하는 활동이다.,Natural resource management balances the use and conservation of natural assets.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y051,석유와 가스,Oil and gas,석유와 천연가스의 생산과 공급 및 소비를 다룬다.,"Oil and gas covers the production, supply and use of petroleum and natural gas.",v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y052,가정폭력,Domestic violence,가족이나 친밀한 관계에서 발생하는 폭력과 피해를 다룬다.,Domestic violence concerns abuse within families or intimate relationships.,v2,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+Y053,성폭력,Sexual violence,동의 없이 가해지는 성적 행위와 그 피해를 다룬다.,Sexual violence concerns sexual acts imposed without consent.,v2,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+Y054,여성,Women,여성의 사회적 지위와 경험 및 생활 여건을 다룬다.,"This topic concerns the social position, experiences and living conditions of women.",v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y055,가족,Family,친족과 돌봄 관계에 기반한 생활 단위와 그 변화를 다룬다.,Family concerns social units formed through kinship and care relationships.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y056,고령자,Older people,노년기에 있는 사람들의 생활과 사회참여를 다룬다.,This topic examines the lives and participation of older people.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y057,범죄,Crime,법이 처벌 대상으로 규정하는 행위와 그 사회적 영향을 다룬다.,Crime concerns prohibited conduct subject to criminal penalties and its social effects.,v2,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+Y058,치안,Policing,경찰이 범죄를 예방하고 공공질서를 유지하는 활동이다.,Policing covers crime prevention and the maintenance of public order.,v2,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+Y059,인구통계,Demography,인구의 구성과 출생 및 사망에 따른 변화를 연구한다.,Demography studies population composition and changes through births and deaths.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y060,역학,Epidemiology,집단 내 질병의 분포와 이에 영향을 주는 요인을 연구한다.,Epidemiology examines disease distribution and its determinants in populations.,v2,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+Y061,산업위생,Occupational hygiene,작업환경에서 건강을 해치는 노출 요인을 파악하고 관리한다.,Occupational hygiene identifies and manages workplace exposures that harm health.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y062,사망률,Mortality,특정 집단과 기간의 사망 발생 정도를 나타낸다.,Mortality measures deaths in a population over a given period.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y063,영양,Nutrition,영양소의 섭취와 건강의 관계를 다룬다.,Nutrition concerns the relationship between nutrient intake and health.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y064,의약품,Pharmaceuticals,질환의 예방이나 치료를 목적으로 사용하는 물질과 제품이다.,Pharmaceuticals are products used to prevent or treat disease.,v2,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+Y065,병원,Hospitals,환자에게 전문적인 진료와 입원 서비스를 제공하는 기관이다.,Hospitals provide specialised clinical and inpatient care.,v2,0,0,0,0,0,0,0,1,0,1,0,0,0,0
+Y066,학교,Schools,학생에게 정규 교육을 제공하는 기관이다.,Schools provide formal education to students.,v2,0,0,0,0,0,0,0,1,0,0,0,0,1,0
+Y067,대학,Universities,고등교육과 학술 연구를 수행하는 기관이다.,Universities provide higher education and conduct academic research.,v2,0,0,0,0,0,0,0,1,0,0,0,0,1,0
+Y068,학생,Students,학교나 교육기관에서 학습하는 사람들이다.,Students are learners enrolled in educational institutions.,v2,0,0,0,0,0,0,0,1,0,0,0,0,1,0
+Y069,교사,Teachers,교육기관에서 학습자의 수업과 지도를 담당하는 사람들이다.,Teachers provide instruction and guidance to learners.,v2,0,0,0,0,0,0,0,1,0,0,0,0,1,0
+Y070,언어,Language,사람이 의미를 표현하고 전달하는 기호와 규칙의 체계다.,Language is a system of signs and rules for communicating meaning.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y071,지식표현,Knowledge representation,지식을 컴퓨터가 처리할 수 있는 구조로 나타내는 방법이다.,Knowledge representation structures knowledge for computational use.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y072,추론,Reasoning,주어진 정보와 규칙으로 새로운 결론을 도출하는 과정이다.,Reasoning derives conclusions from information and rules.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y073,지식,Knowledge,학습이나 경험을 통해 습득한 이해와 정보를 뜻한다.,Knowledge is information and understanding acquired through learning or experience.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y074,에이전트,Agents,환경에서 정보를 받아 목표를 향해 행동하는 주체다.,Agents receive information from their environment and act towards goals.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y075,정보시스템,Information systems,정보를 수집하고 처리해 업무를 지원하는 기술과 조직의 체계다.,Information systems combine technologies and organisational processes to support work.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y076,최적화,Optimisation,제약조건을 충족하면서 목표에 가장 적합한 해를 찾는 과정이다.,Optimisation seeks the best feasible solution for a specified objective.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y077,시뮬레이션,Simulation,모형을 이용해 실제 과정의 동작과 변화를 재현하는 방법이다.,Simulation reproduces the behaviour of a process using a model.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y078,수학적 모델링,Mathematical modelling,현상을 수학적 관계로 표현해 특성을 분석하는 방법이다.,Mathematical modelling represents phenomena through mathematical relationships.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y079,예측,Forecasting,현재와 과거 자료로 미래의 상태를 추정하는 과정이다.,Forecasting estimates future conditions from available evidence.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y080,분류,Classification,대상을 정해진 기준에 따라 여러 범주로 나누는 과정이다.,Classification assigns items to categories using specified criteria.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y081,의사결정 지원,Decision support,선택에 필요한 정보와 대안 비교를 제공하는 활동이다.,Decision support supplies information and comparisons to guide choices.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y082,과학,Science,관찰과 검증을 통해 자연과 사회에 관한 체계적 지식을 구축하는 활동이다.,Science builds systematic knowledge through observation and testing.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y083,문화,Culture,공동체가 공유하는 가치와 관습 및 표현 양식을 다룬다.,"Culture encompasses shared values, practices and forms of expression.",v2,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+Y084,종교,Religion,신앙과 의례 및 종교 공동체의 사회적 역할을 다룬다.,"Religion concerns beliefs, rituals and the social roles of faith communities.",v2,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+Y085,관광,Tourism,여행과 방문객의 활동 및 관련 산업을 다룬다.,"Tourism encompasses travel, visitor activities and associated industries.",v2,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Y086,스포츠,Sport,신체활동과 경기 및 그 사회적 제도를 다룬다.,"Sport covers organised physical activity, competition and related institutions.",v2,0,0,0,0,0,0,1,0,0,0,0,0,0,0
+Y087,대기질,Air quality,대기 중 오염물질 농도와 건강 및 환경에 대한 영향을 나타낸다.,Air quality describes pollutant concentrations and their effects on health and the environment.,v2,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+Y088,식품체계,Food systems,식품의 생산에서 유통과 소비에 이르는 활동과 제도다.,"Food systems encompass production, distribution and consumption of food.",v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y089,채광업,Mining,지하와 지표의 광물 자원을 채취하는 산업이다.,Mining extracts mineral resources from the earth.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y090,인신매매,Human trafficking,착취를 목적으로 사람을 모집하거나 이동시키는 범죄다.,Human trafficking involves recruiting or moving people for exploitation.,v2,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+Y091,포용적 성장,Inclusive growth,성장의 기회와 편익을 사회 구성원이 폭넓게 공유하는 경제성장이다.,Inclusive growth distributes economic opportunities and benefits widely across society.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y092,기술 지원,Technical assistance,기술 지식과 전문성을 이전해 사업 수행 능력을 높이는 활동이다.,Technical assistance shares expertise to build implementation capacity.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y093,소비자물가,Consumer prices,가계가 구입하는 상품과 서비스의 가격 수준이다.,Consumer prices measure the cost of goods and services households purchase.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y094,중앙은행,Central bank,통화정책과 통화체계의 관리를 맡는 기관이다.,A central bank conducts monetary policy and manages the monetary system.,v2,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Y095,군사행정,Military administration,군 조직의 인력과 자원 및 행정 운영을 다룬다.,"Military administration concerns personnel, resources and institutional management in armed forces.",v2,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Y096,군 기관 간행물,Military publications,군 기관이 장병과 대중에게 조직의 활동과 소식을 전달하는 간행물이다.,Military publications communicate institutional activities to personnel and the public.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y097,가치사슬,Value chains,재화와 서비스의 생산 단계마다 가치가 창출되는 과정이다.,Value chains describe how successive activities create value in goods and services.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y098,사법개혁,Judicial reform,재판의 공정성과 접근성 및 효율을 높이기 위해 사법제도를 개선하는 활동이다.,"Judicial reform changes institutions to improve fairness, access and efficiency in justice systems.",v2,0,0,1,0,0,0,0,0,0,0,0,0,0,0
+Y099,제약 충족 문제,Constraint satisfaction problems,주어진 제약을 모두 만족하는 변수의 값을 찾는 계산 문제다.,Constraint satisfaction problems seek assignments of values that satisfy specified conditions.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y100,인지과학,Cognitive science,인간과 지능 시스템의 지각과 사고 및 학습을 연구한다.,"Cognitive science studies perception, thought and learning in humans and intelligent systems.",v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y101,물체인식,Object recognition,영상 속 사물의 종류나 정체를 식별하는 기술이다.,Object recognition identifies objects in images and video.,v2,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Y102,식수와 위생,Water and sanitation,깨끗한 물과 위생시설의 공급 및 이용 여건을 다룬다.,Water and sanitation concerns access to clean water and hygienic facilities.,v2,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+Y103,토지행정,Land administration,토지의 소유권과 경계 및 이용 정보를 공적으로 관리한다.,"Land administration manages records of ownership, boundaries and land use.",v2,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+Y104,연구 장학금,Research scholarships,연구를 수행하는 학생과 연구자의 학업 및 연구비를 지원하는 급여다.,Research scholarships support study and research costs for students and researchers.,v2,0,0,0,0,0,0,0,1,0,0,0,0,1,0
+Y105,방위산업,Defence industry,국방기관에 물자와 서비스를 공급하는 산업의 구조와 정책을 다룬다.,The defence industry supplies goods and services to defence institutions.,v2,0,1,0,0,0,0,0,0,0,0,0,0,0,0
+Y106,자율무기 거버넌스,Autonomous weapons governance,자율성이 있는 무기체계에 대한 국제규범과 인간의 책임을 다룬다.,Autonomous weapons governance concerns international norms and human accountability for autonomous weapon systems.,v2,0,1,0,0,0,0,0,0,0,0,0,0,0,0
