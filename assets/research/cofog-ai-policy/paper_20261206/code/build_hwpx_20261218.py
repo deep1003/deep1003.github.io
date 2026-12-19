@@ -12,9 +12,9 @@ def charpr(i,h,bold=False,color='#000000'):
     s=c0.replace('id="0"',f'id="{i}"',1).replace('height="1000"',f'height="{h}"',1).replace('textColor="#000000"',f'textColor="{color}"',1)
     if bold: s=s.replace('<hh:underline','<hh:bold/><hh:underline',1)
     return s
-CH={'body':0,'bold':7,'h1':8,'h2':9,'h3':10,'small':11,'smallb':12,'sub':13}
-newc=[charpr(7,1000,True),charpr(8,1800,True),charpr(9,1400,True),charpr(10,1150,True),charpr(11,900),charpr(12,950,True),charpr(13,1150,False,'#444444')]
-hdr=hdr.replace('</hh:charProperties>',''.join(newc)+'</hh:charProperties>').replace('<hh:charProperties itemCnt="7"','<hh:charProperties itemCnt="14"')
+CH={'body':0,'bold':7,'h1':8,'h2':9,'h3':10,'small':11,'smallb':12,'sub':13,'sig':14}
+newc=[charpr(7,1000,True),charpr(8,1800,True),charpr(9,1400,True),charpr(10,1150,True),charpr(11,900),charpr(12,950,True),charpr(13,1150,False,'#444444'),charpr(14,1000,True,'#C00000')]
+hdr=hdr.replace('</hh:charProperties>',''.join(newc)+'</hh:charProperties>').replace('<hh:charProperties itemCnt="7"','<hh:charProperties itemCnt="15"')
 p0=re.search(r'<hh:paraPr id="0".*?</hh:paraPr>',hdr,re.S).group(0)
 def parapr(i,align='JUSTIFY',prev=0,nxt=0,keep=0,ls=160):
     s=p0.replace('id="0"',f'id="{i}"',1).replace('horizontal="JUSTIFY"',f'horizontal="{align}"').replace('keepWithNext="0"',f'keepWithNext="{keep}"')
@@ -44,7 +44,8 @@ def runs_of(el,base_c='body'):
         if isinstance(d,NavigableString):
             if d.parent.name in('script','style'): continue
             bold=any(p.name in('strong','b') for p in d.parents if p is not el and p is not None) 
-            rs.append((str(d),'bold' if bold and base_c=='body' else base_c))
+            sg=any('sig' in (p.get('class') or []) for p in d.parents if p is not None and hasattr(p,'get'))
+            rs.append((str(d),'sig' if sg and base_c=='body' else ('bold' if bold and base_c=='body' else base_c)))
     # merge & normalise whitespace
     m=[]
     for t,c in rs:
