@@ -1,4 +1,11 @@
-"""Concept-level (noun-phrase) term extraction for Korea K01/K02/K03 documents.
+"""Concept extraction for Korean AI policy documents (K01-K06), multilingual.
+Corpus: Korean documents with a positive link weight to the domain, split into 2019-2022 and 2023-2026.
+Text: title + abstract, which may be in Korean, English or both.
+Korean passages: Kiwi noun units (NNG/NNP, suffix 형/화/성 merged; 'AI' -> 인공지능), contiguous runs of 1-3 nouns;
+  function words are excluded by the tagger and general/administrative nouns by the stoplists.
+English passages: contiguous runs of 1-3 content words (function words and verbs break a run), simple singularisation;
+  only concepts listed in the curated English-Korean concept glossary are kept and given their Korean label.
+A concept is counted once per document whichever language(s) it appears in.
 Noun units: NNG/NNP (+ suffix 형/화/성 merged, e.g. 생성형), 'AI' -> 인공지능.
 Phrases: contiguous runs of noun units, n=1..3. Doc-level presence, weighted by domain link weight."""
 import pandas as pd,re,sys
@@ -41,9 +48,41 @@ def concepts(text):
                     if all(x in ('인공지능','기술','정책','디지털','데이터','정보') for x in g): continue
                     c.add(' '.join(g))
     return c
+CODE='/Users/deep1003/gh-work/dgh_r5_claude/assets/research/cofog-ai-policy/paper_20261206/code'
+import os
+CD=os.path.dirname(os.path.abspath(__file__))
+GL={}
+for f in ['topic_glossary_en_ko_20261218.tsv','topic_glossary_en_ko_korea_add_20261218.tsv']:
+    for l in open(os.path.join(CD,f),encoding='utf-8'):
+        if '\t' in l and not l.startswith('KO:'): a,b=l.rstrip('\n').split('\t'); GL[a]=b
+JOIN={'개인정보':'개인 정보','노동시장':'노동 시장','사회보장':'사회 보장','고용서비스':'고용 서비스','직업훈련':'직업 훈련','교육훈련':'교육 훈련','건강보험':'건강 보험','마이데이터':'마이 데이터','사회안전망':'사회 안전망','의료기기':'의료 기기','만성질환':'만성 질환','보건의료':'보건 의료','사회복지':'사회 복지','공중보건':'공중 보건'}
+BRK=set(open(os.path.join(CD,'topic_breakwords_en_20261218.txt')).read().split())
+def sing(w):
+    if len(w)>4 and w.endswith('ies'): return w[:-3]+'y'
+    if len(w)>4 and w.endswith('s') and not w.endswith(('ss','us','is','ics')): return w[:-1]
+    return w
+def en_concepts(t):
+    t=t.lower().replace('generative a.i.','generative ai').replace('long-term','longterm')
+    c=set()
+    for chunk in re.split(r"[^a-z\- ]+",t):
+        seq=[];runs=[]
+        for w in chunk.split():
+            w=w.strip('-')
+            if (len(w)<3 and w!='ai') or w in BRK:
+                if seq: runs.append(seq); seq=[]
+                continue
+            seq.append(sing(w))
+        if seq: runs.append(seq)
+        for q in runs:
+            for n in (1,2,3):
+                for i in range(len(q)-n+1):
+                    g=' '.join(q[i:i+n])
+                    if g in GL: c.add(JOIN.get(GL[g],GL[g]))
+    return c
 rows=[]
 for _,x in m.iterrows():
-    for w in concepts(f'{x.title} {x.abstract or ""}'): rows.append((x.category_id,x.period,w,x.weight,x.source_row_index))
+    txt=f'{x.title} {x.abstract or ""}'
+    for w in concepts(txt)|en_concepts(txt): rows.append((x.category_id,x.period,w,x.weight,x.source_row_index))
 t=pd.DataFrame(rows,columns=['category','period','term','weight','doc'])
 s=t.groupby(['category','period','term']).agg(score=('weight','sum'),docs=('doc','nunique')).reset_index()
 nd=m.groupby(['category_id','period']).source_row_index.nunique()

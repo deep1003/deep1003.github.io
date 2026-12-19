@@ -1,0 +1,631 @@
+category,period,term,score,docs,n_docs_period,n_words
+K01,P1,automation,0.375,1,46,1
+K01,P1,bias,0.06,1,46,1
+K01,P1,big data,0.55,4,46,2
+K01,P1,cancer,0.08,1,46,1
+K01,P1,covid,0.7250000000000001,4,46,1
+K01,P1,crisis,0.3,2,46,1
+K01,P1,detection,0.325,1,46,1
+K01,P1,disease,0.975,3,46,1
+K01,P1,elderly,0.325,1,46,1
+K01,P1,governance,0.225,1,46,1
+K01,P1,imaging,0.525,1,46,1
+K01,P1,industrial revolution,0.375,1,46,2
+K01,P1,jobs,0.25,1,46,1
+K01,P1,patient,0.06,1,46,1
+K01,P1,poverty,0.1,1,46,1
+K01,P1,prediction model,0.525,1,46,2
+K01,P1,prognosis,0.525,1,46,1
+K01,P1,protection,0.375,1,46,1
+K01,P1,recovery,0.65,3,46,1
+K01,P1,regulation,0.375,1,46,1
+K01,P1,risk,0.2,2,46,1
+K01,P1,safety,0.25,1,46,1
+K01,P1,school,0.625,2,46,1
+K01,P1,skill,0.375,1,46,1
+K01,P1,telemedicine,0.225,1,46,1
+K01,P1,training,0.375,1,46,1
+K01,P1,welfare,0.525,2,46,1
+K01,P1,worker,0.25,1,46,1
+K01,P1,workforce,0.375,1,46,1
+K01,P2,accountability,0.89,4,110,1
+K01,P2,adoption,3.2475,6,110,1
+K01,P2,aging,0.125,1,110,1
+K01,P2,aging population,0.125,1,110,2
+K01,P2,ai act,1.7425000000000002,5,110,2
+K01,P2,ai basic act,0.2,1,110,3
+K01,P2,ai ethics,0.4499999999999999,3,110,2
+K01,P2,automation,0.625,2,110,1
+K01,P2,basic act,0.425,2,110,2
+K01,P2,bias,0.365,2,110,1
+K01,P2,big data,0.25,1,110,2
+K01,P2,chatgpt,0.165,2,110,1
+K01,P2,child,0.425,1,110,1
+K01,P2,children,0.7849999999999999,2,110,1
+K01,P2,cybersecurity,0.55,2,110,1
+K01,P2,data protection,0.165,1,110,2
+K01,P2,deepfake,0.06,1,110,1
+K01,P2,detection,0.2,1,110,1
+K01,P2,digital divide,0.375,1,110,2
+K01,P2,digital inclusion,0.3125,2,110,2
+K01,P2,digital transformation,0.375,1,110,2
+K01,P2,disability,0.5625,1,110,1
+K01,P2,discrimination,0.4,2,110,1
+K01,P2,disease,0.38,2,110,1
+K01,P2,disinformation,0.06,1,110,1
+K01,P2,elderly,0.125,1,110,1
+K01,P2,employment,1.1775,4,110,1
+K01,P2,ethical consideration,0.5625,1,110,2
+K01,P2,ethics,0.615,4,110,1
+K01,P2,fairness,0.9275,3,110,1
+K01,P2,fundamental right,0.65,4,110,2
+K01,P2,gender,0.2,1,110,1
+K01,P2,generative ai,0.485,2,110,2
+K01,P2,governance,0.79,4,110,1
+K01,P2,guideline,0.615,4,110,1
+K01,P2,high risk,0.5625,1,110,2
+K01,P2,housing,0.25,1,110,1
+K01,P2,human right,0.425,3,110,2
+K01,P2,inclusion,0.3125,2,110,1
+K01,P2,inequality,0.25,1,110,1
+K01,P2,infectious disease,0.18,1,110,2
+K01,P2,labor,0.75,3,110,1
+K01,P2,labor market,0.625,2,110,2
+K01,P2,labor shortage,0.125,1,110,2
+K01,P2,labour,0.165,1,110,1
+K01,P2,llm,0.75,2,110,1
+K01,P2,medical device,0.4499999999999999,3,110,2
+K01,P2,personal data,0.4499999999999999,2,110,2
+K01,P2,personal information,0.36,2,110,2
+K01,P2,personalized treatment,0.2,1,110,2
+K01,P2,platform,0.21,1,110,1
+K01,P2,poverty,0.9375,3,110,1
+K01,P2,precision medicine,0.18,1,110,2
+K01,P2,privacy,0.365,2,110,1
+K01,P2,protection,1.81,7,110,1
+K01,P2,public sector,0.5625,1,110,2
+K01,P2,regulation,2.285,5,110,1
+K01,P2,responsible ai,0.165,1,110,2
+K01,P2,right,1.935,12,110,1
+K01,P2,risk,3.605,8,110,1
+K01,P2,robotics,0.125,1,110,1
+K01,P2,safety,2.0,10,110,1
+K01,P2,school,0.3,1,110,1
+K01,P2,security,4.1775,8,110,1
+K01,P2,sexual abuse,0.36,1,110,2
+K01,P2,talent,0.5625,1,110,1
+K01,P2,technology-facilitated abuse,0.425,1,110,2
+K01,P2,transparency,0.465,3,110,1
+K01,P2,treatment,0.2,1,110,1
+K01,P2,trust,0.325,2,110,1
+K01,P2,trustworthy ai,0.165,1,110,2
+K01,P2,university,0.5625,1,110,1
+K01,P2,welfare,3.4025,8,110,1
+K01,P2,welfare state,0.74,2,110,2
+K01,P2,worker,0.54,2,110,1
+K01,P2,workplace,0.165,1,110,1
+K01,P2,youth,0.9,1,110,1
+K02,P1,aging,1.04,3,336,1
+K02,P1,aging society,0.34,1,336,2
+K02,P1,ai ethics,0.496,1,336,2
+K02,P1,automation,2.1075,4,336,1
+K02,P1,big data,6.3625,16,336,2
+K02,P1,breast cancer,2.89,5,336,2
+K02,P1,cancer,13.0025,25,336,1
+K02,P1,cancer diagnosis,1.0875,2,336,2
+K02,P1,clinical,10.05,18,336,1
+K02,P1,clinical decision,5.6775,9,336,2
+K02,P1,covid,2.9375,8,336,1
+K02,P1,crisis,0.45,2,336,1
+K02,P1,data protection,0.72,1,336,2
+K02,P1,dementia,3.0175,6,336,1
+K02,P1,detection,5.6425,10,336,1
+K02,P1,diagnosis,13.49,25,336,1
+K02,P1,digital transformation,0.7350000000000001,2,336,2
+K02,P1,discrimination,0.7,2,336,1
+K02,P1,disease,11.8575,23,336,1
+K02,P1,disease progression,0.6,1,336,2
+K02,P1,early diagnosis,1.24,2,336,2
+K02,P1,elderly,0.665,2,336,1
+K02,P1,ethical consideration,0.34,1,336,2
+K02,P1,ethics,0.496,1,336,1
+K02,P1,generative ai,0.125,1,336,2
+K02,P1,governance,0.375,1,336,1
+K02,P1,guideline,0.525,1,336,1
+K02,P1,high risk,0.4,1,336,2
+K02,P1,imaging,8.515,16,336,1
+K02,P1,industrial revolution,0.34,1,336,2
+K02,P1,infectious disease,0.72,1,336,2
+K02,P1,jobs,0.15,1,336,1
+K02,P1,llm,0.05,1,336,1
+K02,P1,lung cancer,2.6,5,336,2
+K02,P1,medical device,1.745,4,336,2
+K02,P1,medical image,0.98,2,336,2
+K02,P1,medical imaging,0.2,1,336,2
+K02,P1,natural language,0.88,3,336,2
+K02,P1,older adult,0.4,1,336,2
+K02,P1,patient,9.2525,19,336,1
+K02,P1,personal data,0.525,1,336,2
+K02,P1,personal information,0.525,1,336,2
+K02,P1,personalized treatment,0.56,1,336,2
+K02,P1,platform,5.8975,11,336,1
+K02,P1,poverty,0.05,1,336,1
+K02,P1,precision medicine,1.2825,2,336,2
+K02,P1,prediction model,6.325,11,336,2
+K02,P1,privacy,1.245,2,336,1
+K02,P1,privacy act,0.72,1,336,2
+K02,P1,prognosis,6.2375,10,336,1
+K02,P1,protection,1.645,3,336,1
+K02,P1,recovery,0.5,3,336,1
+K02,P1,regulation,0.72,1,336,1
+K02,P1,rehabilitation,1.905,4,336,1
+K02,P1,risk,2.77,6,336,1
+K02,P1,robotics,0.9,2,336,1
+K02,P1,safety,0.7125,2,336,1
+K02,P1,school,0.15,1,336,1
+K02,P1,security,0.525,1,336,1
+K02,P1,talent,0.45,1,336,1
+K02,P1,telemedicine,0.375,1,336,1
+K02,P1,training,1.23,2,336,1
+K02,P1,transparency,0.525,1,336,1
+K02,P1,treatment,4.5075,9,336,1
+K02,P1,welfare,0.985,3,336,1
+K02,P1,worker,0.525,2,336,1
+K02,P2,accountability,1.27,4,203,1
+K02,P2,adoption,0.7625000000000001,2,203,1
+K02,P2,age verification,0.15,1,203,2
+K02,P2,ai act,1.4175,4,203,2
+K02,P2,ai ethics,0.4499999999999999,3,203,2
+K02,P2,algorithmic bias,0.275,1,203,2
+K02,P2,automation,0.25,1,203,1
+K02,P2,basic act,0.275,1,203,2
+K02,P2,bias,1.19,3,203,1
+K02,P2,big data,3.1375,8,203,2
+K02,P2,cancer,1.5225,3,203,1
+K02,P2,chatgpt,1.0750000000000002,2,203,1
+K02,P2,child,0.255,1,203,1
+K02,P2,children,0.605,3,203,1
+K02,P2,clinical,2.1475,4,203,1
+K02,P2,clinical decision,0.8,1,203,2
+K02,P2,clinical trial,0.7125,1,203,2
+K02,P2,covid,0.7,1,203,1
+K02,P2,cybersecurity,0.25,1,203,1
+K02,P2,data protection,0.8500000000000001,3,203,2
+K02,P2,detection,1.94,3,203,1
+K02,P2,diagnosis,1.3125,2,203,1
+K02,P2,digital literacy,0.15,1,203,2
+K02,P2,digital transformation,0.225,1,203,2
+K02,P2,disability,0.2,1,203,1
+K02,P2,discrimination,0.64,1,203,1
+K02,P2,disease,4.645,9,203,1
+K02,P2,employment,0.525,2,203,1
+K02,P2,ethics,1.7125,6,203,1
+K02,P2,fairness,1.9025,4,203,1
+K02,P2,fundamental right,1.09,4,203,2
+K02,P2,generative ai,1.8375,4,203,2
+K02,P2,governance,2.0025,5,203,1
+K02,P2,guideline,2.3625,8,203,1
+K02,P2,hospital,0.7125,1,203,1
+K02,P2,housing,0.25,1,203,1
+K02,P2,human right,0.475,2,203,2
+K02,P2,imaging,0.7125,1,203,1
+K02,P2,inequality,0.25,1,203,1
+K02,P2,infectious disease,0.98,2,203,2
+K02,P2,labor,0.25,1,203,1
+K02,P2,labor market,0.25,1,203,2
+K02,P2,labour,0.275,1,203,1
+K02,P2,llm,0.525,2,203,1
+K02,P2,lung cancer,0.45,1,203,2
+K02,P2,medical device,1.1625,4,203,2
+K02,P2,online safety,0.12,1,203,2
+K02,P2,patient,1.0125,2,203,1
+K02,P2,personal data,0.475,2,203,2
+K02,P2,personal information,0.325,2,203,2
+K02,P2,personalized treatment,0.64,1,203,2
+K02,P2,platform,2.2375,5,203,1
+K02,P2,poverty,0.25,1,203,1
+K02,P2,precision medicine,0.42,1,203,2
+K02,P2,privacy,1.765,5,203,1
+K02,P2,prognosis,0.81,2,203,1
+K02,P2,protect children,0.15,1,203,2
+K02,P2,protection,1.605,7,203,1
+K02,P2,regulation,1.29,3,203,1
+K02,P2,responsible ai,0.275,1,203,2
+K02,P2,right,1.82,7,203,1
+K02,P2,risk,1.765,5,203,1
+K02,P2,safety,2.6475,9,203,1
+K02,P2,safety management,0.275,1,203,2
+K02,P2,school,0.15,1,203,1
+K02,P2,security,1.41,4,203,1
+K02,P2,talent,0.05,1,203,1
+K02,P2,technology-facilitated abuse,0.255,1,203,2
+K02,P2,transparency,1.215,4,203,1
+K02,P2,treatment,0.64,1,203,1
+K02,P2,trust,0.7125,1,203,1
+K02,P2,trustworthy ai,0.55,2,203,2
+K02,P2,welfare,1.15,4,203,1
+K02,P2,welfare state,0.25,1,203,2
+K02,P2,worker,0.275,1,203,1
+K02,P2,workforce,0.7125,1,203,1
+K02,P2,workplace,0.275,1,203,1
+K02,P2,youth,0.6,1,203,1
+K03,P1,automation,1.0125,3,96,1
+K03,P1,bias,0.48,1,96,1
+K03,P1,covid,1.505,6,96,1
+K03,P1,crisis,0.675,3,96,1
+K03,P1,diagnosis,0.08,1,96,1
+K03,P1,digital transformation,0.8625,2,96,2
+K03,P1,disability,0.35,1,96,1
+K03,P1,disease,0.175,1,96,1
+K03,P1,employment,0.675,1,96,1
+K03,P1,gender,0.35,1,96,1
+K03,P1,governance,0.3,1,96,1
+K03,P1,imaging,0.175,1,96,1
+K03,P1,industrial revolution,0.5625,1,96,2
+K03,P1,inequality,0.3,1,96,1
+K03,P1,job,0.35,1,96,1
+K03,P1,jobs,0.8099999999999999,3,96,1
+K03,P1,labor,0.3,1,96,1
+K03,P1,platform,0.3,1,96,1
+K03,P1,prediction model,0.575,2,96,2
+K03,P1,productivity,0.3,1,96,1
+K03,P1,prognosis,0.175,1,96,1
+K03,P1,protection,0.5625,1,96,1
+K03,P1,recovery,1.0499999999999998,3,96,1
+K03,P1,regulation,0.7125,2,96,1
+K03,P1,right,0.3,1,96,1
+K03,P1,risk,0.075,1,96,1
+K03,P1,safety,0.35,1,96,1
+K03,P1,school,0.9125,2,96,1
+K03,P1,skill,0.8725,3,96,1
+K03,P1,student,0.35,1,96,1
+K03,P1,telemedicine,0.3,1,96,1
+K03,P1,training,0.5625,1,96,1
+K03,P1,welfare,0.35,1,96,1
+K03,P1,worker,0.6499999999999999,2,96,1
+K03,P1,workforce,0.5625,1,96,1
+K03,P2,accountability,0.375,2,267,1
+K03,P2,adoption,1.345,5,267,1
+K03,P2,aging,0.25,1,267,1
+K03,P2,aging population,0.25,1,267,2
+K03,P2,ai act,0.325,3,267,2
+K03,P2,ai basic act,0.2,1,267,3
+K03,P2,ai exposure,0.45,1,267,2
+K03,P2,ai talent,0.375,1,267,2
+K03,P2,automation,1.7999999999999998,4,267,1
+K03,P2,basic act,0.2,1,267,2
+K03,P2,bias,0.485,2,267,1
+K03,P2,big data,1.14,3,267,2
+K03,P2,chatgpt,2.435,9,267,1
+K03,P2,cybersecurity,0.25,1,267,1
+K03,P2,data protection,0.275,1,267,2
+K03,P2,digital divide,1.3199999999999998,2,267,2
+K03,P2,digital inclusion,0.765,2,267,2
+K03,P2,digital skill,0.25,1,267,2
+K03,P2,digital transformation,1.3,3,267,2
+K03,P2,disability,0.375,1,267,1
+K03,P2,discrimination,0.55,2,267,1
+K03,P2,disease,0.37,2,267,1
+K03,P2,employment,3.73,11,267,1
+K03,P2,ethics,0.275,1,267,1
+K03,P2,fairness,0.425,2,267,1
+K03,P2,generative ai,0.42,3,267,2
+K03,P2,governance,0.5375000000000001,3,267,1
+K03,P2,guideline,0.325,2,267,1
+K03,P2,housing,0.25,1,267,1
+K03,P2,human resource,0.14,1,267,2
+K03,P2,human right,0.475,2,267,2
+K03,P2,inclusion,0.765,2,267,1
+K03,P2,inequality,0.25,1,267,1
+K03,P2,infectious disease,0.12,1,267,2
+K03,P2,job,0.51,1,267,1
+K03,P2,jobs,0.6,2,267,1
+K03,P2,labor,3.76,10,267,1
+K03,P2,labor market,1.1,3,267,2
+K03,P2,labor shortage,0.25,1,267,2
+K03,P2,labour,1.25,4,267,1
+K03,P2,labour market,0.975,3,267,2
+K03,P2,llm,1.71,5,267,1
+K03,P2,occupation,0.35,1,267,1
+K03,P2,online safety,0.24,1,267,2
+K03,P2,personal data,0.39,2,267,2
+K03,P2,personal information,0.415,2,267,2
+K03,P2,platform,0.39,2,267,1
+K03,P2,poverty,0.625,2,267,1
+K03,P2,precision medicine,0.12,1,267,2
+K03,P2,prediction model,0.64,1,267,2
+K03,P2,privacy,0.275,1,267,1
+K03,P2,productivity,0.16,1,267,1
+K03,P2,protection,0.89,4,267,1
+K03,P2,public sector,0.375,1,267,2
+K03,P2,regulation,0.2,2,267,1
+K03,P2,responsible ai,0.275,1,267,2
+K03,P2,right,1.55,7,267,1
+K03,P2,risk,0.6,2,267,1
+K03,P2,robotics,0.5,2,267,1
+K03,P2,safety,1.175,4,267,1
+K03,P2,security,0.5549999999999999,3,267,1
+K03,P2,skill,3.355,8,267,1
+K03,P2,skill gap,0.34,1,267,2
+K03,P2,skill gaps,0.25,1,267,2
+K03,P2,startup,0.125,1,267,1
+K03,P2,talent,1.25,6,267,1
+K03,P2,training,1.135,4,267,1
+K03,P2,transparency,0.525,3,267,1
+K03,P2,trustworthy ai,0.275,1,267,2
+K03,P2,university,0.535,2,267,1
+K03,P2,wage,0.725,2,267,1
+K03,P2,welfare,0.45,2,267,1
+K03,P2,welfare state,0.25,1,267,2
+K03,P2,worker,1.945,5,267,1
+K03,P2,workforce,1.31,3,267,1
+K03,P2,workplace,0.525,2,267,1
+K03,P2,youth,0.525,1,267,1
+K04,P1,aging,0.9175,2,67,1
+K04,P1,aging society,0.6375,1,67,2
+K04,P1,big data,0.12,1,67,2
+K04,P1,cancer,0.905,3,67,1
+K04,P1,child,0.45,1,67,1
+K04,P1,clinical,0.61,2,67,1
+K04,P1,clinical decision,0.45,1,67,2
+K04,P1,covid,0.45,3,67,1
+K04,P1,detection,0.255,1,67,1
+K04,P1,diagnosis,0.385,2,67,1
+K04,P1,disability,1.35,4,67,1
+K04,P1,disease,0.28,1,67,1
+K04,P1,elderly,1.1775,3,67,1
+K04,P1,ethical consideration,0.6375,1,67,2
+K04,P1,gender,0.35,1,67,1
+K04,P1,industrial revolution,0.6375,1,67,2
+K04,P1,job,0.35,1,67,1
+K04,P1,natural language,0.32,1,67,2
+K04,P1,patient,0.89,3,67,1
+K04,P1,platform,0.8375,3,67,1
+K04,P1,prediction model,0.225,1,67,2
+K04,P1,prognosis,0.425,2,67,1
+K04,P1,protection,0.2,1,67,1
+K04,P1,recovery,0.45,3,67,1
+K04,P1,rehabilitation,1.14,5,67,1
+K04,P1,robotics,0.45,2,67,1
+K04,P1,safety,0.25,1,67,1
+K04,P1,student,0.35,1,67,1
+K04,P1,treatment,0.35,2,67,1
+K04,P1,welfare,1.3575,4,67,1
+K04,P2,accountability,0.79,2,103,1
+K04,P2,adoption,0.87,3,103,1
+K04,P2,age verification,2.1599999999999997,5,103,2
+K04,P2,aging,0.25,1,103,1
+K04,P2,aging population,0.25,1,103,2
+K04,P2,automation,0.25,1,103,1
+K04,P2,bias,0.11,1,103,1
+K04,P2,big data,0.25,1,103,2
+K04,P2,cancer,0.075,1,103,1
+K04,P2,chatgpt,0.29,2,103,1
+K04,P2,child,1.28,3,103,1
+K04,P2,children,3.0875,6,103,1
+K04,P2,clinical,0.075,1,103,1
+K04,P2,clinical trial,0.075,1,103,2
+K04,P2,cybersecurity,0.25,1,103,1
+K04,P2,data protection,0.41,2,103,2
+K04,P2,deepfake,0.1,2,103,1
+K04,P2,detection,0.49,2,103,1
+K04,P2,digital transformation,0.075,1,103,2
+K04,P2,disability,0.935,2,103,1
+K04,P2,disease,0.195,2,103,1
+K04,P2,disinformation,0.06,1,103,1
+K04,P2,early detection,0.45,1,103,2
+K04,P2,elderly,0.25,1,103,1
+K04,P2,employment,0.735,3,103,1
+K04,P2,ethics,0.185,2,103,1
+K04,P2,fairness,0.185,2,103,1
+K04,P2,gender,0.04,1,103,1
+K04,P2,gender equality,0.04,1,103,2
+K04,P2,generative ai,1.045,3,103,2
+K04,P2,governance,0.4475,4,103,1
+K04,P2,guideline,0.185,2,103,1
+K04,P2,hospital,0.075,1,103,1
+K04,P2,housing,0.25,1,103,1
+K04,P2,human right,0.62,3,103,2
+K04,P2,imaging,0.075,1,103,1
+K04,P2,inequality,0.25,1,103,1
+K04,P2,infectious disease,0.12,1,103,2
+K04,P2,labor,0.5,2,103,1
+K04,P2,labor market,0.25,1,103,2
+K04,P2,labor shortage,0.25,1,103,2
+K04,P2,labour,0.11,1,103,1
+K04,P2,medical device,0.075,1,103,2
+K04,P2,online safety,0.08,1,103,2
+K04,P2,patient,0.075,1,103,1
+K04,P2,personal information,0.3,2,103,2
+K04,P2,platform,1.3,6,103,1
+K04,P2,poverty,0.875,3,103,1
+K04,P2,precision medicine,0.12,1,103,2
+K04,P2,privacy,0.41,2,103,1
+K04,P2,protect children,0.6,1,103,2
+K04,P2,protection,4.5325,12,103,1
+K04,P2,public sector,0.375,1,103,2
+K04,P2,regulation,0.06,1,103,1
+K04,P2,rehabilitation,0.375,1,103,1
+K04,P2,responsible ai,0.11,1,103,2
+K04,P2,right,2.375,8,103,1
+K04,P2,risk,1.385,4,103,1
+K04,P2,robotics,0.25,1,103,1
+K04,P2,safety,1.135,6,103,1
+K04,P2,school,0.15,1,103,1
+K04,P2,security,1.105,5,103,1
+K04,P2,sexual abuse,0.72,1,103,2
+K04,P2,talent,0.375,1,103,1
+K04,P2,technology-facilitated abuse,0.68,1,103,2
+K04,P2,transparency,0.41,2,103,1
+K04,P2,treatment,0.375,1,103,1
+K04,P2,trust,0.075,1,103,1
+K04,P2,trustworthy ai,0.11,1,103,2
+K04,P2,university,0.375,1,103,1
+K04,P2,welfare,0.82,3,103,1
+K04,P2,welfare state,0.6699999999999999,2,103,2
+K04,P2,worker,0.11,1,103,1
+K04,P2,workforce,0.075,1,103,1
+K04,P2,workplace,0.11,1,103,1
+K04,P2,youth,1.035,3,103,1
+K05,P1,aging,0.07,1,149,1
+K05,P1,automation,0.475,2,149,1
+K05,P1,bias,0.12,1,149,1
+K05,P1,child,0.675,1,149,1
+K05,P1,clinical,0.8500000000000001,3,149,1
+K05,P1,covid,1.7075,5,149,1
+K05,P1,crisis,0.15,1,149,1
+K05,P1,data protection,0.08,1,149,2
+K05,P1,digital transformation,0.5625,1,149,2
+K05,P1,disability,0.655,2,149,1
+K05,P1,disease,0.24,3,149,1
+K05,P1,edtech,0.68,1,149,1
+K05,P1,gender,0.28,1,149,1
+K05,P1,governance,0.15,1,149,1
+K05,P1,guideline,0.4,1,149,1
+K05,P1,imaging,0.09,1,149,1
+K05,P1,industrial revolution,0.375,1,149,2
+K05,P1,infectious disease,0.08,1,149,2
+K05,P1,job,0.28,1,149,1
+K05,P1,jobs,0.27,2,149,1
+K05,P1,medical device,0.2299999999999999,2,149,2
+K05,P1,platform,0.08,1,149,1
+K05,P1,prediction model,0.4,1,149,2
+K05,P1,privacy,0.08,1,149,1
+K05,P1,privacy act,0.08,1,149,2
+K05,P1,protection,0.455,2,149,1
+K05,P1,recovery,0.75,3,149,1
+K05,P1,regulation,0.555,3,149,1
+K05,P1,risk,0.08,1,149,1
+K05,P1,safety,0.15,1,149,1
+K05,P1,school,0.525,2,149,1
+K05,P1,skill,0.595,3,149,1
+K05,P1,student,0.28,1,149,1
+K05,P1,talent,0.15,1,149,1
+K05,P1,telemedicine,0.15,1,149,1
+K05,P1,training,1.005,3,149,1
+K05,P1,treatment,0.15,1,149,1
+K05,P1,welfare,0.28,1,149,1
+K05,P1,worker,0.15,1,149,1
+K05,P1,workforce,0.375,1,149,1
+K05,P2,accountability,0.56,2,312,1
+K05,P2,adoption,1.25,6,312,1
+K05,P2,age verification,0.2125,1,312,2
+K05,P2,ai act,0.175,2,312,2
+K05,P2,ai talent,0.5625,1,312,2
+K05,P2,automation,0.55,2,312,1
+K05,P2,bias,0.22,1,312,1
+K05,P2,big data,0.25,1,312,2
+K05,P2,cancer,0.15,1,312,1
+K05,P2,chatgpt,1.775,3,312,1
+K05,P2,child,0.34,1,312,1
+K05,P2,children,1.1525,3,312,1
+K05,P2,clinical,0.15,1,312,1
+K05,P2,clinical trial,0.15,1,312,2
+K05,P2,covid,0.6,1,312,1
+K05,P2,critical thinking,0.49,1,312,2
+K05,P2,cybersecurity,0.25,1,312,1
+K05,P2,data protection,0.82,2,312,2
+K05,P2,deepfake,0.09,1,312,1
+K05,P2,digital divide,0.4599999999999999,2,312,2
+K05,P2,digital inclusion,1.3175,2,312,2
+K05,P2,digital literacy,0.18,1,312,2
+K05,P2,digital textbook,0.0625,1,312,2
+K05,P2,digital transformation,0.3,1,312,2
+K05,P2,disease,0.27,2,312,1
+K05,P2,disinformation,0.09,1,312,1
+K05,P2,employment,1.0325,3,312,1
+K05,P2,ethical consideration,0.5625,1,312,2
+K05,P2,ethics,0.37,2,312,1
+K05,P2,fairness,0.37,2,312,1
+K05,P2,gender,0.25,1,312,1
+K05,P2,generative ai,0.575,3,312,2
+K05,P2,governance,0.47,3,312,1
+K05,P2,guideline,0.42,3,312,1
+K05,P2,hospital,0.15,1,312,1
+K05,P2,housing,0.25,1,312,1
+K05,P2,human resource,0.06,1,312,2
+K05,P2,human right,0.31,2,312,2
+K05,P2,imaging,0.87,2,312,1
+K05,P2,inclusion,1.3175,2,312,1
+K05,P2,inequality,0.25,1,312,1
+K05,P2,infectious disease,0.12,1,312,2
+K05,P2,job,0.39,1,312,1
+K05,P2,labor,1.1125,3,312,1
+K05,P2,labor market,0.55,2,312,2
+K05,P2,labour,0.22,1,312,1
+K05,P2,llm,1.65,4,312,1
+K05,P2,medical device,0.15,1,312,2
+K05,P2,medical imaging,0.72,1,312,2
+K05,P2,online safety,0.12,1,312,2
+K05,P2,patient,0.15,1,312,1
+K05,P2,personal information,0.6,1,312,2
+K05,P2,platform,0.75,2,312,1
+K05,P2,poverty,0.25,1,312,1
+K05,P2,precision medicine,0.12,1,312,2
+K05,P2,prediction model,0.24,1,312,2
+K05,P2,privacy,0.7825,2,312,1
+K05,P2,productivity,0.2,1,312,1
+K05,P2,protection,1.16,3,312,1
+K05,P2,regulation,0.2025,3,312,1
+K05,P2,responsible ai,0.22,1,312,2
+K05,P2,right,1.375,6,312,1
+K05,P2,risk,0.25,1,312,1
+K05,P2,safety,1.13,5,312,1
+K05,P2,school,0.2125,2,312,1
+K05,P2,security,0.8999999999999999,3,312,1
+K05,P2,skill,2.27,5,312,1
+K05,P2,skill gap,0.68,1,312,2
+K05,P2,startup,0.5625,2,312,1
+K05,P2,student,0.49,1,312,1
+K05,P2,talent,0.9725,4,312,1
+K05,P2,technology-facilitated abuse,0.34,1,312,2
+K05,P2,training,1.745,4,312,1
+K05,P2,transparency,0.22,1,312,1
+K05,P2,trust,0.15,1,312,1
+K05,P2,trustworthy ai,0.22,1,312,2
+K05,P2,university,0.3,1,312,1
+K05,P2,welfare,0.4,2,312,1
+K05,P2,welfare state,0.25,1,312,2
+K05,P2,worker,1.17,4,312,1
+K05,P2,workforce,0.74,3,312,1
+K05,P2,workplace,0.22,1,312,1
+K05,P2,youth,0.225,1,312,1
+K06,P1,big data,0.06,1,10,2
+K06,P1,cancer,0.44,1,10,1
+K06,P1,covid,0.15,1,10,1
+K06,P1,crisis,0.075,1,10,1
+K06,P1,diagnosis,0.11,1,10,1
+K06,P1,employment,0.06,1,10,1
+K06,P1,governance,0.075,1,10,1
+K06,P1,housing,0.06,1,10,1
+K06,P1,industrial revolution,0.06,1,10,2
+K06,P1,llm,0.1875,1,10,1
+K06,P1,recovery,0.15,1,10,1
+K06,P1,telemedicine,0.075,1,10,1
+K06,P1,wage,0.06,1,10,1
+K06,P2,accountability,0.1,1,20,1
+K06,P2,ai act,0.1,1,20,2
+K06,P2,automation,0.25,1,20,1
+K06,P2,big data,0.25,1,20,2
+K06,P2,chatgpt,0.08,1,20,1
+K06,P2,cybersecurity,0.25,1,20,1
+K06,P2,detection,0.075,1,20,1
+K06,P2,disease,0.06,1,20,1
+K06,P2,employment,0.25,1,20,1
+K06,P2,generative ai,0.075,1,20,2
+K06,P2,housing,0.3125,2,20,1
+K06,P2,inequality,0.25,1,20,1
+K06,P2,infectious disease,0.06,1,20,2
+K06,P2,labor,0.25,1,20,1
+K06,P2,labor market,0.25,1,20,2
+K06,P2,natural language,0.075,1,20,2
+K06,P2,platform,0.075,1,20,1
+K06,P2,poverty,0.25,1,20,1
+K06,P2,precision medicine,0.06,1,20,2
+K06,P2,regulation,0.1375,2,20,1
+K06,P2,risk,0.25,1,20,1
+K06,P2,safety,0.0625,1,20,1
+K06,P2,security,0.06,1,20,1
+K06,P2,transparency,0.175,2,20,1
+K06,P2,welfare,0.25,1,20,1
+K06,P2,welfare state,0.25,1,20,2
