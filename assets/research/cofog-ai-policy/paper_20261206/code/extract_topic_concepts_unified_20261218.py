@@ -59,6 +59,19 @@ def text(x,kor):
     if HAN.search(raw):
         return trans.get(int(x.source_row_index))   # None if not translated (reported below)
     return raw
+CAN={}   # Korean label -> one canonical English concept, so the English and Korean clouds are one-to-one
+def canon(t):
+    if not CAN:
+        return t
+    return CAN[GL[t]]
+def build_can(frames):
+    a=pd.concat(frames); a['lab']=a.term.map(GL)
+    c=a.groupby(['lab','term']).doc.nunique().reset_index().sort_values(['lab','doc','term'],ascending=[True,False,True])
+    for lab,g in c.groupby('lab'): CAN[lab]=g.term.iloc[0]
+def pool(t):
+    t=t.copy(); t['term']=t.term.map(canon)
+    keys=[c for c in t.columns if c not in ('weight',)]
+    return t.groupby(keys).weight.first().reset_index()
 def label_tables(t,keys,ndocs,name):
     s=t.groupby(['category','period','term']).agg(score=('weight','sum'),docs=('doc','nunique')).reset_index()
     s['n_docs_period']=[ndocs[(c,p)] for c,p in zip(s.category,s.period)]
@@ -82,7 +95,7 @@ for _,x in m.iterrows():
     for w in concepts(tx): rows.append((x.category_id,x.period,w,x.weight,x.source_row_index))
 t=pd.DataFrame(rows,columns=['category','period','term','weight','doc'])
 nd=m.groupby(['category_id','period']).source_row_index.nunique()
-label_tables(t,None,{(c,p):nd[(c,p)] for c,p in nd.index},'topic_cloud_concepts')
+tK=t; ndK={(c,p):nd[(c,p)] for c,p in nd.index}
 print('Korea docs',m.source_row_index.nunique(),'excluded',len(excl),'untranslated',len(miss))
 # ---- regimes (country-equal weighted shares)
 G={'JPN':['JPN'],'NORD':['DNK','FIN','NOR','SWE'],'CONT':['AUT','BEL','CHE','DEU','FRA','LUX','NLD'],'SOUTH':['ESP','GRC','ITA','PRT'],'LIB':['AUS','CAN','GBR','IRL','NZL','USA']}
@@ -110,7 +123,9 @@ def regime(t,name):
             out.append(o)
     s=pd.concat(out); s['score']=s.share*s.n_docs_period; s['n_words']=s.term.str.count(' ')+1
     s[['category','period','term','score','docs','n_docs_period','n_words']].to_csv(os.path.join(DATA,name),index=False)
+build_can([tK[['term','doc']],t[['term','doc']]])
+tK=pool(tK); t=pool(t)
+label_tables(tK,None,ndK,'topic_cloud_concepts')
 regime(t,'topic_cloud_regime_concepts_en_20261218.csv')
-tk=t.copy(); tk['term']=tk.term.map(GL); tk=tk.groupby(['country','period','term','doc']).weight.first().reset_index()
-regime(tk,'topic_cloud_regime_concepts_20261218.csv')
+pd.Series(CAN).rename_axis('label_ko').rename('concept_en').reset_index().to_csv(os.path.join(DATA,'topic_cloud_label_map_20261219.csv'),index=False)
 print('regime docs',len(d),'untranslated',len(miss2))

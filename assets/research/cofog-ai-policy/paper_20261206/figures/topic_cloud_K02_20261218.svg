@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-19T21:03:17.366434</dc:date>
+    <dc:date>2026-12-19T21:29:36.130363</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -30,235 +30,416 @@ z
   </g>
   <g id="axes_1">
    <g id="text_1">
-    <text style="font-size: 30.567816px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="270.211765" y="287.736065" transform="rotate(-0 270.211765 287.736065)">의료 영상</text>
+    <text style="font-size: 17.590123px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #4d4d4d" x="270.211765" y="275.991246" transform="rotate(-0 270.211765 275.991246)">딥러닝</text>
    </g>
    <g id="text_2">
-    <g id="patch_2">
-     <path d="M 211.197518 326.435114 
-L 297.905622 326.435114 
-Q 302.341883 326.435114 302.341883 321.998853 
-L 302.341883 299.682382 
-Q 302.341883 295.246121 297.905622 295.246121 
-L 211.197518 295.246121 
-Q 206.761258 295.246121 206.761258 299.682382 
-L 206.761258 321.998853 
-Q 206.761258 326.435114 211.197518 326.435114 
-z
-" style="fill: #0b3d91; opacity: 0.12"/>
-    </g>
-    <text style="font-size: 22.181304px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #0b3d91" x="254.55157" y="317.40663" transform="rotate(-0 254.55157 317.40663)">예측 모델</text>
+    <text style="font-size: 14.689092px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #4d4d4d" x="283.472517" y="255.208569" transform="rotate(-0 283.472517 255.208569)">머신러닝</text>
    </g>
    <g id="text_3">
-    <text style="font-size: 18.5773px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #4f86c6" x="303.108973" y="253.615263" transform="rotate(-0 303.108973 253.615263)">임상 의사결정</text>
+    <text style="font-size: 9.588673px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="240.860088" y="289.8842" transform="rotate(-0 240.860088 289.8842)">의료기기</text>
    </g>
    <g id="text_4">
-    <text style="font-size: 13.915222px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #4f86c6" x="252.19952" y="337.044809" transform="rotate(-0 252.19952 337.044809)">심혈관 질환</text>
+    <g id="patch_2">
+     <path d="M 241.729238 238.076399 
+L 308.183301 238.076399 
+Q 311.923301 238.076399 311.923301 234.336399 
+L 311.923301 217.232806 
+Q 311.923301 213.492806 308.183301 213.492806 
+L 241.729238 213.492806 
+Q 237.989238 213.492806 237.989238 217.232806 
+L 237.989238 234.336399 
+Q 237.989238 238.076399 241.729238 238.076399 
+z
+" style="fill: #dce7f7"/>
+    </g>
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f4e9e" x="274.95627" y="230.816868" transform="rotate(-0 274.95627 230.816868)">예측 모델</text>
    </g>
    <g id="text_5">
-    <text style="font-size: 13.373517px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #4f86c6" x="313.150173" y="232.068188" transform="rotate(-0 313.150173 232.068188)">암 환자</text>
+    <g id="patch_3">
+     <path d="M 182.850122 322.229547 
+L 280.584184 322.229547 
+Q 284.324184 322.229547 284.324184 318.489547 
+L 284.324184 301.385953 
+Q 284.324184 297.645953 280.584184 297.645953 
+L 182.850122 297.645953 
+Q 179.110122 297.645953 179.110122 301.385953 
+L 179.110122 318.489547 
+Q 179.110122 322.229547 182.850122 322.229547 
+z
+" style="fill: #dce7f7"/>
+    </g>
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f4e9e" x="231.717153" y="314.970016" transform="rotate(-0 231.717153 314.970016)">임상 의사결정</text>
    </g>
    <g id="text_6">
-    <text style="font-size: 12.66794px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="282.293871" y="215.952662" transform="rotate(-0 282.293871 215.952662)">임상 데이터</text>
+    <g id="patch_4">
+     <path d="M 196.729584 354.490252 
+L 294.463647 354.490252 
+Q 298.203647 354.490252 298.203647 350.750252 
+L 298.203647 333.646658 
+Q 298.203647 329.906658 294.463647 329.906658 
+L 196.729584 329.906658 
+Q 192.989584 329.906658 192.989584 333.646658 
+L 192.989584 350.750252 
+Q 192.989584 354.490252 196.729584 354.490252 
+z
+" style="fill: #dce7f7"/>
+    </g>
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f4e9e" x="245.596615" y="347.23072" transform="rotate(-0 245.596615 347.23072)">의사결정 지원</text>
    </g>
    <g id="text_7">
-    <text style="font-size: 12.408988px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="218.822693" y="232.480724" transform="rotate(-0 218.822693 232.480724)">의료 데이터</text>
+    <text style="font-size: 8.051512px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="307.078208" y="290.86569" transform="rotate(-0 307.078208 290.86569)">신약 개발</text>
    </g>
    <g id="text_8">
-    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #4f86c6" x="238.006223" y="353.550835" transform="rotate(-0 238.006223 353.550835)">4차 산업혁명</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f4e9e" x="222.765761" y="253.995606" transform="rotate(-0 222.765761 253.995606)">폐암</text>
    </g>
    <g id="text_9">
-    <text style="font-size: 11.05032px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="303.85771" y="200.524236" transform="rotate(-0 303.85771 200.524236)">디지털 전환</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f4e9e" x="355.837375" y="279.422272" transform="rotate(-0 355.837375 279.422272)">심혈관 질환</text>
    </g>
    <g id="text_10">
-    <text style="font-size: 10.78639px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="330.154351" y="338.685686" transform="rotate(-0 330.154351 338.685686)">조기 진단</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f4e9e" x="195.284326" y="270.758649" transform="rotate(-0 195.284326 270.758649)">암 환자</text>
    </g>
    <g id="text_11">
-    <text style="font-size: 10.677124px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="345.339599" y="319.558161" transform="rotate(-0 345.339599 319.558161)">인적 자원</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f4e9e" x="337.182359" y="322.126256" transform="rotate(-0 337.182359 322.126256)">유방암</text>
    </g>
    <g id="text_12">
-    <text style="font-size: 10.577952px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="237.216509" y="197.45929" transform="rotate(-0 237.216509 197.45929)">맞춤 치료</text>
+    <text style="font-size: 7.300373px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="274.129217" y="207.322675" transform="rotate(-0 274.129217 207.322675)">정밀의료</text>
    </g>
    <g id="text_13">
-    <text style="font-size: 10.572724px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="205.711792" y="247.54048" transform="rotate(-0 205.711792 247.54048)">암 진단</text>
+    <text style="font-size: 7.235591px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="346.332728" y="307.401005" transform="rotate(-0 346.332728 307.401005)">임상 데이터</text>
    </g>
    <g id="text_14">
-    <text style="font-size: 10.494202px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="221.628246" y="367.84221" transform="rotate(-0 221.628246 367.84221)">의료 인공지능</text>
+    <text style="font-size: 7.17914px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="356.047297" y="264.019355" transform="rotate(-0 356.047297 264.019355)">의료 데이터</text>
    </g>
    <g id="text_15">
-    <text style="font-size: 9.442229px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="351.332596" y="306.340614" transform="rotate(-0 351.332596 306.340614)">복지 정책</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f4e9e" x="321.607693" y="205.822647" transform="rotate(-0 321.607693 205.822647)">뇌과학</text>
    </g>
    <g id="text_16">
-    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #4f86c6" x="309.312071" y="376.445734" transform="rotate(-0 309.312071 376.445734)">자연어 처리</text>
+    <text style="font-size: 7.110341px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="195.223092" y="282.632805" transform="rotate(-0 195.223092 282.632805)">건강정보</text>
    </g>
    <g id="text_17">
-    <text style="font-size: 8.462693px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="311.741097" y="351.005568" transform="rotate(-0 311.741097 351.005568)">공공 부문</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f4e9e" x="284.169313" y="189.997154" transform="rotate(-0 284.169313 189.997154)">4차 산업혁명</text>
    </g>
    <g id="text_18">
-    <text style="font-size: 40.513113px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="334.219405" y="177.033002" transform="rotate(-0 334.219405 177.033002)">질병</text>
+    <text style="font-size: 6.897554px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="206.813347" y="237.887328" transform="rotate(-0 206.813347 237.887328)">심정지</text>
    </g>
    <g id="text_19">
-    <text style="font-size: 33.390243px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="216.647941" y="166.643645" transform="rotate(-0 216.647941 166.643645)">플랫폼</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f4e9e" x="258.402423" y="369.938391" transform="rotate(-0 258.402423 369.938391)">자동 진단</text>
    </g>
    <g id="text_20">
-    <text style="font-size: 31.679971px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="266.921488" y="408.718639" transform="rotate(-0 266.921488 408.718639)">빅데이터</text>
+    <text style="font-size: 6.882955px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="353.196377" y="291.00441" transform="rotate(-0 353.196377 291.00441)">디지털 전환</text>
    </g>
    <g id="text_21">
-    <g id="patch_3">
-     <path d="M 87.479739 212.962461 
-L 186.110231 212.962461 
-Q 191.470584 212.962461 191.470584 207.602108 
-L 191.470584 180.63702 
-Q 191.470584 175.276668 186.110231 175.276668 
-L 87.479739 175.276668 
-Q 82.119386 175.276668 82.119386 180.63702 
-L 82.119386 207.602108 
-Q 82.119386 212.962461 87.479739 212.962461 
-z
-" style="fill: #0b3d91; opacity: 0.12"/>
-    </g>
-    <text style="font-size: 26.801764px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #0b3d91" x="136.794985" y="202.053305" transform="rotate(-0 136.794985 202.053305)">알고리즘</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f4e9e" x="375.748112" y="251.990754" transform="rotate(-0 375.748112 251.990754)">정밀 진단</text>
    </g>
    <g id="text_22">
-    <g id="patch_4">
-     <path d="M 130.055516 284.962149 
-L 175.819658 284.962149 
-Q 180.794021 284.962149 180.794021 279.987786 
-L 180.794021 254.964407 
-Q 180.794021 249.990044 175.819658 249.990044 
-L 130.055516 249.990044 
-Q 125.081153 249.990044 125.081153 254.964407 
-L 125.081153 279.987786 
-Q 125.081153 284.962149 130.055516 284.962149 
-z
-" style="fill: #0b3d91; opacity: 0.12"/>
-    </g>
-    <text style="font-size: 24.871816px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #0b3d91" x="152.937587" y="274.838542" transform="rotate(-0 152.937587 274.838542)">예후</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f4e9e" x="302.676836" y="173.699088" transform="rotate(-0 302.676836 173.699088)">의료 소프트웨어</text>
    </g>
    <g id="text_23">
-    <text style="font-size: 23.462072px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="420.519679" y="289.762781" transform="rotate(-0 420.519679 289.762781)">의료기기</text>
+    <text style="font-size: 6.848034px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="215.044075" y="201.583812" transform="rotate(-0 215.044075 201.583812)">디지털 헬스케어</text>
    </g>
    <g id="text_24">
-    <text style="font-size: 17.576751px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="133.339848" y="314.937498" transform="rotate(-0 133.339848 314.937498)">가이드라인</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f4e9e" x="171.676192" y="216.374618" transform="rotate(-0 171.676192 216.374618)">영상 재구성</text>
    </g>
    <g id="text_25">
-    <g id="patch_5">
-     <path d="M 348.963649 237.207246 
-L 380.243649 237.207246 
-Q 383.643649 237.207246 383.643649 233.807246 
-L 383.643649 216.703653 
-Q 383.643649 213.303653 380.243649 213.303653 
-L 348.963649 213.303653 
-Q 345.563649 213.303653 345.563649 216.703653 
-L 345.563649 233.807246 
-Q 345.563649 237.207246 348.963649 237.207246 
-z
-" style="fill: #0b3d91; opacity: 0.12"/>
-    </g>
-    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #0b3d91" x="364.603649" y="230.287715" transform="rotate(-0 364.603649 230.287715)">치매</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f4e9e" x="370.641673" y="235.12107" transform="rotate(-0 370.641673 235.12107)">조기 진단</text>
    </g>
    <g id="text_26">
-    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #0b3d91" x="270.211765" y="35.776" transform="rotate(-0 270.211765 35.776)">전기(2019~2022년)  ·  문헌 315건</text>
+    <text style="font-size: 6.8016px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="187.955617" y="228.080079" transform="rotate(-0 187.955617 228.080079)">인적 자원</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 6.779981px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="178.300533" y="247.462354" transform="rotate(-0 178.300533 247.462354)">맞춤 치료</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 6.778841px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="336.384361" y="349.011995" transform="rotate(-0 336.384361 349.011995)">암 진단</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f4e9e" x="198.600179" y="189.602745" transform="rotate(-0 198.600179 189.602745)">치료기기</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f4e9e" x="236.473826" y="385.875557" transform="rotate(-0 236.473826 385.875557)">심혈관 치료</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 11.752978px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="350.087198" y="338.561305" transform="rotate(-0 350.087198 338.561305)">플랫폼</text>
+   </g>
+   <g id="text_32">
+    <g id="patch_5">
+     <path d="M 256.544508 158.261447 
+L 322.998571 158.261447 
+Q 326.738571 158.261447 326.738571 154.521447 
+L 326.738571 137.417853 
+Q 326.738571 133.677853 322.998571 133.677853 
+L 256.544508 133.677853 
+Q 252.804508 133.677853 252.804508 137.417853 
+L 252.804508 154.521447 
+Q 252.804508 158.261447 256.544508 158.261447 
+z
+" style="fill: #dce7f7"/>
+    </g>
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f4e9e" x="289.771539" y="151.001916" transform="rotate(-0 289.771539 151.001916)">의료 영상</text>
+   </g>
+   <g id="text_33">
+    <g id="patch_6">
+     <path d="M 309.652591 389.162994 
+L 340.932591 389.162994 
+Q 344.672591 389.162994 344.672591 385.422994 
+L 344.672591 368.319401 
+Q 344.672591 364.579401 340.932591 364.579401 
+L 309.652591 364.579401 
+Q 305.912591 364.579401 305.912591 368.319401 
+L 305.912591 385.422994 
+Q 305.912591 389.162994 309.652591 389.162994 
+z
+" style="fill: #dce7f7"/>
+    </g>
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f4e9e" x="325.292591" y="381.903463" transform="rotate(-0 325.292591 381.903463)">예후</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 9.257987px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="363.600433" y="219.841942" transform="rotate(-0 363.600433 219.841942)">식품</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 8.305694px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="381.823312" y="208.804593" transform="rotate(-0 381.823312 208.804593)">가이드라인</text>
+   </g>
+   <g id="text_36">
+    <g id="patch_7">
+     <path d="M 189.710334 170.353977 
+L 220.990334 170.353977 
+Q 224.730334 170.353977 224.730334 166.613977 
+L 224.730334 149.510383 
+Q 224.730334 145.770383 220.990334 145.770383 
+L 189.710334 145.770383 
+Q 185.970334 145.770383 185.970334 149.510383 
+L 185.970334 166.613977 
+Q 185.970334 170.353977 189.710334 170.353977 
+z
+" style="fill: #dce7f7"/>
+    </g>
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f4e9e" x="205.350334" y="163.094445" transform="rotate(-0 205.350334 163.094445)">질환</text>
+   </g>
+   <g id="text_37">
+    <g id="patch_8">
+     <path d="M 150.005128 418.504649 
+L 228.205128 418.504649 
+Q 231.945128 418.504649 231.945128 414.764649 
+L 231.945128 397.661055 
+Q 231.945128 393.921055 228.205128 393.921055 
+L 150.005128 393.921055 
+Q 146.265128 393.921055 146.265128 397.661055 
+L 146.265128 414.764649 
+Q 146.265128 418.504649 150.005128 418.504649 
+z
+" style="fill: #dce7f7"/>
+    </g>
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f4e9e" x="189.105128" y="411.245118" transform="rotate(-0 189.105128 411.245118)">바이오마커</text>
+   </g>
+   <g id="text_38">
+    <g id="patch_9">
+     <path d="M 114.979406 280.051701 
+L 146.259406 280.051701 
+Q 149.999406 280.051701 149.999406 276.311701 
+L 149.999406 259.208108 
+Q 149.999406 255.468108 146.259406 255.468108 
+L 114.979406 255.468108 
+Q 111.239406 255.468108 111.239406 259.208108 
+L 111.239406 276.311701 
+Q 111.239406 280.051701 114.979406 280.051701 
+z
+" style="fill: #dce7f7"/>
+    </g>
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f4e9e" x="130.619406" y="272.79217" transform="rotate(-0 130.619406 272.79217)">치매</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 7.803119px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="152.984724" y="291.073879" transform="rotate(-0 152.984724 291.073879)">훈련</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 7.673848px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="198.229539" y="365.278937" transform="rotate(-0 198.229539 365.278937)">복지</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 7.662328px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="385.315359" y="324.650058" transform="rotate(-0 385.315359 324.650058)">정신건강</text>
+   </g>
+   <g id="text_42">
+    <g id="patch_10">
+     <path d="M 90.075886 322.354265 
+L 136.995886 322.354265 
+Q 140.735886 322.354265 140.735886 318.614265 
+L 140.735886 301.510671 
+Q 140.735886 297.770671 136.995886 297.770671 
+L 90.075886 297.770671 
+Q 86.335886 297.770671 86.335886 301.510671 
+L 86.335886 318.614265 
+Q 86.335886 322.354265 90.075886 322.354265 
+z
+" style="fill: #dce7f7"/>
+    </g>
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f4e9e" x="113.535886" y="315.094733" transform="rotate(-0 113.535886 315.094733)">코로나</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 7.540287px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="339.000276" y="220.785071" transform="rotate(-0 339.000276 220.785071)">안전</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 7.457622px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="159.42663" y="237.222459" transform="rotate(-0 159.42663 237.222459)">돌봄</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #1f4e9e" x="270.211765" y="35.776" transform="rotate(-0 270.211765 35.776)">전기(2019~2022년)  ·  문헌 315건</text>
    </g>
   </g>
   <g id="axes_2">
-   <g id="text_27">
-    <text style="font-size: 37.95527px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="809.788235" y="289.829947" transform="rotate(-0 809.788235 289.829947)">의료 인공지능</text>
-   </g>
-   <g id="text_28">
-    <text style="font-size: 20.491276px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="803.659848" y="320.75533" transform="rotate(-0 803.659848 320.75533)">디지털 의료</text>
-   </g>
-   <g id="text_29">
-    <text style="font-size: 20.225041px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="836.854141" y="248.182489" transform="rotate(-0 836.854141 248.182489)">의료 데이터</text>
-   </g>
-   <g id="text_30">
-    <text style="font-size: 18.884597px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="837.421332" y="223.232016" transform="rotate(-0 837.421332 223.232016)">디지털 전환</text>
-   </g>
-   <g id="text_31">
-    <text style="font-size: 16.244944px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="758.941766" y="341.85296" transform="rotate(-0 758.941766 341.85296)">안전 관리</text>
-   </g>
-   <g id="text_32">
-    <text style="font-size: 15.983029px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="801.172936" y="361.699828" transform="rotate(-0 801.172936 361.699828)">법적 체계</text>
-   </g>
-   <g id="text_33">
-    <text style="font-size: 15.208106px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="843.43418" y="201.874295" transform="rotate(-0 843.43418 201.874295)">생성형 인공지능</text>
-   </g>
-   <g id="text_34">
-    <text style="font-size: 14.813584px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="868.215299" y="341.186875" transform="rotate(-0 868.215299 341.186875)">임상 데이터</text>
-   </g>
-   <g id="text_35">
-    <text style="font-size: 14.708546px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="789.854681" y="380.371178" transform="rotate(-0 789.854681 380.371178)">데이터 활용</text>
-   </g>
-   <g id="text_36">
-    <text style="font-size: 14.62764px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="727.532088" y="236.825046" transform="rotate(-0 727.532088 236.825046)">맞춤 치료</text>
-   </g>
-   <g id="text_37">
-    <text style="font-size: 14.538533px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="853.7723" y="183.212604" transform="rotate(-0 853.7723 183.212604)">돌봄 제공자</text>
-   </g>
-   <g id="text_38">
-    <text style="font-size: 13.583141px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="910.919278" y="315.152153" transform="rotate(-0 910.919278 315.152153)">의료 영상</text>
-   </g>
-   <g id="text_39">
-    <text style="font-size: 13.211655px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="879.195896" y="359.217894" transform="rotate(-0 879.195896 359.217894)">만성질환</text>
-   </g>
-   <g id="text_40">
-    <text style="font-size: 13.087283px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="767.168302" y="179.217024" transform="rotate(-0 767.168302 179.217024)">인적 자원</text>
-   </g>
-   <g id="text_41">
-    <text style="font-size: 12.536582px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="736.530309" y="195.669435" transform="rotate(-0 736.530309 195.669435)">정보 보호</text>
-   </g>
-   <g id="text_42">
-    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="718.690887" y="212.77" transform="rotate(-0 718.690887 212.77)">데이터 보호</text>
-   </g>
-   <g id="text_43">
-    <text style="font-size: 12.166071px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="695.343814" y="314.996878" transform="rotate(-0 695.343814 314.996878)">민간 부문</text>
-   </g>
-   <g id="text_44">
-    <text style="font-size: 10.931039px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="770.183307" y="395.387501" transform="rotate(-0 770.183307 395.387501)">프라이버시 보호</text>
-   </g>
-   <g id="text_45">
-    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="866.528566" y="165.474709" transform="rotate(-0 866.528566 165.474709)">인공지능 윤리</text>
-   </g>
    <g id="text_46">
-    <text style="font-size: 9.99394px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="719.262989" y="251.810313" transform="rotate(-0 719.262989 251.810313)">복지 정책</text>
+    <text style="font-size: 14.719856px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #4d4d4d" x="809.788235" y="275.154608" transform="rotate(-0 809.788235 275.154608)">의료기기</text>
    </g>
    <g id="text_47">
-    <text style="font-size: 9.540855px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="716.043648" y="355.802021" transform="rotate(-0 716.043648 355.802021)">공공 부문</text>
+    <g id="patch_11">
+     <path d="M 763.018547 258.144007 
+L 860.752609 258.144007 
+Q 864.492609 258.144007 864.492609 254.404007 
+L 864.492609 237.300413 
+Q 864.492609 233.560413 860.752609 233.560413 
+L 763.018547 233.560413 
+Q 759.278547 233.560413 759.278547 237.300413 
+L 759.278547 254.404007 
+Q 759.278547 258.144007 763.018547 258.144007 
+z
+" style="fill: #f7dedb"/>
+    </g>
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b3261e" x="811.885578" y="250.884476" transform="rotate(-0 811.885578 250.884476)">의료 인공지능</text>
    </g>
    <g id="text_48">
-    <text style="font-size: 47px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="747.087082" y="441.830232" transform="rotate(-0 747.087082 441.830232)">의료기기</text>
+    <text style="font-size: 9.558719px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="809.03269" y="288.610368" transform="rotate(-0 809.03269 288.610368)">신약 개발</text>
    </g>
    <g id="text_49">
-    <text style="font-size: 46.89224px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="751.661327" y="149.678941" transform="rotate(-0 751.661327 149.678941)">질병</text>
+    <text style="font-size: 9.247421px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="789.101432" y="300.682757" transform="rotate(-0 789.101432 300.682757)">딥러닝</text>
    </g>
    <g id="text_50">
-    <text style="font-size: 34.384131px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="957.503702" y="407.313723" transform="rotate(-0 957.503702 407.313723)">빅데이터</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b3261e" x="774.260216" y="316.454529" transform="rotate(-0 774.260216 316.454529)">공중보건</text>
    </g>
    <g id="text_51">
-    <text style="font-size: 32.43069px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="976.557658" y="243.795325" transform="rotate(-0 976.557658 243.795325)">플랫폼</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b3261e" x="843.635298" y="322.657006" transform="rotate(-0 843.635298 322.657006)">의료기관</text>
    </g>
    <g id="text_52">
-    <text style="font-size: 32.097613px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="855.13311" y="143.745894" transform="rotate(-0 855.13311 143.745894)">병원</text>
+    <text style="font-size: 8.982428px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="838.607987" y="300.032793" transform="rotate(-0 838.607987 300.032793)">의료 서비스</text>
    </g>
    <g id="text_53">
-    <text style="font-size: 31.358832px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="960.779375" y="365.213873" transform="rotate(-0 960.779375 365.213873)">위험</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b3261e" x="852.726644" y="225.526964" transform="rotate(-0 852.726644 225.526964)">디지털 의료</text>
    </g>
    <g id="text_54">
-    <text style="font-size: 29.163061px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="852.542415" y="98.299791" transform="rotate(-0 852.542415 98.299791)">가이드라인</text>
+    <text style="font-size: 8.883011px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="871.353842" y="288.480505" transform="rotate(-0 871.353842 288.480505)">의료 데이터</text>
    </g>
    <g id="text_55">
-    <text style="font-size: 29.148679px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="681.217645" y="386.030122" transform="rotate(-0 681.217645 386.030122)">환자</text>
+    <text style="font-size: 8.597518px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="757.496301" y="288.658928" transform="rotate(-0 757.496301 288.658928)">머신러닝</text>
    </g>
    <g id="text_56">
-    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #8e1b1b" x="809.788235" y="35.776" transform="rotate(-0 809.788235 35.776)">후기(2023~2026년)  ·  문헌 187건</text>
+    <text style="font-size: 8.590799px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="829.81425" y="211.163517" transform="rotate(-0 829.81425 211.163517)">디지털 전환</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 8.567269px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="873.947411" y="276.946837" transform="rotate(-0 873.947411 276.946837)">감염병</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b3261e" x="766.515896" y="220.299521" transform="rotate(-0 766.515896 220.299521)">일상생활</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b3261e" x="734.558824" y="274.653297" transform="rotate(-0 734.558824 274.653297)">규제 체계</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b3261e" x="762.039239" y="333.264584" transform="rotate(-0 762.039239 333.264584)">의료 혁신</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 8.022273px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="738.756925" y="300.019773" transform="rotate(-0 738.756925 300.019773)">보건 데이터</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b3261e" x="797.097646" y="349.218673" transform="rotate(-0 797.097646 349.218673)">안전 관리</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b3261e" x="850.823083" y="199.384541" transform="rotate(-0 850.823083 199.384541)">법적 체계</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b3261e" x="776.79298" y="193.039403" transform="rotate(-0 776.79298 193.039403)">질병 대응</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 7.878368px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="854.92631" y="338.330544" transform="rotate(-0 854.92631 338.330544)">건강보험</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 7.853976px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="890.192247" y="298.696598" transform="rotate(-0 890.192247 298.696598)">대학병원</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b3261e" x="777.975847" y="365.079515" transform="rotate(-0 777.975847 365.079515)">의료 제품</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 7.805084px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="751.244235" y="204.112476" transform="rotate(-0 751.244235 204.112476)">의약품 안전</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b3261e" x="851.889198" y="177.239535" transform="rotate(-0 851.889198 177.239535)">생성형 인공지능</text>
+   </g>
+   <g id="text_70">
+    <text style="font-size: 7.703333px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="841.020328" y="365.782238" transform="rotate(-0 841.020328 365.782238)">임상 데이터</text>
+   </g>
+   <g id="text_71">
+    <text style="font-size: 7.680435px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="865.678009" y="355.816757" transform="rotate(-0 865.678009 355.816757)">데이터 활용</text>
+   </g>
+   <g id="text_72">
+    <text style="font-size: 7.675146px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="715.159601" y="257.128494" transform="rotate(-0 715.159601 257.128494)">정밀의료</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 7.662798px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="713.583515" y="286.240892" transform="rotate(-0 713.583515 286.240892)">맞춤 치료</text>
+   </g>
+   <g id="text_74">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b3261e" x="699.746788" y="237.076877" transform="rotate(-0 699.746788 237.076877)">장기요양</text>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 7.593811px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="898.657896" y="326.687402" transform="rotate(-0 898.657896 326.687402)">수술 로봇</text>
+   </g>
+   <g id="text_76">
+    <text style="font-size: 31px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #4d4d4d" x="938.554362" y="269.192119" transform="rotate(-0 938.554362 269.192119)">의료</text>
+   </g>
+   <g id="text_77">
+    <text style="font-size: 17.726629px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #4d4d4d" x="699.08577" y="318.586044" transform="rotate(-0 699.08577 318.586044)">복지</text>
+   </g>
+   <g id="text_78">
+    <text style="font-size: 14.765351px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #4d4d4d" x="771.07652" y="173.990961" transform="rotate(-0 771.07652 173.990961)">식품</text>
+   </g>
+   <g id="text_79">
+    <text style="font-size: 11.543799px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="906.015376" y="316.051121" transform="rotate(-0 906.015376 316.051121)">플랫폼</text>
+   </g>
+   <g id="text_80">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b3261e" x="709.0142" y="219.657078" transform="rotate(-0 709.0142 219.657078)">위험</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 10.831468px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="718.608429" y="348.481057" transform="rotate(-0 718.608429 348.481057)">가이드라인</text>
+   </g>
+   <g id="text_82">
+    <text style="font-size: 10.828332px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="707.97596" y="334.083013" transform="rotate(-0 707.97596 334.083013)">환자</text>
+   </g>
+   <g id="text_83">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b3261e" x="762.534374" y="380.993172" transform="rotate(-0 762.534374 380.993172)">규제</text>
+   </g>
+   <g id="text_84">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b3261e" x="798.256348" y="390.426388" transform="rotate(-0 798.256348 390.426388)">보호</text>
+   </g>
+   <g id="text_85">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b3261e" x="833.299411" y="389.735408" transform="rotate(-0 833.299411 389.735408)">보안</text>
+   </g>
+   <g id="text_86">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b3261e" x="884.599253" y="370.023821" transform="rotate(-0 884.599253 370.023821)">교육</text>
+   </g>
+   <g id="text_87">
+    <text style="font-size: 9.171963px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="910.263695" y="346.309384" transform="rotate(-0 910.263695 346.309384)">고령화</text>
+   </g>
+   <g id="text_88">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b3261e" x="933.570404" y="237.090604" transform="rotate(-0 933.570404 237.090604)">거버넌스</text>
+   </g>
+   <g id="text_89">
+    <text style="font-size: 8.921165px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #a6a6a6" x="915.709251" y="287.605224" transform="rotate(-0 915.709251 287.605224)">중증</text>
+   </g>
+   <g id="text_90">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b3261e" x="809.788235" y="35.776" transform="rotate(-0 809.788235 35.776)">후기(2023~2026년)  ·  문헌 187건</text>
    </g>
   </g>
   <g id="line2d_1">
-   <path d="M 540 508.896 
+   <path d="M 540 492.48 
 L 540 54.72 
 " style="fill: none; stroke: #c8c8c8; stroke-linecap: square"/>
   </g>
-  <g id="text_57">
-   <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #555555" x="540" y="533.52" transform="rotate(-0 540 533.52)">짙은 색·굵은 글씨·색 상자: 한 기간에만 나타나며 그 기간을 대표하는 개념(로그 오즈비 z≥1.96)     중간 색·굵은 글씨: 한 기간에만 나타나며 상대적으로 많은 개념(1≤z&lt;1.96)     회색: 두 기간 모두에 나타난 개념(짙을수록 비중이 큼)     옅은 회색: 주변 개념</text>
+  <g id="text_91">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #555555" transform="translate(296.321875 524.038287)">청색·옅은 청색 배경: 전기에만 나타나며 전기를 가장 대표하는 개념(z≥1.96)    청색: 전기를 대표하는 개념(1≤z&lt;1.96)</text>
+   <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #555555" transform="translate(166.588281 538.342975)">적색·옅은 적색 배경: 후기에만 나타나며 후기를 가장 대표하는 개념(z≥1.96)    적색: 후기를 대표하는 개념(1≤z&lt;1.96)    회색: 두 기간에 함께 나타난 개념(짙은 회색은 비중이 큰 개념)</text>
   </g>
  </g>
 </svg>
