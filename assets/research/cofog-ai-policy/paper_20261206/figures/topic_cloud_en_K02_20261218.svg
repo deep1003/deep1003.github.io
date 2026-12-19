@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-19T11:39:12.907668</dc:date>
+    <dc:date>2026-12-19T21:03:40.918422</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -30,156 +30,292 @@ z
   </g>
   <g id="axes_1">
    <g id="text_1">
-    <text style="font-size: 22.560338px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="270.211765" y="285.230267" transform="rotate(-0 270.211765 285.230267)">big data</text>
+    <text style="font-size: 17.469931px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="270.211765" y="283.840745" transform="rotate(-0 270.211765 283.840745)">big data</text>
    </g>
    <g id="text_2">
-    <text style="font-size: 22.472467px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #4f86c6" x="249.524961" y="313.948833" transform="rotate(-0 249.524961 313.948833)">prediction model</text>
+    <text style="font-size: 13.650691px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="285.015084" y="263.657277" transform="rotate(-0 285.015084 263.657277)">medical device</text>
    </g>
    <g id="text_3">
-    <text style="font-size: 20.94671px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #4f86c6" x="305.599942" y="257.545561" transform="rotate(-0 305.599942 257.545561)">clinical decision</text>
+    <g id="patch_2">
+     <path d="M 169.751344 313.456868 
+L 318.193219 313.456868 
+Q 321.593219 313.456868 321.593219 310.056868 
+L 321.593219 292.411399 
+Q 321.593219 289.011399 318.193219 289.011399 
+L 169.751344 289.011399 
+Q 166.351344 289.011399 166.351344 292.411399 
+L 166.351344 310.056868 
+Q 166.351344 313.456868 169.751344 313.456868 
+z
+" style="fill: #0b3d91; opacity: 0.12"/>
+    </g>
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #0b3d91" x="243.972282" y="306.537337" transform="rotate(-0 243.972282 306.537337)">prediction model</text>
    </g>
    <g id="text_4">
-    <text style="font-size: 14.139772px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #4f86c6" x="246.548715" y="334.588906" transform="rotate(-0 246.548715 334.588906)">breast cancer</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #4f86c6" x="297.27767" y="246.239251" transform="rotate(-0 297.27767 246.239251)">clinical decision</text>
    </g>
    <g id="text_5">
-    <text style="font-size: 13.400826px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="314.657382" y="233.182138" transform="rotate(-0 314.657382 233.182138)">lung cancer</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #4f86c6" x="233.17398" y="324.605143" transform="rotate(-0 233.17398 324.605143)">lung cancer</text>
    </g>
    <g id="text_6">
-    <text style="font-size: 11.169161px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="288.27888" y="217.151451" transform="rotate(-0 288.27888 217.151451)">medical device</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #4f86c6" x="310.00863" y="229.322979" transform="rotate(-0 310.00863 229.322979)">cardiovascular disease</text>
    </g>
    <g id="text_7">
-    <text style="font-size: 9.917922px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="230.801923" y="348.547655" transform="rotate(-0 230.801923 348.547655)">precision medicine</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #4f86c6" x="219.365296" y="340.991406" transform="rotate(-0 219.365296 340.991406)">cancer patient</text>
    </g>
    <g id="text_8">
-    <text style="font-size: 9.800876px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="217.314035" y="233.05525" transform="rotate(-0 217.314035 233.05525)">early diagnosis</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #4f86c6" x="245.596615" y="356.774105" transform="rotate(-0 245.596615 356.774105)">breast cancer</text>
    </g>
    <g id="text_9">
-    <text style="font-size: 9.377462px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="265.703726" y="360.079295" transform="rotate(-0 265.703726 360.079295)">cancer diagnosis</text>
+    <text style="font-size: 8.634156px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="280.268831" y="214.405947" transform="rotate(-0 280.268831 214.405947)">clinical data</text>
    </g>
    <g id="text_10">
-    <text style="font-size: 9.075443px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="311.246613" y="203.537311" transform="rotate(-0 311.246613 203.537311)">medical image</text>
+    <text style="font-size: 8.513808px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="325.504919" y="342.071982" transform="rotate(-0 325.504919 342.071982)">medical data</text>
    </g>
    <g id="text_11">
-    <text style="font-size: 8.791506px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="273.921826" y="192.373221" transform="rotate(-0 273.921826 192.373221)">natural language</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #4f86c6" x="305.736626" y="201.980863" transform="rotate(-0 305.736626 201.980863)">medical image</text>
    </g>
    <g id="text_12">
-    <text style="font-size: 8.373902px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="228.897074" y="371.097729" transform="rotate(-0 228.897074 371.097729)">digital transformation</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #4f86c6" x="228.897074" y="372.567848" transform="rotate(-0 228.897074 372.567848)">industrial revolution</text>
    </g>
    <g id="text_13">
-    <text style="font-size: 35px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="240.43877" y="405.389905" transform="rotate(-0 240.43877 405.389905)">disease</text>
+    <text style="font-size: 7.882372px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="340.930227" y="325.607089" transform="rotate(-0 340.930227 325.607089)">digital transformation</text>
    </g>
    <g id="text_14">
-    <text style="font-size: 29.197296px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #4f86c6" x="335.996586" y="175.284764" transform="rotate(-0 335.996586 175.284764)">patient</text>
+    <text style="font-size: 7.759712px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="355.837375" y="286.112108" transform="rotate(-0 355.837375 286.112108)">early diagnosis</text>
    </g>
    <g id="text_15">
-    <text style="font-size: 27.526348px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #4f86c6" x="396.614376" y="363.191504" transform="rotate(-0 396.614376 363.191504)">imaging</text>
+    <text style="font-size: 7.70893px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="206.809784" y="213.542358" transform="rotate(-0 206.809784 213.542358)">human resource</text>
    </g>
    <g id="text_16">
-    <text style="font-size: 22.267233px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="153.483695" y="213.345213" transform="rotate(-0 153.483695 213.345213)">prognosis</text>
+    <text style="font-size: 7.662841px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="377.716016" y="275.803996" transform="rotate(-0 377.716016 275.803996)">personalized treatment</text>
    </g>
    <g id="text_17">
-    <text style="font-size: 21.466973px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="399.144164" y="286.328555" transform="rotate(-0 399.144164 286.328555)">platform</text>
+    <text style="font-size: 7.660411px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="183.878624" y="241.853949" transform="rotate(-0 183.878624 241.853949)">cancer diagnosis</text>
    </g>
    <g id="text_18">
-    <text style="font-size: 20.863757px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="196.32487" y="173.039368" transform="rotate(-0 196.32487 173.039368)">detection</text>
+    <text style="font-size: 7.623918px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="195.520657" y="275.153466" transform="rotate(-0 195.520657 275.153466)">medical ai</text>
    </g>
    <g id="text_19">
-    <text style="font-size: 18.143569px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #4f86c6" x="130.619406" y="281.144275" transform="rotate(-0 130.619406 281.144275)">treatment</text>
+    <text style="font-size: 7.135018px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="179.686519" y="251.048394" transform="rotate(-0 179.686519 251.048394)">welfare policy</text>
    </g>
    <g id="text_20">
-    <text style="font-size: 14.462267px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #4f86c6" x="135.534621" y="250.189637" transform="rotate(-0 135.534621 250.189637)">dementia</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #4f86c6" x="319.745096" y="185.298199" transform="rotate(-0 319.745096 185.298199)">natural language</text>
    </g>
    <g id="text_21">
-    <text style="font-size: 14.26008px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="389.94241" y="232.667571" transform="rotate(-0 389.94241 232.667571)">covid</text>
+    <text style="font-size: 6.679782px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="194.908178" y="284.981085" transform="rotate(-0 194.908178 284.981085)">public sector</text>
    </g>
    <g id="text_22">
-    <text style="font-size: 13.834945px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="362.443427" y="333.443731" transform="rotate(-0 362.443427 333.443731)">risk</text>
+    <text style="font-size: 18.264773px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="221.080391" y="393.703147" transform="rotate(-0 221.080391 393.703147)">platform</text>
    </g>
    <g id="text_23">
-    <text style="font-size: 12.126254px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="372.638084" y="386.475023" transform="rotate(-0 372.638084 386.475023)">automation</text>
+    <g id="patch_3">
+     <path d="M 285.748615 175.10493 
+L 371.835021 175.10493 
+Q 375.235021 175.10493 375.235021 171.70493 
+L 375.235021 153.51493 
+Q 375.235021 150.11493 371.835021 150.11493 
+L 285.748615 150.11493 
+Q 282.348615 150.11493 282.348615 153.51493 
+L 282.348615 171.70493 
+Q 282.348615 175.10493 285.748615 175.10493 
+z
+" style="fill: #0b3d91; opacity: 0.12"/>
+    </g>
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #0b3d91" x="328.791818" y="167.640867" transform="rotate(-0 328.791818 167.640867)">algorithm</text>
    </g>
    <g id="text_24">
-    <text style="font-size: 11.593835px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="405.228181" y="213.862454" transform="rotate(-0 405.228181 213.862454)">rehabilitation</text>
+    <g id="patch_4">
+     <path d="M 288.361195 402.230517 
+L 358.446351 402.230517 
+Q 361.846351 402.230517 361.846351 398.830517 
+L 361.846351 380.640517 
+Q 361.846351 377.240517 358.446351 377.240517 
+L 288.361195 377.240517 
+Q 284.961195 377.240517 284.961195 380.640517 
+L 284.961195 398.830517 
+Q 284.961195 402.230517 288.361195 402.230517 
+z
+" style="fill: #0b3d91; opacity: 0.12"/>
+    </g>
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #0b3d91" x="323.403773" y="394.766455" transform="rotate(-0 323.403773 394.766455)">imaging</text>
    </g>
    <g id="text_25">
-    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #0b3d91" x="270.211765" y="35.776" transform="rotate(-0 270.211765 35.776)">전기(2019~2022년)  ·  문헌 336건 중 영어 텍스트 57건</text>
+    <g id="patch_5">
+     <path d="M 164.607031 173.782706 
+L 249.792968 173.782706 
+Q 253.192968 173.782706 253.192968 170.382706 
+L 253.192968 152.192706 
+Q 253.192968 148.792706 249.792968 148.792706 
+L 164.607031 148.792706 
+Q 161.207031 148.792706 161.207031 152.192706 
+L 161.207031 170.382706 
+Q 161.207031 173.782706 164.607031 173.782706 
+z
+" style="fill: #0b3d91; opacity: 0.12"/>
+    </g>
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #0b3d91" x="207.199999" y="166.318643" transform="rotate(-0 207.199999 166.318643)">prognosis</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 10.915508px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="176.040234" y="263.565741" transform="rotate(-0 176.040234 263.565741)">guideline</text>
+   </g>
+   <g id="text_27">
+    <g id="patch_6">
+     <path d="M 133.542175 194.882836 
+L 216.241863 194.882836 
+Q 219.641863 194.882836 219.641863 191.482836 
+L 219.641863 174.379242 
+Q 219.641863 170.979242 216.241863 170.979242 
+L 133.542175 170.979242 
+Q 130.142175 170.979242 130.142175 174.379242 
+L 130.142175 191.482836 
+Q 130.142175 194.882836 133.542175 194.882836 
+z
+" style="fill: #0b3d91; opacity: 0.12"/>
+    </g>
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #0b3d91" x="174.892019" y="187.963304" transform="rotate(-0 174.892019 187.963304)">dementia</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 9.844068px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="341.198013" y="356.803405" transform="rotate(-0 341.198013 356.803405)">training</text>
+   </g>
+   <g id="text_29">
+    <g id="patch_7">
+     <path d="M 371.442997 319.996914 
+L 418.362997 319.996914 
+Q 421.762997 319.996914 421.762997 316.596914 
+L 421.762997 299.493321 
+Q 421.762997 296.093321 418.362997 296.093321 
+L 371.442997 296.093321 
+Q 368.042997 296.093321 368.042997 299.493321 
+L 368.042997 316.596914 
+Q 368.042997 319.996914 371.442997 319.996914 
+z
+" style="fill: #0b3d91; opacity: 0.12"/>
+    </g>
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #0b3d91" x="394.902997" y="313.077383" transform="rotate(-0 394.902997 313.077383)">covid</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #0b3d91" x="270.211765" y="35.776" transform="rotate(-0 270.211765 35.776)">전기(2019~2022년)  ·  문헌 315건</text>
    </g>
   </g>
   <g id="axes_2">
-   <g id="text_26">
-    <text style="font-size: 19.793944px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="809.788235" y="284.475128" transform="rotate(-0 809.788235 284.475128)">big data</text>
-   </g>
-   <g id="text_27">
-    <text style="font-size: 14.522514px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="821.393736" y="261.296896" transform="rotate(-0 821.393736 261.296896)">generative ai</text>
-   </g>
-   <g id="text_28">
-    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="782.402889" y="303.329358" transform="rotate(-0 782.402889 303.329358)">ai act</text>
-   </g>
-   <g id="text_29">
-    <text style="font-size: 11.644387px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="803.659848" y="318.031046" transform="rotate(-0 803.659848 318.031046)">medical device</text>
-   </g>
-   <g id="text_30">
-    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="833.565238" y="243.681836" transform="rotate(-0 833.565238 243.681836)">fundamental right</text>
-   </g>
    <g id="text_31">
-    <text style="font-size: 10.840236px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="784.307393" y="332.520713" transform="rotate(-0 784.307393 332.520713)">infectious disease</text>
+    <text style="font-size: 24.589861px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="809.788235" y="286.041689" transform="rotate(-0 809.788235 286.041689)">medical device</text>
    </g>
    <g id="text_32">
-    <text style="font-size: 10.258338px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="869.183106" y="303.265666" transform="rotate(-0 869.183106 303.265666)">data protection</text>
+    <text style="font-size: 20.386354px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="789.101432" y="313.030997" transform="rotate(-0 789.101432 313.030997)">medical ai</text>
    </g>
    <g id="text_33">
-    <text style="font-size: 8.877992px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="849.5851" y="227.997325" transform="rotate(-0 849.5851 227.997325)">trustworthy ai</text>
+    <text style="font-size: 18.72668px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="807.754741" y="257.746788" transform="rotate(-0 807.754741 257.746788)">big data</text>
    </g>
    <g id="text_34">
-    <text style="font-size: 8.522245px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="827.85535" y="216.413003" transform="rotate(-0 827.85535 216.413003)">personal data</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="818.583872" y="237.01074" transform="rotate(-0 818.583872 237.01074)">medical institution</text>
    </g>
    <g id="text_35">
-    <text style="font-size: 8.522245px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="763.159543" y="227.427664" transform="rotate(-0 763.159543 227.427664)">human right</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="782.52659" y="332.153884" transform="rotate(-0 782.52659 332.153884)">digital medical</text>
    </g>
    <g id="text_36">
-    <text style="font-size: 8.40245px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="735.097128" y="275.370664" transform="rotate(-0 735.097128 275.370664)">ai ethics</text>
+    <text style="font-size: 12.146292px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="835.557397" y="220.386949" transform="rotate(-0 835.557397 220.386949)">medical data</text>
    </g>
    <g id="text_37">
-    <text style="font-size: 7.792496px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="765.277513" y="344.546452" transform="rotate(-0 765.277513 344.546452)">personal information</text>
+    <text style="font-size: 11.523325px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="768.64724" y="347.863103" transform="rotate(-0 768.64724 347.863103)">digital transformation</text>
    </g>
    <g id="text_38">
-    <text style="font-size: 17.839012px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="843.43418" y="202.68576" transform="rotate(-0 843.43418 202.68576)">safety</text>
+    <text style="font-size: 11.47316px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="850.823083" y="204.283519" transform="rotate(-0 850.823083 204.283519)">infectious disease</text>
    </g>
    <g id="text_39">
-    <text style="font-size: 16.685571px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="809.408442" y="362.575952" transform="rotate(-0 809.408442 362.575952)">guideline</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="754.286434" y="364.176931" transform="rotate(-0 754.286434 364.176931)">safety management</text>
    </g>
    <g id="text_40">
-    <text style="font-size: 16.175361px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="802.082162" y="383.014934" transform="rotate(-0 802.082162 383.014934)">platform</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="791.873317" y="380.410626" transform="rotate(-0 791.873317 380.410626)">legal framework</text>
    </g>
    <g id="text_41">
-    <text style="font-size: 15.80625px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="767.201662" y="202.767983" transform="rotate(-0 767.201662 202.767983)">clinical</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="864.707204" y="188.396673" transform="rotate(-0 864.707204 188.396673)">generative ai</text>
    </g>
    <g id="text_42">
-    <text style="font-size: 15.208277px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="849.990518" y="181.341593" transform="rotate(-0 849.990518 181.341593)">governance</text>
+    <text style="font-size: 9.631336px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="747.977012" y="212.785124" transform="rotate(-0 747.977012 212.785124)">clinical data</text>
    </g>
    <g id="text_43">
-    <text style="font-size: 14.949209px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="896.248592" y="342.208218" transform="rotate(-0 896.248592 342.208218)">detection</text>
+    <text style="font-size: 9.58252px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="896.248592" y="340.644425" transform="rotate(-0 896.248592 340.644425)">data utilization</text>
    </g>
    <g id="text_44">
-    <text style="font-size: 14.793369px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="713.219777" y="293.037224" transform="rotate(-0 713.219777 293.037224)">fairness</text>
+    <text style="font-size: 9.571244px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="915.700418" y="260.249153" transform="rotate(-0 915.700418 260.249153)">precision medicine</text>
    </g>
    <g id="text_45">
-    <text style="font-size: 14.219272px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="739.012995" y="261.29966" transform="rotate(-0 739.012995 261.29966)">risk</text>
+    <text style="font-size: 9.544919px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="826.235786" y="173.11437" transform="rotate(-0 826.235786 173.11437)">personalized treatment</text>
    </g>
    <g id="text_46">
-    <text style="font-size: 14.219272px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="907.797783" y="323.024738" transform="rotate(-0 907.797783 323.024738)">privacy</text>
+    <text style="font-size: 9.112981px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="904.088493" y="328.546054" transform="rotate(-0 904.088493 328.546054)">local government</text>
    </g>
    <g id="text_47">
-    <text style="font-size: 13.195561px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="895.413845" y="287.694703" transform="rotate(-0 895.413845 287.694703)">cancer</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="772.127494" y="396.909679" transform="rotate(-0 772.127494 396.909679)">personal information</text>
    </g>
    <g id="text_48">
-    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="699.746788" y="243.952083" transform="rotate(-0 699.746788 243.952083)">security</text>
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="853.269887" y="159.711238" transform="rotate(-0 853.269887 159.711238)">fundamental right</text>
    </g>
    <g id="text_49">
-    <text style="font-size: 12.295822px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="693.939566" y="309.020101" transform="rotate(-0 693.939566 309.020101)">diagnosis</text>
+    <text style="font-size: 8.886845px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="910.195028" y="315.736291" transform="rotate(-0 910.195028 315.736291)">chronic disease</text>
    </g>
    <g id="text_50">
-    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #8e1b1b" x="809.788235" y="35.776" transform="rotate(-0 809.788235 35.776)">후기(2023~2026년)  ·  문헌 203건 중 영어 텍스트 27건</text>
+    <text style="font-size: 8.829043px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="913.968334" y="304.167631" transform="rotate(-0 913.968334 304.167631)">human resource</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="746.731521" y="188.960908" transform="rotate(-0 746.731521 188.960908)">human right</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 8.573107px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="695.266761" y="256.035805" transform="rotate(-0 695.266761 256.035805)">information protection</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="756.047627" y="413.286619" transform="rotate(-0 756.047627 413.286619)">data protection</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 8.400913px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="885.347292" y="352.467054" transform="rotate(-0 885.347292 352.467054)">private sector</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="682.969376" y="228.917754" transform="rotate(-0 682.969376 228.917754)">basic act</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 7.826937px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #b9b9b9" x="728.650346" y="200.877401" transform="rotate(-0 728.650346 200.877401)">privacy protection</text>
+   </g>
+   <g id="text_57">
+    <g id="patch_8">
+     <path d="M 774.841496 151.135483 
+L 895.39759 151.135483 
+Q 901.59759 151.135483 901.59759 144.935483 
+L 901.59759 113.746577 
+Q 901.59759 107.546577 895.39759 107.546577 
+L 774.841496 107.546577 
+Q 768.641496 107.546577 768.641496 113.746577 
+L 768.641496 144.935483 
+Q 768.641496 151.135483 774.841496 151.135483 
+z
+" style="fill: #8e1b1b; opacity: 0.12"/>
+    </g>
+    <text style="font-size: 31px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #8e1b1b" x="835.119543" y="138.517514" transform="rotate(-0 835.119543 138.517514)">welfare</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 17.818825px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="919.579559" y="381.165071" transform="rotate(-0 919.579559 381.165071)">platform</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 17.664028px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="956.036341" y="246.25176" transform="rotate(-0 956.036341 246.25176)">hospital</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 17.320682px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="693.939566" y="310.743173" transform="rotate(-0 693.939566 310.743173)">risk</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 16.300205px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="705.427946" y="167.188235" transform="rotate(-0 705.427946 167.188235)">guideline</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 16.293522px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="864.986499" y="416.230679" transform="rotate(-0 864.986499 416.230679)">patient</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 15.504702px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #cf5c5c" x="655.268475" y="331.896888" transform="rotate(-0 655.268475 331.896888)">regulation</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 14.807205px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #6e6e6e" x="743.313951" y="430.892998" transform="rotate(-0 743.313951 430.892998)">diagnosis</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 17px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #8e1b1b" x="809.788235" y="35.776" transform="rotate(-0 809.788235 35.776)">후기(2023~2026년)  ·  문헌 187건</text>
    </g>
   </g>
   <g id="line2d_1">
@@ -187,7 +323,7 @@ z
 L 540 54.72 
 " style="fill: none; stroke: #c8c8c8; stroke-linecap: square"/>
   </g>
-  <g id="text_51">
+  <g id="text_66">
    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #555555" x="540" y="533.52" transform="rotate(-0 540 533.52)">짙은 색·굵은 글씨·색 상자: 한 기간에만 나타나며 그 기간을 대표하는 개념(로그 오즈비 z≥1.96)     중간 색·굵은 글씨: 한 기간에만 나타나며 상대적으로 많은 개념(1≤z&lt;1.96)     회색: 두 기간 모두에 나타난 개념(짙을수록 비중이 큼)     옅은 회색: 주변 개념</text>
   </g>
  </g>

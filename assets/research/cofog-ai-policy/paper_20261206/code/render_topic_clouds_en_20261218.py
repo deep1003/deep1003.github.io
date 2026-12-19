@@ -13,11 +13,11 @@ FP={w:FontProperties(fname=str(FD/f'NotoSansCJKkr-{w}.otf')) for w in ['Black','
 B=Path(__file__).resolve().parents[1]
 plt.rcParams.update({'font.family':'AppleGothic','pdf.fonttype':42,'svg.fonttype':'none','savefig.facecolor':'white','svg.hashsalt':'cofog-topic-20261218'})
 T=pd.read_csv(B/('data/topic_cloud_concepts_en_20261218.csv' if MODE=='korea' else 'data/topic_cloud_regime_concepts_en_20261218.csv'))
-NE=pd.read_csv(B/'data/topic_cloud_en_ndocs_20261218.csv').set_index(['category_id','period']).n_en_docs if MODE=='korea' else None
+
 PSTOP=set(l.strip() for l in open(B/'code/topic_phrase_stop_ko_20261218.txt',encoding='utf-8') if l.strip())
 JOIN={'개인 정보':'개인정보','개인 정보 보호':'개인정보 보호','개인 정보 침해':'개인정보 침해','식품 의약품':'식품의약품','의료 기기':'의료기기','사회 안전망':'사회안전망','노동 시장':'노동시장','사회 보장':'사회보장','고용 서비스':'고용서비스','직업 훈련':'직업훈련','교육 훈련':'교육훈련','건강 보험':'건강보험','인력 양성':'인력 양성','한국판 뉴딜':'한국판 뉴딜','마이 데이터':'마이데이터','자율 주행':'자율주행','복지 사각지대':'복지 사각지대','사이버 보안':'사이버보안','만성 질환':'만성질환','신약 개발':'신약 개발','보건 의료':'보건의료','보건 복지':'보건복지','사회 복지':'사회복지','인권 침해':'인권 침해'}
 def label(t): return t
-NPH=22; NUNI=12
+NPH,NUNI=(26,8) if MODE=='korea' else (22,12)
 def pick(w,p,dcol,mind=3):
     c=w[w[dcol]>=mind].sort_values(p,ascending=False)
     ph=[]
@@ -63,7 +63,7 @@ for k in KEYS:
     dc=g.pivot_table(index='term',columns='period',values='docs',fill_value=0)
     w['d1']=dc.P1; w['d2']=dc.P2; w['z']=logodds(w)
     w['n_words']=w.index.str.count(' ')+1
-    md=2 if MODE=='korea' else 3
+    md=(2 if n1<30 else 3) if MODE=='korea' else 3
     sel={'P1':pick(w,'P1','d1',md),'P2':pick(w,'P2','d2',md)}
     mx=np.nanmax([sel['P1'].P1.max() if len(sel['P1']) else np.nan,sel['P2'].P2.max() if len(sel['P2']) else np.nan,1e-9])
     fig,axs=plt.subplots(1,2,figsize=(15,7.6),dpi=200)
@@ -71,7 +71,7 @@ for k in KEYS:
         s=sel[p]; items=[]
         for term,x in s.iterrows():
             zz=-x.z if p=='P1' else x.z
-            rel=x[p]/mx; fs=6+29*rel**0.9
+            rel=x[p]/mx; fs=6+25*rel**0.9
             shared=term in sel['P2' if p=='P1' else 'P1'].index
             if not shared and zz>=ZC: c,e=STRONG[p],True; fs=max(fs,17)
             elif not shared and zz>=1.0: c,e=MID[p],True; fs=max(fs,13)
@@ -79,8 +79,8 @@ for k in KEYS:
             else: c,e='#b9b9b9',False
             items.append((label(term),fs,c,e))
         res=layout(ax,fig,items)
-        if not items: ax.text(5,3.2,'2건 이상의 문헌에 나타난 영어 개념 없음',ha='center',va='center',fontsize=14,color='#888888',fontproperties=FP['Regular'])
-        ax.set_title((f'{lab}  ·  문헌 {nn:,}건 중 영어 텍스트 {int(NE.get((k,p),0)):,}건' if MODE=='korea' else f'{lab}  ·  문헌 {nn:,}건' + ('' if k=='JPN' else '  ·  국가 동일 가중')),fontsize=16,color=col,fontproperties=FP['Bold'],pad=8); ax.title.set_fontsize(17)
+        if not items: ax.text(5,3.2,'표시할 개념 없음',ha='center',va='center',fontsize=14,color='#888888',fontproperties=FP['Regular'])
+        ax.set_title((f'{lab}  ·  문헌 {nn:,}건' if MODE=='korea' else f'{lab}  ·  문헌 {nn:,}건' + ('' if k=='JPN' else '  ·  국가 동일 가중')),fontsize=16,color=col,fontproperties=FP['Bold'],pad=8); ax.title.set_fontsize(17)
         for (term,ok),(orig,x) in zip(res,s.iterrows()): rows.append((k,p,term,x[p],x.z,ok))
     fig.add_artist(plt.Line2D([.5,.5],[.07,.9],color='#c8c8c8',lw=1))
     fig.text(.5,.025,'짙은 색·굵은 글씨·색 상자: 한 기간에만 나타나며 그 기간을 대표하는 개념(로그 오즈비 z≥1.96)     중간 색·굵은 글씨: 한 기간에만 나타나며 상대적으로 많은 개념(1≤z<1.96)     회색: 두 기간 모두에 나타난 개념(짙을수록 비중이 큼)     옅은 회색: 주변 개념',ha='center',fontsize=10,color='#555555',fontproperties=FP['Regular']).set_fontsize(10)
