@@ -1,7 +1,7 @@
 {
   "release": "2026-12-20",
   "analysis_commit": "c9da3e10eed64b87cc27cb8a4be26d5e3ce97d4f",
-  "analysis_html_sha256": "9441e621d87f773b4a0b436849136695384d9c65ab956815d104f135b9426a57",
+  "analysis_html_sha256": "f52cd162766e4e7e201a077950e70588f1dc83d44ccdf3a0176158ba46aacf3f",
   "observations": {
     "main_11": 61800,
     "sensitivity_no_usa_10": 37416,
@@ -113,12 +113,12 @@
       "sha256": "82bdd234c93deafd1fbcb6a40d8ecb84ca0164abd1cbd436936d68bb5f10838e"
     },
     "downloads/cofog_ai_policy_gap_final_20261220_journal.hwpx": {
-      "bytes": 9552885,
-      "sha256": "d69d01965ae27f1b88af7f91ca54e98a33c46188b550a0844f42511734153257"
+      "bytes": 9622975,
+      "sha256": "bf93223d7416bb9176d47e89bc664321fb274119efcf2409325ce0193455de5c"
     },
     "downloads/cofog_ai_policy_gap_final_20261220_journal.pdf": {
-      "bytes": 23744644,
-      "sha256": "38f94e1d9ff55edc814737f2f386f585924d35a549c7508e52ee97bcc3b5636f"
+      "bytes": 23813308,
+      "sha256": "d04ba2bc2fcff0e6a87407f9515691f5f4609d51df8ac904e108ced203648ad6"
     },
     "figures/00_research_design.pdf": {
       "bytes": 36738,
@@ -165,12 +165,12 @@
       "sha256": "b1c7d06bef29ed37bba3d6fbe44fff9d3c81009670718195aa9f325efc05a9d2"
     },
     "figures/figure_06.pdf": {
-      "bytes": 19361,
-      "sha256": "6c4441ff82cca16d0778ccdbd6a39c7aa5904ca29e9da80aa343dc1ccb6e4c7a"
+      "bytes": 25614,
+      "sha256": "2fb71bf7fb491be5cca59868043a7b560970f5398aadd8ffc94f51d992d651bd"
     },
     "figures/figure_06.png": {
-      "bytes": 58825,
-      "sha256": "1e74fecea29046e0febe63b7616109ce93e3b3edde243c084730bc309ed0cffa"
+      "bytes": 128922,
+      "sha256": "d124fd09562d4445fb70b6793471fbb3aaae0a40fe49262dd9d0fb44d05c26c4"
     },
     "fonts/NanumGothic-Bold.ttf": {
       "bytes": 2073868,
@@ -193,8 +193,8 @@
       "sha256": "8eb1c1019fe7fe6d0b6e7d7bbbba1d9cbdd969d8c5f26455708f6cfb8a77284c"
     },
     "index.html": {
-      "bytes": 175455,
-      "sha256": "9441e621d87f773b4a0b436849136695384d9c65ab956815d104f135b9426a57"
+      "bytes": 175410,
+      "sha256": "f52cd162766e4e7e201a077950e70588f1dc83d44ccdf3a0176158ba46aacf3f"
     },
     "no_usa/data/annual_counts.csv": {
       "bytes": 7845,
@@ -499,9 +499,17 @@
     "welfare_oecd/original/paper_20261206/figures/topic_cloud_regime_SOUTH_20261218.png": {
       "bytes": 348541,
       "sha256": "6a9c489824aa56270da6790a02e8fd80e305250a50f7e6fc26b658b04b64f623"
+    },
+    "figures/figure_06.svg": {
+      "bytes": 13355,
+      "sha256": "6786d119aaa68e6e8e2193b61402ff6fe18fc0c63cbf656097e25734603f78bd"
+    },
+    "figures/render_figure06.py": {
+      "bytes": 2399,
+      "sha256": "dd92e750d1da4f57386360114a8d11f48bbf0e1e013e5320c7332e7938bd944b"
     }
   },
-  "revision": "Remove duplicate interpretation bullets from ten topic clouds; retain all topic bar graph bullets",
+  "revision": "Figure 6 typography and forest plot restyled; unit moved into image; original estimates preserved",
   "weighted_occurrence_total_rows": 20,
   "welfare_reference_groups": 5,
   "editorial_base_commit": "cb15534",
