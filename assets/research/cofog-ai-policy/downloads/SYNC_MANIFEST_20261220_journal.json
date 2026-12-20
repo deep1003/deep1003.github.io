@@ -1,7 +1,7 @@
 {
   "release": "2026-12-20",
   "analysis_commit": "c9da3e10eed64b87cc27cb8a4be26d5e3ce97d4f",
-  "analysis_html_sha256": "f52cd162766e4e7e201a077950e70588f1dc83d44ccdf3a0176158ba46aacf3f",
+  "analysis_html_sha256": "3f800c2cbcb2ffef05cfeaf00540f8a0c4237333a5bb8e68896851b9d8a519ec",
   "observations": {
     "main_11": 61800,
     "sensitivity_no_usa_10": 37416,
@@ -113,12 +113,12 @@
       "sha256": "82bdd234c93deafd1fbcb6a40d8ecb84ca0164abd1cbd436936d68bb5f10838e"
     },
     "downloads/cofog_ai_policy_gap_final_20261220_journal.hwpx": {
-      "bytes": 9622975,
-      "sha256": "bf93223d7416bb9176d47e89bc664321fb274119efcf2409325ce0193455de5c"
+      "bytes": 9623303,
+      "sha256": "e9b1c701c948e9c7783bc5a711036f86d21aa30d87f288d7db3811da6109850b"
     },
     "downloads/cofog_ai_policy_gap_final_20261220_journal.pdf": {
-      "bytes": 23813308,
-      "sha256": "d04ba2bc2fcff0e6a87407f9515691f5f4609d51df8ac904e108ced203648ad6"
+      "bytes": 23817103,
+      "sha256": "cb62cd04d0729c7908212f88fcd11c81ec9543c8faa59abc8b4f981b35bdd5fd"
     },
     "figures/00_research_design.pdf": {
       "bytes": 36738,
@@ -193,8 +193,8 @@
       "sha256": "8eb1c1019fe7fe6d0b6e7d7bbbba1d9cbdd969d8c5f26455708f6cfb8a77284c"
     },
     "index.html": {
-      "bytes": 175410,
-      "sha256": "f52cd162766e4e7e201a077950e70588f1dc83d44ccdf3a0176158ba46aacf3f"
+      "bytes": 184953,
+      "sha256": "3f800c2cbcb2ffef05cfeaf00540f8a0c4237333a5bb8e68896851b9d8a519ec"
     },
     "no_usa/data/annual_counts.csv": {
       "bytes": 7845,
@@ -509,7 +509,7 @@
       "sha256": "dd92e750d1da4f57386360114a8d11f48bbf0e1e013e5320c7332e7938bd944b"
     }
   },
-  "revision": "Figure 6 typography and forest plot restyled; unit moved into image; original estimates preserved",
+  "revision": "Highlight rows with any Holm adjusted p below 0.05 in dark red bold; original numeric values retained",
   "weighted_occurrence_total_rows": 20,
   "welfare_reference_groups": 5,
   "editorial_base_commit": "cb15534",
