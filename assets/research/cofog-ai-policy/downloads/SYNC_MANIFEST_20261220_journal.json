@@ -1,7 +1,7 @@
 {
   "release": "2026-12-20",
   "analysis_commit": "c9da3e10eed64b87cc27cb8a4be26d5e3ce97d4f",
-  "analysis_html_sha256": "1bede2075730d6f64129e9a68127d071d17d06aec7a34089bf970dd0d9e06b88",
+  "analysis_html_sha256": "e080c519d6733d9e73d316ad40227b43d159e1174f8a264065316a947da1a695",
   "observations": {
     "main_11": 61800,
     "sensitivity_no_usa_10": 37416,
@@ -113,12 +113,12 @@
       "sha256": "82bdd234c93deafd1fbcb6a40d8ecb84ca0164abd1cbd436936d68bb5f10838e"
     },
     "downloads/cofog_ai_policy_gap_final_20261220_journal.hwpx": {
-      "bytes": 9625282,
-      "sha256": "dc16fcf9a62ddf446c316bf4db16dd01abbced21043b44db28691bf3542c2627"
+      "bytes": 9626656,
+      "sha256": "a22d2c6589186169bc0565e6ff94d539c0ba605dfd0264e9e8bc5bfebe9b0b08"
     },
     "downloads/cofog_ai_policy_gap_final_20261220_journal.pdf": {
-      "bytes": 23829098,
-      "sha256": "aec19d9e03a9173c98ea92d9f4e2c083a8676cabc2978422641fbe23fa2c33cc"
+      "bytes": 23835872,
+      "sha256": "a961b43e1927a9a2a4f66a6250a1168cee468304d82d79ff450d05cecf897719"
     },
     "figures/00_research_design.pdf": {
       "bytes": 36738,
@@ -193,8 +193,8 @@
       "sha256": "8eb1c1019fe7fe6d0b6e7d7bbbba1d9cbdd969d8c5f26455708f6cfb8a77284c"
     },
     "index.html": {
-      "bytes": 189658,
-      "sha256": "1bede2075730d6f64129e9a68127d071d17d06aec7a34089bf970dd0d9e06b88"
+      "bytes": 192637,
+      "sha256": "e080c519d6733d9e73d316ad40227b43d159e1174f8a264065316a947da1a695"
     },
     "no_usa/data/annual_counts.csv": {
       "bytes": 7845,
@@ -509,9 +509,9 @@
       "sha256": "dd92e750d1da4f57386360114a8d11f48bbf0e1e013e5320c7332e7938bd944b"
     }
   },
-  "revision": "Strengthen theoretical background with five verified 2024-2025 journal articles; preserve all numerical results",
+  "revision": "Connect discussion to recent journal evidence; preserve numerical results and tables",
   "weighted_occurrence_total_rows": 20,
   "welfare_reference_groups": 5,
   "editorial_base_commit": "cb15534",
-  "native_pdf_pages": 59
+  "native_pdf_pages": 60
 }
