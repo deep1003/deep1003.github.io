@@ -1,7 +1,7 @@
 {
   "release": "2026-12-20",
   "analysis_commit": "c9da3e10eed64b87cc27cb8a4be26d5e3ce97d4f",
-  "analysis_html_sha256": "e11bb7eda8accbe4b7088d3e1c97f0d1d2554544e671c3694b54e4c9529b257f",
+  "analysis_html_sha256": "25debf007f71932e79eabe46465b23f73d2e1cd047d4c7f9d42f45e8276372f2",
   "observations": {
     "main_11": 61800,
     "sensitivity_no_usa_10": 37416,
@@ -113,12 +113,12 @@
       "sha256": "82bdd234c93deafd1fbcb6a40d8ecb84ca0164abd1cbd436936d68bb5f10838e"
     },
     "downloads/cofog_ai_policy_gap_final_20261220_journal.hwpx": {
-      "bytes": 9337141,
-      "sha256": "12d7a8ae7c4a3cc923ccb65b711674354a9e6fb19fa46e56122e5aa8bbb6a7cf"
+      "bytes": 9540993,
+      "sha256": "06acbefdf9d6d64d750dc1b55dcba5bd46311de5b98ed0621e2707ca63eadcfd"
     },
     "downloads/cofog_ai_policy_gap_final_20261220_journal.pdf": {
-      "bytes": 10068715,
-      "sha256": "7b2254c19334de0c98eadf315a8a554b714f02f5c14072fe5b663f3aadc03682"
+      "bytes": 24288125,
+      "sha256": "950ed28e8cb2731b0db2ca994b3a077bc4c9a81fcd5c6fe7f6f38fb5a2cbc6d1"
     },
     "figures/00_research_design.pdf": {
       "bytes": 36738,
@@ -193,8 +193,8 @@
       "sha256": "8eb1c1019fe7fe6d0b6e7d7bbbba1d9cbdd969d8c5f26455708f6cfb8a77284c"
     },
     "index.html": {
-      "bytes": 161335,
-      "sha256": "477b72c684daf85073b1085e13ae2bb06bdecdab1123c332884ee1d798dff78b"
+      "bytes": 162489,
+      "sha256": "25debf007f71932e79eabe46465b23f73d2e1cd047d4c7f9d42f45e8276372f2"
     },
     "no_usa/data/annual_counts.csv": {
       "bytes": 7845,
@@ -497,7 +497,9 @@
       "sha256": "6a9c489824aa56270da6790a02e8fd80e305250a50f7e6fc26b658b04b64f623"
     }
   },
-  "revision": "journal_manuscript",
+  "revision": "Holm narrative revision: economic concentration versus social-policy gaps; employment/social-security increases versus health decline",
   "weighted_occurrence_total_rows": 20,
-  "welfare_reference_groups": 5
+  "welfare_reference_groups": 5,
+  "editorial_base_commit": "cb15534",
+  "native_pdf_pages": 55
 }
