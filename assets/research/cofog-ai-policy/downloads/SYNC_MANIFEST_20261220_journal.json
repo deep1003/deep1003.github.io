@@ -1,7 +1,7 @@
 {
   "release": "2026-12-20",
   "analysis_commit": "c9da3e10eed64b87cc27cb8a4be26d5e3ce97d4f",
-  "analysis_html_sha256": "6e362d702b7e7a1cd00812982254c92ea5504f29ad25c8881bb6eca1178287be",
+  "analysis_html_sha256": "1d30e89f117f2f345b36b4b9c48ef792deeb44d661435d1f15e20939fd68373a",
   "observations": {
     "main_11": 61800,
     "sensitivity_no_usa_10": 37416,
@@ -113,12 +113,12 @@
       "sha256": "82bdd234c93deafd1fbcb6a40d8ecb84ca0164abd1cbd436936d68bb5f10838e"
     },
     "downloads/cofog_ai_policy_gap_final_20261220_journal.hwpx": {
-      "bytes": 9623448,
-      "sha256": "f3c12679c883fab9d513d0d4a7e41918fce6ea0bb5a6a7576c9a055337b7e6c0"
+      "bytes": 9623087,
+      "sha256": "aacc11519d774e20fef1c84b796d5aee14d11f58fc7527598b99bb998130c6f1"
     },
     "downloads/cofog_ai_policy_gap_final_20261220_journal.pdf": {
-      "bytes": 23817901,
-      "sha256": "add2f3442501028101d6d625c8a021838566b2b6d6a3fe4e188f35a4532477cd"
+      "bytes": 23816037,
+      "sha256": "d1c8fc13bb9c2a972449a2cd2dbbb1ac3ac87afd43b386d92180f376b2ab6614"
     },
     "figures/00_research_design.pdf": {
       "bytes": 36738,
@@ -193,8 +193,8 @@
       "sha256": "8eb1c1019fe7fe6d0b6e7d7bbbba1d9cbdd969d8c5f26455708f6cfb8a77284c"
     },
     "index.html": {
-      "bytes": 186345,
-      "sha256": "6e362d702b7e7a1cd00812982254c92ea5504f29ad25c8881bb6eca1178287be"
+      "bytes": 185202,
+      "sha256": "1d30e89f117f2f345b36b4b9c48ef792deeb44d661435d1f15e20939fd68373a"
     },
     "no_usa/data/annual_counts.csv": {
       "bytes": 7845,
@@ -509,7 +509,7 @@
       "sha256": "dd92e750d1da4f57386360114a8d11f48bbf0e1e013e5320c7332e7938bd944b"
     }
   },
-  "revision": "Move figure unit labels below interpretation bullets and immediately above images; values and figures retained",
+  "revision": "Merge Table 2 panels into one table with total and country-period counts and percentages; all numeric information retained",
   "weighted_occurrence_total_rows": 20,
   "welfare_reference_groups": 5,
   "editorial_base_commit": "cb15534",
