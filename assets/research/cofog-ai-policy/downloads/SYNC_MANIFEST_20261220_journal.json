@@ -1,7 +1,7 @@
 {
   "release": "2026-12-20",
   "analysis_commit": "c9da3e10eed64b87cc27cb8a4be26d5e3ce97d4f",
-  "analysis_html_sha256": "a3068b9a8fec13f4441c5fc124baa46c25ef89c4b11046cdf78d08a4ec4e88df",
+  "analysis_html_sha256": "aa591971a30210a9ba83d801d8735dd36d32bba700cf3ed4b28afa7c1e1e603b",
   "observations": {
     "main_11": 61800,
     "sensitivity_no_usa_10": 37416,
@@ -113,12 +113,12 @@
       "sha256": "82bdd234c93deafd1fbcb6a40d8ecb84ca0164abd1cbd436936d68bb5f10838e"
     },
     "downloads/cofog_ai_policy_gap_final_20261220_journal.hwpx": {
-      "bytes": 9618704,
-      "sha256": "256a545a9e067419502d86051dd6da801f82c45bf0c32b1c274604c7fe86ba79"
+      "bytes": 9623502,
+      "sha256": "f5b9a0ed2ffc5e5f5900a9a86b5c4133f1c5e2154106ea25a913569865421ffd"
     },
     "downloads/cofog_ai_policy_gap_final_20261220_journal.pdf": {
-      "bytes": 23817972,
-      "sha256": "31b7d4b98c63dc9b3aed8c76eabf16e561130714c6ff0f2f167b353a30a2b393"
+      "bytes": 23818325,
+      "sha256": "227ce2f5160b808eb9b346eb7551444a53b8d07286945aacfb700f4c6dba119f"
     },
     "figures/00_research_design.pdf": {
       "bytes": 36738,
@@ -193,8 +193,8 @@
       "sha256": "8eb1c1019fe7fe6d0b6e7d7bbbba1d9cbdd969d8c5f26455708f6cfb8a77284c"
     },
     "index.html": {
-      "bytes": 185598,
-      "sha256": "a3068b9a8fec13f4441c5fc124baa46c25ef89c4b11046cdf78d08a4ec4e88df"
+      "bytes": 186119,
+      "sha256": "aa591971a30210a9ba83d801d8735dd36d32bba700cf3ed4b28afa7c1e1e603b"
     },
     "no_usa/data/annual_counts.csv": {
       "bytes": 7845,
@@ -509,7 +509,7 @@
       "sha256": "dd92e750d1da4f57386360114a8d11f48bbf0e1e013e5320c7332e7938bd944b"
     }
   },
-  "revision": "Specify employment and education topic shifts and policy implications in Korean and English abstracts",
+  "revision": "Add one exploratory welfare-regime similarity sentence to Korean and English abstracts",
   "weighted_occurrence_total_rows": 20,
   "welfare_reference_groups": 5,
   "editorial_base_commit": "cb15534",
