@@ -1,7 +1,7 @@
 {
   "release": "2026-12-20",
   "analysis_commit": "c9da3e10eed64b87cc27cb8a4be26d5e3ce97d4f",
-  "analysis_html_sha256": "1eaa996e5171173b3d3c7a5a12ec98e3c2bfbdb7fd4bbc2f5e9b3a311b7736da",
+  "analysis_html_sha256": "b9f4ba9bc2bad53f0e49532fe10e44b065d706662954b9b932d6793e2beec55f",
   "observations": {
     "main_11": 61800,
     "sensitivity_no_usa_10": 37416,
@@ -113,12 +113,12 @@
       "sha256": "82bdd234c93deafd1fbcb6a40d8ecb84ca0164abd1cbd436936d68bb5f10838e"
     },
     "downloads/cofog_ai_policy_gap_final_20261220_journal.hwpx": {
-      "bytes": 9548961,
-      "sha256": "937398ffe5a47d2749b7830acb46ec08305b5c12ada23f35b9daa6c8e9f57809"
+      "bytes": 9553037,
+      "sha256": "8890709066617df6e2c1e75efad3c705dadce718a60c618d78cd7d9f250d6840"
     },
     "downloads/cofog_ai_policy_gap_final_20261220_journal.pdf": {
-      "bytes": 23755282,
-      "sha256": "9f2fba26c17b9e7d9f7bb6518b2539b0f827235b9e54147faefe1e02cdab9b75"
+      "bytes": 23757709,
+      "sha256": "a69be6f125943acef57bc80e932fafab56ee39ab5a43c39c7d77bacde69caf75"
     },
     "figures/00_research_design.pdf": {
       "bytes": 36738,
@@ -193,8 +193,8 @@
       "sha256": "8eb1c1019fe7fe6d0b6e7d7bbbba1d9cbdd969d8c5f26455708f6cfb8a77284c"
     },
     "index.html": {
-      "bytes": 180000,
-      "sha256": "1eaa996e5171173b3d3c7a5a12ec98e3c2bfbdb7fd4bbc2f5e9b3a311b7736da"
+      "bytes": 180548,
+      "sha256": "b9f4ba9bc2bad53f0e49532fe10e44b065d706662954b9b932d6793e2beec55f"
     },
     "no_usa/data/annual_counts.csv": {
       "bytes": 7845,
@@ -501,7 +501,7 @@
       "sha256": "6a9c489824aa56270da6790a02e8fd80e305250a50f7e6fc26b658b04b64f623"
     }
   },
-  "revision": "Final narrative editing: figure guides, results and discussion deduplicated; numeric tables preserved",
+  "revision": "Bilingual abstracts revised with research rationale, sampling rationale, methods, findings and implications; three numeric quantities",
   "weighted_occurrence_total_rows": 20,
   "welfare_reference_groups": 5,
   "editorial_base_commit": "cb15534",
