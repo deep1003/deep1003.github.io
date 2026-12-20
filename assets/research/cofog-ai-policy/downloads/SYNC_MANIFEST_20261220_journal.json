@@ -1,7 +1,7 @@
 {
   "release": "2026-12-20",
   "analysis_commit": "c9da3e10eed64b87cc27cb8a4be26d5e3ce97d4f",
-  "analysis_html_sha256": "5f0029c06596140d2454fa70a64a272d0e966ac0ffbd5e6470ffe427dcc21312",
+  "analysis_html_sha256": "912c636c4ace2c1caabf442fafd7edb528a18b37c1dc58885ed68b70ddfd366f",
   "observations": {
     "main_11": 61800,
     "sensitivity_no_usa_10": 37416,
@@ -113,12 +113,12 @@
       "sha256": "82bdd234c93deafd1fbcb6a40d8ecb84ca0164abd1cbd436936d68bb5f10838e"
     },
     "downloads/cofog_ai_policy_gap_final_20261220_journal.hwpx": {
-      "bytes": 9542987,
-      "sha256": "ed4ad1e6f4ac011a255235db28896db9ca2f61a5a4d3fc472d5ee1d0d78ad3ec"
+      "bytes": 9546374,
+      "sha256": "d2a2004e092f469da8b549f7ad782ba9195433771ffecd4b03a9ffd74f668fba"
     },
     "downloads/cofog_ai_policy_gap_final_20261220_journal.pdf": {
-      "bytes": 24256590,
-      "sha256": "98fd7dbe08a1624d27435a88b22039188a2ecff79140521a8deec9ccddffbee4"
+      "bytes": 24285161,
+      "sha256": "8d335d1383a7fdc67b70972a74a4c2cbf752ffb4023fd69ad41dbea978542752"
     },
     "figures/00_research_design.pdf": {
       "bytes": 36738,
@@ -193,8 +193,8 @@
       "sha256": "8eb1c1019fe7fe6d0b6e7d7bbbba1d9cbdd969d8c5f26455708f6cfb8a77284c"
     },
     "index.html": {
-      "bytes": 164269,
-      "sha256": "5f0029c06596140d2454fa70a64a272d0e966ac0ffbd5e6470ffe427dcc21312"
+      "bytes": 175003,
+      "sha256": "912c636c4ace2c1caabf442fafd7edb528a18b37c1dc58885ed68b70ddfd366f"
     },
     "no_usa/data/annual_counts.csv": {
       "bytes": 7845,
@@ -501,9 +501,9 @@
       "sha256": "6a9c489824aa56270da6790a02e8fd80e305250a50f7e6fc26b658b04b64f623"
     }
   },
-  "revision": "Holm narrative, four highlighted Table 3 rows, Figure 14 internal title removed",
+  "revision": "Topic interpretations synchronized: 20 figures with two bullets each",
   "weighted_occurrence_total_rows": 20,
   "welfare_reference_groups": 5,
   "editorial_base_commit": "cb15534",
-  "native_pdf_pages": 55
+  "native_pdf_pages": 60
 }
