@@ -1,7 +1,7 @@
 {
   "release": "2026-12-20",
   "analysis_commit": "c9da3e10eed64b87cc27cb8a4be26d5e3ce97d4f",
-  "analysis_html_sha256": "25debf007f71932e79eabe46465b23f73d2e1cd047d4c7f9d42f45e8276372f2",
+  "analysis_html_sha256": "5f0029c06596140d2454fa70a64a272d0e966ac0ffbd5e6470ffe427dcc21312",
   "observations": {
     "main_11": 61800,
     "sensitivity_no_usa_10": 37416,
@@ -113,12 +113,12 @@
       "sha256": "82bdd234c93deafd1fbcb6a40d8ecb84ca0164abd1cbd436936d68bb5f10838e"
     },
     "downloads/cofog_ai_policy_gap_final_20261220_journal.hwpx": {
-      "bytes": 9540993,
-      "sha256": "06acbefdf9d6d64d750dc1b55dcba5bd46311de5b98ed0621e2707ca63eadcfd"
+      "bytes": 9542987,
+      "sha256": "ed4ad1e6f4ac011a255235db28896db9ca2f61a5a4d3fc472d5ee1d0d78ad3ec"
     },
     "downloads/cofog_ai_policy_gap_final_20261220_journal.pdf": {
-      "bytes": 24288125,
-      "sha256": "950ed28e8cb2731b0db2ca994b3a077bc4c9a81fcd5c6fe7f6f38fb5a2cbc6d1"
+      "bytes": 24256590,
+      "sha256": "98fd7dbe08a1624d27435a88b22039188a2ecff79140521a8deec9ccddffbee4"
     },
     "figures/00_research_design.pdf": {
       "bytes": 36738,
@@ -193,8 +193,8 @@
       "sha256": "8eb1c1019fe7fe6d0b6e7d7bbbba1d9cbdd969d8c5f26455708f6cfb8a77284c"
     },
     "index.html": {
-      "bytes": 162489,
-      "sha256": "25debf007f71932e79eabe46465b23f73d2e1cd047d4c7f9d42f45e8276372f2"
+      "bytes": 164269,
+      "sha256": "5f0029c06596140d2454fa70a64a272d0e966ac0ffbd5e6470ffe427dcc21312"
     },
     "no_usa/data/annual_counts.csv": {
       "bytes": 7845,
@@ -449,12 +449,16 @@
       "sha256": "4df328928946540ec7fec56f2a317d183171a9ba7f37623e763f8d6b85b5ef1f"
     },
     "welfare_oecd/figures/figure_14.pdf": {
-      "bytes": 64858,
-      "sha256": "17b1422aef2ecad2a748167be525da1f8906d223789d85692bfd115e1b4ada71"
+      "bytes": 73368,
+      "sha256": "c235bc39fa73103d27f32676e0635ba67630ca923e703b1f6220b7b2dab6e079"
     },
     "welfare_oecd/figures/figure_14.png": {
-      "bytes": 429620,
-      "sha256": "1e72022975cacae9ad63f2154ef61a9561be4b5ef6a1f83ed422734c9c001576"
+      "bytes": 431144,
+      "sha256": "1cff305c9d569b55932d7351c74c60f39ae65dbf87757d795b934aab1159183e"
+    },
+    "welfare_oecd/figures/figure_14.svg": {
+      "bytes": 238462,
+      "sha256": "64ff2b3dae5f2ffba3aee354f11a4d388c08b6a7a4ad7591ea5708b5ce36cb29"
     },
     "welfare_oecd/figures/figure_15.pdf": {
       "bytes": 28427,
@@ -497,7 +501,7 @@
       "sha256": "6a9c489824aa56270da6790a02e8fd80e305250a50f7e6fc26b658b04b64f623"
     }
   },
-  "revision": "Holm narrative revision: economic concentration versus social-policy gaps; employment/social-security increases versus health decline",
+  "revision": "Holm narrative, four highlighted Table 3 rows, Figure 14 internal title removed",
   "weighted_occurrence_total_rows": 20,
   "welfare_reference_groups": 5,
   "editorial_base_commit": "cb15534",
