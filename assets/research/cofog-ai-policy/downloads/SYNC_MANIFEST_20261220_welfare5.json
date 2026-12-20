@@ -1,0 +1,503 @@
+{
+  "release": "2026-12-20",
+  "analysis_commit": "c9da3e10eed64b87cc27cb8a4be26d5e3ce97d4f",
+  "analysis_html_sha256": "2b138b846ace03b6a29402050d95a05a6e50e9459279dd6c0baa3ff17f2d96d7",
+  "observations": {
+    "main_11": 61800,
+    "sensitivity_no_usa_10": 37416,
+    "welfare_24": 16266
+  },
+  "figure_y_axis_max": {
+    "2": null,
+    "3": 630,
+    "5": 150
+  },
+  "main_result_cells": 84,
+  "no_usa_result_cells": 84,
+  "topic_bar_values": 195,
+  "files": {
+    "TOP80_METHOD_KO.md": {
+      "bytes": 3699,
+      "sha256": "cc77f5dc4f28c526f41296f8d69779c78f433def773041051fd3f97f0f3b0ba9"
+    },
+    "data/annual/analysis/ANNUAL_GAPS_EXPLORATORY.csv": {
+      "bytes": 5107,
+      "sha256": "9b21d4bca6a89a290462310397c847602650824fdc1abf9b45cbce8a779ae24f"
+    },
+    "data/annual/analysis/ANNUAL_GROUP_COUNTS.csv": {
+      "bytes": 63647,
+      "sha256": "040dec119b7f750fcba1ea4794c862f3d21618366de02252dad7e1ec9bcb3fc0"
+    },
+    "data/annual/analysis/ANNUAL_LEVELS.csv": {
+      "bytes": 5464,
+      "sha256": "d231381c2a10888645d59f90e38aa9acc82bae4f2c4d5daf3efc76faf6656c21"
+    },
+    "data/annual/analysis/ANNUAL_TOTAL_COUNTS.csv": {
+      "bytes": 363,
+      "sha256": "0451d9d60ad0df2f009fff485743e9df472c4cf978f6fc2a2f9fe92840a9b791"
+    },
+    "data/annual/analysis/COUNTRY_YEAR_AGGREGATES.csv": {
+      "bytes": 10642,
+      "sha256": "f56eaed5cbc4491b5d474e3477a95ceb2040768d8ce88523de8ca2a3dba5b88f"
+    },
+    "data/annual/analysis/LEAVE_ONE_COUNTRY_OUT_POINTS.csv": {
+      "bytes": 3770,
+      "sha256": "564d0ca0d6d30a882e518ab353f9e08f77f02922f5055ee17ea0c6f6c1752ca1"
+    },
+    "data/annual/analysis/LEXICAL_COUNTS_BY_GROUP.csv": {
+      "bytes": 441,
+      "sha256": "4d2733e34ddb56aa7e3dd89f8049fcd9903442bf664e3f5bf06bb64b346e65e8"
+    },
+    "data/annual/analysis/LEXICAL_COUNTS_BY_SOURCE_GROUP.csv": {
+      "bytes": 1276,
+      "sha256": "e81c457a407a89c4a8793aa98335a84cf8dfb76b4175d1574dd24ed81675a8ae"
+    },
+    "data/annual/analysis/SENSITIVITY_RESULTS.csv": {
+      "bytes": 70057,
+      "sha256": "b88814f12dad4995e846a039f1d325bcd1ccb70576f38f9efb6facd6c53f2c7b"
+    },
+    "data/axis_overflow.csv": {
+      "bytes": 78,
+      "sha256": "8333c33b948b724549fdcc89c31cd986473f002380b0d2691d92872a6379f76e"
+    },
+    "data/country_metrics.csv": {
+      "bytes": 34831,
+      "sha256": "5da9ab8116f21944fce76905c2ac808a70389156dadf3060a04a344a43152070"
+    },
+    "data/coverage.csv": {
+      "bytes": 2413,
+      "sha256": "1206075b9e3fa608328d68af13938d45c975ba04de27afd661d2628b8d67fc4b"
+    },
+    "data/main_results.csv": {
+      "bytes": 16288,
+      "sha256": "b012ff40547fd9bd373bff1528aa691a927360f98c66a7e301f5da4d33063a7d"
+    },
+    "data/robustness/ABSOLUTE_GAPS.csv": {
+      "bytes": 2363,
+      "sha256": "9198a2399fdb3eaa55580cbcb8b69196c68136483a6370531d731024c4dabcc8"
+    },
+    "data/robustness/DIRECT_SOURCE_SENSITIVITY.csv": {
+      "bytes": 6665,
+      "sha256": "cfe950534ae06bb8e7a4f26ec417ef9e3098cc3add3d7b034463d6c8a0b2bcf3"
+    },
+    "data/robustness/balanced_n30_no_replacement.csv": {
+      "bytes": 1460,
+      "sha256": "04c76cf057582a3e07a4dc61009d91740f759c1a2d892100c237d616ccb9470c"
+    },
+    "data/robustness/balanced_n30_replacement.csv": {
+      "bytes": 1424,
+      "sha256": "0cb141b97ad8817e04ff06238cc213c546ab5a4cc1cb1f5f90ea6d68153bb918"
+    },
+    "data/robustness/balanced_n549_no_replacement.csv": {
+      "bytes": 1574,
+      "sha256": "d6c1e6a69d0d2984927e8c68a026373e0504609deeb68ca1f942a4848497fab5"
+    },
+    "data/robustness/balanced_results.csv": {
+      "bytes": 13634,
+      "sha256": "1845e904d8d2a4f2ed80afe73158c52a1e703792d8321d26ed9c7aa5f16cca68"
+    },
+    "data/robustness/balanced_results_n30_all10.csv": {
+      "bytes": 13738,
+      "sha256": "a9a0b3e3228246752790c26846e182170641977d68718858b6495287a56c88a3"
+    },
+    "data/robustness/balanced_results_n30_bootstrap_all10.csv": {
+      "bytes": 13543,
+      "sha256": "a37dfb3d64e8a83239a0755f6836021af845e3771327b37e0fc58f622ab0f204"
+    },
+    "data/robustness/robustness_results.csv": {
+      "bytes": 109851,
+      "sha256": "9c312e93240a866c952203bf07b33bf062b9169ae9291d7d3853ee875355fcff"
+    },
+    "data/selection_all38.csv": {
+      "bytes": 1502,
+      "sha256": "82bdd234c93deafd1fbcb6a40d8ecb84ca0164abd1cbd436936d68bb5f10838e"
+    },
+    "downloads/cofog_ai_policy_gap_final_20261220_welfare5.hwpx": {
+      "bytes": 9220124,
+      "sha256": "86ed027b6fd2ab31ad0d3a37b826ad2e185135d54b5f53b5d05e87ffd66d19ea"
+    },
+    "downloads/cofog_ai_policy_gap_final_20261220_welfare5.pdf": {
+      "bytes": 11439088,
+      "sha256": "a8753cd0dfcc1a89927d081f3b8c41b43761b2a3443ed9c3508464ae595da4e3"
+    },
+    "figures/00_research_design.pdf": {
+      "bytes": 22305,
+      "sha256": "dea8462ab2f55e39566ec6311327c72ab18cae0a2b409f7f601f495bb36a165a"
+    },
+    "figures/00_research_design.png": {
+      "bytes": 127769,
+      "sha256": "9e2c69e314e80f0957a748cb669e14f878a58eb4e0ceb41a29065111865f3c57"
+    },
+    "figures/00_research_design.svg": {
+      "bytes": 9565,
+      "sha256": "9ce3fa14f32d1cf16630508fcd44be09576d96665ded0da3e644b291d9e81b9f"
+    },
+    "figures/figure_02.pdf": {
+      "bytes": 16233,
+      "sha256": "0d345d019b5ee73d66eaada02138b0102a16c09b5f669f91593d3127652f203d"
+    },
+    "figures/figure_02.png": {
+      "bytes": 226088,
+      "sha256": "e73f929b9f204210d70fd8bdf4d2e864e926f782472587209e97a93c89918beb"
+    },
+    "figures/figure_03.pdf": {
+      "bytes": 42332,
+      "sha256": "7fbfa52fbad4e2bb87b7ff89948d5636ceb747043e4e0d5f505d6a27d00a5871"
+    },
+    "figures/figure_03.png": {
+      "bytes": 738195,
+      "sha256": "e9d4d78eaa270703849e92af9c83573b4ce38f7e8f34ec0202e8023392a8c2a0"
+    },
+    "figures/figure_04.pdf": {
+      "bytes": 26004,
+      "sha256": "4bd6269498184a0e150a0fdba13885ac33ffc5d2f22cf62cfd94d017748a84ed"
+    },
+    "figures/figure_04.png": {
+      "bytes": 85686,
+      "sha256": "d973cf0e44aafcef5108395c2c619770e32a6a98d66d74afdce0974e74f57586"
+    },
+    "figures/figure_05.pdf": {
+      "bytes": 41414,
+      "sha256": "37919989019d188665d13b1dd25bbe1bca3aac3f713a2ef22044d42a6cbe0bb9"
+    },
+    "figures/figure_05.png": {
+      "bytes": 627136,
+      "sha256": "b1c7d06bef29ed37bba3d6fbe44fff9d3c81009670718195aa9f325efc05a9d2"
+    },
+    "figures/figure_06.pdf": {
+      "bytes": 19361,
+      "sha256": "6c4441ff82cca16d0778ccdbd6a39c7aa5904ca29e9da80aa343dc1ccb6e4c7a"
+    },
+    "figures/figure_06.png": {
+      "bytes": 58825,
+      "sha256": "1e74fecea29046e0febe63b7616109ce93e3b3edde243c084730bc309ed0cffa"
+    },
+    "fonts/NanumGothic-Bold.ttf": {
+      "bytes": 2073868,
+      "sha256": "f96298f9fb18e364d2370f4c3ce948ac67a2b61af992d7234bc15c42b033c674"
+    },
+    "fonts/NanumGothic-Regular.ttf": {
+      "bytes": 2054744,
+      "sha256": "76f45ef4a6bcff344c837c95a7dcc26e017e38b5846d5ae0cdcb5b86be2e2d31"
+    },
+    "fonts/NanumMyeongjo-Regular.ttf": {
+      "bytes": 3058408,
+      "sha256": "7ed9e8653a8ed04285d51dc343ffea6eb3d9c73afc27383ea8929ee4ffd03205"
+    },
+    "fonts/OFL-NanumGothic.txt": {
+      "bytes": 4534,
+      "sha256": "eeacf16032901d0ed0456876ec77b8f0fda6b3fecec7d972f8543eb602e6c30f"
+    },
+    "fonts/OFL-NanumMyeongjo.txt": {
+      "bytes": 4497,
+      "sha256": "8eb1c1019fe7fe6d0b6e7d7bbbba1d9cbdd969d8c5f26455708f6cfb8a77284c"
+    },
+    "index.html": {
+      "bytes": 168251,
+      "sha256": "b756ad85fb9acb34822d00180fae147923166ec58c65097f7c75bdf301b9434f"
+    },
+    "no_usa/data/annual_counts.csv": {
+      "bytes": 7845,
+      "sha256": "8c7882c2c47137b3581b255319a06e922eaaffe459d1f21cc93cf6dd305ccea7"
+    },
+    "no_usa/data/country_metrics.csv": {
+      "bytes": 31635,
+      "sha256": "1590402cecf51a33be334a87e1936a6fa2a263e255bffcc0164edf123e7ae6c4"
+    },
+    "no_usa/data/country_year_counts.csv": {
+      "bytes": 19385,
+      "sha256": "f1fa3a913298cb94cb4269b5d5bb12f258da0376b0574d1f1708fef70541106d"
+    },
+    "no_usa/data/coverage.csv": {
+      "bytes": 2186,
+      "sha256": "18881fdcc0177c662061479a00483ea42500fee78695dcac82593c6a4926c0da"
+    },
+    "no_usa/data/main_results.csv": {
+      "bytes": 16153,
+      "sha256": "57151d4ae8db5f7e6ef7e54741f6bdd6fdde3b87ec5619ebf9e0cf504dced17d"
+    },
+    "no_usa/figures/figure_02a.pdf": {
+      "bytes": 23013,
+      "sha256": "f9a86c6a30134ba21d833d63eb32bc40b6bc43bbca299bed73c6b047355b1b1e"
+    },
+    "no_usa/figures/figure_02a.png": {
+      "bytes": 229891,
+      "sha256": "8f15cab28a5abb23c31d2dd543b9e810f171bab9833ecb0d8928fb4acc525c30"
+    },
+    "no_usa/figures/figure_03a.pdf": {
+      "bytes": 48477,
+      "sha256": "e199b7b3f0369a484c8668c1b33174aaed6cb863f05ff2e9085097fb45610320"
+    },
+    "no_usa/figures/figure_03a.png": {
+      "bytes": 926576,
+      "sha256": "40f2061c7660f5e70abbacabb940fc80ff54aba881d6a462303ef4f0e5189b1c"
+    },
+    "no_usa/figures/figure_04a.pdf": {
+      "bytes": 26095,
+      "sha256": "8d8d954b9b1c8588bcdbc9b0377e1fb998046c16eda28ba9c84b7cfd4bef6a18"
+    },
+    "no_usa/figures/figure_04a.png": {
+      "bytes": 94730,
+      "sha256": "0b98c1d51f9bccc83d117c8e273a282a65f530ea1c114b3c274ccf90a4f62f11"
+    },
+    "no_usa/figures/figure_05a.pdf": {
+      "bytes": 38873,
+      "sha256": "47f55af45b201c716ee64d14a7f2c2716496c4f37b8222822cc0281df2e2495a"
+    },
+    "no_usa/figures/figure_05a.png": {
+      "bytes": 696915,
+      "sha256": "6a0c2e9cf50d323df2a244ea3665f46a1f2c316373c1d13f6048b68de85588c9"
+    },
+    "no_usa/figures/figure_06a.pdf": {
+      "bytes": 19374,
+      "sha256": "1acbd8afbf7a278367d5396e7288e70a67d268c71300797d837ab7392c3de326"
+    },
+    "no_usa/figures/figure_06a.png": {
+      "bytes": 61854,
+      "sha256": "34d41bb882145480173727cf849b2cdc25b97462da8d78d18ecf57374fd6f53b"
+    },
+    "paper_20261206/CATEGORY_CODEBOOK_FINAL.json": {
+      "bytes": 16039,
+      "sha256": "794034d92246701524c54d813a72c1ef873db64afaf333210d30f6e0767bc242"
+    },
+    "paper_20261206/figures/topic_cloud_K01_20261218.pdf": {
+      "bytes": 38937,
+      "sha256": "820200367e0b2fce93e6d2a2308f2564409d0beebda51dde54e8c704c3de9d54"
+    },
+    "paper_20261206/figures/topic_cloud_K01_20261218.png": {
+      "bytes": 234087,
+      "sha256": "c2b0fba4de2e18b4c46ae77b4ba7140d0c42a83154fb629eb532931d77cd86a1"
+    },
+    "paper_20261206/figures/topic_cloud_K02_20261218.pdf": {
+      "bytes": 48535,
+      "sha256": "2038b9e76cd101592f383d188ed4903a8c2087ef23bcafcec1ef1053ae60e5c3"
+    },
+    "paper_20261206/figures/topic_cloud_K02_20261218.png": {
+      "bytes": 305621,
+      "sha256": "177d713c402206fd847ef59e7bd6d4f5169ec8128a585a7460fbe09b33bbc65d"
+    },
+    "paper_20261206/figures/topic_cloud_K03_20261218.pdf": {
+      "bytes": 42802,
+      "sha256": "016b858876feb6802420f11e707b301c5050641926b1a8b166fb8a3e868c34d7"
+    },
+    "paper_20261206/figures/topic_cloud_K03_20261218.png": {
+      "bytes": 312835,
+      "sha256": "78094bf0176398b40a932c406dac59ff96fb137b9501462c3fdbf4b7472c310a"
+    },
+    "paper_20261206/figures/topic_cloud_K04_20261218.pdf": {
+      "bytes": 38354,
+      "sha256": "0575739756786a40491ed699c8f3a6549d22a5cb36bd6b75ada70ef784023c75"
+    },
+    "paper_20261206/figures/topic_cloud_K04_20261218.png": {
+      "bytes": 241875,
+      "sha256": "cd0949d956be83c5d3a93256516c3992ffc34143bb14f5ea4babba5271f5271f"
+    },
+    "paper_20261206/figures/topic_cloud_K05_20261218.pdf": {
+      "bytes": 45587,
+      "sha256": "693f04ea13a1853da5a8b07b42bff06484ee80c535de92c9be0aef1fc5995351"
+    },
+    "paper_20261206/figures/topic_cloud_K05_20261218.png": {
+      "bytes": 339276,
+      "sha256": "4ecfeaff87ae71b1c8caf3bf129fd4235e76540466bb102a304f5813a0775c62"
+    },
+    "paper_20261206/figures/topic_cloud_K06_20261218.pdf": {
+      "bytes": 25835,
+      "sha256": "e529bb4760ecf91cf67850903cf825d0bcfd14a68f04f92c485ef191076c8ccf"
+    },
+    "paper_20261206/figures/topic_cloud_K06_20261218.png": {
+      "bytes": 165622,
+      "sha256": "25f911ac0ac391543050cef975b048c2fbcce93797f2ab5ed71f08e50216175b"
+    },
+    "paper_20261206/figures/topic_cloud_regime_JPN_20261218.pdf": {
+      "bytes": 43374,
+      "sha256": "f2f072617fa270a10259f05557a4941b389b02be371252ef904862d8b6f5c7c3"
+    },
+    "paper_20261206/figures/topic_cloud_regime_JPN_20261218.png": {
+      "bytes": 288573,
+      "sha256": "45d47932046c27cebe6e945519801d5cd5a51f3ace1c5ca6f5dfab50d9ad22ee"
+    },
+    "topic_bars/figure_07_top10.pdf": {
+      "bytes": 32666,
+      "sha256": "ae5f166d64a0d74cf2322cbc1e4b81424af567f0a3878ab94022fa0dfb6c8d8c"
+    },
+    "topic_bars/figure_07_top10.png": {
+      "bytes": 133147,
+      "sha256": "f356158ff560ffa2b723cd53a1c4c64cd67dfb47d0f8536e9d107f0a271293b2"
+    },
+    "topic_bars/figure_08_top10.pdf": {
+      "bytes": 31141,
+      "sha256": "a00ff2ed30e9947e9fe22bed915f639a662626f3935bc4a09943fb5ec8ac1657"
+    },
+    "topic_bars/figure_08_top10.png": {
+      "bytes": 136510,
+      "sha256": "f7efcc0d4c088e9661ff56253818bcbc7ea4d4687f5a8efa54bfb9f1ff4aefc8"
+    },
+    "topic_bars/figure_09_top10.pdf": {
+      "bytes": 32391,
+      "sha256": "16ba869b9a8a74c13e093d9a8ca79ef78a5bd6e25601d4493113785dae7f92ad"
+    },
+    "topic_bars/figure_09_top10.png": {
+      "bytes": 125530,
+      "sha256": "78ff70237682f8d744cab6af49dc527cd857c85a45c62dff3f6fcccc8d1df120"
+    },
+    "topic_bars/figure_10_top10.pdf": {
+      "bytes": 29667,
+      "sha256": "45bf3713b065a19b7249d0d6d771373aae46380f107e20b795ec7bc7bd5b21fa"
+    },
+    "topic_bars/figure_10_top10.png": {
+      "bytes": 103477,
+      "sha256": "feb2af5d9cf0fc5815adc9026f1bc6360736babe536ebc1610035c6ffe9d5625"
+    },
+    "topic_bars/figure_11_top10.pdf": {
+      "bytes": 31807,
+      "sha256": "d92d0009c07c033ec330654eddce730147d66600aa0162c5c1aff43af346386f"
+    },
+    "topic_bars/figure_11_top10.png": {
+      "bytes": 125880,
+      "sha256": "10ba530827a3babb26968b11acbc7bcf1d061359622b251bfb4de05c8aa7a581"
+    },
+    "topic_bars/figure_12_top10.pdf": {
+      "bytes": 31736,
+      "sha256": "3b37690d3b92bf2ad8c55443d314092e83b26fdfb131bf193cfd5f23140d00df"
+    },
+    "topic_bars/figure_12_top10.png": {
+      "bytes": 131379,
+      "sha256": "7d157116afb12340d760934a51fcf496f2285a1384e72b9e314f24c63c76606e"
+    },
+    "topic_bars/figure_16_top10.pdf": {
+      "bytes": 31220,
+      "sha256": "523ff3feb2eb521e174536182b863bc2de65afae42646364352556382be8257e"
+    },
+    "topic_bars/figure_16_top10.png": {
+      "bytes": 123991,
+      "sha256": "c1c987684a7819de66478d2d18df3557c6cac550eac6c83273470e444d449bcd"
+    },
+    "topic_bars/figure_18_top10.pdf": {
+      "bytes": 31776,
+      "sha256": "323885c4f4c2dba2e5840462a5f3f2bac293a7e5837d7cd208437d607203ce17"
+    },
+    "topic_bars/figure_18_top10.png": {
+      "bytes": 121865,
+      "sha256": "4a107da5210a1009839edac15b47f28c8d096f12a08c8ceb84d923e4bc5ad2ee"
+    },
+    "topic_bars/figure_19_top10.pdf": {
+      "bytes": 31822,
+      "sha256": "16a6a45953bdaf75a8d978c79ba1cae0c53430914e61123dc39bd8ff45a174e2"
+    },
+    "topic_bars/figure_19_top10.png": {
+      "bytes": 124206,
+      "sha256": "6a8f84ec06d42785193d5c962ffc10aa419c1f6bcdc57491fc3cabde960fda1a"
+    },
+    "topic_bars/figure_20_top10.pdf": {
+      "bytes": 31645,
+      "sha256": "3fed1b327cf0e2307454dc62643fe90ad8707b1b7061a37bccc15aa3a87ba85e"
+    },
+    "topic_bars/figure_20_top10.png": {
+      "bytes": 121881,
+      "sha256": "7daf213dec7f6931cfec9ccec7cf196caa2f6f3c3240217a34062256857274a8"
+    },
+    "topic_bars/topic_cloud_top10_weighted_share.csv": {
+      "bytes": 19347,
+      "sha256": "53e8b4b65f846b8c9c9d9b0215a7ad3492fc90942b2e062731ab7247039ad632"
+    },
+    "topic_bars/topic_cloud_weighted_occurrence_totals.csv": {
+      "bytes": 1126,
+      "sha256": "83685809aad63098b6c420070f825f5d791aad5540307f64bab0dca18a58d721"
+    },
+    "welfare_oecd/data/ANNUAL_WELFARE_COUNTS.csv": {
+      "bytes": 12675,
+      "sha256": "b17a82075c9b8220168ea41ff1df82a3a39b827cb535a47c4bea0f9a0aca2113"
+    },
+    "welfare_oecd/data/COUNTRY_WELFARE_PROFILES.csv": {
+      "bytes": 6394,
+      "sha256": "464975476fe68d62a538558f5f1ab3ebe4ec6edc85db9735cb7fa29222a741a6"
+    },
+    "welfare_oecd/data/COUNTRY_WELFARE_PROFILES_LONG.csv": {
+      "bytes": 14112,
+      "sha256": "83b9743df7ccffd9f3358f3f5efd13e1b9d8348370490ca99cb3929dd44c7de2"
+    },
+    "welfare_oecd/data/GROUPS.json": {
+      "bytes": 529,
+      "sha256": "566156ddf5051c89d5e83c6edabbdd60deb666ef9f67bda5c7e34971d75327c2"
+    },
+    "welfare_oecd/data/WELFARE_ELIGIBILITY_COUNTS.csv": {
+      "bytes": 714,
+      "sha256": "056be51ba045f7649a33de76686710b42f2fb5dc1b679ed9b0ff60b9599da6bc"
+    },
+    "welfare_oecd/data/WELFARE_REFERENCE_GAPS_POINTS.csv": {
+      "bytes": 15800,
+      "sha256": "7fbb8b59766beeec2031c9154b4152e727641b5ec8f8a30167af84af0d8c3bda"
+    },
+    "welfare_oecd/data/nearest_rank_bootstrap.csv": {
+      "bytes": 1262,
+      "sha256": "4242338b5dc9f57a695d75cae2904e920c61524e522e4ae169dec07ca52fb843"
+    },
+    "welfare_oecd/data/profiles.csv": {
+      "bytes": 5606,
+      "sha256": "9d9e03e7ff7c9e7a22606bcef281fc9013ae330d6f117e12a5072e725f56d0e2"
+    },
+    "welfare_oecd/data/similarity_results.csv": {
+      "bytes": 6449,
+      "sha256": "ec986e9ac4f6265aa8343572deb5d711f8c9ef2893b158372aeeda82ea907c1b"
+    },
+    "welfare_oecd/figures/figure_13.pdf": {
+      "bytes": 50679,
+      "sha256": "2cc0260ec418db4e693d94ac923ea779a7881ead795f7c0caf3642c0b64e4ddf"
+    },
+    "welfare_oecd/figures/figure_13.png": {
+      "bytes": 630136,
+      "sha256": "e7523a4892dad3b2c6c2cdb974c435558359837905d324873f9cb3fb3f90e86f"
+    },
+    "welfare_oecd/figures/figure_14.pdf": {
+      "bytes": 64858,
+      "sha256": "17b1422aef2ecad2a748167be525da1f8906d223789d85692bfd115e1b4ada71"
+    },
+    "welfare_oecd/figures/figure_14.png": {
+      "bytes": 429620,
+      "sha256": "1e72022975cacae9ad63f2154ef61a9561be4b5ef6a1f83ed422734c9c001576"
+    },
+    "welfare_oecd/figures/figure_15.pdf": {
+      "bytes": 28427,
+      "sha256": "ef3b7c99925c670313e8fc074c888242fabcfc3cf97743bae5862b4ead938688"
+    },
+    "welfare_oecd/figures/figure_15.png": {
+      "bytes": 65398,
+      "sha256": "a01156bf108aa54f7636376bec2c918f36434e6b5dde86f9cdd5c30a221f8b10"
+    },
+    "welfare_oecd/original/paper_20261206/figures/topic_cloud_regime_CONT_20261218.pdf": {
+      "bytes": 49337,
+      "sha256": "4a3a66326e1af1bb80de1e2c40bf4518b1cfa122b8bb4796ff65bb4ede9b3bd4"
+    },
+    "welfare_oecd/original/paper_20261206/figures/topic_cloud_regime_CONT_20261218.png": {
+      "bytes": 317239,
+      "sha256": "b90707e3129b949c9ac3b88a0fdff60b701b657b2d56178bc659e3a0648c23cb"
+    },
+    "welfare_oecd/original/paper_20261206/figures/topic_cloud_regime_JPN_20261218.pdf": {
+      "bytes": 43374,
+      "sha256": "f2f072617fa270a10259f05557a4941b389b02be371252ef904862d8b6f5c7c3"
+    },
+    "welfare_oecd/original/paper_20261206/figures/topic_cloud_regime_JPN_20261218.png": {
+      "bytes": 288573,
+      "sha256": "45d47932046c27cebe6e945519801d5cd5a51f3ace1c5ca6f5dfab50d9ad22ee"
+    },
+    "welfare_oecd/original/paper_20261206/figures/topic_cloud_regime_LIB_20261218.pdf": {
+      "bytes": 50111,
+      "sha256": "bcdfec074ecdccbfb0e65bdfff05608d4a053cc1f2f5d5277666e19227e97ae4"
+    },
+    "welfare_oecd/original/paper_20261206/figures/topic_cloud_regime_LIB_20261218.png": {
+      "bytes": 346759,
+      "sha256": "006cd8480ceb9323d2e88120a14d0f14255da5a674e5428c4db14ef106cee0fb"
+    },
+    "welfare_oecd/original/paper_20261206/figures/topic_cloud_regime_SOUTH_20261218.pdf": {
+      "bytes": 48604,
+      "sha256": "40a8ddfedd1830ffab1b33ade50e8acb5a62a956d10f4163eb2eefb757a6c396"
+    },
+    "welfare_oecd/original/paper_20261206/figures/topic_cloud_regime_SOUTH_20261218.png": {
+      "bytes": 348541,
+      "sha256": "6a9c489824aa56270da6790a02e8fd80e305250a50f7e6fc26b658b04b64f623"
+    }
+  },
+  "revision": "welfare5",
+  "weighted_occurrence_total_rows": 20,
+  "welfare_reference_groups": 5
+}
