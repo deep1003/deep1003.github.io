@@ -1,7 +1,7 @@
 {
   "release": "2026-12-21",
   "analysis_commit": "c9da3e10eed64b87cc27cb8a4be26d5e3ce97d4f",
-  "analysis_html_sha256": "c1ab3d41f7ad596057b196b9b8380b43b51fe2c38af79b4edde08689c86301e1",
+  "analysis_html_sha256": "bebcd6cc0b9a7bb7334acd3956559158e2f2c3fcd487d1e9759cf1e12159451e",
   "observations": {
     "main_11": 61800,
     "sensitivity_no_usa_10": 37416,
@@ -185,8 +185,8 @@
       "sha256": "8eb1c1019fe7fe6d0b6e7d7bbbba1d9cbdd969d8c5f26455708f6cfb8a77284c"
     },
     "index.html": {
-      "bytes": 194071,
-      "sha256": "c1ab3d41f7ad596057b196b9b8380b43b51fe2c38af79b4edde08689c86301e1"
+      "bytes": 194160,
+      "sha256": "bebcd6cc0b9a7bb7334acd3956559158e2f2c3fcd487d1e9759cf1e12159451e"
     },
     "no_usa/data/annual_counts.csv": {
       "bytes": 7845,
@@ -501,16 +501,16 @@
       "sha256": "dd92e750d1da4f57386360114a8d11f48bbf0e1e013e5320c7332e7938bd944b"
     },
     "figures/figure_04_1_economy_social_11.png": {
-      "bytes": 135085,
-      "sha256": "2aa2bf81d0824ff6871ab2de59538412f31a82c1e9ab205725d1354a576b7608"
+      "bytes": 134830,
+      "sha256": "8b99e4a122f895de016d948bb4f2dc0f2c0a8568eb9dbdf920531a97eb0439f2"
     },
     "downloads/cofog_ai_policy_gap_final_20261221_figure4_1.hwpx": {
-      "bytes": 9733082,
-      "sha256": "5003bde4dd820369005bd9879a207ace1e03125ff1a87bcabce20a7c10cf625e"
+      "bytes": 9732966,
+      "sha256": "93cd02ff1a52393e98d8b4440813aa4465b5618c09853014d529dbc761109a1d"
     },
     "downloads/cofog_ai_policy_gap_final_20261221_figure4_1.pdf": {
-      "bytes": 24397514,
-      "sha256": "deea272115addf2d402744aad1142081e6e8b31bc3e30deafe4bd66ce8657515"
+      "bytes": 24399853,
+      "sha256": "52f85b95431fe5b0b3bf679c56396f733e27268d3ae253ad6d75b6ce11883e17"
     }
   },
   "revision": "Add Figure 4-1, descriptive P2 C04/C10 country comparison; leave the analysis unchanged",
