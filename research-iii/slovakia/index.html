@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>EU AI Act Risk Taxonomy: Slovakia — Youngsam Chun</title>
 <meta name="description" content="AI risk cards mapped to the four risk categories of the EU AI Act, with the provisions, conditions and dates that apply. Prepared with Slovakia in view.">
-<link rel="stylesheet" href="eu.css?v=15">
+<link rel="stylesheet" href="eu.css?v=16">
 </head>
 <body>
 <header class="band"><div class="in">
-  <h1>EU AI Act</h1>
+  <h1><a href="#overview">EU AI Act</a></h1>
   <p><b>AI risk taxonomy, with Slovakia in view</b><span>Which AI risks the Act addresses, and from when</span></p>
   <nav aria-label="Homepage"><a href="../../index.html">Youngsam Chun</a><a href="../../research-iii.html">Research III</a></nav>
 </div></header>
@@ -38,7 +38,8 @@
     <p>The Act defines risk as “the combination of the probability of an occurrence of harm and the severity of that harm” (Article 3(2)). Its four risk categories form the top level here. The risk types (L3) and risk cards (L4) come from the HEART taxonomy. Each card is matched to the categories directly, and each match names a provision and a condition. The Act classifies AI systems and their uses, not risks in the abstract, so a card may fall into several categories or into none.</p>
     <p>Matches come from a Delphi exercise run with AI, not with people. Five large language model (LLM) agents, all based on the same model (Claude Opus 5.6), took the roles of an AI Act lawyer, a fundamental rights specialist, an AI safety and security specialist, a product safety specialist and a taxonomy methodologist. They judged 549 cards against a fixed codebook over three rounds. A match needed the agreement of four out of five agents and a provision that exists in the consolidated text.</p>
 <p>Agreement (Krippendorff’s alpha with MASI distance) was 0.83 in the first, independent round and 0.96 after the third. Because the agents share one model, high agreement does not prove that a match is correct. The other 43 cards, all on physical robots and vehicles, keep an earlier AI-assisted match to Article 6(1) that was checked on a sample. A match does not mean that every system showing the risk is regulated.</p>
-    <p>In the AI risk space, colour shows the category and shade shows the risk type. Within each category, risk types are ordered by the average position of their cards along the main direction of the map, so types that sit close together have similar shades.</p>
+    <p>The 314 cards left unclassified were then judged a second time, with the same codebook, roles and rules. The earlier results were withheld, and 60 cards already matched were mixed in unmarked; 58 of them received the same categories again. The second exercise matched 31 more cards, which are included here. For 19 of these, the card does not state every element of the provision, so the match depends on interpretation; each of these cards says so. All other cards keep their first result.</p>
+    <p>In the AI risk space, each category has its own range of hues, and each risk type has one fixed colour within it. The average position of its cards on the map guides the choice of hue and lightness, as in the HEART risk space, and the colours are spread to make risk types easier to tell apart. The risk type with the most cards takes the main colour of its category.</p>
     <p class="small">Sources: <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727">Regulation (EU) 2024/1689, consolidated text of 27 July 2026</a> · <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202601744">Regulation (EU) 2026/1744</a> · <a href="https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai">Commission overview of the four risk levels</a> · <a href="https://deep1003.github.io/HEART-AI-Risk-Taxonomy/">HEART taxonomy</a></p></details>
     <details class="fold"><summary>Accessible data table<span>Cards by risk type and category</span></summary><div class="scroll"><table class="eu-table" id="type-table"></table></div></details>
   </section>
@@ -58,7 +59,7 @@
     <h3 class="first">Keywords &amp; applications</h3><div id="keys" class="keys" role="group" aria-label="Keywords and applications"></div>
     <div class="legend"><div class="chips" id="space-chips" role="group" aria-label="Risk category"></div><div class="filters slim"><label>Risk type (L3)<select id="s-l3"><option value="">All risk types</option></select></label><label>General-purpose AI<select id="s-gpai"><option value="">All cards</option><option value="any">On the general-purpose AI axis</option><option value="systemic">Systemic risk (Article 55)</option><option value="general">All models (Article 53)</option></select></label></div></div>
     <div class="ex-h"><div><h2 id="key-title"></h2><p id="key-d"></p></div><button id="space-reset" class="ghost">Reset filters</button></div>
-    <div class="ws"><div class="box tint"><div class="bar"><b id="space-status" role="status"></b><span class="hint">Colour: EU AI Act category · Shade: risk type (L3) · Size: strength of links</span><div><span id="plot-pct">100%</span><button id="plot-in" aria-label="Zoom in">+</button><button id="plot-out" aria-label="Zoom out">−</button><button id="plot-fit">Fit</button></div></div><div class="stage"><svg id="plot" role="group" aria-label="Map of risk cards coloured by EU AI Act category"></svg><div id="plot-tip" class="tip" hidden></div></div></div><aside class="side" id="d-space" aria-label="Selected risk" aria-live="polite"></aside></div>
+    <div class="ws"><div class="box tint"><div class="bar"><b id="space-status" role="status"></b><span class="hint">Hue range: EU AI Act category · Colour: risk type (L3) · Size: strength of links</span><div><span id="plot-pct">100%</span><button id="plot-in" aria-label="Zoom in">+</button><button id="plot-out" aria-label="Zoom out">−</button><button id="plot-fit">Fit</button></div></div><div class="stage"><svg id="plot" role="group" aria-label="Map of risk cards coloured by EU AI Act category"></svg><div id="plot-tip" class="tip" hidden></div></div></div><aside class="side" id="d-space" aria-label="Selected risk" aria-live="polite"></aside></div>
   </section>
 
   <section id="s-incidents" role="tabpanel" aria-labelledby="t-incidents" hidden>
@@ -99,6 +100,6 @@
 <footer class="foot"><div class="in"><p>© 2026 Youngsam Chun · <a href="https://orcid.org/0000-0002-6877-6230">ORCID 0000-0002-6877-6230</a><br>A research interpretation, not a human expert consensus or legal advice.</p><nav aria-label="Homepage menu"><a href="../../index.html">About</a><a href="../../research.html">Research I</a><a href="../../research-ii.html">Research II</a><a href="../../research-iii.html">Research III</a><a href="../../notes/">Notes</a><a href="../../publications.html">Publications</a><a href="../../education.html">Education</a><a href="../../cv.html">CV</a></nav></div></footer>
 <dialog id="dlg" aria-label="Risk card"><button class="close">Close</button><div id="dlg-b"></div></dialog>
 <noscript><p style="padding:20px">This page needs JavaScript. The mapping is also available as <a href="data/taxonomy.json">JSON</a>.</p></noscript>
-<script src="eu.js?v=10"></script>
+<script src="eu.js?v=11"></script>
 </body>
 </html>
