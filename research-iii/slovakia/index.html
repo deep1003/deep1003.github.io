@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>EU AI Act Risk Taxonomy: Slovakia — Youngsam Chun</title>
 <meta name="description" content="AI risk cards mapped to the four risk categories of the EU AI Act, with the provisions, conditions and dates that apply. Prepared with Slovakia in view.">
-<link rel="stylesheet" href="eu.css?v=9">
+<link rel="stylesheet" href="eu.css?v=10">
 </head>
 <body>
 <header class="band"><div class="in">
@@ -15,9 +15,9 @@
 </div></header>
 <div class="tabbar"><div class="tabs in" role="tablist" aria-label="Sections">
   <button role="tab" id="t-overview" aria-controls="s-overview">Overview</button>
-  <button role="tab" id="t-taxonomy" aria-controls="s-taxonomy">Risk taxonomy</button>
-  <button role="tab" id="t-space" aria-controls="s-space">Risk space</button>
-  <button role="tab" id="t-incidents" aria-controls="s-incidents">Risk incidents</button>
+  <button role="tab" id="t-taxonomy" aria-controls="s-taxonomy">AI risk taxonomy</button>
+  <button role="tab" id="t-space" aria-controls="s-space">AI risk space</button>
+  <button role="tab" id="t-incidents" aria-controls="s-incidents">AI risk incidents</button>
   <button role="tab" id="t-timeline" aria-controls="s-timeline">Dates and preparation</button>
   <button role="tab" id="t-management" aria-controls="s-management">Risk management</button>
 </div></div>
@@ -26,7 +26,7 @@
     <div class="legend"><div class="chips" id="net-chips" role="group" aria-label="Highlight a risk category"></div></div>
     <div class="ws"><div class="box">
         <div class="box-h"><div><h2>EU AI Act risk network</h2><p id="net-stats" role="status"></p></div><strong class="pill" id="net-pill"></strong></div>
-        <div class="bar"><span>Drag to move</span><div><span id="net-pct">100%</span><button id="net-in" aria-label="Zoom in">+</button><button id="net-out" aria-label="Zoom out">−</button><button id="net-fit">Fit</button></div></div>
+        <div class="bar"><span>Drag to move · Double-click to reset</span><div><span id="net-pct">100%</span><button id="net-in" aria-label="Zoom in">+</button><button id="net-out" aria-label="Zoom out">−</button><button id="net-fit">Fit</button></div></div>
         <div class="stage"><svg id="net" role="group" aria-label="Network of risk cards, risk types and the four risk categories"></svg><div id="net-tip" class="tip" hidden></div></div>
         <div class="years"><div class="years-h"><b>Cards by the date their first duty applies</b><div><span id="yr-now"></span><button id="yr-all" class="ghost">Show all</button></div></div>
           <div id="yr-bars" class="yr-bars"></div><input id="yr" class="yr8" type="range" min="0" max="7" step="1" value="7" aria-label="Show cards with a duty in application by this date"></div>
@@ -45,7 +45,7 @@
   <section id="s-taxonomy" role="tabpanel" aria-labelledby="t-taxonomy" hidden>
     <button id="tree-toggle" class="ghost" aria-expanded="false" aria-controls="tree-panel">Open taxonomy tree</button>
     <div class="ex"><nav id="tree-panel" class="tree" aria-label="Taxonomy tree"><p class="eyebrow">Navigator</p><h2>Taxonomy tree</h2><div id="tree"></div></nav>
-    <div class="ex-main"><div class="ex-h"><div><p class="eyebrow">Risk card explorer</p><h2 id="ex-title"></h2></div><p id="ex-count" role="status"></p></div>
+    <div class="ex-main"><div class="ex-h"><div><p class="eyebrow">L4 risk card explorer</p><h2 id="ex-title"></h2></div><p id="ex-count" role="status"></p></div>
       <div class="filters"><label>Search<input id="q" type="search" placeholder="Search by ID, name or definition" autocomplete="off"></label><label>Category<select id="f-cat"></select></label><label>Risk type (L3)<select id="f-l3"><option value="">All risk types</option></select></label><label>Provision or reason<select id="f-hook"><option value="">All</option></select></label></div>
       <p id="ex-path" class="path" hidden></p>
       <p class="dl"><a href="data/taxonomy.csv" download>CSV</a> · <a href="data/taxonomy.json" download>JSON</a></p>
@@ -57,7 +57,7 @@
     <h3 class="first">Keywords &amp; applications</h3><div id="keys" class="keys" role="group" aria-label="Keywords and applications"></div>
     <div class="legend"><div class="chips" id="space-chips" role="group" aria-label="Risk category"></div><div class="filters slim"><label>Risk type (L3)<select id="s-l3"><option value="">All risk types</option></select></label><label>General-purpose AI<select id="s-gpai"><option value="">All cards</option><option value="any">On the general-purpose AI axis</option><option value="systemic">Systemic risk (Article 55)</option><option value="general">All models (Article 53)</option></select></label></div></div>
     <div class="ex-h"><div><h2 id="key-title"></h2><p id="key-d"></p></div><button id="space-reset" class="ghost">Reset filters</button></div>
-    <div class="ws"><div class="box tint"><div class="bar"><b id="space-status" role="status"></b><div><span id="plot-pct">100%</span><button id="plot-in" aria-label="Zoom in">+</button><button id="plot-out" aria-label="Zoom out">−</button><button id="plot-fit">Fit</button></div></div><div class="stage"><svg id="plot" role="group" aria-label="Map of risk cards coloured by EU AI Act category"></svg><div id="plot-tip" class="tip" hidden></div></div></div><aside class="side" id="d-space" aria-label="Selected risk" aria-live="polite"></aside></div>
+    <div class="ws"><div class="box tint"><div class="bar"><b id="space-status" role="status"></b><span class="hint">Colour: EU AI Act category · Size: strength of links</span><div><span id="plot-pct">100%</span><button id="plot-in" aria-label="Zoom in">+</button><button id="plot-out" aria-label="Zoom out">−</button><button id="plot-fit">Fit</button></div></div><div class="stage"><svg id="plot" role="group" aria-label="Map of risk cards coloured by EU AI Act category"></svg><div id="plot-tip" class="tip" hidden></div></div></div><aside class="side" id="d-space" aria-label="Selected risk" aria-live="polite"></aside></div>
   </section>
 
   <section id="s-incidents" role="tabpanel" aria-labelledby="t-incidents" hidden>
@@ -98,6 +98,6 @@
 <footer class="foot"><div class="in"><p>© 2026 Youngsam Chun · <a href="https://orcid.org/0000-0002-6877-6230">ORCID 0000-0002-6877-6230</a><br>A research interpretation, not a human expert consensus or legal advice.</p><nav aria-label="Homepage menu"><a href="../../index.html">About</a><a href="../../research.html">Research I</a><a href="../../research-ii.html">Research II</a><a href="../../research-iii.html">Research III</a><a href="../../notes/">Notes</a><a href="../../publications.html">Publications</a><a href="../../education.html">Education</a><a href="../../cv.html">CV</a></nav></div></footer>
 <dialog id="dlg" aria-label="Risk card"><button class="close">Close</button><div id="dlg-b"></div></dialog>
 <noscript><p style="padding:20px">This page needs JavaScript. The mapping is also available as <a href="data/taxonomy.json">JSON</a>.</p></noscript>
-<script src="eu.js?v=7"></script>
+<script src="eu.js?v=8"></script>
 </body>
 </html>
