@@ -1,0 +1,21 @@
+{
+  "version": "0.6.1",
+  "cards": 592,
+  "llm_eligible": 528,
+  "human_preserved": 64,
+  "reviewed_queue": 114,
+  "category_changed": 22,
+  "counts": {
+    "U": 45,
+    "H": 322,
+    "T": 27,
+    "M": 3,
+    "N": 216
+  },
+  "multicategory": 20,
+  "remaining_unadjudicated_queue": 0,
+  "unclassified_is_category": false,
+  "human_legal_basis_verified": false,
+  "method": "Frozen three-round LLM Delphi and blind review, followed by 114-card LLM substantive review. Not a fresh consensus or human legal expert validation.",
+  "law_source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"
+}
