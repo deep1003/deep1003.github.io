@@ -1,7 +1,7 @@
 (async()=>{'use strict';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const get=async u=>{const r=await fetch(u);if(!r.ok)throw 0;return r.json()};
-let D,G,V,SK;try{[D,G,V,SK]=await Promise.all([get('data/taxonomy.json?v=061'),get('data/network.json?v=061'),get('data/evidence.json?v=0611'),get('data/sk.json?v=061')])}catch(e){$('#d-overview').textContent='The taxonomy data could not be loaded. Please reload the page.';return}
+let D,G,V,SK;try{[D,G,V,SK]=await Promise.all([get('data/taxonomy.json?v=061'),get('data/network.json?v=061'),get('data/evidence.json?v=0612'),get('data/sk.json?v=061')])}catch(e){$('#d-overview').textContent='The taxonomy data could not be loaded. Please reload the page.';return}
 const C=D.cards,L=D.l3,K=D.hooks,ORDER=D.cats.map(c=>c.k),CAT=Object.fromEntries(D.cats.map(c=>[c.k,c]));
 CAT.N={en:'Unclassified',s:'Nezaradené',d:'Status outside the four categories. It does not imply low harm.',ds:'Stav mimo štyroch kategórií.',basis:'Unclassified status'};
 const B={Uh:'Human selection: Unacceptable',Hh:'Human selection: High',Hw:'High: weaponisation, project placement',U:'Unacceptable risk',Hu:'High risk: use or product',Hr:'High risk: requirement, conditional',Hs:'High: systemic risk, project placement',T:'Transparency risk',M:'Minimal or no risk'},ST={strong:'strong project inference',moderate:'moderate project inference',weak:'weak project inference',direct:'direct',conditional:'conditional',interpretive:'depends on interpretation'},GP={systemic:'Systemic risk (Article 55)',general:'All models (Article 53)'};
