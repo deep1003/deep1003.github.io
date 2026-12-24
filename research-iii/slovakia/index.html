@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>EU AI Act Risk Taxonomy: Slovakia — Youngsam Chun</title>
 <meta name="description" content="AI risk cards mapped to the four risk categories of the EU AI Act, with the provisions, conditions and dates that apply. Prepared with Slovakia in view.">
-<link rel="stylesheet" href="eu.css?v=19">
+<link rel="stylesheet" href="eu.css?v=21">
 </head>
 <body>
 <header class="band"><div class="in">
@@ -42,6 +42,9 @@
     <p>The 314 cards left unclassified were then judged a second time, with the same codebook, roles and rules. The earlier results were withheld, and 60 cards already matched were mixed in unmarked; 58 of them received the same categories again. The second exercise matched 31 more cards.</p>
     <p>The third exercise covered the 283 cards still unclassified and the 48 cards then in the minimal or no risk category, under wider rules. The agents judged each card by its most typical use, and every card had to receive a category. High risk now also takes cards whose harm is severe in kind: death or serious harm to health, serious disruption of critical infrastructure, serious infringement of fundamental rights, or serious harm to property or the environment. These kinds of harm come from the definition of a serious incident in Article 3(49). Using them to place a card is a rule of this project, not a route to high-risk classification in the Act, and each of the 96 cards placed this way says so.</p>
     <p>The third exercise was planned for three rounds but was not completed, because an automatic safety filter in the AI model stopped two of the five agents. All five judged most cards in the first round, but 67 of the 331 cards were judged by only three. Three agents then completed the second round, the votes of the other two stand as given in the first, and the third round was not held. Four or more votes agreed on 254 cards. The other 77, including those judged by three agents, carry a majority result, and each card shows its votes. Agreement in the first round was lower than before (alpha 0.75). Of 40 cards already matched that were mixed in unmarked, 36 received the same categories again; the other four keep their earlier result.</p>
+    <p>Each card shows the text of its provisions, taken word for word from the consolidated Act. For 50 cards no provision was found. These, and some cards placed by severity of harm, show related passages from the Act, its recitals or the Code of Practice for general-purpose AI, marked as not being the basis for the category. For 17 of the 50 cards no related passage was found either.</p>
+    <p>Each card also has at least one reference, drawn from 238 papers, official reports and legal texts. An LLM agent chose the references by reading the documents. A second agent then judged each chosen passage without seeing the first agent’s opinion, and passages it rejected were removed. For 64 cards on violence, self-harm, weapons, crime and similar harms there was no second reading. A script confirmed that every chosen passage is in its source. References describe the risk; they do not support the choice of category. For 17 cards they describe only a broader or related risk, and the card says so.</p>
+    <p>Names and definitions are also given in Slovak, in brackets. The Slovak text was translated by LLM agents and follows the terms of the official Slovak version of the Act. A native speaker has not yet reviewed it.</p>
     <p>Colours show the categories only: red and green, and yellow and blue, are the two opposite pairs.</p>
     <p class="small">Sources: <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727">Regulation (EU) 2024/1689, consolidated text of 27 July 2026</a> · <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202601744">Regulation (EU) 2026/1744</a> · <a href="https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai">Commission overview of the four risk levels</a> · <a href="https://deep1003.github.io/HEART-AI-Risk-Taxonomy/">HEART taxonomy</a></p></details>
     <details class="fold"><summary>Accessible data table<span>Cards by risk type and category</span></summary><div class="scroll"><table class="eu-table" id="type-table"></table></div></details>
@@ -53,7 +56,7 @@
     <div class="ex-main"><div class="ex-h"><div><p class="eyebrow">L4 risk card explorer</p><h2 id="ex-title"></h2></div><p id="ex-count" role="status"></p></div>
       <div class="filters"><label>Search<input id="q" type="search" placeholder="Search by ID, name or definition" autocomplete="off"></label><label>Category<select id="f-cat"></select></label><label>Risk type (L3)<select id="f-l3"><option value="">All risk types</option></select></label><label>Provision<select id="f-hook"><option value="">All</option></select></label></div>
       <p id="ex-path" class="path" hidden></p>
-      <p class="dl"><a href="data/taxonomy.csv" download>CSV</a> · <a href="data/taxonomy.json" download>JSON</a></p>
+      <p class="dl"><a href="data/taxonomy.csv" download>CSV</a> · <a href="data/taxonomy.json" download>JSON</a> · <a href="data/evidence.json" download>Provisions and references (JSON)</a> · <a href="data/sk.json" download>Slovak text (JSON)</a></p>
       <div id="grid" class="grid"></div><button id="more" class="ghost" hidden>Load more</button>
     </div></div>
   </section>
@@ -105,6 +108,6 @@
 <footer class="foot"><div class="in"><p>© 2026 Youngsam Chun · <a href="https://orcid.org/0000-0002-6877-6230">ORCID 0000-0002-6877-6230</a><br>A research interpretation, not a human expert consensus or legal advice.</p><nav aria-label="Homepage menu"><a href="../../index.html">About</a><a href="../../research.html">Research I</a><a href="../../research-ii.html">Research II</a><a href="../../research-iii.html">Research III</a><a href="../../notes/">Notes</a><a href="../../publications.html">Publications</a><a href="../../education.html">Education</a><a href="../../cv.html">CV</a></nav></div></footer>
 <dialog id="dlg" aria-label="Risk card"><button class="close">Close</button><div id="dlg-b"></div></dialog>
 <noscript><p style="padding:20px">This page needs JavaScript. The mapping is also available as <a href="data/taxonomy.json">JSON</a>.</p></noscript>
-<script src="eu.js?v=14"></script>
+<script src="eu.js?v=17"></script>
 </body>
 </html>
