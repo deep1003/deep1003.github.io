@@ -106,3 +106,5 @@ main.eu{padding-top:28px}.ws{grid-template-columns:minmax(0,1fr) clamp(360px,26v
 .eu-table.wide,.eu-table.wide tbody,.eu-table.wide tr,.eu-table.wide td{display:block}.eu-table.wide thead{display:none}.eu-table.wide tr{border-bottom:1px solid var(--rule);padding:12px 0}.eu-table.wide td{border:0;padding:3px 0;min-width:0!important}.eu-table.wide td:not(:first-child)::before{content:attr(data-l);display:block;font-size:12px;color:var(--ink-soft)}}
 .dates-t th:nth-child(1){width:15%}.dates-t th:nth-child(2){width:29%}.dates-t th:nth-child(3){width:17%}.dates-t th:nth-child(4){width:8%}.dates-t th:nth-child(5){width:31%}
 @media(min-width:1001px){.dates-t{table-layout:fixed}}
+
+.cats .shades{display:flex;gap:4px;margin:5px 0 0 16px}.cats .shades i{width:11px;height:11px;border-radius:50%}
