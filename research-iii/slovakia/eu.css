@@ -1,5 +1,5 @@
 /* EU AI Act risk taxonomy: layout follows the HEART incident explorer */
-:root{--U:#d90429;--H:#e3aa0d;--T:#0352e2;--M:#04a66d;--N:#9b9b9b;--ink:#18213d;--ink-soft:#565f70;--rule:#dde4ef;--rule-soft:#e9edf4;--page:#fefefe;--band:#fafafa;--tint:#fcfdfe;--navy:#18213d;--accent:#3153ba;--red:#18213d;--bg:#fcfdfe;--bg-card:#fff}
+:root{--U:#d90429;--H:#e3aa0d;--T:#0352e2;--M:#04a66d;--ink:#18213d;--ink-soft:#565f70;--rule:#dde4ef;--rule-soft:#e9edf4;--page:#fefefe;--band:#fafafa;--tint:#fcfdfe;--navy:#18213d;--accent:#3153ba;--red:#18213d;--bg:#fcfdfe;--bg-card:#fff}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--page);color:var(--ink);font:15px/1.6 Arial,"Helvetica Neue",Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
