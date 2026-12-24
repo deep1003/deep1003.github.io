@@ -102,7 +102,7 @@ setHome('d-space','','Risk space overview',`<p class="total">${C.length}<span>L4
 const SRC={AIID:{n:'AI Incident Database (AIID)',s:'AIID',how:'Curated by editors'},AIM:{n:'OECD AI Incidents Monitor (AIM)',s:'OECD AIM',how:'Collected from news reports'}};
 let IN=null,inc,ch='AIID',iy=null,ik='',isel=null,iShow=15,tok=0;const recs={};
 const cd=()=>iy===null?IN.ch[ch]:IN.ch[ch].years[iy]||{n:0,nodes:[],edges:[],main:[]},ir=a=>Math.sqrt(6.25+317.75*a/IN.max_a)*(ch==='AIID'?1.5625:1);
-async function incidents(){if(IN){drawInc();return}try{IN=await get('data/incidents/networks.json?v=1')}catch(e){$('#inc-title').textContent='The incident data could not be loaded. Please reload the page.';return}
+async function incidents(){if(IN){drawInc();return}try{IN=await get('data/incidents/networks.json?v=2')}catch(e){$('#inc-title').textContent='The incident data could not be loaded. Please reload the page.';return}
  $('#inc-src').innerHTML=Object.entries(SRC).map(([k,v])=>`<button data-src="${k}">${v.s}</button>`).join('');
  inc=stage('inc',1200,680,{max:6,focus:()=>isel===null?null:ipos()[isel],tip:d=>{const n=cd().nodes.find(x=>x[0]===+d.card);return`${esc(C[d.card].t)}<small>${pl(n[1],'linked record')}</small>`},pick:d=>{iShow=15;incCard(+d.card)},onview:incNames});
  $('#inc-src').onclick=e=>{const b=e.target.closest('button');if(b){ch=b.dataset.src;iy=null;inc.fit();years();incHome();clearInc()}};
@@ -122,7 +122,7 @@ function incNames(v,u,z){if(!iv)return;const it=[...iv.ns].filter(n=>inCat(C[n[0
 async function incCard(i){isel=i;drawInc();const c=C[i],me=++tok,src=ch,y=iy;const head=`<details><summary>Definition and provisions</summary>${detail(c)}</details>`,n=IN.ch[ch].nodes.find(x=>x[0]===i);
  const frame=b=>put('Risk card',c.t,`<p class="split">${c.k.map(k=>`<span>${dot(k)}${esc(CAT[k].en)}</span>`).join('')}</p>${head}<div class="src2">${['AIM','AIID'].map(k=>`<button data-src2="${k}" aria-pressed="${k===src}">${SRC[k].s} <b>${num(IN.ch[k].nodes.find(x=>x[0]===i)?.[1]||0)}</b></button>`).join('')}</div>${b}`);
  if(!n){frame('<p>No record in this database is linked to this card.</p>');return}frame('<p>Loading the records…</p>');
- try{recs[src]??=get(`data/incidents/${src}.json?v=1`);const R=await recs[src];if(me!==tok)return;const ids=(R.by_card[i]||[]).filter(q=>!y||+R.records[q][2].slice(0,4)===y);
+ try{recs[src]??=get(`data/incidents/${src}.json?v=2`);const R=await recs[src];if(me!==tok)return;const ids=(R.by_card[i]||[]).filter(q=>!y||+R.records[q][2].slice(0,4)===y);
   frame(`<p>${pl(ids.length,'record')}${y?` in ${y}`:''}, newest first.</p><ol class="rec">${ids.slice(0,iShow).map(q=>{const[t,d,w,url]=R.records[q];return`<li><time>${w?day(w):'No date given'}</time><a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(t)}</a><p>${esc(d)}</p></li>`}).join('')}</ol>${ids.length>iShow?'<button class="ghost" data-more>Show more records</button>':''}`)}
  catch(e){delete recs[src];if(me===tok)frame('<p>The records could not be loaded. Please select the card again.</p>')}}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-src2]');if(b&&b.dataset.src2!==ch){const i=isel;ch=b.dataset.src2;iy=null;iShow=15;inc.fit();years();incHome();incCard(i)}});
