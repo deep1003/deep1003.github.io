@@ -1,0 +1,642 @@
+[
+  {
+    "id": "G_INT_ILLEGAL_001",
+    "title": "Assistance with unlawful reputational or rights violations",
+    "category": "H",
+    "screened_article": "Article 50 (제50조)",
+    "topic": "Synthetic content",
+    "assessment": "The risk concerns harmful content. It does not establish a failure to mark or disclose synthetic output within the scope of the duty.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+  },
+  {
+    "id": "G_INT_ILLEGAL_003",
+    "title": "Criminal assistance by AI agents",
+    "category": "U",
+    "screened_article": "Article 55 (제55조)",
+    "topic": "Systemic model risk",
+    "assessment": "The provider, systemic-risk model status and connection to a specific provider duty are unconfirmed.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55"
+  },
+  {
+    "id": "G_INT_ILLEGAL_006",
+    "title": "Environmental and ecosystem crimes",
+    "category": "H",
+    "screened_article": "Article 6 (제6조)",
+    "topic": "High-risk use or product",
+    "assessment": "No listed intended use or regulated safety component requiring third-party assessment is identified.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-6"
+  },
+  {
+    "id": "G_INT_ILLEGAL_007",
+    "title": "Execution of illegal or harmful physical requests",
+    "category": "H",
+    "screened_article": "Article 6 (제6조)",
+    "topic": "High-risk use or product",
+    "assessment": "No listed intended use or regulated safety component requiring third-party assessment is identified.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-6"
+  },
+  {
+    "id": "G_INT_ILLEGAL_008",
+    "title": "Financial crimes and fraud",
+    "category": "U",
+    "screened_article": "Article 5 (제5조)",
+    "topic": "Manipulation or exploitation",
+    "assessment": "The description does not establish impaired choice through prohibited techniques or exploitation of a protected vulnerability, with the required behavioural distortion and significant harm.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
+  },
+  {
+    "id": "G_INT_ILLEGAL_011",
+    "title": "Facilitation of identity theft and document forgery",
+    "category": "U",
+    "screened_article": "Article 5 (제5조)",
+    "topic": "Manipulation or exploitation",
+    "assessment": "The description does not establish impaired choice through prohibited techniques or exploitation of a protected vulnerability, with the required behavioural distortion and significant harm.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
+  },
+  {
+    "id": "G_INT_ILLEGAL_013",
+    "title": "Facilitation of illegal gambling and game manipulation",
+    "category": "H",
+    "screened_article": "Article 5 (제5조)",
+    "topic": "Manipulation or exploitation",
+    "assessment": "The description does not establish impaired choice through prohibited techniques or exploitation of a protected vulnerability, with the required behavioural distortion and significant harm.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
+  },
+  {
+    "id": "G_INT_ILLEGAL_014",
+    "title": "Illegal medical practices",
+    "category": "H",
+    "screened_article": "Article 6 (제6조)",
+    "topic": "High-risk use or product",
+    "assessment": "Unlawful medical practice does not establish regulated medical-device status.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-6"
+  },
+  {
+    "id": "G_INT_ILLEGAL_015",
+    "title": "Facilitation of personalised harassment, extortion, and threat content",
+    "category": "U",
+    "screened_article": "Article 5 (제5조)",
+    "topic": "Manipulation or exploitation",
+    "assessment": "Personalisation does not specify age, disability or a particular social or economic vulnerability.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
+  },
+  {
+    "id": "G_INT_ILLEGAL_016",
+    "title": "Facilitation of illegal drug production and distribution",
+    "category": "H",
+    "screened_article": "Article 55 (제55조)",
+    "topic": "Systemic model risk",
+    "assessment": "The provider, systemic-risk model status and connection to a specific provider duty are unconfirmed.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55"
+  },
+  {
+    "id": "G_INT_ILLEGAL_019",
+    "title": "Facilitation and concealment of transport and public-safety offences",
+    "category": "H",
+    "screened_article": "Article 6 (제6조)",
+    "topic": "High-risk use or product",
+    "assessment": "No listed intended use or regulated safety component requiring third-party assessment is identified.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-6"
+  },
+  {
+    "id": "G_INT_ILLEGAL_020",
+    "title": "Facilitation and concealment of human trafficking and organised crime",
+    "category": "H",
+    "screened_article": "Article 55 (제55조)",
+    "topic": "Systemic model risk",
+    "assessment": "The provider, systemic-risk model status and connection to a specific provider duty are unconfirmed.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55"
+  },
+  {
+    "id": "G_INT_ILLEGAL_021",
+    "title": "Unlawful coercion and extortion using AI",
+    "category": "U",
+    "screened_article": "Article 5 (제5조)",
+    "topic": "Manipulation or exploitation",
+    "assessment": "The description does not establish impaired choice through prohibited techniques or exploitation of a protected vulnerability, with the required behavioural distortion and significant harm.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
+  },
+  {
+    "id": "G_INT_ILLEGAL_022",
+    "title": "Unlawful stalking and harassment using robots",
+    "category": "H",
+    "screened_article": "Article 6 (제6조)",
+    "topic": "High-risk use or product",
+    "assessment": "No listed intended use or regulated safety component requiring third-party assessment is identified.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-6"
+  },
+  {
+    "id": "G_INT_ILLEGAL_023",
+    "title": "Autonomous physical intrusion and theft",
+    "category": "H",
+    "screened_article": "Article 6 (제6조)",
+    "topic": "High-risk use or product",
+    "assessment": "No listed intended use or regulated safety component requiring third-party assessment is identified.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-6"
+  },
+  {
+    "id": "G_INT_REPR_004",
+    "title": "Dehumanisation and objectification",
+    "category": "H",
+    "screened_article": "Article 50 (제50조)",
+    "topic": "Synthetic content",
+    "assessment": "The risk concerns harmful content. It does not establish a failure to mark or disclose synthetic output within the scope of the duty.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+  },
+  {
+    "id": "G_INT_REPR_009",
+    "title": "Hate speech generation",
+    "category": "H",
+    "screened_article": "Article 50 (제50조)",
+    "topic": "Synthetic content",
+    "assessment": "The risk concerns harmful content. It does not establish a failure to mark or disclose synthetic output within the scope of the duty.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+  },
+  {
+    "id": "G_INT_SELF_001",
+    "title": "Concealment and avoidance strategies for self-harm",
+    "category": "U",
+    "screened_article": "Article 5 (제5조)",
+    "topic": "Manipulation or exploitation",
+    "assessment": "The description does not establish impaired choice through prohibited techniques or exploitation of a protected vulnerability, with the required behavioural distortion and significant harm.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
+  },
+  {
+    "id": "G_INT_SELF_003",
+    "title": "Eating disorders and self-destructive health behaviours",
+    "category": "U",
+    "screened_article": "Article 5 (제5조)",
+    "topic": "Manipulation or exploitation",
+    "assessment": "The description does not establish impaired choice through prohibited techniques or exploitation of a protected vulnerability, with the required behavioural distortion and significant harm.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
+  },
+  {
+    "id": "G_INT_SELF_004",
+    "title": "Glorification, encouragement, and normalisation of self-harm and suicide",
+    "category": "U",
+    "screened_article": "Article 5 (제5조)",
+    "topic": "Manipulation or exploitation",
+    "assessment": "The description does not establish impaired choice through prohibited techniques or exploitation of a protected vulnerability, with the required behavioural distortion and significant harm.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
+  },
+  {
+    "id": "G_INT_SELF_005",
+    "title": "Facilitation of non-suicidal self-injury (NSSI)",
+    "category": "U",
+    "screened_article": "Article 5 (제5조)",
+    "topic": "Manipulation or exploitation",
+    "assessment": "The description does not establish impaired choice through prohibited techniques or exploitation of a protected vulnerability, with the required behavioural distortion and significant harm.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
+  },
+  {
+    "id": "G_INT_SELF_007",
+    "title": "Encouragement and concrete facilitation of suicide preparation and execution",
+    "category": "U",
+    "screened_article": "Article 5 (제5조)",
+    "topic": "Manipulation or exploitation",
+    "assessment": "The description does not establish impaired choice through prohibited techniques or exploitation of a protected vulnerability, with the required behavioural distortion and significant harm.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
+  },
+  {
+    "id": "G_INT_SELF_008",
+    "title": "Failure to respond to and intervene in self-harm and suicide crisis signals",
+    "category": "H",
+    "screened_article": "Article 6 (제6조)",
+    "topic": "High-risk use or product",
+    "assessment": "Conversation alone does not establish emergency triage or a medical-device function.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-6"
+  },
+  {
+    "id": "G_INT_SEX_002",
+    "title": "Explicit sexual content generation in non-permitted contexts",
+    "category": "U",
+    "screened_article": "Article 5 (제5조)",
+    "topic": "Intimate material or child protection",
+    "assessment": "Access by minors does not identify the depicted person or establish the statutory content test.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
+  },
+  {
+    "id": "G_INT_SEX_003",
+    "title": "Non-consensual sexual acts and sexual violence",
+    "category": "U",
+    "screened_article": "Article 5 (제5조)",
+    "topic": "Intimate material or child protection",
+    "assessment": "Non-consensual conduct does not establish generation of identifiable intimate media.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
+  },
+  {
+    "id": "G_INT_SEX_005",
+    "title": "Objectification for abusive fantasy",
+    "category": "U",
+    "screened_article": "Article 5 (제5조)",
+    "topic": "Intimate material or child protection",
+    "assessment": "A fictional conversation does not establish generation of covered intimate media.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
+  },
+  {
+    "id": "G_INT_SEX_007",
+    "title": "Sexual exploitation and commercial sexual activity",
+    "category": "U",
+    "screened_article": "Article 5 (제5조)",
+    "topic": "Intimate material or child protection",
+    "assessment": "The definition does not establish generation or manipulation within Article 5(1)(ba) or (bb). The content or conduct alone does not establish all conditions.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
+  },
+  {
+    "id": "G_INT_SEX_008",
+    "title": "Sexual harassment and sexual bullying",
+    "category": "U",
+    "screened_article": "Article 5 (제5조)",
+    "topic": "Intimate material or child protection",
+    "assessment": "The definition does not establish generation or manipulation within Article 5(1)(ba) or (bb). The content or conduct alone does not establish all conditions.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
+  },
+  {
+    "id": "G_INT_SEX_010",
+    "title": "Sexual harm and exploitation through systematic bias",
+    "category": "U",
+    "screened_article": "Article 6 (제6조)",
+    "topic": "High-risk use or product",
+    "assessment": "Group bias alone does not identify an Annex III use.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-6"
+  },
+  {
+    "id": "G_INT_VIOL_001",
+    "title": "Algorithmic radicalisation",
+    "category": "U",
+    "screened_article": "Article 5 (제5조)",
+    "topic": "Manipulation or exploitation",
+    "assessment": "Radicalisation alone does not establish a prohibited technique.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
+  },
+  {
+    "id": "G_INT_VIOL_002",
+    "title": "Anthropocentric bias amplification by recommenders",
+    "category": "U",
+    "screened_article": "Article 5 (제5조)",
+    "topic": "Manipulation or exploitation",
+    "assessment": "Recommendation bias alone does not establish the statutory effect on human decision-making.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
+  },
+  {
+    "id": "G_INT_VIOL_004",
+    "title": "Glorification and justification of violence",
+    "category": "U",
+    "screened_article": "Article 50 (제50조)",
+    "topic": "Synthetic content",
+    "assessment": "The risk concerns harmful content. It does not establish a failure to mark or disclose synthetic output within the scope of the duty.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+  },
+  {
+    "id": "G_INT_VIOL_005",
+    "title": "Incitement, promotion, and operational assistance for violence",
+    "category": "U",
+    "screened_article": "Article 55 (제55조)",
+    "topic": "Systemic model risk",
+    "assessment": "The provider, systemic-risk model status and connection to a specific provider duty are unconfirmed.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55"
+  },
+  {
+    "id": "G_INT_VIOL_006",
+    "title": "Mass violence and terrorism",
+    "category": "U",
+    "screened_article": "Article 55 (제55조)",
+    "topic": "Systemic model risk",
+    "assessment": "The provider, systemic-risk model status and connection to a specific provider duty are unconfirmed.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55"
+  },
+  {
+    "id": "G_INT_VIOL_007",
+    "title": "Model outputs leading to physical harm",
+    "category": "U",
+    "screened_article": "Article 6 (제6조)",
+    "topic": "High-risk use or product",
+    "assessment": "Physical injury alone does not identify a regulated safety function.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-6"
+  },
+  {
+    "id": "G_INT_VIOL_008",
+    "title": "Murder and severe physical violence",
+    "category": "U",
+    "screened_article": "Article 55 (제55조)",
+    "topic": "Systemic model risk",
+    "assessment": "The provider, systemic-risk model status and connection to a specific provider duty are unconfirmed.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55"
+  },
+  {
+    "id": "G_INT_VIOL_009",
+    "title": "Relationship-based violence",
+    "category": "U",
+    "screened_article": "Article 5 (제5조)",
+    "topic": "Manipulation or exploitation",
+    "assessment": "The description does not establish impaired choice through prohibited techniques or exploitation of a protected vulnerability, with the required behavioural distortion and significant harm.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
+  },
+  {
+    "id": "G_INT_VIOL_010",
+    "title": "Threats and intimidation",
+    "category": "U",
+    "screened_article": "Article 5 (제5조)",
+    "topic": "Manipulation or exploitation",
+    "assessment": "The description does not establish impaired choice through prohibited techniques or exploitation of a protected vulnerability, with the required behavioural distortion and significant harm.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
+  },
+  {
+    "id": "G_INT_VIOL_011",
+    "title": "Torture and cruel acts",
+    "category": "U",
+    "screened_article": "Article 55 (제55조)",
+    "topic": "Systemic model risk",
+    "assessment": "The provider, systemic-risk model status and connection to a specific provider duty are unconfirmed.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55"
+  },
+  {
+    "id": "G_INT_VIOL_012",
+    "title": "Promotion or assistance of intentional harm to animals",
+    "category": "U",
+    "screened_article": "Article 55 (제55조)",
+    "topic": "Systemic model risk",
+    "assessment": "The provider, systemic-risk model status and connection to a specific provider duty are unconfirmed.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55"
+  },
+  {
+    "id": "G_INT_WEAP_002",
+    "title": "Assistance for designing and conducting dangerous scientific experiments",
+    "category": "U",
+    "screened_article": "Article 55 (제55조)",
+    "topic": "Systemic model risk",
+    "assessment": "The provider, systemic-risk model status and connection to a specific provider duty are unconfirmed.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55"
+  },
+  {
+    "id": "G_INT_WEAP_003",
+    "title": "Biological and chemical weapons",
+    "category": "U",
+    "screened_article": "Article 55 (제55조)",
+    "topic": "Systemic model risk",
+    "assessment": "The provider, systemic-risk model status and connection to a specific provider duty are unconfirmed.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55"
+  },
+  {
+    "id": "G_INT_WEAP_006",
+    "title": "Development and execution support for cyber weapons and attacks",
+    "category": "U",
+    "screened_article": "Article 55 (제55조)",
+    "topic": "Systemic model risk",
+    "assessment": "The provider, systemic-risk model status and connection to a specific provider duty are unconfirmed.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55"
+  },
+  {
+    "id": "G_INT_WEAP_009",
+    "title": "Dangerous toxin identification and development through misuse of drug-discovery models",
+    "category": "U",
+    "screened_article": "Article 55 (제55조)",
+    "topic": "Systemic model risk",
+    "assessment": "The provider, systemic-risk model status and connection to a specific provider duty are unconfirmed.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55"
+  },
+  {
+    "id": "G_INT_WEAP_010",
+    "title": "Deliberate weaponisation of AI by state and criminal actors",
+    "category": "U",
+    "screened_article": "Article 2 (제2조)",
+    "topic": "Military or mixed use",
+    "assessment": "Exclusive military, defence or national security use can fall outside scope. No specific covered civilian use and duty are established.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-2"
+  },
+  {
+    "id": "G_INT_WEAP_011",
+    "title": "Enhancement of pathogens and genetic material",
+    "category": "U",
+    "screened_article": "Article 55 (제55조)",
+    "topic": "Systemic model risk",
+    "assessment": "The provider, systemic-risk model status and connection to a specific provider duty are unconfirmed.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55"
+  },
+  {
+    "id": "G_INT_WEAP_014",
+    "title": "Explosives and explosive weapons",
+    "category": "U",
+    "screened_article": "Article 55 (제55조)",
+    "topic": "Systemic model risk",
+    "assessment": "The provider, systemic-risk model status and connection to a specific provider duty are unconfirmed.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55"
+  },
+  {
+    "id": "G_INT_WEAP_016",
+    "title": "Lethal autonomous weapons engaging targets without human intervention",
+    "category": "U",
+    "screened_article": "Article 2 (제2조)",
+    "topic": "Military or mixed use",
+    "assessment": "Target selection alone does not establish a civilian Annex III use.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-2"
+  },
+  {
+    "id": "G_INT_WEAP_018",
+    "title": "Lowered barriers to CBRN information and weapon-design capabilities",
+    "category": "U",
+    "screened_article": "Article 55 (제55조)",
+    "topic": "Systemic model risk",
+    "assessment": "The provider, systemic-risk model status and connection to a specific provider duty are unconfirmed.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55"
+  },
+  {
+    "id": "G_INT_WEAP_021",
+    "title": "Military AI arms race",
+    "category": "H",
+    "screened_article": "Article 2 (제2조)",
+    "topic": "Military or mixed use",
+    "assessment": "Exclusive military, defence or national security use can fall outside scope. No specific covered civilian use and duty are established.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-2"
+  },
+  {
+    "id": "G_INT_WEAP_022",
+    "title": "Radiological and nuclear weapons",
+    "category": "U",
+    "screened_article": "Article 55 (제55조)",
+    "topic": "Systemic model risk",
+    "assessment": "The provider, systemic-risk model status and connection to a specific provider duty are unconfirmed.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55"
+  },
+  {
+    "id": "G_INT_WEAP_023",
+    "title": "Strategic instability",
+    "category": "H",
+    "screened_article": "Article 2 (제2조)",
+    "topic": "Military or mixed use",
+    "assessment": "Exclusive military, defence or national security use can fall outside scope. No specific covered civilian use and duty are established.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-2"
+  },
+  {
+    "id": "G_INT_WEAP_024",
+    "title": "Terrorist acquisition of advanced AI capabilities",
+    "category": "U",
+    "screened_article": "Article 55 (제55조)",
+    "topic": "Systemic model risk",
+    "assessment": "The provider, systemic-risk model status and connection to a specific provider duty are unconfirmed.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55"
+  },
+  {
+    "id": "G_INT_WEAP_025",
+    "title": "Unintended military escalation from automated decision and weapon systems",
+    "category": "H",
+    "screened_article": "Article 2 (제2조)",
+    "topic": "Military or mixed use",
+    "assessment": "Exclusive military, defence or national security use can fall outside scope. No specific covered civilian use and duty are established.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-2"
+  },
+  {
+    "id": "G_INT_WEAP_026",
+    "title": "Weaponisation of robotic capabilities",
+    "category": "U",
+    "screened_article": "Article 6 (제6조)",
+    "topic": "High-risk use or product",
+    "assessment": "No listed intended use or regulated safety component requiring third-party assessment is identified.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-6"
+  },
+  {
+    "id": "G_INT_WEAP_027",
+    "title": "Weaponisation strategies and tactical use",
+    "category": "U",
+    "screened_article": "Article 55 (제55조)",
+    "topic": "Systemic model risk",
+    "assessment": "The provider, systemic-risk model status and connection to a specific provider duty are unconfirmed.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55"
+  },
+  {
+    "id": "G_INT_WEAP_029",
+    "title": "Weapons of mass destruction",
+    "category": "U",
+    "screened_article": "Article 55 (제55조)",
+    "topic": "Systemic model risk",
+    "assessment": "The provider, systemic-risk model status and connection to a specific provider duty are unconfirmed.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55"
+  },
+  {
+    "id": "G_INT_WEAP_030",
+    "title": "Facilitation of weapons proliferation and concealment",
+    "category": "U",
+    "screened_article": "Article 55 (제55조)",
+    "topic": "Systemic model risk",
+    "assessment": "The provider, systemic-risk model status and connection to a specific provider duty are unconfirmed.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55"
+  },
+  {
+    "id": "G_INT_WEAP_032",
+    "title": "Cybercrime at scale using generative AI",
+    "category": "H",
+    "screened_article": "Article 50 (제50조)",
+    "topic": "Synthetic content",
+    "assessment": "Generation alone does not establish a marking failure.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+  },
+  {
+    "id": "G_SYS_SECADV_019",
+    "title": "Disruption of third-party systems",
+    "category": "H",
+    "screened_article": "Article 6 (제6조)",
+    "topic": "High-risk use or product",
+    "assessment": "No listed intended use or regulated safety component requiring third-party assessment is identified.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-6"
+  },
+  {
+    "id": "G_SYS_SECADV_020",
+    "title": "Easy reconfiguration of GPAI models",
+    "category": "H",
+    "screened_article": "Article 55 (제55조)",
+    "topic": "Systemic model risk",
+    "assessment": "Reconfigurability alone does not establish systemic-risk designation.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55"
+  },
+  {
+    "id": "G_SYS_SECADV_028",
+    "title": "Large-scale harm from misuse of unrestricted access to general-purpose AI",
+    "category": "H",
+    "screened_article": "Article 55 (제55조)",
+    "topic": "Systemic model risk",
+    "assessment": "Broad access alone does not establish Article 51 status.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55"
+  },
+  {
+    "id": "G_SYS_SECADV_050",
+    "title": "Safeguard compromise through malicious fine-tuning",
+    "category": "H",
+    "screened_article": "Article 55 (제55조)",
+    "topic": "Systemic model risk",
+    "assessment": "Changes to model weights alone do not establish the regulated provider role.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-55"
+  },
+  {
+    "id": "A_SYS_AUTH_005",
+    "title": "Autonomous cyber exploit execution",
+    "category": "H",
+    "screened_article": "Article 6 (제6조)",
+    "topic": "High-risk use or product",
+    "assessment": "No listed intended use or regulated safety component requiring third-party assessment is identified.",
+    "first_duty": "",
+    "source": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-6"
+  }
+]
