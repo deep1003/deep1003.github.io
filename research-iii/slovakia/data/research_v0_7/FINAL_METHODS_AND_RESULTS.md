@@ -87,7 +87,7 @@ The fixed 48-card sample contains 16 each from General, Agentic and Physical AI.
 
 The separate full initial 32-card J1 batch was repeated with identical system, user input, schema and batching in a fresh session: 30/32 exact (93.8%), 0 unpaired. Primary-to-aligned sample differences are labelled jointly as repetition/context effects, not a pure test-retest estimate. Stability under evidence removal is not automatically evidence of quality: some legal classifications follow the frozen body, while others may show evidence insensitivity.
 
-An independent auditor reread the 64 previously less independently checked cards, covering 117 references (87 originally direct and 30 broad). Nineteen direct/broad grade differences were found, with zero passages judged unsupported. The primary grades were not changed. Matched original-grade and alternative-grade conditions isolate those differences while retaining the exact passages.
+An independent auditor reread the 64 previously less independently checked cards, covering 117 references (87 originally direct and 30 broad). Nineteen direct/broad grade differences were found, with zero passages judged unsupported. The primary grades were not changed. Matched original-grade and alternative-grade conditions contrast those grades while retaining the exact passages. Each condition uses one fresh stochastic session; the observed contrast also includes sampling variation and cannot identify a pure causal grade effect.
 
 | Role | Exact sets under changed grades | Rate | Attempted cards |
 |---|---:|---:|---:|
