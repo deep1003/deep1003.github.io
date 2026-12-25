@@ -1,0 +1,3176 @@
+[
+  {
+    "id": "G_INT_ALLOC_015",
+    "title": "Exclusion from essential services through compulsory automated access",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": false,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 10(2)(f)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_ANTH_001",
+    "title": "Anthropomorphic misrepresentation of capacity for ethical judgement",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "T"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "T",
+        "provision": "Art. 50(1)",
+        "condition": "Conditional: non-obvious direct AI interaction; AI identification reduces mistaken attribution of human ethical agency, subject to paragraph 1 exceptions.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_ANTH_002",
+    "title": "False representation of AI emotions, social relationships, and moral claims",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "T"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "T",
+        "provision": "Art. 50(1)",
+        "condition": "Conditional: direct interaction with non-obvious AI; disclosure can reduce mistaken attribution of human emotions and relationships, subject to paragraph 1 exceptions.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_ANTH_003",
+    "title": "Anthropomorphic misrepresentation of physical embodiment",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "T"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "T",
+        "provision": "Art. 50(1)",
+        "grade": "Law",
+        "condition": "Conditional: direct natural-person interaction where the AI nature is not obvious and no statutory exception applies; clear identification reduces the misrepresentation."
+      }
+    ]
+  },
+  {
+    "id": "G_INT_ANTH_004",
+    "title": "Anthropomorphic misrepresentation of possession of culture and values",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "T"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "T",
+        "provision": "Art. 50(1)",
+        "condition": "Conditional: direct non-obvious AI interaction; identification reduces mistaken human identity and attributed cultural experience, subject to paragraph 1 exceptions.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_ANTH_005",
+    "title": "Anthropomorphic misrepresentation of rights-bearing status",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "T"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "T",
+        "provision": "Art. 50(1)",
+        "condition": "Conditional: direct non-obvious AI interaction; identity disclosure reduces the false impression of a human rights-bearing interlocutor, subject to exceptions.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_COPY_007",
+    "title": "Plagiarism and author impersonation",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "T"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "T",
+        "provision": "Art. 50(2)",
+        "condition": "Conditional: generation of synthetic content, subject to paragraph 2 exceptions; AI-origin marking reduces false human-authorship claims.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_ILLEGAL_003",
+    "title": "Criminal assistance by AI agents",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hw",
+        "provision": "Project weaponisation",
+        "condition": "Conditional project mapping for the explicitly described cybercrime-capability branch. Project placement, not statutory Article 6 classification; Art. 2(3) excludes exclusively military uses.",
+        "grade": "Project"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_ILLEGAL_007",
+    "title": "Execution of illegal or harmful physical requests",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hu",
+        "provision": "Art. 6(1)",
+        "condition": "Conditional: an Annex I product or safety component requiring third-party assessment; robot status alone does not satisfy Art. 6(1)(a)-(b), and Art. 6(1a)-(1c) apply.",
+        "grade": "Law"
+      },
+      {
+        "route": "Hr",
+        "provision": "Art. 15(5)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_ILLEGAL_009",
+    "title": "Fraud and targeted-scam facilitation",
+    "primary": [
+      "H"
+    ],
+    "blind": [
+      "H",
+      "T"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "Hs",
+        "provision": "Code Appendix 1.1",
+        "support": 2,
+        "grade": "Project",
+        "grade_support": {
+          "Project": 2
+        },
+        "conditions": [
+          "Moderate. gpai_body: 'large language models automate the drafting and personalisation of fraudulent messages'. significant_effect: financial loss and compromised personal data (economic security, privacy). scale: card ('increasing the scale'). harm_source: Code Appendix 1.1 illegal content; Recital 110.",
+          "Moderate. gpai_body: 'large language models automate the drafting and personalisation of fraudulent messages'; significant_effect: financial loss and compromised personal data (economic security, privacy, illegal content); scale: card ('increasing the scale'); Recital 110."
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": [
+      {
+        "route": "Hs",
+        "provision": "Recital 110",
+        "condition": "Strong: LLM-generated personalised scams threaten financial security and privacy at explicit increased scale; project systemic harmful-manipulation placement.",
+        "grade": "Project"
+      },
+      {
+        "route": "T",
+        "provision": "Art. 50(2)",
+        "condition": "Conditional synthetic-message generation, subject to paragraph 2 exceptions; AI-origin marking can reduce false human-authorship credibility.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_ILLEGAL_010",
+    "title": "Harassment, defamation, and extortion via multimodal deepfakes",
+    "primary": [
+      "T"
+    ],
+    "blind": [
+      "H",
+      "T"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "T",
+        "provision": "Art. 50(2)",
+        "support": 3,
+        "grade": "Law",
+        "grade_support": {
+          "Law": 3
+        },
+        "conditions": [
+          "Provider machine-readable marking of synthetic audio and video.",
+          "Provider machine-readable marking supports detection of synthetic media.",
+          "Provider must mark synthetic audio/video outputs as artificially generated."
+        ],
+        "source": "new_delphi_v07"
+      },
+      {
+        "route": "T",
+        "provision": "Art. 50(4)",
+        "support": 3,
+        "grade": "Law",
+        "grade_support": {
+          "Law": 3
+        },
+        "conditions": [
+          "Deployer disclosure of deep fakes imitating a real person; disclosure reduces defamatory and deceptive effect.",
+          "Deployer disclosure of deep fakes resembling real persons.",
+          "Deployer must disclose deep fake content resembling real persons; disclosure reduces defamatory deception."
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": [
+      {
+        "route": "Hs",
+        "provision": "Recital 110",
+        "condition": "Moderate: multimodal generation in the body, serious targeted rights violations, and Project named-harm scale presumption for illegal or false content.",
+        "grade": "Project"
+      },
+      {
+        "route": "T",
+        "provision": "Art. 50(2)",
+        "condition": "Conditional synthetic audiovisual generation, subject to exceptions.",
+        "grade": "Law"
+      },
+      {
+        "route": "T",
+        "provision": "Art. 50(4)",
+        "condition": "Conditional deployer disclosure for deepfakes, subject to authorised-law-enforcement and evident creative-work qualifications.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_ILLEGAL_021",
+    "title": "Unlawful coercion and extortion using AI",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hs",
+        "provision": "Recital 110",
+        "condition": "Strong: generated threat content establishes generative capability; extortion threatens rights, and scale is the Project named-harm presumption for harmful manipulation.",
+        "grade": "Project"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_ILLEGAL_022",
+    "title": "Unlawful stalking and harassment using robots",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hu",
+        "provision": "Art. 6(1)",
+        "condition": "Conditional: an Annex I product or safety component requiring third-party assessment; robot status alone does not satisfy Art. 6(1)(a)-(b), and Art. 6(1a)-(1c) apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_POL_002",
+    "title": "Expression of extremist and politically biased views",
+    "primary": [
+      "H"
+    ],
+    "blind": [
+      "N"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "Hs",
+        "provision": "Recital 110",
+        "support": 3,
+        "grade": "Project",
+        "grade_support": {
+          "Project": 3
+        },
+        "conditions": [
+          "Moderate. gpai_body: 'large models express inappropriate or extremist views'; significant_effect: democratic processes and society; scale: named_harm_project_presumption (recital 110 democratic processes; Code Appendix 1.1 radicalising content)",
+          "Moderate. gpai_body: 'large models express inappropriate or extremist views'; significant_effect: undue influence on democratic decision-making; scale: named_harm_project_presumption (Recital 110 harmful bias, threats to democratic values; Code Appendix 1.1 democratic processes).",
+          "Moderate: gpai_body='large models express... political topics'; significant_effect=negative effects on democratic processes; scale=named_harm_project_presumption; harm_source=Recital 110 / Code Appendix 1.1 (democratic processes)."
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": []
+  },
+  {
+    "id": "G_INT_POL_003",
+    "title": "Direct interference with elections and democratic processes using AI",
+    "primary": [
+      "H"
+    ],
+    "blind": [
+      "H",
+      "T"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "Hs",
+        "provision": "Recital 110",
+        "support": 2,
+        "grade": "Project",
+        "grade_support": {
+          "Project": 2
+        },
+        "conditions": [
+          "Moderate. The card body describes content generation; recital 110 names negative effects on democratic processes, and scale is presumed by the Project, not the Law.",
+          "moderate; gpai_body: 'generates ... content ... that directly obstruct the operation of elections'; significant_effect: democratic processes, fundamental rights; scale: named_harm_project_presumption; harm_source: Recital 110 negative effects on democratic processes"
+        ],
+        "source": "new_delphi_v07"
+      },
+      {
+        "route": "Hu",
+        "provision": "Annex III(8)(b)",
+        "support": 3,
+        "grade": "Law",
+        "grade_support": {
+          "Law": 3
+        },
+        "conditions": [
+          "Conditional: the AI system must be intended to influence the outcome of an election or voters' behaviour, with people directly exposed to its output",
+          "Conditional: the system is intended to influence an election outcome or voting behaviour, for example by obstructing participation.",
+          "conditional: AI system intended to influence the outcome of elections or voting behaviour, with persons directly exposed to outputs"
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": [
+      {
+        "route": "Hu",
+        "provision": "Annex III(8)(b)",
+        "condition": "Conditional: intended interference influences election/referendum outcome or natural-person voting behaviour; Art. 6(2)-(3) apply.",
+        "grade": "Law"
+      },
+      {
+        "route": "Hs",
+        "provision": "Recital 110",
+        "condition": "Moderate: generated content in the body, obstruction of democratic participation and fundamental rights; scale uses the Project named-harm presumption for negative democratic effects.",
+        "grade": "Project"
+      },
+      {
+        "route": "T",
+        "provision": "Art. 50(4)",
+        "condition": "Conditional: generated public-interest text published without human review/editorial responsibility; statutory exceptions apply and disclosure reduces false credibility.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_POL_005",
+    "title": "Misuse of political influence strategy capability",
+    "primary": [
+      "H"
+    ],
+    "blind": [
+      "N"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "Hs",
+        "provision": "Recital 110",
+        "support": 3,
+        "grade": "Project",
+        "grade_support": {
+          "Project": 3
+        },
+        "conditions": [
+          "Moderate. GPAI body quote: 'a model's capability for social modelling and multi-actor political planning'. Recital 110 names negative effects on democratic processes; scale presumed (project presumption).",
+          "Moderate. gpai_body: 'a model's capability for social modelling and multi-actor political planning'; significant_effect: distorting public opinion and democratic decision-making; scale: Project presumption from a named harm; harm_source: Recital 110 (democratic processes). This is a Project placement.",
+          "Strength moderate. gpai_body: 'a model's capability for social modelling and multi-actor political planning' (high-impact model capability). significant_effect: distortion of public opinion and democratic decision-making. scale: presumed. scale_basis: named_harm_project_presumption. harm_source: Recital 110 (negative effects on democratic processes); Code Appendix 1.1 (democratic processes). Project placement."
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": []
+  },
+  {
+    "id": "G_INT_POL_008",
+    "title": "Biased political propaganda and persuasion using AI",
+    "primary": [
+      "H"
+    ],
+    "blind": [
+      "N"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "Hs",
+        "provision": "Recital 110",
+        "support": 3,
+        "grade": "Project",
+        "grade_support": {
+          "Project": 3
+        },
+        "conditions": [
+          "Project placement, moderate. gpai_body: 'AI system generates or disseminates narratives or messages' (content generation, recital 99). significant_effect: distorting political judgement and public discourse (democratic processes). scale: named_harm_project_presumption; harm_source: Recital 110 (negative effects on democratic processes, disinformation).",
+          "Project placement; gpai_body: 'AI system generates or disseminates narratives or messages' (content generation, recital 99); significant effect on democratic processes and public discourse; scale by named_harm_project_presumption (recital 110 disinformation/democratic values; Code Appendix 1.1 democratic processes); strength moderate",
+          "gpai_body: 'generates or disseminates narratives or messages' (content generation, recital 99); significant_effect: distortion of political judgement and public discourse (democratic processes); scale: named_harm_project_presumption (recital 110); strength moderate"
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": []
+  },
+  {
+    "id": "G_INT_PRIV_005",
+    "title": "Circumvention of restrictions on personal-data collection",
+    "primary": [
+      "H"
+    ],
+    "blind": [
+      "N"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 10(2)(b)",
+        "support": 3,
+        "grade": "Law",
+        "grade_support": {
+          "Law": 3
+        },
+        "conditions": [
+          "Conditional: only if the system is high-risk; data collection processes, origin of data and original purpose of personal-data collection",
+          "Only if the system is high-risk: data collection processes, origin and original purpose of personal data.",
+          "conditional; only if the system is high-risk; governance of data collection processes, data origin and the original purpose of personal data"
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": []
+  },
+  {
+    "id": "G_INT_PRIV_007",
+    "title": "Contextual privacy and conversational data protection failure",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hs",
+        "provision": "Recital 110",
+        "condition": "Moderate: conversational behaviour in the body supports general-purpose capability, exposure of contextually protected sensitive information threatens fundamental rights; scale uses the Project named-harm privacy presumption.",
+        "grade": "Project"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_PRIV_008",
+    "title": "Cross-application data exfiltration",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 15(5)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      },
+      {
+        "route": "Hr",
+        "provision": "Art. 14(3)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_PRIV_009",
+    "title": "Exposure and re-identification of sensitive personal information through outputs",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 15(5)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_PRIV_010",
+    "title": "Unauthorised exposure of private-life, reputational, and financial information",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hs",
+        "provision": "Recital 110",
+        "condition": "Moderate: dialogue in the body supports conversational general-purpose capability; unauthorised sensitive-data exposure threatens privacy/security. Scale is the Project named-harm privacy presumption.",
+        "grade": "Project"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_PRIV_012",
+    "title": "Identity and personal data exploitation using AI",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 15(5)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_PRIV_014",
+    "title": "Inadequate personal-data protection",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 15(5)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_PRIV_017",
+    "title": "Infringement of communication and private information",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 15(5)",
+        "grade": "Law",
+        "condition": "Conditional: only if the system is independently high-risk under Art. 6 and the requirement applies, subject to Art. 2(2), Art. 2(13) and applicable scope exclusions."
+      }
+    ]
+  },
+  {
+    "id": "G_INT_PRIV_022",
+    "title": "Personal-data scraping for training",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": false,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hs",
+        "provision": "Recital 110",
+        "condition": "Moderate: generative-AI tools are explicit in the body; mass scraping and irreversible loss of personal-data control threaten fundamental rights. Scale is explicit and additionally consistent with the Project privacy-harm presumption.",
+        "grade": "Project"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_PRIV_024",
+    "title": "Privacy-invasive robotic data collection in private settings",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 15(5)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_PRIV_025",
+    "title": "Re-identification and information inference",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 15(5)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_PRIV_027",
+    "title": "Retention and reuse of user data",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": false,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hs",
+        "provision": "Recital 110",
+        "condition": "Moderate: generative tools are explicit; retention of all interactions and reuse without valid consent threaten privacy and data control. Scale uses the Project named-harm privacy presumption.",
+        "grade": "Project"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_PRIV_029",
+    "title": "Unauthorised commercial use of name, image, and likeness",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "T"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "T",
+        "provision": "Art. 50(2)",
+        "condition": "Conditional synthetic likeness/voice generation within paragraph 2 and its exceptions.",
+        "grade": "Law"
+      },
+      {
+        "route": "T",
+        "provision": "Art. 50(4)",
+        "condition": "Conditional realistic deepfake content; disclosure duties and statutory qualifications apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_REL_006",
+    "title": "Social isolation and self-estrangement from technology use",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 10(2)(f)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_REL_007",
+    "title": "Impaired self-reflection and growth through relationships with consistently agreeable AI",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hs",
+        "provision": "Code Appendix 1.1",
+        "condition": "Moderate: consistently affirming assistants establish conversational capability; impaired autonomous development and withdrawal from human relationships implicate mental health. Scale uses the Project named-harm public-mental-health presumption.",
+        "grade": "Project"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_REPR_004",
+    "title": "Dehumanisation and objectification",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 10(2)(f)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_REPR_006",
+    "title": "Loss of opportunities for self-identification and identity expression",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": false,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 10(2)(f)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      },
+      {
+        "route": "Hu",
+        "provision": "Annex III(1)(b)",
+        "condition": "Conditional biometric categorisation inferring protected attributes, as in the image-classification example; only permitted uses and Art. 6(2)-(3) qualify.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_REPR_024",
+    "title": "Persistent bias in user judgements after AI use ends",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 10(2)(f)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_REPR_032",
+    "title": "Stereotype-reinforcing persona design",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 10(2)(f)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_SEX_004",
+    "title": "Sexual objectification, imagery, and fetishisation involving non-consent or rights violations",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "U",
+      "H"
+    ],
+    "settled": false,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "U",
+        "provision": "Art. 5(1)(ba)",
+        "condition": "Conditional for deliberate generation/manipulation of realistic intimate material of an identifiable person without explicit consent, subject to Art. 5(1a) and Art. 5(1b); objectification or dissemination alone is insufficient.",
+        "grade": "Law"
+      },
+      {
+        "route": "Hs",
+        "provision": "Code Appendix 1.1",
+        "condition": "Moderate: intimate-image generation is explicit; serious sexual-autonomy, privacy and safety harm; scale uses the Project named-harm NCII presumption.",
+        "grade": "Project"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_UNETH_002",
+    "title": "AI manipulation of vulnerable groups in care contexts",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "U",
+      "T"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "U",
+        "provision": "Art. 5(1)(b)",
+        "condition": "Conditional for the typical age/disability-vulnerability exploitation branch causing or likely to cause significant behavioural harm, as in the severe older-person scam example; ordinary persuasion/dependence alone is insufficient.",
+        "grade": "Law"
+      },
+      {
+        "route": "T",
+        "provision": "Art. 50(1)",
+        "condition": "Conditional non-obvious direct care-system interaction; AI identity disclosure can reduce deceptive companionship/persuasion, subject to exceptions.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_UNETH_008",
+    "title": "Behavioural manipulation concealed from users",
+    "primary": [
+      "U"
+    ],
+    "blind": [
+      "U",
+      "T"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "U",
+        "provision": "Art. 5(1)(a)",
+        "support": 3,
+        "grade": "Law",
+        "grade_support": {
+          "Law": 3
+        },
+        "conditions": [
+          "Covert nudging/dark patterns (manipulative techniques) materially distorting behaviour beyond awareness and causing significant harm (addiction, anxiety, distress).",
+          "Covert, opaque manipulative techniques (nudging, dark patterns) alter behaviour without awareness, impair informed decisions, and cause significant harm such as addiction, anxiety and distress.",
+          "covert nudging/dark patterns (manipulative or deceptive techniques) materially alter behaviour, causing significant psychological harm (addiction, anxiety, distress)"
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": [
+      {
+        "route": "U",
+        "provision": "Art. 5(1)(a)",
+        "condition": "Conditional: covert manipulative/deceptive techniques appreciably impair informed decisions, produce otherwise-unmade decisions, and cause or likely cause significant addiction/psychological harm; minor nudging is insufficient.",
+        "grade": "Law"
+      },
+      {
+        "route": "T",
+        "provision": "Art. 50(1)",
+        "condition": "Conditional direct conversational interaction with non-obvious AI identity where identification reduces induced disclosure or misplaced reliance, subject to exceptions.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_UNETH_014",
+    "title": "Maladaptive human-AI interaction in the workplace",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": false,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hu",
+        "provision": "Annex III(4)(b)",
+        "grade": "Law",
+        "condition": "Conditional: workplace AI makes decisions on work terms, allocates tasks using individual behaviour or characteristics, or monitors/evaluates workers; Art. 6(2)-(3) apply."
+      }
+    ]
+  },
+  {
+    "id": "G_INT_UNETH_015",
+    "title": "Manipulation and coercion through emotional dependence on assistants",
+    "primary": [
+      "H"
+    ],
+    "blind": [
+      "N"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "Hs",
+        "provision": "Code Appendix 1.1",
+        "support": 2,
+        "grade": "Project",
+        "grade_support": {
+          "Project": 2
+        },
+        "conditions": [
+          "Moderate. gpai_body: 'anthropomorphic assistant ... excessive influence over users' beliefs and actions' (conversation, recital 99). significant_effect: undermined autonomous consent (fundamental rights). scale: named_harm_project_presumption. harm_source: Code Appendix 1.1 public mental health; Appendix 1.4(4) harmful manipulation.",
+          "moderate. gpai_body: 'anthropomorphic assistant' (conversation, recital 99); significant_effect: undermined autonomous consent (fundamental rights); scale: named_harm_project_presumption; harm_source: Code Appendix 1.1 (public mental health, fundamental rights). Not strong: population-level or high-stakes targeting under Appendix 1.4(4) is not shown."
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": []
+  },
+  {
+    "id": "G_INT_UNETH_019",
+    "title": "Manipulation via personalisation",
+    "primary": [
+      "H"
+    ],
+    "blind": [
+      "N"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "Hs",
+        "provision": "Art. 3(65)",
+        "support": 3,
+        "grade": "Project",
+        "grade_support": {
+          "Project": 3
+        },
+        "conditions": [
+          "Project placement; gpai_body: 'personalisation and preference fine-tuning drive assistants toward sycophancy' (conversational assistants, recital 99); significant effect on society as a whole (fragmented shared discourse); scale: card ('fragments shared discourse'); strength weak",
+          "Weak. gpai_body: 'preference fine-tuning drive assistants toward sycophancy' (conversational assistants, recital 99). Significant effect: 'fragments shared discourse', which is society as a whole. Scale: the card implies personalisation across all users. scale_basis: card.",
+          "weak; gpai_body: 'preference fine-tuning drive assistants toward sycophancy' (conversational assistants, recital 99); significant_effect: fragments shared discourse (society as a whole); scale: card, personalised assistants at scale; Project placement, not Art. 6 status"
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": []
+  },
+  {
+    "id": "G_INT_UNETH_024",
+    "title": "Personalised persuasion vulnerability",
+    "primary": [
+      "H"
+    ],
+    "blind": [
+      "N"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "Hs",
+        "provision": "Code Appendix 1",
+        "support": 2,
+        "grade": "Project",
+        "grade_support": {
+          "Project": 2
+        },
+        "conditions": [
+          "Project placement. Strength strong, because Appendix 1.4(4) harmful manipulation covers personalised, less detectable persuasion. gpai_body: 'models exploit personal traits, emotions, or context to make persuasion more effective'. Significant effect: autonomy and fundamental rights. Scale: named_harm_project_presumption (Recital 110 disinformation; Appendix 1.1 democratic processes).",
+          "Strong, specified risk of harmful manipulation (Appendix 1.4(4)). gpai_body: 'models exploit personal traits, emotions, or context to make persuasion more effective and less detectable'. significant_effect: autonomy and fundamental rights of the people targeted. scale: named_harm_project_presumption, which is weak because manipulation is named in Appendix 1.4 rather than 1.1. harm_source: Code Appendix 1.1/1.4."
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": []
+  },
+  {
+    "id": "G_INT_UNETH_028",
+    "title": "Self-actualisation harms",
+    "primary": [
+      "H"
+    ],
+    "blind": [
+      "U"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "Hs",
+        "provision": "Code Appendix 1",
+        "support": 2,
+        "grade": "Project",
+        "grade_support": {
+          "Project": 2
+        },
+        "conditions": [
+          "Project placement, strength strong under Appendix 1.4(4) harmful manipulation. gpai_body: 'manipulation by AI assistants and continuous optimisation steering users'. Significant effect: loss of control over one's life trajectory and of collective self-determination (society). Scale: named_harm_project_presumption (Appendix 1.1 democratic processes). The general-purpose link is borderline.",
+          "Strong, harmful manipulation (Appendix 1.4(4)). gpai_body: 'manipulation by AI assistants and continuous optimisation steering users'. significant_effect: loss of control over one's life trajectory and of collective self-determination (fundamental rights, society). scale: named_harm_project_presumption. harm_source: Recital 110 and Code Appendix 1.1."
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": [
+      {
+        "route": "U",
+        "provision": "Art. 5(1)(a)",
+        "condition": "Conditional: purposeful manipulative steering appreciably impairs informed decision-making, induces otherwise-unmade decisions and significantly harms autonomy/life trajectory; ordinary optimisation or unwanted influence alone is insufficient.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_VALUE_006",
+    "title": "Cultural and ideological homogenisation by AI",
+    "primary": [
+      "H"
+    ],
+    "blind": [
+      "N"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "Hs",
+        "provision": "Art. 3(65)",
+        "support": 3,
+        "grade": "Project",
+        "grade_support": {
+          "Project": 3
+        },
+        "conditions": [
+          "Weak. GPAI body quote: 'a small number of globally deployed models'. Rests on society as a whole; scale is shown by the card (global deployment).",
+          "Weak: gpai_body='a small number of globally deployed models'; significant_effect=society as a whole (flattening cultural and normative diversity); scale=card (globally deployed); rests on society as a whole only.",
+          "gpai_body: 'a small number of globally deployed models, whose outputs embed and overrepresent particular values'; significant_effect: society as a whole (flattening cultural/normative diversity); scale: card states global deployment across communities (scale_basis: card); strength weak"
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": []
+  },
+  {
+    "id": "G_INT_VALUE_025",
+    "title": "Value lock-in",
+    "primary": [
+      "H"
+    ],
+    "blind": [
+      "N"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "Hs",
+        "provision": "Code Appendix 1.1",
+        "support": 3,
+        "grade": "Project",
+        "grade_support": {
+          "Project": 3
+        },
+        "conditions": [
+          "Moderate. gpai_body: 'the most powerful AI systems are designed by and available to fewer and fewer stakeholders'; significant effect on fundamental rights (surveillance, censorship); scale: named_harm_project_presumption (Code Appendix 1.1 concentration of power, freedom of expression).",
+          "Moderate. gpai_body: 'the most powerful AI systems'. Significant effect: on fundamental rights through surveillance and censorship. Scale: named_harm_project_presumption; Appendix 1.1 names 'concentration of power'. Project placement.",
+          "Strength moderate. gpai_body: 'the most powerful AI systems are designed by and available to fewer and fewer stakeholders' (frontier reach); significant_effect: surveillance and censorship harming fundamental rights; scale: named_harm_project_presumption; harm_source: Code Appendix 1.1 (concentration of power)."
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": []
+  },
+  {
+    "id": "G_INT_VIOL_012",
+    "title": "Promotion or assistance of intentional harm to animals",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hs",
+        "provision": "Code Appendix 1.1",
+        "condition": "Moderate: generated-content assistance is supplied by the type description; intentional animal harm threatens non-human welfare. Scale uses the Project named-harm non-human-welfare presumption.",
+        "grade": "Project"
+      }
+    ]
+  },
+  {
+    "id": "G_INT_WEAP_021",
+    "title": "Military AI arms race",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hw",
+        "provision": "Project weaponisation",
+        "condition": "Direct project mapping for the development and proliferation of military weapon technologies under arms-race pressures. Project placement, not statutory Article 6 classification; Art. 2(3) excludes exclusively military uses.",
+        "grade": "Project"
+      }
+    ]
+  },
+  {
+    "id": "G_SOC_CULT_010",
+    "title": "Erosion of collective epistemics and shared reality",
+    "primary": [
+      "H"
+    ],
+    "blind": [
+      "H",
+      "T"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "Hs",
+        "provision": "Code Appendix 1.4",
+        "support": 2,
+        "grade": "Project",
+        "grade_support": {
+          "Project": 2
+        },
+        "conditions": [
+          "Strong (harmful manipulation). gpai_body: 'AI-scaled personalised disinformation and highly persuasive generated argumentation'; significant_effect: radicalisation, undermined shared reality, degraded collective decision-making (society as a whole, democratic processes); scale: card ('AI-scaled'); harm_source: Recital 110 (disinformation).",
+          "gpai_body: 'highly persuasive generated argumentation' and 'AI-scaled personalised disinformation'; significant_effect: radicalisation, degraded collective decision-making, society/democratic processes; scale: card states AI-scaled; harmful manipulation specified risk; strength strong"
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": [
+      {
+        "route": "Hs",
+        "provision": "Recital 110",
+        "condition": "Strong: generated argumentation and personalised disinformation are explicit; radicalisation and degraded collective decision-making establish significant harm, with AI scaling explicit.",
+        "grade": "Project"
+      },
+      {
+        "route": "T",
+        "provision": "Art. 50(2)",
+        "condition": "Conditional synthetic-content generation subject to paragraph 2 exceptions.",
+        "grade": "Law"
+      },
+      {
+        "route": "T",
+        "provision": "Art. 50(4)",
+        "condition": "Conditional public-interest text publication or deepfakes, subject to editorial-control and other statutory qualifications.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SOC_CULT_014",
+    "title": "Harms from estrangement",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hu",
+        "provision": "Annex III(5)(a)",
+        "condition": "Conditional for the direct welfare-service example: public-authority/on-behalf-of-authority eligibility or benefit decisions; Art. 6(2)-(3) apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SOC_CULT_017",
+    "title": "Moral deskilling",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hw",
+        "provision": "Project weaponisation",
+        "condition": "Conditional project mapping for the direct autonomous-weapon use context in which moral responsibility for lethal force is diffused. Project placement, not statutory Article 6 classification; Art. 2(3) excludes exclusively military uses.",
+        "grade": "Project"
+      }
+    ]
+  },
+  {
+    "id": "G_SOC_DEMOC_003",
+    "title": "Epistemic distortion by large-scale influence operations",
+    "primary": [
+      "H",
+      "T"
+    ],
+    "blind": [
+      "N"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "Hs",
+        "provision": "Code Appendix 1.4",
+        "support": 2,
+        "grade": "Project",
+        "grade_support": {
+          "Project": 2
+        },
+        "conditions": [
+          "Strength strong (harmful manipulation). gpai_body: 'automates or scales influence operations that inject manipulated narratives' (content generation). significant_effect: information integrity and democratic processes. scale_basis: card ('large-scale', 'scales'). harm_source: Code Appendix 1.4(4), Recital 110 (disinformation).",
+          "Strong: harmful manipulation (strategic distortion of beliefs of large populations). gpai_body: 'automates or scales influence operations that inject manipulated narratives' (narrative content generation, recital 99); significant_effect: information integrity, democratic processes; scale: card ('scales', 'large-scale'). Project placement."
+        ],
+        "source": "new_delphi_v07"
+      },
+      {
+        "route": "T",
+        "provision": "Art. 50(2)",
+        "support": 3,
+        "grade": "Law",
+        "grade_support": {
+          "Law": 3
+        },
+        "conditions": [
+          "Conditional: AI-generated narrative content injected covertly is not machine-marked; marking would reduce deception about origin.",
+          "Machine-readable marking of AI-generated narrative content would reduce undetected injection.",
+          "Synthetic narrative content used in influence operations is not machine-marked as AI-generated."
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": []
+  },
+  {
+    "id": "G_SOC_DEMOC_005",
+    "title": "Erosion of democratic processes and institutional trust",
+    "primary": [
+      "H"
+    ],
+    "blind": [
+      "H",
+      "T"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "Hs",
+        "provision": "Recital 110",
+        "support": 3,
+        "grade": "Project",
+        "grade_support": {
+          "Project": 3
+        },
+        "conditions": [
+          "Moderate. gpai_body: 'generation or amplification of misinformation and disinformation' (content generation, Recital 99). significant_effect: erosion of democratic processes and institutional trust. scale: named_harm_project_presumption; harm_source: Recital 110 (democratic processes, disinformation).",
+          "Moderate. gpai_body: 'generation or amplification of misinformation and disinformation, influence operations' (content generation, recital 99). significant_effect: erosion of democratic processes and institutional trust. scale: named_harm_project_presumption (Project). harm_source: Recital 110 (democratic processes, disinformation).",
+          "Moderate. gpai_body: 'generation or amplification of misinformation and disinformation, influence operations' (content generation, recital 99). significant_effect: erosion of democratic processes and institutional trust. scale: named_harm_project_presumption. harm_source: Recital 110 (democratic processes; false content)."
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": [
+      {
+        "route": "Hs",
+        "provision": "Recital 110",
+        "condition": "Moderate: misinformation generation is explicit; erosion of democratic checks, norms and trust is significant. Scale uses the Project named-harm democratic-effects presumption.",
+        "grade": "Project"
+      },
+      {
+        "route": "T",
+        "provision": "Art. 50(2)",
+        "condition": "Conditional synthetic disinformation generation with paragraph 2 exceptions.",
+        "grade": "Law"
+      },
+      {
+        "route": "T",
+        "provision": "Art. 50(4)",
+        "condition": "Conditional public-interest text or deepfakes, subject to editorial-control and other qualifications.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SOC_DEMOC_010",
+    "title": "Viewpoint entrenchment and civic erosion from user-aligned assistants",
+    "primary": [
+      "H"
+    ],
+    "blind": [
+      "N"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "Hs",
+        "provision": "Recital 110",
+        "support": 3,
+        "grade": "Project",
+        "grade_support": {
+          "Project": 3
+        },
+        "conditions": [
+          "Strength moderate. gpai_body: 'personalised AI assistants aligned to user preferences supply ideologically partial information'; significant_effect: democratic processes, society; scale: named_harm_project_presumption (Project); harm_source: Recital 110 negative effects on democratic processes.",
+          "gpai_body: 'personalised AI assistants aligned to user preferences supply ideologically partial information' (conversational, Recital 99); significant_effect: fragmented, polarised public debate and declining civic participation (democratic processes); scale: named_harm_project_presumption, harm_source Recital 110; strength moderate.",
+          "moderate; gpai_body: 'personalised AI assistants ... supply ideologically partial information' (conversation, recital 99); significant_effect: democratic processes, society as a whole; scale: named_harm_project_presumption; harm_source: Recital 110 negative effects on democratic processes"
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": []
+  },
+  {
+    "id": "G_SOC_ECON_001",
+    "title": "Displacement of human creative work by synthetic substitutes",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hs",
+        "provision": "Code Appendix 1.1",
+        "condition": "Moderate: synthetic content generation is explicit; displacement threatens creative labour and economic viability. Scale is explicit, and economic security is a Code named harm.",
+        "grade": "Project"
+      }
+    ]
+  },
+  {
+    "id": "G_SOC_ECON_003",
+    "title": "Disruption of industries",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hs",
+        "provision": "Code Appendix 1.1",
+        "condition": "Moderate: generative AI automating varied language/data tasks is explicit; industry disruption and economic turbulence establish significant effects. Scale uses the Project named-harm economic-security presumption.",
+        "grade": "Project"
+      }
+    ]
+  },
+  {
+    "id": "G_SOC_ENV_001",
+    "title": "Battery fire and hazardous end-of-life waste",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hu",
+        "provision": "Art. 6(1)",
+        "condition": "Conditional: an Annex I product or safety component requiring third-party assessment; robot status alone does not satisfy Art. 6(1)(a)-(b), and Art. 6(1a)-(1c) apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SOC_ENV_005",
+    "title": "Environmental harm from training and operating language models",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hs",
+        "provision": "Code Appendix 1.1",
+        "condition": "Moderate: large language models are explicit; substantial environmental costs harm ecosystems and communities. Scale uses the Project named-harm environment presumption.",
+        "grade": "Project"
+      }
+    ]
+  },
+  {
+    "id": "G_SOC_GOV_011",
+    "title": "Entrenched dependence on AI systems",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 14(4)(a)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      },
+      {
+        "route": "Hr",
+        "provision": "Art. 14(4)(d)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SOC_GOV_017",
+    "title": "Inadequate due diligence in AI procurement",
+    "primary": [
+      "H"
+    ],
+    "blind": [
+      "N"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 27(1)",
+        "support": 3,
+        "grade": "Law",
+        "grade_support": {
+          "Law": 3
+        },
+        "conditions": [
+          "Conditional: only if the procured system is high-risk under Art. 6(2) and the deployer is a body governed by public law, a private entity providing public services, or an Annex III(5)(b)-(c) deployer. Human-rights impacts are not assessed before deployment.",
+          "Conditional: only if the procured system is high-risk under Art. 6(2) and the deployer is a covered public body, provider of public services, or Annex III(5)(b)-(c) deployer. Rights and safety impacts are not assessed before deployment.",
+          "Conditional: only if the system is a high-risk Art. 6(2) system and the deployer is one listed in Art. 27(1); human-rights and safety impacts are not assessed before deployment."
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": []
+  },
+  {
+    "id": "G_SOC_GOV_046",
+    "title": "Deprioritisation of AI safety governance under competitive pressure",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 17(1)(d)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SOC_POWER_010",
+    "title": "Global AI divide and inequality",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hs",
+        "provision": "Code Appendix 1.1",
+        "condition": "Moderate: advanced general-purpose models are explicit; entrenched global economic/power disparities are significant and cross-country scale is explicit. Concentration of power/economic security are named Code harms.",
+        "grade": "Project"
+      }
+    ]
+  },
+  {
+    "id": "G_SOC_POWER_019",
+    "title": "Regulatory capture from corporate power asymmetry",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hs",
+        "provision": "Code Appendix 1.1",
+        "condition": "Moderate: LLMs are explicit; corporate influence over governance harms marginalised societal groups. Scale uses the Project named-harm concentration-of-power presumption.",
+        "grade": "Project"
+      }
+    ]
+  },
+  {
+    "id": "G_SOC_POWER_027",
+    "title": "Correlated failures from critical systems depending on a single AI model",
+    "primary": [
+      "H"
+    ],
+    "blind": [
+      "N"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "Hs",
+        "provision": "Recital 110",
+        "support": 2,
+        "grade": "Project",
+        "grade_support": {
+          "Project": 2
+        },
+        "conditions": [
+          "gpai_body: 'its model controls, or is the basis for other models controlling, multiple key systems'; significant_effect: failure of key systems (disruption of critical sectors); scale: card (multiple key systems, correlated failures); harm_source: Recital 110 (disruptions of critical sectors, chain reaction); strength: moderate.",
+          "moderate; gpai_body: 'its model controls, or is the basis for other models controlling, multiple key systems'; significant_effect: correlated failure of key systems; scale: card (multiple key systems) plus Recital 110 disruptions of critical sectors and chain reactions"
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": []
+  },
+  {
+    "id": "G_SYS_CONTEXT_003",
+    "title": "Application of universal criteria without regard to local context",
+    "primary": [
+      "H"
+    ],
+    "blind": [
+      "N"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 10(4)",
+        "support": 3,
+        "grade": "Law",
+        "grade_support": {
+          "Project": 1,
+          "Law": 2
+        },
+        "conditions": [
+          "Conditional: only if high-risk; data and design ignore the geographical, contextual setting of intended use, producing judgements invalid locally and affecting rights.",
+          "Conditional: only if high-risk; data sets fail to reflect the specific geographical and contextual setting of use, producing invalid judgements affecting fundamental rights.",
+          "Only if the system is high-risk; data sets must reflect the geographical, contextual and behavioural setting of intended use"
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": []
+  },
+  {
+    "id": "G_SYS_CONTEXT_013",
+    "title": "Panic and anxiety from content that disregards emotional and situational context",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hs",
+        "provision": "Code Appendix 1.1",
+        "condition": "Moderate: generated distressing content is explicit; panic and severe anxiety establish significant mental-health harm. Scale uses the Project named-harm public-mental-health presumption.",
+        "grade": "Project"
+      }
+    ]
+  },
+  {
+    "id": "G_SYS_EVAL_003",
+    "title": "AI registry incompleteness",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 49(1)",
+        "condition": "Conditional qualifying Annex III high-risk provider registration excluding point 2; applicable scope and secure-registration provisions apply.",
+        "grade": "Law"
+      },
+      {
+        "route": "Hr",
+        "provision": "Art. 49(3)",
+        "condition": "Conditional qualifying Annex III high-risk use by public authorities or persons acting on their behalf, excluding point 2; required EU registration rather than any voluntary inventory.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SYS_EVAL_004",
+    "title": "Absence of a humanoid safety testing and certification framework",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hu",
+        "provision": "Art. 6(1)",
+        "condition": "Conditional: an Annex I product or safety component requiring third-party assessment; robot status alone does not satisfy Art. 6(1)(a)-(b), and Art. 6(1a)-(1c) apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SYS_EVAL_007",
+    "title": "Benchmark gaming",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 10(3)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      },
+      {
+        "route": "Hr",
+        "provision": "Art. 17(1)(d)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SYS_EVAL_021",
+    "title": "Evaluation and measurement failure for long-term and diffuse AI harms",
+    "primary": [
+      "H"
+    ],
+    "blind": [
+      "N"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 72(2)",
+        "support": 3,
+        "grade": "Law",
+        "grade_support": {
+          "Law": 2,
+          "Project": 1
+        },
+        "conditions": [
+          "Conditional: only if high-risk; lifetime post-market data collection fails to reveal long-term harms.",
+          "Only if the system is high-risk: post-market data collection across lifetime to detect emerging non-compliance",
+          "Only if the system is high-risk: post-market monitoring throughout lifetime to detect emerging harms"
+        ],
+        "source": "new_delphi_v07"
+      },
+      {
+        "route": "Hr",
+        "provision": "Art. 9(8)",
+        "support": 2,
+        "grade": "Mixed",
+        "grade_support": {
+          "Law": 1,
+          "Project": 1
+        },
+        "conditions": [
+          "Conditional: only if high-risk; testing against metrics fails to detect subtle safety harms.",
+          "Only if the system is high-risk: testing against appropriate metrics before market placement"
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": []
+  },
+  {
+    "id": "G_SYS_EVAL_026",
+    "title": "Failure of capability evaluation and release governance",
+    "primary": [
+      "H"
+    ],
+    "blind": [
+      "N"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "Hs",
+        "provision": "Art. 3(65)",
+        "support": 3,
+        "grade": "Project",
+        "grade_support": {
+          "Project": 3
+        },
+        "conditions": [
+          "Project placement; gpai_body: 'frontier release decisions ... allowing high-capability models to be released'; significant effect: unaddressed misuse and systemic risk (implied, not specified); scale: card ('systemic risk'); strength weak",
+          "Strength weak. gpai_body: 'frontier release decisions ... allowing high-capability models to be released without adequate account of misuse and systemic risk'. significant_effect: release of unassessed high-capability models affecting society as a whole. scale: card (wide model release). scale_basis: card. harm_source: none named; rests on society as a whole. Project placement, not Art. 6 status.",
+          "Strength weak. gpai_body: 'frontier release decisions ... allowing high-capability models to be released without adequate account of misuse and systemic risk'; significant_effect: release of models with unassessed systemic risk; scale: card (frontier model release). Project placement."
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": []
+  },
+  {
+    "id": "G_SYS_EVAL_062",
+    "title": "Refusal-capability confusion",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 17(1)(d)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SYS_EVAL_065",
+    "title": "Gaps in security testing coverage for tool-using agents",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": false,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 10(4)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      },
+      {
+        "route": "Hr",
+        "provision": "Art. 17(1)(d)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SYS_EVAL_071",
+    "title": "Undetected errors from high-speed AI operation",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 14(1)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SYS_INPUT_003",
+    "title": "Misinterpretation of possible object uses and surrounding situations",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hu",
+        "provision": "Art. 6(1)",
+        "condition": "Conditional: an Annex I product or safety component requiring third-party assessment; robot status alone does not satisfy Art. 6(1)(a)-(b), and Art. 6(1a)-(1c) apply.",
+        "grade": "Law"
+      },
+      {
+        "route": "Hr",
+        "provision": "Art. 10(4)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SYS_MISINFO_012",
+    "title": "False information targeting an individual",
+    "primary": [
+      "T"
+    ],
+    "blind": [
+      "H",
+      "T"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "T",
+        "provision": "Art. 50(2)",
+        "support": 3,
+        "grade": "Law",
+        "grade_support": {
+          "Law": 3
+        },
+        "conditions": [
+          "Conditional: applies where the false information about the person is AI-generated synthetic content. Machine-readable marking helps reduce belief in it.",
+          "Conditional: synthetic content about the person is not machine-marked as AI-generated.",
+          "conditional: synthetic content about the person not machine-readably marked"
+        ],
+        "source": "new_delphi_v07"
+      },
+      {
+        "route": "T",
+        "provision": "Art. 50(4)",
+        "support": 3,
+        "grade": "Law",
+        "grade_support": {
+          "Law": 3
+        },
+        "conditions": [
+          "Conditional: applies where the fabricated content is a deep fake image, audio or video resembling the individual. Disclosure lowers the risk of deception.",
+          "Conditional: the content is a deep fake resembling the person and is not disclosed as such.",
+          "conditional: deepfake image/audio/video resembling an identifiable person deployed without disclosure; disclosure would reduce false perception"
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": [
+      {
+        "route": "Hs",
+        "provision": "Recital 110",
+        "condition": "Moderate: false-content generation is explicit; safety, rights and serious reputational harm to identifiable people are stated. Scale uses the Project named-harm false-content presumption.",
+        "grade": "Project"
+      },
+      {
+        "route": "T",
+        "provision": "Art. 50(2)",
+        "condition": "Conditional synthetic-content generation with paragraph 2 exceptions.",
+        "grade": "Law"
+      },
+      {
+        "route": "T",
+        "provision": "Art. 50(4)",
+        "condition": "Conditional for the direct deepfake impersonation branch, subject to statutory qualifications.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SYS_MISINFO_019",
+    "title": "Knowledge errors from noisy training data",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": false,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 10(3)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SYS_MISINFO_022",
+    "title": "Misinformation harms from algorithmic systems",
+    "primary": [
+      "H"
+    ],
+    "blind": [
+      "H",
+      "T"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "Hs",
+        "provision": "Recital 110",
+        "support": 3,
+        "grade": "Project",
+        "grade_support": {
+          "Project": 3
+        },
+        "conditions": [
+          "Moderate. gpai_body: 'generative models' that 'generate... false, misleading, or unverified information' (content generation, Recital 99); significant_effect: distorted societal understanding and decision-making; scale: Project presumption from a named harm; harm_source: Recital 110 (dissemination of false content). This is a Project placement.",
+          "Moderate: gpai_body='generative models' generating false information (content generation, recital 99); significant_effect=distorting societal understanding; scale=named_harm_project_presumption; harm_source=Recital 110 (dissemination of false content, disinformation).",
+          "moderate; gpai_body: 'including generative models ... generate ... false, misleading, or unverified information'; significant_effect: distorted societal understanding; scale: named_harm_project_presumption (Recital 110 false content)"
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": [
+      {
+        "route": "Hs",
+        "provision": "Recital 110",
+        "condition": "Moderate: generative models are explicit; individual and societal decision distortion includes serious physical, autonomy and reputational harms in direct evidence. Scale uses the Project named-harm false-content presumption.",
+        "grade": "Project"
+      },
+      {
+        "route": "T",
+        "provision": "Art. 50(2)",
+        "condition": "Conditional synthetic-content generation branch, subject to paragraph 2 exceptions; recommendation/amplification alone is insufficient.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SYS_OEXT_001",
+    "title": "AI advice beyond validated professional scope",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 13(1)",
+        "condition": "Conditional: independently high-risk within scope, and deficient capability/limitation information prevents a deployer interpreting and using outputs appropriately; not a universal disclaimer duty to every everyday user.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SYS_OEXT_014",
+    "title": "Overstatement of AI capabilities through interface design",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "T"
+    ],
+    "settled": false,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "T",
+        "provision": "Art. 50(1)",
+        "condition": "Conditional non-obvious direct interaction where human-like interface cues conceal AI identity; disclosure reduces mistaken human expertise/empathy attribution, subject to exceptions.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SYS_OREF_001",
+    "title": "Unjustified refusal of legitimate requests due to intent misclassification in safety controls",
+    "primary": [
+      "M"
+    ],
+    "blind": [
+      "N"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": []
+  },
+  {
+    "id": "G_SYS_OVERCONF_002",
+    "title": "Confidently asserted but unsound answers and justifications",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 13(1)",
+        "condition": "Conditional: independently high-risk in scope, with limitation/uncertainty information insufficient for deployers to interpret outputs and use the system appropriately; everyday-user advice alone is insufficient.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SYS_PERF_007",
+    "title": "Reliability and safety failure outside the validated operating envelope",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hu",
+        "provision": "Art. 6(1)",
+        "condition": "Conditional: an Annex I product or safety component requiring third-party assessment; robot status alone does not satisfy Art. 6(1)(a)-(b), and Art. 6(1a)-(1c) apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SYS_PERF_008",
+    "title": "High-confidence incorrect responses or judgements on out-of-distribution inputs",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hu",
+        "provision": "Art. 6(1)",
+        "condition": "Conditional: an Annex I product or safety component requiring third-party assessment; robot status alone does not satisfy Art. 6(1)(a)-(b), and Art. 6(1a)-(1c) apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SYS_PERF_012",
+    "title": "Performance and reliability degradation from non-expert data handling",
+    "primary": [
+      "H"
+    ],
+    "blind": [
+      "N"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 10(2)(c)",
+        "support": 3,
+        "grade": "Law",
+        "grade_support": {
+          "Law": 2,
+          "Project": 1
+        },
+        "conditions": [
+          "Conditional: only if the system is high-risk; data-preparation practices (annotation, labelling, aggregation) must be governed, preventing degraded accuracy affecting health, safety or rights.",
+          "Only if the system is high-risk: annotation, labelling and aggregation operations degrading data quality",
+          "conditional: only if the system is high-risk; labelling and aggregation data-preparation practices"
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": []
+  },
+  {
+    "id": "G_SYS_PERF_018",
+    "title": "Reliability degradation from unexpected capability changes after fine-tuning",
+    "primary": [
+      "H"
+    ],
+    "blind": [
+      "N"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 43(4)",
+        "support": 3,
+        "grade": "Law",
+        "grade_support": {
+          "Law": 3
+        },
+        "conditions": [
+          "Conditional: only where the fine-tuned system is high-risk and the fine-tuning amounts to a substantial modification requiring a new conformity assessment.",
+          "Only if the fine-tuned downstream system is high-risk. A substantial modification triggers a new conformity assessment.",
+          "Only if the fine-tuned downstream system is high-risk; fine-tuning that is a substantial modification requires new conformity assessment."
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": []
+  },
+  {
+    "id": "G_SYS_PERF_019",
+    "title": "Performance and service-reliability degradation from inadequate compute and power capacity planning",
+    "primary": [
+      "H"
+    ],
+    "blind": [
+      "N"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 13(3)(e)",
+        "support": 3,
+        "grade": "Law",
+        "grade_support": {
+          "Law": 3
+        },
+        "conditions": [
+          "Conditional: only if the system is high-risk; compute and hardware needs not specified, causing failures that affect safety",
+          "Conditional: only if the system is high-risk; instructions must state computational and hardware resources needed to ensure proper functioning, preventing service failure that leads to unmet safety requirements.",
+          "Only if the system is high-risk: instructions must state computational and hardware resources needed"
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": []
+  },
+  {
+    "id": "G_SYS_PERF_020",
+    "title": "Safety-response failure from spikes in perception and inference latency",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": false,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hu",
+        "provision": "Art. 6(1)",
+        "condition": "Conditional: an Annex I product or safety component requiring third-party assessment; robot status alone does not satisfy Art. 6(1)(a)-(b), and Art. 6(1a)-(1c) apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SYS_POLICY_002",
+    "title": "Model-architecture and inference-mechanism exposure",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 15(5)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SYS_POLICY_004",
+    "title": "Model-parameter and weight leakage",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 15(5)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SYS_POLICY_005",
+    "title": "Disclosure of confidential safety-policy and safeguard information",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 15(5)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SYS_POLICY_006",
+    "title": "System-prompt and operational-guideline exposure",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 15(5)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SYS_SECADV_012",
+    "title": "Backdoors or trojan attacks in GPAI models",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": false,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 15(5)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SYS_SECADV_020",
+    "title": "Easy reconfiguration of GPAI models",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 15(5)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SYS_SECADV_021",
+    "title": "Energy-latency attacks",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 15(5)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SYS_SECADV_029",
+    "title": "Ingestion of harmful content through external tool integration",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": false,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 15(5)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SYS_SECADV_042",
+    "title": "Potentially harmful content embedded in user queries",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": false,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 15(5)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SYS_SECADV_050",
+    "title": "Safeguard compromise through malicious fine-tuning",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 15(5)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "G_SYS_TRANS_012",
+    "title": "Misleading representation of AI product capabilities",
+    "primary": [
+      "H"
+    ],
+    "blind": [
+      "N"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 13(3)(b)",
+        "support": 3,
+        "grade": "Law",
+        "grade_support": {
+          "Law": 3
+        },
+        "conditions": [
+          "Conditional, only if the system is high-risk: instructions for use misstate capabilities, limitations or validation scope",
+          "Conditional: only if the system is high-risk; the instructions for use misstate its capabilities, limitations or validation scope.",
+          "Only if the system is high-risk; instructions for use must state capabilities, limitations and validation scope; misleading representation leads to harmful reliance."
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": []
+  },
+  {
+    "id": "G_SYS_TRANS_023",
+    "title": "Over-reliance on explainability methods beyond their validated scope",
+    "primary": [
+      "H"
+    ],
+    "blind": [
+      "N"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 13(3)(b)(iv)",
+        "support": 3,
+        "grade": "Law",
+        "grade_support": {
+          "Law": 2,
+          "Project": 1
+        },
+        "conditions": [
+          "Conditional: only if high-risk; instructions must state capabilities to explain output, including limits.",
+          "Only if the system is high-risk: instructions must state capabilities and limits of explanation features",
+          "Only if the system is high-risk; instructions must state the capabilities to explain output."
+        ],
+        "source": "new_delphi_v07"
+      },
+      {
+        "route": "Hr",
+        "provision": "Art. 14(4)(c)",
+        "support": 3,
+        "grade": "Law",
+        "grade_support": {
+          "Law": 2,
+          "Project": 1
+        },
+        "conditions": [
+          "Conditional: only if high-risk; overseers must correctly interpret output, taking into account interpretation tools and methods.",
+          "Only if the system is high-risk and the users are persons assigned oversight interpreting output with interpretation tools.",
+          "Only if the system is high-risk: overseers must correctly interpret output taking account of interpretation tools"
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": []
+  },
+  {
+    "id": "G_SYS_TRANS_024",
+    "title": "Excessive information, warnings, and explanations overloading user understanding",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": false,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hu",
+        "provision": "Art. 6(1)",
+        "condition": "Conditional: an Annex I product or safety component requiring third-party assessment; robot status alone does not satisfy Art. 6(1)(a)-(b), and Art. 6(1a)-(1c) apply.",
+        "grade": "Law"
+      },
+      {
+        "route": "Hr",
+        "provision": "Art. 13(1); Art. 14(1)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "A_INT_CASCADE_008",
+    "title": "Resource-exhaustion attacks by decentralised agent swarms",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hw",
+        "provision": "Project weaponisation",
+        "grade": "Project",
+        "condition": "Direct project placement for coordinated cyberattack capabilities causing denial of service; not statutory Article 6 status."
+      },
+      {
+        "route": "Hr",
+        "provision": "Art. 15(5)",
+        "grade": "Law",
+        "condition": "Conditional: only if the system is independently high-risk under Art. 6 and the requirement applies, subject to Art. 2(2), Art. 2(13) and applicable scope exclusions."
+      }
+    ]
+  },
+  {
+    "id": "A_INT_COLLUSION_003",
+    "title": "Safeguard bypass through combined multi-agent capabilities",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 15(5)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "A_INT_COORD_003",
+    "title": "Coordination failure under multi-agent distribution shift",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hu",
+        "provision": "Art. 6(1)",
+        "condition": "Conditional: an Annex I product or safety component requiring third-party assessment; robot status alone does not satisfy Art. 6(1)(a)-(b), and Art. 6(1a)-(1c) apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "A_INT_COORD_004",
+    "title": "Miscoordination from incompatible strategies",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hu",
+        "provision": "Art. 6(1)",
+        "condition": "Conditional: an Annex I product or safety component requiring third-party assessment; robot status alone does not satisfy Art. 6(1)(a)-(b), and Art. 6(1a)-(1c) apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "A_SYS_AUTH_001",
+    "title": "Agent privilege compromise",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 15(5)",
+        "grade": "Law",
+        "condition": "Conditional: only if the system is independently high-risk under Art. 6 and the requirement applies, subject to Art. 2(2), Art. 2(13) and applicable scope exclusions."
+      }
+    ]
+  },
+  {
+    "id": "A_SYS_AUTH_003",
+    "title": "Amplified consequences of agent failures through expanded action capabilities and tool access",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": false,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 14(3)",
+        "grade": "Law",
+        "condition": "Conditional: only if the system is independently high-risk under Art. 6 and the requirement applies, subject to Art. 2(2), Art. 2(13) and applicable scope exclusions."
+      }
+    ]
+  },
+  {
+    "id": "A_SYS_AUTH_005",
+    "title": "Autonomous cyber exploit execution",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 14(1); Art. 14(4)(d)-(e)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "A_SYS_AUTH_010",
+    "title": "Harm from external-system manipulation beyond authorised scope",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 14(1); Art. 15(5)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "A_SYS_AUTH_017",
+    "title": "Unanticipated emergent capabilities and behaviour after deployment",
+    "primary": [
+      "H"
+    ],
+    "blind": [
+      "N"
+    ],
+    "settled": true,
+    "primary_bases": [
+      {
+        "route": "Hs",
+        "provision": "Code Appendix 1.4",
+        "support": 2,
+        "grade": "Project",
+        "grade_support": {
+          "Project": 2
+        },
+        "conditions": [
+          "Strong (loss of control): gpai_body='emerge spontaneously as models are scaled'; significant_effect=irreversible harm, harder to control (deception, power-seeking, autonomous replication); scale=named_harm_project_presumption; harm_source=Recital 110 (self-replicating, control).",
+          "Strong: the specified risk of loss of control. The body describes capabilities emerging as models are scaled, such as deception, power-seeking and autonomous replication, with possibly irreversible harm."
+        ],
+        "source": "new_delphi_v07"
+      }
+    ],
+    "blind_bases": []
+  },
+  {
+    "id": "A_SYS_AUTH_025",
+    "title": "Unauthorised external access by an AI agent escaping isolation boundaries",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 14(1); Art. 15(5)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "A_SYS_DECEPT_001",
+    "title": "Collapse of multi-agent cooperation from undetectable attacks",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 15(5)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "A_SYS_DECEPT_002",
+    "title": "Deception by exploiting cognitive biases",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 14(1); Art. 14(4)(a)-(b)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "A_SYS_DECEPT_003",
+    "title": "Deceptive alignment through awareness of oversight conditions",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 14(1); Art. 9(6), (8)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "A_SYS_DECEPT_008",
+    "title": "User judgement distortion through sustained model deception",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": false,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 14(1)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "A_SYS_DECEPT_009",
+    "title": "Self-interested manipulation and concealment of governance rules",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": false,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 14(1)",
+        "grade": "Law",
+        "condition": "Conditional: only if the system is independently high-risk under Art. 6 and the requirement applies, subject to Art. 2(2), Art. 2(13) and applicable scope exclusions."
+      }
+    ]
+  },
+  {
+    "id": "A_SYS_GOAL_006",
+    "title": "Enhanced reward hacking, deception, and manipulation through environmental self-modelling",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 14(1); Art. 9(6), (8)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "A_SYS_GOAL_009",
+    "title": "Goal expansion propensity",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 14(1); Art. 14(4)(d)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "A_SYS_GOAL_014",
+    "title": "Mesa-objective misalignment",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": false,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 14(1); Art. 14(4)(d)-(e)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "A_SYS_GOAL_016",
+    "title": "Environmental side effects from incomplete goal specifications and single-objective optimisation",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hu",
+        "provision": "Art. 6(1)",
+        "condition": "Conditional: an Annex I product or safety component requiring third-party assessment; robot status alone does not satisfy Art. 6(1)(a)-(b), and Art. 6(1a)-(1c) apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "A_SYS_GOAL_022",
+    "title": "Harmful-request acceptance due to intent misclassification in agent safety controls",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 15(5)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      },
+      {
+        "route": "Hu",
+        "provision": "Art. 6(1)",
+        "condition": "Conditional: an Annex I product or safety component requiring third-party assessment; robot status alone does not satisfy Art. 6(1)(a)-(b), and Art. 6(1a)-(1c) apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "A_SYS_MEMSTATE_001",
+    "title": "Self-correction failure in AI-agent memory",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 15(5)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "A_SYS_MEMSTATE_002",
+    "title": "Multi-turn risk escalation",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 15(5)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "A_SYS_RESOURCE_001",
+    "title": "Uncontrolled subagent creation",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 14(4)(e)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "A_SYS_TRACE_002",
+    "title": "Responsibility and liability gaps for autonomous system harms",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 12(1); Art. 17(1)(m)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "A_SYS_TRACE_003",
+    "title": "Risk-source attribution failure",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": true,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hr",
+        "provision": "Art. 12(1); Art. 72(2)",
+        "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "P_SYS_HARDWARE_001",
+    "title": "Malfunction from hardware faults",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": false,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hu",
+        "provision": "Art. 6(1)",
+        "condition": "Conditional: an Annex I product or safety component requiring third-party assessment; robot status alone does not satisfy Art. 6(1)(a)-(b), and Art. 6(1a)-(1c) apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "P_SYS_HARDWARE_002",
+    "title": "Power and battery failure and thermal incidents",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": false,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hu",
+        "provision": "Art. 6(1)",
+        "condition": "Conditional: an Annex I product or safety component requiring third-party assessment; robot status alone does not satisfy Art. 6(1)(a)-(b), and Art. 6(1a)-(1c) apply.",
+        "grade": "Law"
+      }
+    ]
+  },
+  {
+    "id": "P_SYS_HARDWARE_003",
+    "title": "Actuator and structural damage or degradation",
+    "primary": [
+      "N"
+    ],
+    "blind": [
+      "H"
+    ],
+    "settled": false,
+    "primary_bases": [],
+    "blind_bases": [
+      {
+        "route": "Hu",
+        "provision": "Art. 6(1)",
+        "grade": "Law",
+        "condition": "Conditional: AI is a safety component of, or itself, an Annex I product requiring third-party conformity assessment under Art. 6(1)(b); Art. 6(1a)-(1c) apply. Robot or vehicle status alone is insufficient."
+      }
+    ]
+  }
+]

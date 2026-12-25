@@ -1,0 +1,71 @@
+{
+  "checked_at": "2026-12-24T23:10:34.807703+00:00",
+  "search_terms": [
+    "LLM Delphi method large language model judges consensus Delphi study methodology validation",
+    "DelphiAgent trustworthy multi-agent verification framework",
+    "How does AI compare to the experts in a Delphi setting"
+  ],
+  "selection_criteria": [
+    "peer review",
+    "fit to categorical evidence-based judging",
+    "public implementation",
+    "external validation",
+    "transparent limitations"
+  ],
+  "sources": [
+    {
+      "id": "DelphiAgent",
+      "authors": "Cheng Xiong; Gengfeng Zheng; Xiao Ma; Chunlin Li; Jiangfeng Zeng",
+      "year": 2025,
+      "title": "DelphiAgent: A trustworthy multi-agent verification framework for automated fact verification",
+      "venue": "Information Processing & Management 62(6), 104241",
+      "doi": "10.1016/j.ipm.2025.104241",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0306457325001827",
+      "code": "https://github.com/zjfgh2015/DelphiAgent",
+      "code_commit": "1ad23254fa59d034f6c7f498d7b7a08ab8eede36",
+      "status": "Peer-reviewed journal article. Publisher abstract and official author code inspected; paywalled full journal text not claimed as read.",
+      "role": "Primary categorical evidence-grounded Delphi architecture."
+    },
+    {
+      "id": "Park2026",
+      "authors": "Young Suk Park et al.",
+      "year": 2026,
+      "title": "How does AI compare to the experts in a Delphi setting: simulating medical consensus with large language models",
+      "venue": "International Journal of Surgery 112(2), 2374-2385; online 15 October 2025",
+      "doi": "10.1097/JS9.0000000000003631",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41092428/",
+      "status": "Peer-reviewed comparative clinical study; PubMed record and abstract verified.",
+      "role": "Human-comparison and round-specific reporting reference, not a law-domain gold standard."
+    },
+    {
+      "id": "Lorenz2026",
+      "authors": "Tobias Lorenz; Mario Fritz",
+      "year": 2026,
+      "title": "Scalable Delphi: Large Language Models for Structured Risk Estimation",
+      "venue": "arXiv:2602.08889v1",
+      "url": "https://arxiv.org/html/2602.08889v1",
+      "status": "Preprint, not verified as peer-reviewed or ICML-accepted.",
+      "role": "Supplementary evidence-sensitivity and calibration design."
+    },
+    {
+      "id": "Qian2025",
+      "authors": "Yiyue Qian et al.",
+      "year": 2025,
+      "title": "Enhancing LLM-as-a-judge via multi-agent collaboration",
+      "venue": "AAAI 2025 Workshop on Advancing LLM-Based Multi-Agent Collaboration",
+      "url": "https://www.amazon.science/publications/enhancing-llm-as-a-judge-via-multi-agent-collaboration",
+      "status": "Workshop evidence, not selected over journal studies.",
+      "role": "Comparison only."
+    },
+    {
+      "id": "Passonneau2006",
+      "authors": "Rebecca J. Passonneau",
+      "year": 2006,
+      "title": "Measuring Agreement on Set-valued Items (MASI) for Semantic and Pragmatic Annotation",
+      "venue": "LREC 2006, 831-836",
+      "url": "https://aclanthology.org/L06-1392/",
+      "status": "Conference method paper; official anthology record verified.",
+      "role": "Set-valued agreement distance."
+    }
+  ]
+}

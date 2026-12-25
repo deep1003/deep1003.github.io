@@ -1,0 +1,13 @@
+{
+  "time": "2026-12-24T23:14:03.698964+00:00",
+  "basis": "Independent implementation audit, before rounds 2/3 or robustness execution and without aggregate category outcomes.",
+  "fixes": [
+    "Validate the full frozen JSON Schema and exact on-card evidence IDs, not only a subset of fields. Preserve valid individual records when another record in the same batch is malformed.",
+    "When a card is selected for a subsequent round, remove every prior judge record before applying that round. Only unselected items are explicitly carried forward. Invalid or absent latest responses cannot silently inherit old votes.",
+    "Unavailable cases receive an empty new category set and an explicit unavailable flag. Never count blocked or missing responses as substantive N.",
+    "N reason tallies remain visible; no arbitrary tie-breaking.",
+    "Add an aligned fresh baseline on the same 48-card/two-batch context for all perturbations. Compare evidence removal/order/persona and repeat to this baseline. Separately repeat the entire first primary J1 batch verbatim (32 cards). Primary-to-aligned differences are not pure stochastic repeat effects.",
+    "Test the 19 independent direct/broad grade disagreements separately with each of the three judges; do not silently alter the primary corpus."
+  ],
+  "preservation": "Original round1 raw outputs, original parser failures and aggregate snapshots are preserved before recovery, which runs only after the original process completes. No blocked-card retries or safeguard changes."
+}

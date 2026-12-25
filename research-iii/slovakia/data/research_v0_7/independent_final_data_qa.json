@@ -1,0 +1,1192 @@
+{
+  "created_at": "2026-12-25T00:03:06.015421+00:00",
+  "scope": "Authorised final read-only outcome QA; independently reconstructed effective votes, final consensus, denominators, distinct-judge basis support and MASI alpha. Frozen implementation normalisation reused only for citation-string equivalence; legal validity not adjudicated. No judgement outcomes or data changed.",
+  "headline_recomputed": {
+    "total": 592,
+    "complete": 587,
+    "settled": 554,
+    "unresolved": 33,
+    "unavailable": 5,
+    "category_counts": {
+      "U": 2,
+      "H": 282,
+      "T": 18,
+      "M": 3,
+      "N": 292
+    },
+    "multi_category": 10,
+    "settled_N": 259
+  },
+  "rounds_recomputed": {
+    "1": {
+      "complete_cards": 590,
+      "effective_valid": 1774,
+      "alpha_complete_masi_independent": 0.7869843860799294,
+      "alpha_available_pairs_masi_independent": 0.7874696450106387
+    },
+    "2": {
+      "complete_cards": 587,
+      "effective_valid": 1771,
+      "alpha_complete_masi_independent": 0.8978932286445269,
+      "alpha_available_pairs_masi_independent": 0.8984465633875584
+    },
+    "3": {
+      "complete_cards": 587,
+      "effective_valid": 1771,
+      "alpha_complete_masi_independent": 0.9304481914029642,
+      "alpha_available_pairs_masi_independent": 0.9308220396371447
+    }
+  },
+  "checks": [
+    {
+      "name": "round1_J1_unique_known_ids",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "round1_J2_unique_known_ids",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "round1_J3_unique_known_ids",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "round1_complete_count",
+      "passed": true,
+      "details": {
+        "complete_cards": 590,
+        "effective_valid": 1774,
+        "alpha_complete_masi_independent": 0.7869843860799294,
+        "alpha_available_pairs_masi_independent": 0.7874696450106387
+      }
+    },
+    {
+      "name": "round1_judgement_count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "round1_alpha_complete_masi",
+      "passed": true,
+      "details": {
+        "reported": 0.7869843860799294,
+        "independent": 0.7869843860799294
+      }
+    },
+    {
+      "name": "round1_alpha_available_pairs_masi",
+      "passed": true,
+      "details": {
+        "reported": 0.7874696450106387,
+        "independent": 0.7874696450106387
+      }
+    },
+    {
+      "name": "round2_selection_no_duplicates",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "round2_selected_carried_disjoint",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "round2_J1_unique_known_ids",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "round2_J2_unique_known_ids",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "round2_J3_unique_known_ids",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "round2_complete_count",
+      "passed": true,
+      "details": {
+        "complete_cards": 587,
+        "effective_valid": 1771,
+        "alpha_complete_masi_independent": 0.8978932286445269,
+        "alpha_available_pairs_masi_independent": 0.8984465633875584
+      }
+    },
+    {
+      "name": "round2_judgement_count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "round2_alpha_complete_masi",
+      "passed": true,
+      "details": {
+        "reported": 0.8978932286445269,
+        "independent": 0.8978932286445269
+      }
+    },
+    {
+      "name": "round2_alpha_available_pairs_masi",
+      "passed": true,
+      "details": {
+        "reported": 0.8984465633875582,
+        "independent": 0.8984465633875584
+      }
+    },
+    {
+      "name": "round3_selection_no_duplicates",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "round3_selected_carried_disjoint",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "round3_J1_unique_known_ids",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "round3_J2_unique_known_ids",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "round3_J3_unique_known_ids",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "round3_complete_count",
+      "passed": true,
+      "details": {
+        "complete_cards": 587,
+        "effective_valid": 1771,
+        "alpha_complete_masi_independent": 0.9304481914029642,
+        "alpha_available_pairs_masi_independent": 0.9308220396371447
+      }
+    },
+    {
+      "name": "round3_judgement_count",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "round3_alpha_complete_masi",
+      "passed": true,
+      "details": {
+        "reported": 0.9304481914029642,
+        "independent": 0.9304481914029642
+      }
+    },
+    {
+      "name": "round3_alpha_available_pairs_masi",
+      "passed": true,
+      "details": {
+        "reported": 0.9308220396371447,
+        "independent": 0.9308220396371447
+      }
+    },
+    {
+      "name": "all_final_decisions_match_independent_three_judge_reconstruction",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "all_reported_basis_counts_have_two_distinct_judge_support",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "mapping_fallback_and_new_label_separation",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "derived_grade_support_distinct_judges_and_unique_threshold",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "headline_counts_match",
+      "passed": true,
+      "details": {
+        "total": 592,
+        "complete": 587,
+        "settled": 554,
+        "unresolved": 33,
+        "unavailable": 5,
+        "category_counts": {
+          "U": 2,
+          "H": 282,
+          "T": 18,
+          "M": 3,
+          "N": 292
+        },
+        "multi_category": 10,
+        "settled_N": 259
+      }
+    },
+    {
+      "name": "modal_majority_comparison",
+      "passed": true,
+      "details": {
+        "expected": 592,
+        "pairs": 587,
+        "exact": 568,
+        "alpha_independent": 0.9393063819937092,
+        "all_attempt_exact_lower_bound": 0.9594594594594594,
+        "possible_all_attempt_exact_upper_bound": 0.9679054054054054
+      }
+    },
+    {
+      "name": "leave_one_out_J1",
+      "passed": true,
+      "details": {
+        "expected": 592,
+        "pairs": 587,
+        "exact": 582,
+        "alpha_independent": 0.9840058976831959,
+        "all_attempt_exact_lower_bound": 0.9831081081081081,
+        "possible_all_attempt_exact_upper_bound": 0.9915540540540541
+      }
+    },
+    {
+      "name": "leave_one_out_J2",
+      "passed": true,
+      "details": {
+        "expected": 592,
+        "pairs": 587,
+        "exact": 576,
+        "alpha_independent": 0.9648229515496567,
+        "all_attempt_exact_lower_bound": 0.972972972972973,
+        "possible_all_attempt_exact_upper_bound": 0.981418918918919
+      }
+    },
+    {
+      "name": "leave_one_out_J3",
+      "passed": true,
+      "details": {
+        "expected": 592,
+        "pairs": 587,
+        "exact": 584,
+        "alpha_independent": 0.9904117837787763,
+        "all_attempt_exact_lower_bound": 0.9864864864864865,
+        "possible_all_attempt_exact_upper_bound": 0.9949324324324325
+      }
+    },
+    {
+      "name": "law_only_projection_comparison",
+      "passed": true,
+      "details": {
+        "expected": 592,
+        "pairs": 587,
+        "exact": 498,
+        "alpha_independent": 0.7164184166344116,
+        "all_attempt_exact_lower_bound": 0.8412162162162162,
+        "possible_all_attempt_exact_upper_bound": 0.8496621621621622
+      }
+    },
+    {
+      "name": "law_only_counts_match_UHT_projection",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "robustness_no_evidence",
+      "passed": true,
+      "details": {
+        "expected": 48,
+        "pairs": 46,
+        "exact": 43,
+        "alpha_independent": 0.8858576356224522,
+        "all_attempt_exact_lower_bound": 0.8958333333333334,
+        "possible_all_attempt_exact_upper_bound": 0.9375
+      }
+    },
+    {
+      "name": "robustness_reverse_evidence",
+      "passed": true,
+      "details": {
+        "expected": 48,
+        "pairs": 47,
+        "exact": 44,
+        "alpha_independent": 0.8770022042615724,
+        "all_attempt_exact_lower_bound": 0.9166666666666666,
+        "possible_all_attempt_exact_upper_bound": 0.9375
+      }
+    },
+    {
+      "name": "robustness_repeat",
+      "passed": true,
+      "details": {
+        "expected": 48,
+        "pairs": 47,
+        "exact": 44,
+        "alpha_independent": 0.8766396462785556,
+        "all_attempt_exact_lower_bound": 0.9166666666666666,
+        "possible_all_attempt_exact_upper_bound": 0.9375
+      }
+    },
+    {
+      "name": "robustness_neutral_persona",
+      "passed": true,
+      "details": {
+        "expected": 48,
+        "pairs": 47,
+        "exact": 46,
+        "alpha_independent": 0.9588798820928519,
+        "all_attempt_exact_lower_bound": 0.9583333333333334,
+        "possible_all_attempt_exact_upper_bound": 0.9791666666666666
+      }
+    },
+    {
+      "name": "evidence_grades_J1",
+      "passed": true,
+      "details": {
+        "expected": 17,
+        "pairs": 17,
+        "exact": 11,
+        "alpha_independent": 0.175,
+        "all_attempt_exact_lower_bound": 0.6470588235294118,
+        "possible_all_attempt_exact_upper_bound": 0.6470588235294118
+      }
+    },
+    {
+      "name": "evidence_grades_J2",
+      "passed": true,
+      "details": {
+        "expected": 17,
+        "pairs": 17,
+        "exact": 16,
+        "alpha_independent": 0.8842105263157894,
+        "all_attempt_exact_lower_bound": 0.9411764705882353,
+        "possible_all_attempt_exact_upper_bound": 0.9411764705882353
+      }
+    },
+    {
+      "name": "evidence_grades_J3",
+      "passed": true,
+      "details": {
+        "expected": 17,
+        "pairs": 17,
+        "exact": 11,
+        "alpha_independent": 0.175,
+        "all_attempt_exact_lower_bound": 0.6470588235294118,
+        "possible_all_attempt_exact_upper_bound": 0.6470588235294118
+      }
+    },
+    {
+      "name": "robustness_final_reparse_has_17_conditions",
+      "passed": true,
+      "details": null
+    }
+  ],
+  "findings": [
+    {
+      "severity": "interpretation",
+      "issue": "N=292 includes 259 settled N assignments plus 33 unresolved no-consensus cards. Category transitions and agreement on N must not be described as 292 substantive unanimous classifications.",
+      "recommendation": "Show settled N and unresolved counts side by side, and preferably report settled-only historical transitions."
+    },
+    {
+      "severity": "interpretation",
+      "issue": "Agreement and bootstrap intervals are computed on available pairs/complete cards, conditional on successful output, while attempted/missing counts are reported separately.",
+      "recommendation": "Keep expected, paired and missing counts alongside every rate; use all-attempt bounds from this audit if summarising robustness in a single number. Do not present pairwise agreement rates as fixed-denominator success rates."
+    },
+    {
+      "severity": "interpretation",
+      "issue": "The effective R1/R2 summaries use the reconstructed canonical R1 and carry it into later effective rounds, whereas actual historical R2 feedback was generated before that client-validator correction. They are not a literal trajectory of the original execution.",
+      "recommendation": "Label per-round effective summaries as canonical reconstructed views, retain historical R2 input lineage, and avoid claiming that alpha increases isolate the effect of deliberation."
+    },
+    {
+      "severity": "interpretation",
+      "issue": "Evidence-grade comparisons use separate stochastic calls without a same-context repeat baseline on those 17 cards. Matched context controls batching but does not identify how much change is caused by grade perturbation rather than sampling variation.",
+      "recommendation": "Report descriptive sensitivity only, not a causal effect of regrading or significance of direction; existing 48-card repeat illustrates variability on a different sample."
+    }
+  ],
+  "basis_grade_disagreements": [
+    {
+      "id": "G_INT_ALLOC_001",
+      "route": "Hr",
+      "provision": "Art. 10(2)(f)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_INT_ALLOC_003",
+      "route": "Hr",
+      "provision": "Art. 10(2)(f)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_INT_ALLOC_003",
+      "route": "Hr",
+      "provision": "Art. 10(3)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_INT_ALLOC_005",
+      "route": "Hr",
+      "provision": "Art. 10(2)(f)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_INT_ALLOC_005",
+      "route": "Hr",
+      "provision": "Art. 10(3)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_INT_ALLOC_006",
+      "route": "Hr",
+      "provision": "Art. 16(l)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_INT_ALLOC_012",
+      "route": "Hr",
+      "provision": "Art. 10(2)(f)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_INT_PRIV_002",
+      "route": "Hr",
+      "provision": "Art. 26(7)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_INT_PRIV_021",
+      "route": "Hr",
+      "provision": "Art. 10(2)(b)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_INT_PRIV_031",
+      "route": "Hr",
+      "provision": "Art. 26(7)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_INT_PRIV_031",
+      "route": "Hr",
+      "provision": "Art. 86(1)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Mixed"
+    },
+    {
+      "id": "G_INT_REPR_003",
+      "route": "Hr",
+      "provision": "Art. 10(2)(f)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_INT_REPR_007",
+      "route": "Hr",
+      "provision": "Art. 10(2)(f)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_INT_REPR_014",
+      "route": "Hr",
+      "provision": "Art. 10(2)(f)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Project"
+    },
+    {
+      "id": "G_INT_REPR_015",
+      "route": "Hr",
+      "provision": "Art. 10(2)(f)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_INT_REPR_017",
+      "route": "Hr",
+      "provision": "Art. 10(2)(f)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_INT_REPR_021",
+      "route": "Hr",
+      "provision": "Art. 10(2)(f)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_INT_REPR_022",
+      "route": "Hr",
+      "provision": "Art. 10(2)(f)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_INT_REPR_023",
+      "route": "Hr",
+      "provision": "Art. 10(2)(f)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_INT_REPR_023",
+      "route": "Hr",
+      "provision": "Art. 10(3)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_INT_REPR_028",
+      "route": "Hr",
+      "provision": "Art. 10(2)(f)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_INT_REPR_029",
+      "route": "Hr",
+      "provision": "Art. 10(2)(f)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Project"
+    },
+    {
+      "id": "G_INT_REPR_033",
+      "route": "Hr",
+      "provision": "Art. 10(2)(f)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_INT_SEX_010",
+      "route": "Hr",
+      "provision": "Art. 10(2)(f)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Mixed"
+    },
+    {
+      "id": "G_INT_VALUE_012",
+      "route": "Hr",
+      "provision": "Art. 10(2)(f)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SOC_GOV_006",
+      "route": "Hr",
+      "provision": "Art. 17(1)(m)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SOC_GOV_024",
+      "route": "Hr",
+      "provision": "Art. 14(4)(a)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SOC_GOV_024",
+      "route": "Hr",
+      "provision": "Art. 26(2)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SOC_POWER_028",
+      "route": "Hr",
+      "provision": "Art. 26(7)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SYS_CONTEST_002",
+      "route": "Hr",
+      "provision": "Art. 14(4)(b)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SYS_CONTEST_002",
+      "route": "Hr",
+      "provision": "Art. 26(2)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SYS_CONTEST_003",
+      "route": "Hr",
+      "provision": "Art. 86(1)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SYS_CONTEST_004",
+      "route": "Hr",
+      "provision": "Art. 26(11)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SYS_CONTEST_004",
+      "route": "Hr",
+      "provision": "Art. 86(1)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SYS_CONTEXT_003",
+      "route": "Hr",
+      "provision": "Art. 10(4)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SYS_EVAL_008",
+      "route": "Hr",
+      "provision": "Art. 9(8)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SYS_EVAL_016",
+      "route": "Hr",
+      "provision": "Art. 9(6)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Project"
+    },
+    {
+      "id": "G_SYS_EVAL_017",
+      "route": "Hr",
+      "provision": "Art. 10(2)(b)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SYS_EVAL_021",
+      "route": "Hr",
+      "provision": "Art. 72(2)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SYS_EVAL_021",
+      "route": "Hr",
+      "provision": "Art. 9(8)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Mixed"
+    },
+    {
+      "id": "G_SYS_EVAL_037",
+      "route": "Hr",
+      "provision": "Art. 27(1)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SYS_EVAL_038",
+      "route": "Hr",
+      "provision": "Art. 9(8)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SYS_EVAL_040",
+      "route": "Hr",
+      "provision": "Art. 9(8)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SYS_EVAL_042",
+      "route": "Hr",
+      "provision": "Art. 9(8)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Project"
+    },
+    {
+      "id": "G_SYS_EVAL_043",
+      "route": "Hr",
+      "provision": "Art. 10(4)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SYS_EVAL_043",
+      "route": "Hr",
+      "provision": "Art. 9(8)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SYS_EVAL_044",
+      "route": "Hr",
+      "provision": "Art. 9(8)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SYS_PERF_009",
+      "route": "Hr",
+      "provision": "Art. 15(5)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Project"
+    },
+    {
+      "id": "G_SYS_PERF_010",
+      "route": "Hr",
+      "provision": "Art. 15(5)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Project"
+    },
+    {
+      "id": "G_SYS_PERF_012",
+      "route": "Hr",
+      "provision": "Art. 10(2)(c)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SYS_PERF_014",
+      "route": "Hr",
+      "provision": "Art. 14(3)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SYS_PERF_016",
+      "route": "Hr",
+      "provision": "Art. 10(4)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SYS_SECADV_001",
+      "route": "Hr",
+      "provision": "Art. 15(5)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SYS_SECADV_006",
+      "route": "Hr",
+      "provision": "Art. 15(5)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SYS_SECADV_011",
+      "route": "Hr",
+      "provision": "Art. 15(5)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SYS_SECADV_014",
+      "route": "Hr",
+      "provision": "Art. 15(5)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SYS_SECADV_025",
+      "route": "Hr",
+      "provision": "Art. 15(5)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SYS_SECADV_038",
+      "route": "Hr",
+      "provision": "Art. 15(5)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SYS_SECADV_055",
+      "route": "Hr",
+      "provision": "Art. 15(5)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Project"
+    },
+    {
+      "id": "G_SYS_SECADV_057",
+      "route": "Hr",
+      "provision": "Art. 15(5)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Project"
+    },
+    {
+      "id": "G_SYS_SECADV_059",
+      "route": "Hr",
+      "provision": "Art. 15(5)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SYS_SECADV_061",
+      "route": "Hr",
+      "provision": "Art. 15(5)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Project"
+    },
+    {
+      "id": "G_SYS_TRANS_001",
+      "route": "Hr",
+      "provision": "Art. 10(2)(f)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Mixed"
+    },
+    {
+      "id": "G_SYS_TRANS_003",
+      "route": "Hr",
+      "provision": "Art. 11(1)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SYS_TRANS_018",
+      "route": "Hr",
+      "provision": "Art. 13(3)(b)(iv)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Mixed"
+    },
+    {
+      "id": "G_SYS_TRANS_018",
+      "route": "Hr",
+      "provision": "Art. 14(4)(c)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SYS_TRANS_023",
+      "route": "Hr",
+      "provision": "Art. 13(3)(b)(iv)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "G_SYS_TRANS_023",
+      "route": "Hr",
+      "provision": "Art. 14(4)(c)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "A_SYS_AUTH_009",
+      "route": "Hr",
+      "provision": "Art. 14(4)(d)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "A_SYS_AUTH_009",
+      "route": "Hr",
+      "provision": "Art. 14(4)(e)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Mixed"
+    },
+    {
+      "id": "A_SYS_AUTH_012",
+      "route": "Hr",
+      "provision": "Art. 14(4)(d)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Mixed"
+    },
+    {
+      "id": "A_SYS_AUTH_012",
+      "route": "Hr",
+      "provision": "Art. 9(8)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Project"
+    },
+    {
+      "id": "P_INT_TAMPER_001",
+      "route": "Hr",
+      "provision": "Art. 15(5)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Mixed"
+    },
+    {
+      "id": "P_SYS_REALWORLD_001",
+      "route": "Hr",
+      "provision": "Art. 10(4)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Law"
+    },
+    {
+      "id": "P_SYS_SAFESTATE_003",
+      "route": "Hr",
+      "provision": "Art. 14(4)(a)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Mixed"
+    },
+    {
+      "id": "P_SYS_SAFESTATE_003",
+      "route": "Hr",
+      "provision": "Art. 14(4)(e)",
+      "grades": [
+        "Law",
+        "Project"
+      ],
+      "published_grade": "Mixed"
+    }
+  ],
+  "grade_metadata_issues": [],
+  "files_hashed": {
+    "analysis/primary_summary.json": "9e7dece4ffd2bb52f8d886da6cb464efd2450b30a8fea0109d16c5c2d0c9d4bf",
+    "analysis/sensitivity_and_robustness.json": "4c5bf6d546aebdd6c1ea87bb7434ea38c8016dd07ebf7e3991f2e0143ae6bf95",
+    "analysis/final_mapping_v0_7_592.json": "75e689b886519c69b31d9975b21559ad4cab2f2f4ff42ce2cfdb852f3099e9cc",
+    "results/final_consensus.json": "cb4b9cb48f4906444dd328c97d56641d992f87710ffb887edfd253b019f6800d"
+  },
+  "analysis_code_sha256": "b267cdc9f77993f8c1be8e88312c03383540a0569972518ee2a855d4924a62a8",
+  "summary": {
+    "checks": 44,
+    "passed": 44,
+    "failed": 0,
+    "findings": 4
+  }
+}

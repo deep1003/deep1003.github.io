@@ -1,0 +1,107 @@
+{
+  "all_available_including_unresolved": {
+    "expected_cards": 592,
+    "paired_cards": 587,
+    "missing_pairs": 5,
+    "exact": 458,
+    "exact_rate": 0.7802385008517888,
+    "mean_jaccard": 0.787052810902896,
+    "alpha_masi": 0.599945107602597,
+    "exact_card_resampling_interval": {
+      "lower": 0.747870528109029,
+      "upper": 0.8126064735945485,
+      "resamples": 1000,
+      "defined_resamples": 1000,
+      "unit": "card",
+      "interpretation": "Descriptive card-resampling stability interval, not independent-model or legal-truth uncertainty."
+    },
+    "per_label": {
+      "U": {
+        "both": 2,
+        "only_first": 0,
+        "only_second": 3,
+        "neither": 582
+      },
+      "H": {
+        "both": 259,
+        "only_first": 23,
+        "only_second": 90,
+        "neither": 215
+      },
+      "T": {
+        "both": 17,
+        "only_first": 1,
+        "only_second": 15,
+        "neither": 554
+      },
+      "M": {
+        "both": 2,
+        "only_first": 1,
+        "only_second": 0,
+        "neither": 584
+      },
+      "N": {
+        "both": 195,
+        "only_first": 97,
+        "only_second": 23,
+        "neither": 272
+      }
+    },
+    "interpretation": "Agreement between research judgements, not accuracy against legal ground truth."
+  },
+  "settled_only": {
+    "expected_cards": 554,
+    "paired_cards": 554,
+    "missing_pairs": 0,
+    "exact": 446,
+    "exact_rate": 0.8050541516245487,
+    "mean_jaccard": 0.8122743682310469,
+    "alpha_masi": 0.6453141434160612,
+    "exact_card_resampling_interval": {
+      "lower": 0.7689530685920578,
+      "upper": 0.8375902527075813,
+      "resamples": 1000,
+      "defined_resamples": 1000,
+      "unit": "card",
+      "interpretation": "Descriptive card-resampling stability interval, not independent-model or legal-truth uncertainty."
+    },
+    "per_label": {
+      "U": {
+        "both": 2,
+        "only_first": 0,
+        "only_second": 2,
+        "neither": 550
+      },
+      "H": {
+        "both": 259,
+        "only_first": 23,
+        "only_second": 70,
+        "neither": 202
+      },
+      "T": {
+        "both": 17,
+        "only_first": 1,
+        "only_second": 14,
+        "neither": 522
+      },
+      "M": {
+        "both": 2,
+        "only_first": 1,
+        "only_second": 0,
+        "neither": 551
+      },
+      "N": {
+        "both": 183,
+        "only_first": 76,
+        "only_second": 23,
+        "neither": 272
+      }
+    },
+    "interpretation": "Agreement between research judgements, not accuracy against legal ground truth."
+  },
+  "blind_attempted": 592,
+  "blind_returned": 592,
+  "blind_blocked": 0,
+  "reviewer": "Independent OpenAI GPT-6 agent execution; exact API snapshot and sampling controls unavailable.",
+  "blinding": "No primary or historical labels supplied; all full card bodies and selected reference passages supplied. Initial frozen 48 retained without revoting."
+}

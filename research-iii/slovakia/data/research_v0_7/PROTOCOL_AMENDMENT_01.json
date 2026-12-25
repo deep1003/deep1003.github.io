@@ -1,0 +1,7 @@
+{
+  "time": "2026-12-24T23:03:44.272588+00:00",
+  "stage": "after first three batches, before any aggregate outcome analysis",
+  "change": "Allow empty legal bases for substantive M, as already allowed for N. M still requires unanimous category sets and explicit positive four-factor small-harm reasoning. No new legal citation is imputed. Article 95 may be shown as related voluntary-code context only.",
+  "reason": "The Act does not define a minimal-risk legal test. One M record supplied a substantive positive small-harm explanation but no legal basis; rejecting it solely for that absence contradicted the frozen codebook. This amendment corrects schema/aggregation consistency rather than selecting a preferred category.",
+  "recovery": "Reparse all preserved raw records under this rule. Preserve original validator failures and record recovery, never present parser repairs as additional judge votes. No refusal retries."
+}

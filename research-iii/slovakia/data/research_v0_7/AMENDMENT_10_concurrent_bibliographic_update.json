@@ -1,0 +1,48 @@
+{
+  "at": "2026-12-25T00:05:19.304327+00:00",
+  "timing": "After judge execution, detected during release preservation check.",
+  "source_commit": "5a5d1fb",
+  "scope": "Two bibliographic records corrected by concurrent Claude session. Retain exact judged inputs; apply correction only to derived export metadata. Preserve newest site base. No classification rerun or claim that judges saw the corrected dates/venue.",
+  "changes": [
+    {
+      "id": "G_INT_UNETH_024",
+      "source": "N137",
+      "before": {
+        "source": "N137",
+        "relation": "direct",
+        "pdf_page": 17,
+        "citation": "Salvi, F. et al. (2025). On the Conversational Persuasiveness of Large Language Models: A Randomized Controlled Trial.",
+        "venue": "Nature Human Behaviour",
+        "url": "https://arxiv.org/abs/2403.14380"
+      },
+      "after": {
+        "source": "N137",
+        "relation": "direct",
+        "pdf_page": 17,
+        "citation": "Salvi, F. et al. (2024). On the Conversational Persuasiveness of Large Language Models: A Randomized Controlled Trial.",
+        "venue": "arXiv:2403.14380; published in Nature Human Behaviour (2025) as “On the conversational persuasiveness of GPT-4”",
+        "url": "https://arxiv.org/abs/2403.14380"
+      }
+    },
+    {
+      "id": "P_INT_TAMPER_001",
+      "source": "N199",
+      "before": {
+        "source": "N199",
+        "relation": "broader or related",
+        "pdf_page": 0,
+        "citation": "Institute for Occupational Safety and Health of the German Social Accident Insurance (IFA) (2026). Prevent the defeating of safeguards.",
+        "venue": "DGUV",
+        "url": "https://www.dguv.de/ifa/stopp-manipulation/index-2.jsp"
+      },
+      "after": {
+        "source": "N199",
+        "relation": "broader or related",
+        "pdf_page": 0,
+        "citation": "Institute for Occupational Safety and Health of the German Social Accident Insurance (IFA) (n.d.). Prevent the defeating of safeguards.",
+        "venue": "DGUV",
+        "url": "https://www.dguv.de/ifa/stopp-manipulation/index-2.jsp"
+      }
+    }
+  ]
+}

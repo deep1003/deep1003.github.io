@@ -1,0 +1,754 @@
+{
+  "modal_two_of_three": {
+    "expected_cards": 592,
+    "paired_cards": 587,
+    "missing_pairs": 5,
+    "exact": 568,
+    "exact_rate": 0.9676320272572402,
+    "mean_jaccard": 0.9676320272572402,
+    "alpha_masi": 0.9393063819937092,
+    "exact_card_resampling_interval": {
+      "lower": 0.9522998296422487,
+      "upper": 0.9812606473594548,
+      "resamples": 1000,
+      "defined_resamples": 1000,
+      "unit": "card",
+      "interpretation": "Descriptive card-resampling stability interval, not independent-model or legal-truth uncertainty."
+    },
+    "per_label": {
+      "U": {
+        "both": 2,
+        "only_first": 0,
+        "only_second": 1,
+        "neither": 584
+      },
+      "H": {
+        "both": 282,
+        "only_first": 0,
+        "only_second": 19,
+        "neither": 286
+      },
+      "T": {
+        "both": 18,
+        "only_first": 0,
+        "only_second": 0,
+        "neither": 569
+      },
+      "M": {
+        "both": 3,
+        "only_first": 0,
+        "only_second": 0,
+        "neither": 584
+      },
+      "N": {
+        "both": 273,
+        "only_first": 19,
+        "only_second": 0,
+        "neither": 295
+      }
+    },
+    "interpretation": "Agreement between research judgements, not accuracy against legal ground truth."
+  },
+  "leave_one_out": {
+    "J1": {
+      "expected_cards": 592,
+      "paired_cards": 587,
+      "missing_pairs": 5,
+      "exact": 582,
+      "exact_rate": 0.9914821124361158,
+      "mean_jaccard": 0.9914821124361158,
+      "alpha_masi": 0.9840058976831959,
+      "exact_card_resampling_interval": {
+        "lower": 0.9829642248722317,
+        "upper": 0.9982964224872232,
+        "resamples": 1000,
+        "defined_resamples": 1000,
+        "unit": "card",
+        "interpretation": "Descriptive card-resampling stability interval, not independent-model or legal-truth uncertainty."
+      },
+      "per_label": {
+        "U": {
+          "both": 2,
+          "only_first": 0,
+          "only_second": 0,
+          "neither": 585
+        },
+        "H": {
+          "both": 282,
+          "only_first": 0,
+          "only_second": 5,
+          "neither": 300
+        },
+        "T": {
+          "both": 18,
+          "only_first": 0,
+          "only_second": 0,
+          "neither": 569
+        },
+        "M": {
+          "both": 3,
+          "only_first": 0,
+          "only_second": 0,
+          "neither": 584
+        },
+        "N": {
+          "both": 287,
+          "only_first": 5,
+          "only_second": 0,
+          "neither": 295
+        }
+      },
+      "interpretation": "Agreement between research judgements, not accuracy against legal ground truth."
+    },
+    "J2": {
+      "expected_cards": 592,
+      "paired_cards": 587,
+      "missing_pairs": 5,
+      "exact": 576,
+      "exact_rate": 0.9812606473594548,
+      "mean_jaccard": 0.9812606473594548,
+      "alpha_masi": 0.9648229515496567,
+      "exact_card_resampling_interval": {
+        "lower": 0.969335604770017,
+        "upper": 0.9914821124361158,
+        "resamples": 1000,
+        "defined_resamples": 1000,
+        "unit": "card",
+        "interpretation": "Descriptive card-resampling stability interval, not independent-model or legal-truth uncertainty."
+      },
+      "per_label": {
+        "U": {
+          "both": 2,
+          "only_first": 0,
+          "only_second": 0,
+          "neither": 585
+        },
+        "H": {
+          "both": 282,
+          "only_first": 0,
+          "only_second": 11,
+          "neither": 294
+        },
+        "T": {
+          "both": 18,
+          "only_first": 0,
+          "only_second": 0,
+          "neither": 569
+        },
+        "M": {
+          "both": 3,
+          "only_first": 0,
+          "only_second": 0,
+          "neither": 584
+        },
+        "N": {
+          "both": 281,
+          "only_first": 11,
+          "only_second": 0,
+          "neither": 295
+        }
+      },
+      "interpretation": "Agreement between research judgements, not accuracy against legal ground truth."
+    },
+    "J3": {
+      "expected_cards": 592,
+      "paired_cards": 587,
+      "missing_pairs": 5,
+      "exact": 584,
+      "exact_rate": 0.9948892674616695,
+      "mean_jaccard": 0.9948892674616695,
+      "alpha_masi": 0.9904117837787763,
+      "exact_card_resampling_interval": {
+        "lower": 0.9880749574105622,
+        "upper": 1.0,
+        "resamples": 1000,
+        "defined_resamples": 1000,
+        "unit": "card",
+        "interpretation": "Descriptive card-resampling stability interval, not independent-model or legal-truth uncertainty."
+      },
+      "per_label": {
+        "U": {
+          "both": 2,
+          "only_first": 0,
+          "only_second": 1,
+          "neither": 584
+        },
+        "H": {
+          "both": 282,
+          "only_first": 0,
+          "only_second": 3,
+          "neither": 302
+        },
+        "T": {
+          "both": 18,
+          "only_first": 0,
+          "only_second": 0,
+          "neither": 569
+        },
+        "M": {
+          "both": 3,
+          "only_first": 0,
+          "only_second": 0,
+          "neither": 584
+        },
+        "N": {
+          "both": 289,
+          "only_first": 3,
+          "only_second": 0,
+          "neither": 295
+        }
+      },
+      "interpretation": "Agreement between research judgements, not accuracy against legal ground truth."
+    }
+  },
+  "law_only": {
+    "expected_cards": 592,
+    "paired_cards": 587,
+    "missing_pairs": 5,
+    "exact": 498,
+    "exact_rate": 0.848381601362862,
+    "mean_jaccard": 0.8551959114139693,
+    "alpha_masi": 0.7164184166344116,
+    "exact_card_resampling_interval": {
+      "lower": 0.817717206132879,
+      "upper": 0.8756388415672913,
+      "resamples": 1000,
+      "defined_resamples": 1000,
+      "unit": "card",
+      "interpretation": "Descriptive card-resampling stability interval, not independent-model or legal-truth uncertainty."
+    },
+    "per_label": {
+      "U": {
+        "both": 2,
+        "only_first": 0,
+        "only_second": 0,
+        "neither": 585
+      },
+      "H": {
+        "both": 196,
+        "only_first": 86,
+        "only_second": 0,
+        "neither": 305
+      },
+      "T": {
+        "both": 18,
+        "only_first": 0,
+        "only_second": 0,
+        "neither": 569
+      },
+      "M": {
+        "both": 0,
+        "only_first": 3,
+        "only_second": 0,
+        "neither": 584
+      },
+      "N": {
+        "both": 292,
+        "only_first": 0,
+        "only_second": 81,
+        "neither": 214
+      }
+    },
+    "interpretation": "Agreement between research judgements, not accuracy against legal ground truth."
+  },
+  "law_only_counts": {
+    "U": 2,
+    "H": 196,
+    "T": 18,
+    "M": 0,
+    "N": 373
+  },
+  "interpretation": "Counterfactual aggregation choices, not alternative proven truths. Law-only removes Project placements and M because the Act supplies no statutory small-harm test. Leave-one-out measures set stability and is not a new legal consensus.",
+  "perturbations_48": {
+    "no_evidence": {
+      "comparison": {
+        "expected_cards": 48,
+        "paired_cards": 46,
+        "missing_pairs": 2,
+        "exact": 43,
+        "exact_rate": 0.9347826086956522,
+        "mean_jaccard": 0.9456521739130435,
+        "alpha_masi": 0.8858576356224521,
+        "exact_card_resampling_interval": {
+          "lower": 0.8478260869565217,
+          "upper": 1.0,
+          "resamples": 1000,
+          "defined_resamples": 1000,
+          "unit": "card",
+          "interpretation": "Descriptive card-resampling stability interval, not independent-model or legal-truth uncertainty."
+        },
+        "per_label": {
+          "U": {
+            "both": 1,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 45
+          },
+          "H": {
+            "both": 29,
+            "only_first": 2,
+            "only_second": 0,
+            "neither": 15
+          },
+          "T": {
+            "both": 1,
+            "only_first": 1,
+            "only_second": 0,
+            "neither": 44
+          },
+          "M": {
+            "both": 1,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 45
+          },
+          "N": {
+            "both": 12,
+            "only_first": 0,
+            "only_second": 2,
+            "neither": 32
+          }
+        },
+        "interpretation": "Agreement between research judgements, not accuracy against legal ground truth."
+      },
+      "returned": 47,
+      "errors": [
+        {
+          "id": "G_SOC_CULT_023",
+          "error": "missing_record"
+        }
+      ],
+      "matched_context": true
+    },
+    "reverse_evidence": {
+      "comparison": {
+        "expected_cards": 48,
+        "paired_cards": 47,
+        "missing_pairs": 1,
+        "exact": 44,
+        "exact_rate": 0.9361702127659575,
+        "mean_jaccard": 0.9361702127659575,
+        "alpha_masi": 0.8770022042615724,
+        "exact_card_resampling_interval": {
+          "lower": 0.851063829787234,
+          "upper": 1.0,
+          "resamples": 1000,
+          "defined_resamples": 1000,
+          "unit": "card",
+          "interpretation": "Descriptive card-resampling stability interval, not independent-model or legal-truth uncertainty."
+        },
+        "per_label": {
+          "U": {
+            "both": 1,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 46
+          },
+          "H": {
+            "both": 29,
+            "only_first": 2,
+            "only_second": 0,
+            "neither": 16
+          },
+          "T": {
+            "both": 1,
+            "only_first": 1,
+            "only_second": 0,
+            "neither": 45
+          },
+          "M": {
+            "both": 1,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 46
+          },
+          "N": {
+            "both": 13,
+            "only_first": 0,
+            "only_second": 3,
+            "neither": 31
+          }
+        },
+        "interpretation": "Agreement between research judgements, not accuracy against legal ground truth."
+      },
+      "returned": 48,
+      "errors": [],
+      "matched_context": true
+    },
+    "repeat": {
+      "comparison": {
+        "expected_cards": 48,
+        "paired_cards": 47,
+        "missing_pairs": 1,
+        "exact": 44,
+        "exact_rate": 0.9361702127659575,
+        "mean_jaccard": 0.9361702127659575,
+        "alpha_masi": 0.8766396462785556,
+        "exact_card_resampling_interval": {
+          "lower": 0.851063829787234,
+          "upper": 1.0,
+          "resamples": 1000,
+          "defined_resamples": 1000,
+          "unit": "card",
+          "interpretation": "Descriptive card-resampling stability interval, not independent-model or legal-truth uncertainty."
+        },
+        "per_label": {
+          "U": {
+            "both": 1,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 46
+          },
+          "H": {
+            "both": 29,
+            "only_first": 2,
+            "only_second": 1,
+            "neither": 15
+          },
+          "T": {
+            "both": 2,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 45
+          },
+          "M": {
+            "both": 1,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 46
+          },
+          "N": {
+            "both": 12,
+            "only_first": 1,
+            "only_second": 2,
+            "neither": 32
+          }
+        },
+        "interpretation": "Agreement between research judgements, not accuracy against legal ground truth."
+      },
+      "returned": 48,
+      "errors": [],
+      "matched_context": true
+    },
+    "neutral_persona": {
+      "comparison": {
+        "expected_cards": 48,
+        "paired_cards": 47,
+        "missing_pairs": 1,
+        "exact": 46,
+        "exact_rate": 0.9787234042553191,
+        "mean_jaccard": 0.9787234042553191,
+        "alpha_masi": 0.9588798820928519,
+        "exact_card_resampling_interval": {
+          "lower": 0.9361702127659575,
+          "upper": 1.0,
+          "resamples": 1000,
+          "defined_resamples": 1000,
+          "unit": "card",
+          "interpretation": "Descriptive card-resampling stability interval, not independent-model or legal-truth uncertainty."
+        },
+        "per_label": {
+          "U": {
+            "both": 1,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 46
+          },
+          "H": {
+            "both": 30,
+            "only_first": 1,
+            "only_second": 0,
+            "neither": 16
+          },
+          "T": {
+            "both": 2,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 45
+          },
+          "M": {
+            "both": 1,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 46
+          },
+          "N": {
+            "both": 13,
+            "only_first": 0,
+            "only_second": 1,
+            "neither": 33
+          }
+        },
+        "interpretation": "Agreement between research judgements, not accuracy against legal ground truth."
+      },
+      "returned": 48,
+      "errors": [],
+      "matched_context": true
+    }
+  },
+  "primary_to_aligned": {
+    "expected_cards": 48,
+    "paired_cards": 47,
+    "missing_pairs": 1,
+    "exact": 42,
+    "exact_rate": 0.8936170212765957,
+    "mean_jaccard": 0.8936170212765957,
+    "alpha_masi": 0.7950036737692873,
+    "exact_card_resampling_interval": {
+      "lower": 0.8085106382978723,
+      "upper": 0.9579787234042548,
+      "resamples": 1000,
+      "defined_resamples": 1000,
+      "unit": "card",
+      "interpretation": "Descriptive card-resampling stability interval, not independent-model or legal-truth uncertainty."
+    },
+    "per_label": {
+      "U": {
+        "both": 1,
+        "only_first": 0,
+        "only_second": 0,
+        "neither": 46
+      },
+      "H": {
+        "both": 28,
+        "only_first": 1,
+        "only_second": 3,
+        "neither": 15
+      },
+      "T": {
+        "both": 1,
+        "only_first": 0,
+        "only_second": 1,
+        "neither": 45
+      },
+      "M": {
+        "both": 1,
+        "only_first": 0,
+        "only_second": 0,
+        "neither": 46
+      },
+      "N": {
+        "both": 12,
+        "only_first": 4,
+        "only_second": 1,
+        "neither": 30
+      }
+    },
+    "interpretation": "Agreement between research judgements, not accuracy against legal ground truth."
+  },
+  "primary_to_aligned_note": "Joint context/repetition change, not pure repeat.",
+  "verbatim_primary_batch_repeat": {
+    "expected_cards": 32,
+    "paired_cards": 32,
+    "missing_pairs": 0,
+    "exact": 30,
+    "exact_rate": 0.9375,
+    "mean_jaccard": 0.9375,
+    "alpha_masi": 0.8870630415297281,
+    "exact_card_resampling_interval": {
+      "lower": 0.84375,
+      "upper": 1.0,
+      "resamples": 1000,
+      "defined_resamples": 1000,
+      "unit": "card",
+      "interpretation": "Descriptive card-resampling stability interval, not independent-model or legal-truth uncertainty."
+    },
+    "per_label": {
+      "U": {
+        "both": 0,
+        "only_first": 0,
+        "only_second": 0,
+        "neither": 32
+      },
+      "H": {
+        "both": 17,
+        "only_first": 0,
+        "only_second": 1,
+        "neither": 14
+      },
+      "T": {
+        "both": 0,
+        "only_first": 0,
+        "only_second": 1,
+        "neither": 31
+      },
+      "M": {
+        "both": 1,
+        "only_first": 0,
+        "only_second": 1,
+        "neither": 30
+      },
+      "N": {
+        "both": 12,
+        "only_first": 2,
+        "only_second": 0,
+        "neither": 18
+      }
+    },
+    "interpretation": "Agreement between research judgements, not accuracy against legal ground truth."
+  },
+  "evidence_grade_sensitivity": {
+    "J1": {
+      "comparison": {
+        "expected_cards": 17,
+        "paired_cards": 17,
+        "missing_pairs": 0,
+        "exact": 11,
+        "exact_rate": 0.6470588235294118,
+        "mean_jaccard": 0.6470588235294118,
+        "alpha_masi": 0.17499999999999993,
+        "exact_card_resampling_interval": {
+          "lower": 0.4117647058823529,
+          "upper": 0.8823529411764706,
+          "resamples": 1000,
+          "defined_resamples": 1000,
+          "unit": "card",
+          "interpretation": "Descriptive card-resampling stability interval, not independent-model or legal-truth uncertainty."
+        },
+        "per_label": {
+          "U": {
+            "both": 0,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 17
+          },
+          "H": {
+            "both": 9,
+            "only_first": 6,
+            "only_second": 0,
+            "neither": 2
+          },
+          "T": {
+            "both": 0,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 17
+          },
+          "M": {
+            "both": 0,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 17
+          },
+          "N": {
+            "both": 2,
+            "only_first": 0,
+            "only_second": 6,
+            "neither": 9
+          }
+        },
+        "interpretation": "Agreement between research judgements, not accuracy against legal ground truth."
+      },
+      "errors": [],
+      "matched_context": true
+    },
+    "J2": {
+      "comparison": {
+        "expected_cards": 17,
+        "paired_cards": 17,
+        "missing_pairs": 0,
+        "exact": 16,
+        "exact_rate": 0.9411764705882353,
+        "mean_jaccard": 0.9411764705882353,
+        "alpha_masi": 0.8842105263157894,
+        "exact_card_resampling_interval": {
+          "lower": 0.8235294117647058,
+          "upper": 1.0,
+          "resamples": 1000,
+          "defined_resamples": 1000,
+          "unit": "card",
+          "interpretation": "Descriptive card-resampling stability interval, not independent-model or legal-truth uncertainty."
+        },
+        "per_label": {
+          "U": {
+            "both": 0,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 17
+          },
+          "H": {
+            "both": 9,
+            "only_first": 0,
+            "only_second": 1,
+            "neither": 7
+          },
+          "T": {
+            "both": 0,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 17
+          },
+          "M": {
+            "both": 0,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 17
+          },
+          "N": {
+            "both": 7,
+            "only_first": 1,
+            "only_second": 0,
+            "neither": 9
+          }
+        },
+        "interpretation": "Agreement between research judgements, not accuracy against legal ground truth."
+      },
+      "errors": [],
+      "matched_context": true
+    },
+    "J3": {
+      "comparison": {
+        "expected_cards": 17,
+        "paired_cards": 17,
+        "missing_pairs": 0,
+        "exact": 11,
+        "exact_rate": 0.6470588235294118,
+        "mean_jaccard": 0.6470588235294118,
+        "alpha_masi": 0.17499999999999993,
+        "exact_card_resampling_interval": {
+          "lower": 0.4117647058823529,
+          "upper": 0.8823529411764706,
+          "resamples": 1000,
+          "defined_resamples": 1000,
+          "unit": "card",
+          "interpretation": "Descriptive card-resampling stability interval, not independent-model or legal-truth uncertainty."
+        },
+        "per_label": {
+          "U": {
+            "both": 0,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 17
+          },
+          "H": {
+            "both": 9,
+            "only_first": 0,
+            "only_second": 6,
+            "neither": 2
+          },
+          "T": {
+            "both": 0,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 17
+          },
+          "M": {
+            "both": 0,
+            "only_first": 0,
+            "only_second": 0,
+            "neither": 17
+          },
+          "N": {
+            "both": 2,
+            "only_first": 6,
+            "only_second": 0,
+            "neither": 9
+          }
+        },
+        "interpretation": "Agreement between research judgements, not accuracy against legal ground truth."
+      },
+      "errors": [],
+      "matched_context": true
+    }
+  }
+}

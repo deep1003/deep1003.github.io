@@ -1,0 +1,100 @@
+{
+  "version": "0.7",
+  "created_at": "2026-12-25T00:05:44.949047+00:00",
+  "total_cards": 592,
+  "primary_model": "claude-opus-5-5",
+  "primary_roles": 3,
+  "primary_provider": "Anthropic via Claude Code authenticated Max account",
+  "primary_complete_cards": 587,
+  "new_counts": {
+    "U": 2,
+    "H": 282,
+    "T": 18,
+    "M": 3,
+    "N": 292
+  },
+  "settled": 554,
+  "unresolved": 33,
+  "n_reason_disputed": 0,
+  "unavailable": 5,
+  "changed_from_v061": 146,
+  "multi_category": 10,
+  "rounds": {
+    "1": {
+      "fresh_records": {
+        "J1": 591,
+        "J2": 592,
+        "J3": 592
+      },
+      "fresh_ok": 1774,
+      "fresh_blocked": 1,
+      "effective_complete_cards": 590,
+      "effective_valid": 1774,
+      "expected_effective_judgements": 1776,
+      "settled": 487,
+      "unavailable": 2,
+      "unresolved": 103,
+      "alpha_complete_masi": 0.7869843860799294,
+      "alpha_available_pairs_masi": 0.7874696450106387,
+      "alpha_card_resampling_interval": {
+        "lower": 0.7474226955808574,
+        "upper": 0.8230137355165366,
+        "resamples": 500,
+        "defined_resamples": 500,
+        "unit": "card",
+        "interpretation": "Descriptive card-resampling stability interval, not independent-model or legal-truth uncertainty."
+      }
+    },
+    "2": {
+      "fresh_records": {
+        "J1": 99,
+        "J2": 102,
+        "J3": 102
+      },
+      "fresh_ok": 303,
+      "fresh_blocked": 0,
+      "effective_complete_cards": 587,
+      "effective_valid": 1771,
+      "expected_effective_judgements": 1776,
+      "settled": 538,
+      "unavailable": 5,
+      "unresolved": 49,
+      "alpha_complete_masi": 0.8978932286445269,
+      "alpha_available_pairs_masi": 0.8984465633875582,
+      "alpha_card_resampling_interval": {
+        "lower": 0.8689873294973894,
+        "upper": 0.9241888389004921,
+        "resamples": 500,
+        "defined_resamples": 500,
+        "unit": "card",
+        "interpretation": "Descriptive card-resampling stability interval, not independent-model or legal-truth uncertainty."
+      }
+    },
+    "3": {
+      "fresh_records": {
+        "J1": 69,
+        "J2": 69,
+        "J3": 69
+      },
+      "fresh_ok": 207,
+      "fresh_blocked": 0,
+      "effective_complete_cards": 587,
+      "effective_valid": 1771,
+      "expected_effective_judgements": 1776,
+      "settled": 554,
+      "unavailable": 5,
+      "unresolved": 33,
+      "alpha_complete_masi": 0.9304481914029642,
+      "alpha_available_pairs_masi": 0.9308220396371447,
+      "alpha_card_resampling_interval": {
+        "lower": 0.9068340985302872,
+        "upper": 0.9512799631827602,
+        "resamples": 500,
+        "defined_resamples": 500,
+        "unit": "card",
+        "interpretation": "Descriptive card-resampling stability interval, not independent-model or legal-truth uncertainty."
+      }
+    }
+  },
+  "interpretation": "Adapted LLM Delphi research mapping. N is an unclassified status. High includes explicit Project placements and conditional requirements. No human legal-expert validation."
+}

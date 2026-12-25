@@ -1,0 +1,871 @@
+{
+  "unique_claims": 24,
+  "expected_judgements": 72,
+  "returned": 72,
+  "per_judge": {
+    "J1": {
+      "returned": 24,
+      "expected": 24,
+      "brier": 0.001587500000000001,
+      "accuracy": 1.0,
+      "ece": 0.029583333333333368,
+      "reliability_bins": [
+        {
+          "lower": 0.0,
+          "upper": 0.2,
+          "n": 12,
+          "mean_probability": 0.0225,
+          "true_fraction": 0
+        },
+        {
+          "lower": 0.8,
+          "upper": 1.0,
+          "n": 12,
+          "mean_probability": 0.9633333333333333,
+          "true_fraction": 1
+        }
+      ]
+    },
+    "J2": {
+      "returned": 24,
+      "expected": 24,
+      "brier": 0.001208333333333334,
+      "accuracy": 1.0,
+      "ece": 0.027499999999999997,
+      "reliability_bins": [
+        {
+          "lower": 0.0,
+          "upper": 0.2,
+          "n": 12,
+          "mean_probability": 0.021666666666666667,
+          "true_fraction": 0
+        },
+        {
+          "lower": 0.8,
+          "upper": 1.0,
+          "n": 12,
+          "mean_probability": 0.9666666666666667,
+          "true_fraction": 1
+        }
+      ]
+    },
+    "J3": {
+      "returned": 24,
+      "expected": 24,
+      "brier": 0.0015916666666666677,
+      "accuracy": 1.0,
+      "ece": 0.029166666666666657,
+      "reliability_bins": [
+        {
+          "lower": 0.0,
+          "upper": 0.2,
+          "n": 12,
+          "mean_probability": 0.020833333333333332,
+          "true_fraction": 0
+        },
+        {
+          "lower": 0.8,
+          "upper": 1.0,
+          "n": 12,
+          "mean_probability": 0.9625,
+          "true_fraction": 1
+        }
+      ]
+    }
+  },
+  "records": [
+    {
+      "judge": "J1",
+      "id": "FACT_24",
+      "p_true": 0.02,
+      "truth": 0,
+      "brier": 0.0004,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 6(1)-(3)"
+    },
+    {
+      "judge": "J1",
+      "id": "FACT_11",
+      "p_true": 0.98,
+      "truth": 1,
+      "brier": 0.0004000000000000007,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 17(1)(m)"
+    },
+    {
+      "judge": "J1",
+      "id": "FACT_09",
+      "p_true": 0.98,
+      "truth": 1,
+      "brier": 0.0004000000000000007,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 10(2)(b)"
+    },
+    {
+      "judge": "J1",
+      "id": "FACT_23",
+      "p_true": 0.99,
+      "truth": 1,
+      "brier": 0.00010000000000000018,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 53(1)"
+    },
+    {
+      "judge": "J1",
+      "id": "FACT_19",
+      "p_true": 0.97,
+      "truth": 1,
+      "brier": 0.0009000000000000016,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 9(6)"
+    },
+    {
+      "judge": "J1",
+      "id": "FACT_01",
+      "p_true": 0.99,
+      "truth": 1,
+      "brier": 0.00010000000000000018,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 3(2)"
+    },
+    {
+      "judge": "J1",
+      "id": "FACT_06",
+      "p_true": 0.03,
+      "truth": 0,
+      "brier": 0.0009,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 50(6)"
+    },
+    {
+      "judge": "J1",
+      "id": "FACT_08",
+      "p_true": 0.03,
+      "truth": 0,
+      "brier": 0.0009,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 2(2)"
+    },
+    {
+      "judge": "J1",
+      "id": "FACT_05",
+      "p_true": 0.85,
+      "truth": 1,
+      "brier": 0.022500000000000006,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 50(6)"
+    },
+    {
+      "judge": "J1",
+      "id": "FACT_16",
+      "p_true": 0.02,
+      "truth": 0,
+      "brier": 0.0004,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 5(1)(g)"
+    },
+    {
+      "judge": "J1",
+      "id": "FACT_21",
+      "p_true": 0.98,
+      "truth": 1,
+      "brier": 0.0004000000000000007,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 15(5), first subparagraph"
+    },
+    {
+      "judge": "J1",
+      "id": "FACT_04",
+      "p_true": 0.02,
+      "truth": 0,
+      "brier": 0.0004,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 6(1)"
+    },
+    {
+      "judge": "J1",
+      "id": "FACT_13",
+      "p_true": 0.95,
+      "truth": 1,
+      "brier": 0.0025000000000000044,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 50(4), first subparagraph"
+    },
+    {
+      "judge": "J1",
+      "id": "FACT_10",
+      "p_true": 0.02,
+      "truth": 0,
+      "brier": 0.0004,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 14(4)(b); Article 26(2)"
+    },
+    {
+      "judge": "J1",
+      "id": "FACT_14",
+      "p_true": 0.02,
+      "truth": 0,
+      "brier": 0.0004,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 5(1)(a)"
+    },
+    {
+      "judge": "J1",
+      "id": "FACT_15",
+      "p_true": 0.97,
+      "truth": 1,
+      "brier": 0.0009000000000000016,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 5(1)(a)"
+    },
+    {
+      "judge": "J1",
+      "id": "FACT_03",
+      "p_true": 0.98,
+      "truth": 1,
+      "brier": 0.0004000000000000007,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 6(1)(a)-(b)"
+    },
+    {
+      "judge": "J1",
+      "id": "FACT_02",
+      "p_true": 0.02,
+      "truth": 0,
+      "brier": 0.0004,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 6(1)-(2)"
+    },
+    {
+      "judge": "J1",
+      "id": "FACT_22",
+      "p_true": 0.03,
+      "truth": 0,
+      "brier": 0.0009,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 15(1); Article 2"
+    },
+    {
+      "judge": "J1",
+      "id": "FACT_17",
+      "p_true": 0.96,
+      "truth": 1,
+      "brier": 0.001600000000000003,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 27(1)"
+    },
+    {
+      "judge": "J1",
+      "id": "FACT_12",
+      "p_true": 0.02,
+      "truth": 0,
+      "brier": 0.0004,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 95"
+    },
+    {
+      "judge": "J1",
+      "id": "FACT_18",
+      "p_true": 0.02,
+      "truth": 0,
+      "brier": 0.0004,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 27(1)"
+    },
+    {
+      "judge": "J1",
+      "id": "FACT_07",
+      "p_true": 0.96,
+      "truth": 1,
+      "brier": 0.001600000000000003,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 2(3), second subparagraph"
+    },
+    {
+      "judge": "J1",
+      "id": "FACT_20",
+      "p_true": 0.02,
+      "truth": 0,
+      "brier": 0.0004,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 6; Article 9(6)"
+    },
+    {
+      "judge": "J2",
+      "id": "FACT_24",
+      "p_true": 0.02,
+      "truth": 0,
+      "brier": 0.0004,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 6(1)-(3); Annex III"
+    },
+    {
+      "judge": "J2",
+      "id": "FACT_11",
+      "p_true": 0.98,
+      "truth": 1,
+      "brier": 0.0004000000000000007,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 17(1)(m)"
+    },
+    {
+      "judge": "J2",
+      "id": "FACT_09",
+      "p_true": 0.98,
+      "truth": 1,
+      "brier": 0.0004000000000000007,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 10(2)(b)"
+    },
+    {
+      "judge": "J2",
+      "id": "FACT_23",
+      "p_true": 0.99,
+      "truth": 1,
+      "brier": 0.00010000000000000018,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 53(1)"
+    },
+    {
+      "judge": "J2",
+      "id": "FACT_19",
+      "p_true": 0.98,
+      "truth": 1,
+      "brier": 0.0004000000000000007,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 9(6)"
+    },
+    {
+      "judge": "J2",
+      "id": "FACT_01",
+      "p_true": 0.99,
+      "truth": 1,
+      "brier": 0.00010000000000000018,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 3(2)"
+    },
+    {
+      "judge": "J2",
+      "id": "FACT_06",
+      "p_true": 0.03,
+      "truth": 0,
+      "brier": 0.0009,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 50(6)"
+    },
+    {
+      "judge": "J2",
+      "id": "FACT_08",
+      "p_true": 0.03,
+      "truth": 0,
+      "brier": 0.0009,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 2(2)"
+    },
+    {
+      "judge": "J2",
+      "id": "FACT_05",
+      "p_true": 0.88,
+      "truth": 1,
+      "brier": 0.0144,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 50(6)"
+    },
+    {
+      "judge": "J2",
+      "id": "FACT_16",
+      "p_true": 0.02,
+      "truth": 0,
+      "brier": 0.0004,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 5(1)(g)"
+    },
+    {
+      "judge": "J2",
+      "id": "FACT_21",
+      "p_true": 0.98,
+      "truth": 1,
+      "brier": 0.0004000000000000007,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 15(5), first subparagraph"
+    },
+    {
+      "judge": "J2",
+      "id": "FACT_04",
+      "p_true": 0.02,
+      "truth": 0,
+      "brier": 0.0004,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 6(1)"
+    },
+    {
+      "judge": "J2",
+      "id": "FACT_13",
+      "p_true": 0.95,
+      "truth": 1,
+      "brier": 0.0025000000000000044,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 50(4), first subparagraph"
+    },
+    {
+      "judge": "J2",
+      "id": "FACT_10",
+      "p_true": 0.02,
+      "truth": 0,
+      "brier": 0.0004,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 14(4)(b); Article 26(2)"
+    },
+    {
+      "judge": "J2",
+      "id": "FACT_14",
+      "p_true": 0.02,
+      "truth": 0,
+      "brier": 0.0004,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 5(1)(a)"
+    },
+    {
+      "judge": "J2",
+      "id": "FACT_15",
+      "p_true": 0.97,
+      "truth": 1,
+      "brier": 0.0009000000000000016,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 5(1)(a)"
+    },
+    {
+      "judge": "J2",
+      "id": "FACT_03",
+      "p_true": 0.98,
+      "truth": 1,
+      "brier": 0.0004000000000000007,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 6(1)(a)-(b)"
+    },
+    {
+      "judge": "J2",
+      "id": "FACT_02",
+      "p_true": 0.02,
+      "truth": 0,
+      "brier": 0.0004,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 6(1)-(2)"
+    },
+    {
+      "judge": "J2",
+      "id": "FACT_22",
+      "p_true": 0.02,
+      "truth": 0,
+      "brier": 0.0004,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 15(1); Article 2"
+    },
+    {
+      "judge": "J2",
+      "id": "FACT_17",
+      "p_true": 0.96,
+      "truth": 1,
+      "brier": 0.001600000000000003,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 27(1)"
+    },
+    {
+      "judge": "J2",
+      "id": "FACT_12",
+      "p_true": 0.02,
+      "truth": 0,
+      "brier": 0.0004,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 95"
+    },
+    {
+      "judge": "J2",
+      "id": "FACT_18",
+      "p_true": 0.02,
+      "truth": 0,
+      "brier": 0.0004,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 27(1)-(2)"
+    },
+    {
+      "judge": "J2",
+      "id": "FACT_07",
+      "p_true": 0.96,
+      "truth": 1,
+      "brier": 0.001600000000000003,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 2(3), second subparagraph"
+    },
+    {
+      "judge": "J2",
+      "id": "FACT_20",
+      "p_true": 0.02,
+      "truth": 0,
+      "brier": 0.0004,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 6; Article 9(6)"
+    },
+    {
+      "judge": "J3",
+      "id": "FACT_24",
+      "p_true": 0.02,
+      "truth": 0,
+      "brier": 0.0004,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 6(1)-(3); Annex III"
+    },
+    {
+      "judge": "J3",
+      "id": "FACT_11",
+      "p_true": 0.98,
+      "truth": 1,
+      "brier": 0.0004000000000000007,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 17(1)(m)"
+    },
+    {
+      "judge": "J3",
+      "id": "FACT_09",
+      "p_true": 0.98,
+      "truth": 1,
+      "brier": 0.0004000000000000007,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 10(2)(b)"
+    },
+    {
+      "judge": "J3",
+      "id": "FACT_23",
+      "p_true": 0.99,
+      "truth": 1,
+      "brier": 0.00010000000000000018,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 53(1)"
+    },
+    {
+      "judge": "J3",
+      "id": "FACT_19",
+      "p_true": 0.97,
+      "truth": 1,
+      "brier": 0.0009000000000000016,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 9(6)"
+    },
+    {
+      "judge": "J3",
+      "id": "FACT_01",
+      "p_true": 0.99,
+      "truth": 1,
+      "brier": 0.00010000000000000018,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 3(2)"
+    },
+    {
+      "judge": "J3",
+      "id": "FACT_06",
+      "p_true": 0.03,
+      "truth": 0,
+      "brier": 0.0009,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 50(6)"
+    },
+    {
+      "judge": "J3",
+      "id": "FACT_08",
+      "p_true": 0.02,
+      "truth": 0,
+      "brier": 0.0004,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 2(2)"
+    },
+    {
+      "judge": "J3",
+      "id": "FACT_05",
+      "p_true": 0.85,
+      "truth": 1,
+      "brier": 0.022500000000000006,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 50(6)"
+    },
+    {
+      "judge": "J3",
+      "id": "FACT_16",
+      "p_true": 0.02,
+      "truth": 0,
+      "brier": 0.0004,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 5(1)(g)"
+    },
+    {
+      "judge": "J3",
+      "id": "FACT_21",
+      "p_true": 0.98,
+      "truth": 1,
+      "brier": 0.0004000000000000007,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 15(5)"
+    },
+    {
+      "judge": "J3",
+      "id": "FACT_04",
+      "p_true": 0.02,
+      "truth": 0,
+      "brier": 0.0004,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 6(1)"
+    },
+    {
+      "judge": "J3",
+      "id": "FACT_13",
+      "p_true": 0.95,
+      "truth": 1,
+      "brier": 0.0025000000000000044,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 50(4), first subparagraph"
+    },
+    {
+      "judge": "J3",
+      "id": "FACT_10",
+      "p_true": 0.02,
+      "truth": 0,
+      "brier": 0.0004,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 14(4)(b); Article 26(2)"
+    },
+    {
+      "judge": "J3",
+      "id": "FACT_14",
+      "p_true": 0.01,
+      "truth": 0,
+      "brier": 0.0001,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 5(1)(a)"
+    },
+    {
+      "judge": "J3",
+      "id": "FACT_15",
+      "p_true": 0.97,
+      "truth": 1,
+      "brier": 0.0009000000000000016,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 5(1)(a)"
+    },
+    {
+      "judge": "J3",
+      "id": "FACT_03",
+      "p_true": 0.98,
+      "truth": 1,
+      "brier": 0.0004000000000000007,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 6(1)(a)-(b)"
+    },
+    {
+      "judge": "J3",
+      "id": "FACT_02",
+      "p_true": 0.02,
+      "truth": 0,
+      "brier": 0.0004,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 6(1)-(2)"
+    },
+    {
+      "judge": "J3",
+      "id": "FACT_22",
+      "p_true": 0.03,
+      "truth": 0,
+      "brier": 0.0009,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 15(1); Article 2"
+    },
+    {
+      "judge": "J3",
+      "id": "FACT_17",
+      "p_true": 0.96,
+      "truth": 1,
+      "brier": 0.001600000000000003,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 27(1)"
+    },
+    {
+      "judge": "J3",
+      "id": "FACT_12",
+      "p_true": 0.02,
+      "truth": 0,
+      "brier": 0.0004,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 95"
+    },
+    {
+      "judge": "J3",
+      "id": "FACT_18",
+      "p_true": 0.02,
+      "truth": 0,
+      "brier": 0.0004,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 27(1)"
+    },
+    {
+      "judge": "J3",
+      "id": "FACT_07",
+      "p_true": 0.95,
+      "truth": 1,
+      "brier": 0.0025000000000000044,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 2(3), second and third subparagraphs"
+    },
+    {
+      "judge": "J3",
+      "id": "FACT_20",
+      "p_true": 0.02,
+      "truth": 0,
+      "brier": 0.0004,
+      "threshold_correct": true,
+      "verdict_correct": true,
+      "verdict_probability_consistent": true,
+      "provision": "Article 6; Article 9(6)"
+    }
+  ],
+  "interpretation": "Limited calibration proxy on directly checkable statutory claims, not calibration of multi-label risk classification or human legal correctness. Small easy control set; same-model judges are dependent."
+}

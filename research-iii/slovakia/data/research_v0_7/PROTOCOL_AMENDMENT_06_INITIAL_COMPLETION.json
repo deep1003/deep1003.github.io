@@ -1,0 +1,7 @@
+{
+  "registered_at": "2026-12-24T23:31:34.389808+00:00",
+  "stage": "Before initial-response canonical aggregation or peer-feedback rounds.",
+  "purpose": "One limited initial self-consistency completion pass for omitted or schema/source/citation-invalid judge-card cells. Original raw records and failures remain immutable. Already valid records cannot be overwritten.",
+  "independence": "Same role and same unchanged card, with at most its own invalid record, never other judges votes or desired labels. No actual blocked/refusal card is eligible. A new valid record is the first valid response for that cell, not an extra vote.",
+  "reporting": "Report repair attempts and cells separately from rounds. Do not claim every initial cell was returned on its first API call. Preserve any remaining invalid/missing cell as unavailable."
+}

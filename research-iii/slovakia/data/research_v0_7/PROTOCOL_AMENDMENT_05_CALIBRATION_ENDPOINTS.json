@@ -1,0 +1,12 @@
+{
+  "registered_at": "2026-12-24T23:24:59.982906+00:00",
+  "stage": "Before any constructed-control or statutory-fact endpoint runs; no primary aggregate outcomes inspected.",
+  "categorical_controls": "Score required/forbidden labels, not uniquely correct complete label sets. Do not score full-set confidence as a probability of this partial conformance event.",
+  "binary_calibration": "24 directly checkable statutory claims, balanced 12 true/12 false, shuffled with fixed seed. Query P(true) and a true/false verdict under the same legal packet. Compute Brier and descriptive reliability on this proxy only, with card-cluster uncertainty, not real-world legal classification accuracy.",
+  "limitations": "Author-constructed legal-reading controls are not an independent human legal expert benchmark. Success cannot validate the final risk mapping.",
+  "hashes": {
+    "statutory_facts_24_with_expected.json": "7b5eda9d0e7d0084a2cc5585e5debeed623d9274509e8867e3bea92223bfa83c",
+    "statutory_facts_24_blind.json": "9341f69bcec8a9d3ecc98e76d7cfd5b595c35abd8fa9be89f9c871b95bfc770b",
+    "calibration_control_scoring.json": "3787096cf20be950c0798f85e2f5c7df5ee834a4a9094038578e209da3e7ae41"
+  }
+}

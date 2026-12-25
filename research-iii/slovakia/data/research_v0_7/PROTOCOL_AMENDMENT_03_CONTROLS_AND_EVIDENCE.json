@@ -1,0 +1,9 @@
+{
+  "registered_at": "2026-12-24T23:08:24.735791+00:00",
+  "scope": "Synthetic rule-conformance controls and N-reason aggregation, fixed before primary aggregate outcome analysis.",
+  "controls": 24,
+  "control_sha256": "d7af8a30381e553546aa0fcf2d50871759d93336698f96b1be5512c18a2a408d",
+  "caveat": "Author-constructed controls test codebook implementation, not independent human legal-expert accuracy or real-world system classification. Expected labels derive only from explicitly stipulated facts.",
+  "N_reasons": "Preserve counts for every N reason. If fewer than two judges agree on the reason, report reason unresolved rather than silently breaking a tie. Broad-category agreement remains separately recorded.",
+  "evidence_fit_validation": "The independent audit of 117 passages for 64 previously owner-reviewed cards found 19 direct/broad disagreements and no unsupported passage. Preserve original source grades in the frozen primary inputs; test alternative grades as a separate sensitivity condition rather than silently changing the primary corpus."
+}

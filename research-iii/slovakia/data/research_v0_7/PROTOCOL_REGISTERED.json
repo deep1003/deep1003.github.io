@@ -1,0 +1,47 @@
+{
+  "version": "0.7",
+  "registered_at": "2026-12-24T22:58:45.555740+00:00",
+  "primary_reference": {
+    "title": "DelphiAgent: A trustworthy multi-agent verification framework for automated fact verification",
+    "doi": "10.1016/j.ipm.2025.104241",
+    "publication": "Information Processing & Management 62(6), 104241 (2025)",
+    "code_commit": "1ad23254fa59d034f6c7f498d7b7a08ab8eede36"
+  },
+  "judges": {
+    "J1": "EU AI Act legal-scope specialist. Prioritise exact elements, exceptions and the distinction between system, practice and model duties.",
+    "J2": "Fundamental-rights and safety specialist. Identify the described harm and the person protected, without adding unstated consequences or broadening a closed legal list.",
+    "J3": "Taxonomy and evidence-methods specialist. Check evidence-to-definition fit, category boundaries and missing evidence. Avoid both overclassification and defaulting to minimal risk."
+  },
+  "model": "claude-opus-5-5",
+  "provider": "Anthropic via authenticated Claude Code, existing Max plan",
+  "cards": 592,
+  "human_prior_labels_hidden": true,
+  "rounds_max": 3,
+  "consensus": "Unanimous complete broad-category set across all three non-blocked valid judges; each non-N category additionally requires an identical route/provision supported by at least two judges. No reduced denominator.",
+  "feedback": "For unsettled cards an independent mediator summarises anonymised evidence and legal disagreements; fresh judge sessions receive their prior record and shuffled anonymised feedback. Unanimous settled cards stop and are explicitly carried forward.",
+  "finalisation": "Mechanical predeclared consensus rule, not an LLM that overrides dissent. Unresolved => N/no_consensus; blocked => missing, with prior published selection retained only as a labelled historical fallback if needed.",
+  "adaptations": "Task is multi-label legal-risk mapping, not factuality classification; use subject-matter roles rather than optimism personalities, frozen verified passages rather than new evidence mining, unanimity plus citation support rather than unconstrained finaliser. No claim of exact replication.",
+  "sensitivity": [
+    "two-of-three majority versus unanimity",
+    "leave-one-judge-out agreement",
+    "Law-only versus including Project placements",
+    "no-evidence ablation on 48 stratified cards",
+    "reversed evidence order on same 48",
+    "repeat same persona with fresh context on same 48",
+    "neutral-persona ablation on same 48"
+  ],
+  "validation": [
+    "independent cross-family blind review on the preselected 48 if available",
+    "predefined rule-conformance vignettes; not human-expert legal ground truth",
+    "descriptive agreement with the 64 owner-supplied human selections, which are not a representative or independent legal gold standard"
+  ],
+  "statistics": [
+    "exact set agreement, per-label agreement and Jaccard",
+    "Krippendorff alpha using MASI where defined",
+    "category transition matrix",
+    "card-level bootstrap intervals; not independent-model confidence intervals",
+    "block/invalid/missing rates with fixed attempted denominators"
+  ],
+  "reproducibility": "Freeze all prompts, input IDs and order, content hashes, raw CLI results, provider model metadata, timestamps, schema errors and code. Sampling temperature and seed are not exposed by this CLI; exact stochastic reproduction is not promised. No safety override or fallback provider after refusal.",
+  "publication": "Publish only after complete execution, auditing and sync verification; preserve the previous release and Claude citation updates."
+}
