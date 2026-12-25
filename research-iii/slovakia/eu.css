@@ -141,3 +141,4 @@ main.eu{padding-top:28px}.ws{grid-template-columns:minmax(0,1fr) clamp(360px,26v
 .rc>b .slo{display:block;font-size:14.4px;font-weight:500;margin-top:3px}.bd .slo{color:inherit;font-weight:500}.lf .slo,.br>summary .slo{display:block;font-size:.95em}.root .slo{color:inherit;font-weight:500}.card .slo{font-size:.95em}
 
 :root{--N:#6b7280;}
+.crit td:first-child{width:19%}.crit td:nth-child(2){width:36%}.crit .dot{margin-right:6px}.crit td .link{font-size:inherit;text-align:left}#criteria>p{max-width:1150px;font-size:13.8px;line-height:1.75;color:#475467}#criteria h3 .dot{margin-right:7px}
