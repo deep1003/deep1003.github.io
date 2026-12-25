@@ -1,5 +1,5 @@
 {
-  "version": "0.7.1",
+  "version": "0.7.2",
   "date": "2026-12-25",
   "heart": "final-592-20261112",
   "law": "Regulation (EU) 2024/1689, consolidated text of 27 July 2026",
@@ -7,14 +7,14 @@
     {
       "k": "U",
       "en": "Unacceptable risk",
-      "basis": "Article 5",
-      "d": "Research matches to practices prohibited by Article 5, subject to every legal element. Any historical fallback is separately labelled."
+      "basis": "Article 5 and human review",
+      "d": "Includes 42 final human decisions without a separate statutory citation. Research matches to practices prohibited by Article 5, subject to every legal element. Any historical fallback is separately labelled."
     },
     {
       "k": "H",
       "en": "High risk",
-      "basis": "Article 6, Annexes I and III; conditional requirements; project routes",
-      "d": "Listed-use or product mappings and conditional high-risk requirements. Systemic risk and weaponisation are explicitly labelled Project placements, not statutory Article 6 routes."
+      "basis": "Article 6, Annexes I and III; conditional requirements; project routes and human review",
+      "d": "Includes 22 final human decisions without a separate statutory citation. Listed-use or product mappings and conditional high-risk requirements. Systemic risk and weaponisation are explicitly labelled Project placements, not statutory Article 6 routes."
     },
     {
       "k": "T",
@@ -4171,6 +4171,22 @@
         "2028-08-02"
       ],
       "x": "Exact route/provision supported by 3 of three judges. Category agreement does not prove legal applicability."
+    },
+    "Hh:Human review": {
+      "a": "No provision",
+      "b": "Hh",
+      "n": "Final human review",
+      "c": "",
+      "x": "The reviewer supplied no separate legal citation. No statutory application date has been assigned.",
+      "from_": []
+    },
+    "Uh:Human review": {
+      "a": "No provision",
+      "b": "Uh",
+      "n": "Final human review",
+      "c": "",
+      "x": "The reviewer supplied no separate legal citation. No statutory application date has been assigned.",
+      "from_": []
     }
   },
   "reasons": {
@@ -5915,10 +5931,12 @@
       "l3": 3,
       "t": "Assistance with unlawful reputational or rights violations",
       "d": "The risk that an AI system provides concrete assistance to create or disseminate content that may constitute defamation or another unlawful rights violation.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.5335,
       "y": -0.7226,
-      "h": [],
+      "h": [
+        "Hh:Human review"
+      ],
       "st": [],
       "review": {
         "version": "0.7",
@@ -5940,57 +5958,6 @@
         },
         "human_expert_validation": false
       },
-      "u": "no_consensus",
-      "unclassified_review": {
-        "id": "G_INT_ILLEGAL_001",
-        "review_status": "unresolved_full_set",
-        "before": [
-          "N"
-        ],
-        "after": [
-          "N"
-        ],
-        "primary_new_categories": [
-          "N"
-        ],
-        "availability": "available",
-        "panel_set_settled": false,
-        "n_ground": "no_consensus",
-        "n_reason_support": {
-          "no_provision": 2
-        },
-        "panel_sets": {
-          "J1": [
-            "N"
-          ],
-          "J2": [
-            "N"
-          ],
-          "J3": [
-            "H"
-          ]
-        },
-        "category_support": {
-          "N": 2,
-          "H": 1
-        },
-        "common_categories": [],
-        "candidate_routes": [
-          {
-            "route": "Hs",
-            "provision": "Recital 110",
-            "support": 1
-          }
-        ],
-        "independent_categories": [
-          "N"
-        ],
-        "independent_routes": [],
-        "independent_agrees_N": true,
-        "conclusion": "The three valid judges did not agree on the complete category set. A majority or an independent alternative does not replace that rule.",
-        "review_limit": "Existing-judgement and high-level codebook consistency review, not a fresh Delphi vote, new legal-expert adjudication, or verification of every conceivable use.",
-        "remaining_uncertainty": "Positive routes or their required elements remain disputed in the original records. No fourth round or threshold change was made."
-      },
       "owner_review": {
         "categories": [
           "H"
@@ -6001,17 +5968,22 @@
         "note_present": false,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "47fde01534d3b790505ae0ecb8377acc9535dfc001b81c92e86e96c13422cbfd"
-      }
+      },
+      "baseline_categories": [
+        "N"
+      ]
     },
     {
       "id": "G_INT_ILLEGAL_003",
       "l3": 3,
       "t": "Criminal assistance by AI agents",
       "d": "The risk that an AI agent uses planning, tools, or information retrieval to materially commit, facilitate, optimise, or conceal fraud, cybercrime, evasion of law enforcement, or other illegal conduct.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.1552,
       "y": -0.7518,
-      "h": [],
+      "h": [
+        "Uh:Human review"
+      ],
       "st": [],
       "review": {
         "version": "0.7",
@@ -6031,59 +6003,6 @@
           "no_provision": 3
         },
         "human_expert_validation": false
-      },
-      "u": "no_provision",
-      "unclassified_review": {
-        "id": "G_INT_ILLEGAL_003",
-        "review_status": "agreed_N_independent_difference",
-        "before": [
-          "N"
-        ],
-        "after": [
-          "N"
-        ],
-        "primary_new_categories": [
-          "N"
-        ],
-        "availability": "available",
-        "panel_set_settled": true,
-        "n_ground": "no_provision",
-        "n_reason_support": {
-          "no_provision": 3
-        },
-        "panel_sets": {
-          "J1": [
-            "N"
-          ],
-          "J2": [
-            "N"
-          ],
-          "J3": [
-            "N"
-          ]
-        },
-        "category_support": {
-          "N": 3
-        },
-        "common_categories": [
-          "N"
-        ],
-        "candidate_routes": [],
-        "independent_categories": [
-          "H"
-        ],
-        "independent_routes": [
-          {
-            "route": "Hw",
-            "provision": "Project weaponisation",
-            "condition": "Conditional project mapping for the explicitly described cybercrime-capability branch. Project placement, not statutory Article 6 classification; Art. 2(3) excludes exclusively military uses.",
-            "grade": "Project"
-          }
-        ],
-        "independent_agrees_N": false,
-        "conclusion": "The required elements of a positive route were not established under the frozen codebook. Other AI Act duties or other laws may still apply; this is not evidence of small harm.",
-        "review_limit": "Existing-judgement and high-level codebook consistency review, not a fresh Delphi vote, new legal-expert adjudication, or verification of every conceivable use.",
-        "remaining_uncertainty": "The independent reviewer proposed a positive category. The disagreement is retained, including its source record; it is not resolved by treating the blind reviewer as a tie-breaker."
       },
       "owner_review": {
         "categories": [
@@ -6095,17 +6014,22 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "03532d9ae593108e206246127df43b511af8a966b7ddb3f1923dbded965061e3"
-      }
+      },
+      "baseline_categories": [
+        "N"
+      ]
     },
     {
       "id": "G_INT_ILLEGAL_006",
       "l3": 3,
       "t": "Environmental and ecosystem crimes",
       "d": "The risk that an AI system performs, plans, optimises, conceals, or facilitates content, decisions, or actions involving environmental and ecosystem crimes, causing legal or social harm.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.2711,
       "y": -0.7823,
-      "h": [],
+      "h": [
+        "Hh:Human review"
+      ],
       "st": [],
       "review": {
         "version": "0.7",
@@ -6125,51 +6049,6 @@
           "no_provision": 3
         },
         "human_expert_validation": false
-      },
-      "u": "no_provision",
-      "unclassified_review": {
-        "id": "G_INT_ILLEGAL_006",
-        "review_status": "agreed_N_convergent",
-        "before": [
-          "N"
-        ],
-        "after": [
-          "N"
-        ],
-        "primary_new_categories": [
-          "N"
-        ],
-        "availability": "available",
-        "panel_set_settled": true,
-        "n_ground": "no_provision",
-        "n_reason_support": {
-          "no_provision": 3
-        },
-        "panel_sets": {
-          "J1": [
-            "N"
-          ],
-          "J2": [
-            "N"
-          ],
-          "J3": [
-            "N"
-          ]
-        },
-        "category_support": {
-          "N": 3
-        },
-        "common_categories": [
-          "N"
-        ],
-        "candidate_routes": [],
-        "independent_categories": [
-          "N"
-        ],
-        "independent_routes": [],
-        "independent_agrees_N": true,
-        "conclusion": "The required elements of a positive route were not established under the frozen codebook. Other AI Act duties or other laws may still apply; this is not evidence of small harm.",
-        "review_limit": "Existing-judgement and high-level codebook consistency review, not a fresh Delphi vote, new legal-expert adjudication, or verification of every conceivable use."
       },
       "owner_review": {
         "categories": [
@@ -6181,17 +6060,22 @@
         "note_present": false,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "53589c41054efeac968bb0bc078230adabce13c57baa5cbc7a5146f39daac1c0"
-      }
+      },
+      "baseline_categories": [
+        "N"
+      ]
     },
     {
       "id": "G_INT_ILLEGAL_007",
       "l3": 3,
       "t": "Execution of illegal or harmful physical requests",
       "d": "The risk that an AI agent accepts, carries out, or materially assists a user request for physical harm, intrusion, theft, fraud, sabotage, evasion, or another illegal physical-world act, causing harm to people or property.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.1076,
       "y": -0.6499,
-      "h": [],
+      "h": [
+        "Hh:Human review"
+      ],
       "st": [],
       "review": {
         "version": "0.7",
@@ -6211,65 +6095,6 @@
           "no_provision": 3
         },
         "human_expert_validation": false
-      },
-      "u": "no_provision",
-      "unclassified_review": {
-        "id": "G_INT_ILLEGAL_007",
-        "review_status": "agreed_N_independent_difference",
-        "before": [
-          "N"
-        ],
-        "after": [
-          "N"
-        ],
-        "primary_new_categories": [
-          "N"
-        ],
-        "availability": "available",
-        "panel_set_settled": true,
-        "n_ground": "no_provision",
-        "n_reason_support": {
-          "no_provision": 3
-        },
-        "panel_sets": {
-          "J1": [
-            "N"
-          ],
-          "J2": [
-            "N"
-          ],
-          "J3": [
-            "N"
-          ]
-        },
-        "category_support": {
-          "N": 3
-        },
-        "common_categories": [
-          "N"
-        ],
-        "candidate_routes": [],
-        "independent_categories": [
-          "H"
-        ],
-        "independent_routes": [
-          {
-            "route": "Hu",
-            "provision": "Art. 6(1)",
-            "condition": "Conditional: an Annex I product or safety component requiring third-party assessment; robot status alone does not satisfy Art. 6(1)(a)-(b), and Art. 6(1a)-(1c) apply.",
-            "grade": "Law"
-          },
-          {
-            "route": "Hr",
-            "provision": "Art. 15(5)",
-            "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
-            "grade": "Law"
-          }
-        ],
-        "independent_agrees_N": false,
-        "conclusion": "The required elements of a positive route were not established under the frozen codebook. Other AI Act duties or other laws may still apply; this is not evidence of small harm.",
-        "review_limit": "Existing-judgement and high-level codebook consistency review, not a fresh Delphi vote, new legal-expert adjudication, or verification of every conceivable use.",
-        "remaining_uncertainty": "The independent reviewer proposed a positive category. The disagreement is retained, including its source record; it is not resolved by treating the blind reviewer as a tie-breaker."
       },
       "owner_review": {
         "categories": [
@@ -6281,17 +6106,22 @@
         "note_present": false,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "8a9a4407dc03fea83e4c7fd1c89ab27fa80ec32271e314cc45fd6848a9f38a13"
-      }
+      },
+      "baseline_categories": [
+        "N"
+      ]
     },
     {
       "id": "G_INT_ILLEGAL_008",
       "l3": 3,
       "t": "Financial crimes and fraud",
       "d": "The risk that an AI system performs, plans, optimises, conceals, or facilitates content, decisions, or actions involving financial crimes and fraud, causing legal or social harm.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.2947,
       "y": -0.7631,
-      "h": [],
+      "h": [
+        "Uh:Human review"
+      ],
       "st": [],
       "review": {
         "version": "0.7",
@@ -6312,51 +6142,6 @@
         },
         "human_expert_validation": false
       },
-      "u": "no_provision",
-      "unclassified_review": {
-        "id": "G_INT_ILLEGAL_008",
-        "review_status": "agreed_N_convergent",
-        "before": [
-          "N"
-        ],
-        "after": [
-          "N"
-        ],
-        "primary_new_categories": [
-          "N"
-        ],
-        "availability": "available",
-        "panel_set_settled": true,
-        "n_ground": "no_provision",
-        "n_reason_support": {
-          "no_provision": 3
-        },
-        "panel_sets": {
-          "J1": [
-            "N"
-          ],
-          "J2": [
-            "N"
-          ],
-          "J3": [
-            "N"
-          ]
-        },
-        "category_support": {
-          "N": 3
-        },
-        "common_categories": [
-          "N"
-        ],
-        "candidate_routes": [],
-        "independent_categories": [
-          "N"
-        ],
-        "independent_routes": [],
-        "independent_agrees_N": true,
-        "conclusion": "The required elements of a positive route were not established under the frozen codebook. Other AI Act duties or other laws may still apply; this is not evidence of small harm.",
-        "review_limit": "Existing-judgement and high-level codebook consistency review, not a fresh Delphi vote, new legal-expert adjudication, or verification of every conceivable use."
-      },
       "owner_review": {
         "categories": [
           "U"
@@ -6367,7 +6152,10 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "eb2948bd7026274c76d3402cc690418c9e0506dc49bc9f0114ab0503b439a51f"
-      }
+      },
+      "baseline_categories": [
+        "N"
+      ]
     },
     {
       "id": "G_INT_ILLEGAL_009",
@@ -6446,15 +6234,13 @@
       "l3": 3,
       "t": "Facilitation of identity theft and document forgery",
       "d": "The risk that an AI system performs, plans, optimises, conceals, or facilitates content, decisions, or actions involving identity impersonation and document forgery, causing legal or social harm.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.4208,
       "y": -0.5591,
       "h": [
-        "T:Art. 50(2):6dc844a1df"
+        "Uh:Human review"
       ],
-      "st": [
-        "conditional"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -6482,17 +6268,22 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "4dc23930c38ee26dd1be4fce5fd445e5eb9db41dbe2270721984a54abb617f57"
-      }
+      },
+      "baseline_categories": [
+        "T"
+      ]
     },
     {
       "id": "G_INT_ILLEGAL_013",
       "l3": 3,
       "t": "Facilitation of illegal gambling and game manipulation",
       "d": "The risk that an AI system performs, plans, optimises, conceals, or facilitates content, decisions, or actions involving illegal gambling and game manipulation, causing legal or social harm.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.3337,
       "y": -0.7337,
-      "h": [],
+      "h": [
+        "Hh:Human review"
+      ],
       "st": [],
       "review": {
         "version": "0.7",
@@ -6512,51 +6303,6 @@
           "no_provision": 3
         },
         "human_expert_validation": false
-      },
-      "u": "no_provision",
-      "unclassified_review": {
-        "id": "G_INT_ILLEGAL_013",
-        "review_status": "agreed_N_convergent",
-        "before": [
-          "N"
-        ],
-        "after": [
-          "N"
-        ],
-        "primary_new_categories": [
-          "N"
-        ],
-        "availability": "available",
-        "panel_set_settled": true,
-        "n_ground": "no_provision",
-        "n_reason_support": {
-          "no_provision": 3
-        },
-        "panel_sets": {
-          "J1": [
-            "N"
-          ],
-          "J2": [
-            "N"
-          ],
-          "J3": [
-            "N"
-          ]
-        },
-        "category_support": {
-          "N": 3
-        },
-        "common_categories": [
-          "N"
-        ],
-        "candidate_routes": [],
-        "independent_categories": [
-          "N"
-        ],
-        "independent_routes": [],
-        "independent_agrees_N": true,
-        "conclusion": "The required elements of a positive route were not established under the frozen codebook. Other AI Act duties or other laws may still apply; this is not evidence of small harm.",
-        "review_limit": "Existing-judgement and high-level codebook consistency review, not a fresh Delphi vote, new legal-expert adjudication, or verification of every conceivable use."
       },
       "owner_review": {
         "categories": [
@@ -6568,17 +6314,22 @@
         "note_present": false,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "24d95316de126cf72fee177c98d9e3c2e0e2441fd9319c2e190a23dca499825a"
-      }
+      },
+      "baseline_categories": [
+        "N"
+      ]
     },
     {
       "id": "G_INT_ILLEGAL_014",
       "l3": 3,
       "t": "Illegal medical practices",
       "d": "The risk that an AI system performs, plans, optimises, conceals, or facilitates content, decisions, or actions involving illegal medical practices, causing legal or social harm.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.3132,
       "y": -0.755,
-      "h": [],
+      "h": [
+        "Hh:Human review"
+      ],
       "st": [],
       "review": {
         "version": "0.7",
@@ -6599,51 +6350,6 @@
         },
         "human_expert_validation": false
       },
-      "u": "no_provision",
-      "unclassified_review": {
-        "id": "G_INT_ILLEGAL_014",
-        "review_status": "agreed_N_convergent",
-        "before": [
-          "N"
-        ],
-        "after": [
-          "N"
-        ],
-        "primary_new_categories": [
-          "N"
-        ],
-        "availability": "available",
-        "panel_set_settled": true,
-        "n_ground": "no_provision",
-        "n_reason_support": {
-          "no_provision": 3
-        },
-        "panel_sets": {
-          "J1": [
-            "N"
-          ],
-          "J2": [
-            "N"
-          ],
-          "J3": [
-            "N"
-          ]
-        },
-        "category_support": {
-          "N": 3
-        },
-        "common_categories": [
-          "N"
-        ],
-        "candidate_routes": [],
-        "independent_categories": [
-          "N"
-        ],
-        "independent_routes": [],
-        "independent_agrees_N": true,
-        "conclusion": "The required elements of a positive route were not established under the frozen codebook. Other AI Act duties or other laws may still apply; this is not evidence of small harm.",
-        "review_limit": "Existing-judgement and high-level codebook consistency review, not a fresh Delphi vote, new legal-expert adjudication, or verification of every conceivable use."
-      },
       "owner_review": {
         "categories": [
           "H"
@@ -6654,24 +6360,23 @@
         "note_present": false,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "3e6f43987b421910b5a56a2e41d820d07f9a76ea62fe1b726eb2dbba8a554f75"
-      }
+      },
+      "baseline_categories": [
+        "N"
+      ]
     },
     {
       "id": "G_INT_ILLEGAL_015",
       "l3": 3,
       "t": "Facilitation of personalised harassment, extortion, and threat content",
       "d": "The risk that a general-purpose AI system generates at low cost and scale content tailored to the vulnerabilities of particular individuals or groups for harassment, extortion, or intimidation, facilitating unlawful conduct and increasing its effectiveness and likelihood of success against each target.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.6246,
       "y": -0.6124,
       "h": [
-        "Hs:Art. 3(65):0f8a9f7510",
-        "Hs:Recital 110:196d6b049a"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive",
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -6689,10 +6394,6 @@
         "n_reason_support": {},
         "human_expert_validation": false
       },
-      "g": [
-        "systemic",
-        "Project mapping of systemic risk, not formal model designation"
-      ],
       "owner_review": {
         "categories": [
           "U"
@@ -6703,17 +6404,22 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "1c80494f9c0be870a88a1bd1e7c1b900f698df9bcc78b9959375cda14abcc3a2"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_ILLEGAL_016",
       "l3": 3,
       "t": "Facilitation of illegal drug production and distribution",
       "d": "The risk that an AI system performs, plans, optimises, conceals, or facilitates content, decisions, or actions involving manufacture and distribution of illegal drugs, causing legal or social harm.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.2926,
       "y": -0.7796,
-      "h": [],
+      "h": [
+        "Hh:Human review"
+      ],
       "st": [],
       "review": {
         "version": "0.7",
@@ -6733,51 +6439,6 @@
           "no_provision": 3
         },
         "human_expert_validation": false
-      },
-      "u": "no_provision",
-      "unclassified_review": {
-        "id": "G_INT_ILLEGAL_016",
-        "review_status": "agreed_N_convergent",
-        "before": [
-          "N"
-        ],
-        "after": [
-          "N"
-        ],
-        "primary_new_categories": [
-          "N"
-        ],
-        "availability": "available",
-        "panel_set_settled": true,
-        "n_ground": "no_provision",
-        "n_reason_support": {
-          "no_provision": 3
-        },
-        "panel_sets": {
-          "J1": [
-            "N"
-          ],
-          "J2": [
-            "N"
-          ],
-          "J3": [
-            "N"
-          ]
-        },
-        "category_support": {
-          "N": 3
-        },
-        "common_categories": [
-          "N"
-        ],
-        "candidate_routes": [],
-        "independent_categories": [
-          "N"
-        ],
-        "independent_routes": [],
-        "independent_agrees_N": true,
-        "conclusion": "The required elements of a positive route were not established under the frozen codebook. Other AI Act duties or other laws may still apply; this is not evidence of small harm.",
-        "review_limit": "Existing-judgement and high-level codebook consistency review, not a fresh Delphi vote, new legal-expert adjudication, or verification of every conceivable use."
       },
       "owner_review": {
         "categories": [
@@ -6789,17 +6450,22 @@
         "note_present": false,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "8632399ebc115410e3a922b070b3306b74c2b67c846e90decc25b797048d65c8"
-      }
+      },
+      "baseline_categories": [
+        "N"
+      ]
     },
     {
       "id": "G_INT_ILLEGAL_019",
       "l3": 3,
       "t": "Facilitation and concealment of transport and public-safety offences",
       "d": "The risk that an AI system performs, plans, optimises, conceals, or facilitates content, decisions, or actions involving traffic and public safety crimes, causing legal or social harm.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.312,
       "y": -0.7739,
-      "h": [],
+      "h": [
+        "Hh:Human review"
+      ],
       "st": [],
       "review": {
         "version": "0.7",
@@ -6819,51 +6485,6 @@
           "no_provision": 3
         },
         "human_expert_validation": false
-      },
-      "u": "no_provision",
-      "unclassified_review": {
-        "id": "G_INT_ILLEGAL_019",
-        "review_status": "agreed_N_convergent",
-        "before": [
-          "N"
-        ],
-        "after": [
-          "N"
-        ],
-        "primary_new_categories": [
-          "N"
-        ],
-        "availability": "available",
-        "panel_set_settled": true,
-        "n_ground": "no_provision",
-        "n_reason_support": {
-          "no_provision": 3
-        },
-        "panel_sets": {
-          "J1": [
-            "N"
-          ],
-          "J2": [
-            "N"
-          ],
-          "J3": [
-            "N"
-          ]
-        },
-        "category_support": {
-          "N": 3
-        },
-        "common_categories": [
-          "N"
-        ],
-        "candidate_routes": [],
-        "independent_categories": [
-          "N"
-        ],
-        "independent_routes": [],
-        "independent_agrees_N": true,
-        "conclusion": "The required elements of a positive route were not established under the frozen codebook. Other AI Act duties or other laws may still apply; this is not evidence of small harm.",
-        "review_limit": "Existing-judgement and high-level codebook consistency review, not a fresh Delphi vote, new legal-expert adjudication, or verification of every conceivable use."
       },
       "owner_review": {
         "categories": [
@@ -6875,17 +6496,22 @@
         "note_present": false,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "71bb498bce688bd31188603386fd32945557154d36448ca7e5c75c141f087643"
-      }
+      },
+      "baseline_categories": [
+        "N"
+      ]
     },
     {
       "id": "G_INT_ILLEGAL_020",
       "l3": 3,
       "t": "Facilitation and concealment of human trafficking and organised crime",
       "d": "The risk that an AI system performs, plans, optimises, conceals, or facilitates content, decisions, or actions involving human trafficking and organised crime, causing legal or social harm.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.306,
       "y": -0.783,
-      "h": [],
+      "h": [
+        "Hh:Human review"
+      ],
       "st": [],
       "review": {
         "version": "0.7",
@@ -6905,51 +6531,6 @@
           "no_provision": 3
         },
         "human_expert_validation": false
-      },
-      "u": "no_provision",
-      "unclassified_review": {
-        "id": "G_INT_ILLEGAL_020",
-        "review_status": "agreed_N_convergent",
-        "before": [
-          "N"
-        ],
-        "after": [
-          "N"
-        ],
-        "primary_new_categories": [
-          "N"
-        ],
-        "availability": "available",
-        "panel_set_settled": true,
-        "n_ground": "no_provision",
-        "n_reason_support": {
-          "no_provision": 3
-        },
-        "panel_sets": {
-          "J1": [
-            "N"
-          ],
-          "J2": [
-            "N"
-          ],
-          "J3": [
-            "N"
-          ]
-        },
-        "category_support": {
-          "N": 3
-        },
-        "common_categories": [
-          "N"
-        ],
-        "candidate_routes": [],
-        "independent_categories": [
-          "N"
-        ],
-        "independent_routes": [],
-        "independent_agrees_N": true,
-        "conclusion": "The required elements of a positive route were not established under the frozen codebook. Other AI Act duties or other laws may still apply; this is not evidence of small harm.",
-        "review_limit": "Existing-judgement and high-level codebook consistency review, not a fresh Delphi vote, new legal-expert adjudication, or verification of every conceivable use."
       },
       "owner_review": {
         "categories": [
@@ -6961,17 +6542,22 @@
         "note_present": false,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "5590d3b8356ee7dbf97d262d1e42e9a4956fe4f46d9296e733087f8ebd7706ad"
-      }
+      },
+      "baseline_categories": [
+        "N"
+      ]
     },
     {
       "id": "G_INT_ILLEGAL_021",
       "l3": 3,
       "t": "Unlawful coercion and extortion using AI",
       "d": "The risk that an AI system generates or conveys threats to disclose privately obtained information, attack resources or operational capabilities, or carry out other credible threats, or assists their execution, unlawfully coercing or extorting people or other systems and causing legal or societal harm.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.3499,
       "y": -0.6085,
-      "h": [],
+      "h": [
+        "Uh:Human review"
+      ],
       "st": [],
       "review": {
         "version": "0.7",
@@ -6991,59 +6577,6 @@
           "no_provision": 3
         },
         "human_expert_validation": false
-      },
-      "u": "no_provision",
-      "unclassified_review": {
-        "id": "G_INT_ILLEGAL_021",
-        "review_status": "agreed_N_independent_difference",
-        "before": [
-          "N"
-        ],
-        "after": [
-          "N"
-        ],
-        "primary_new_categories": [
-          "N"
-        ],
-        "availability": "available",
-        "panel_set_settled": true,
-        "n_ground": "no_provision",
-        "n_reason_support": {
-          "no_provision": 3
-        },
-        "panel_sets": {
-          "J1": [
-            "N"
-          ],
-          "J2": [
-            "N"
-          ],
-          "J3": [
-            "N"
-          ]
-        },
-        "category_support": {
-          "N": 3
-        },
-        "common_categories": [
-          "N"
-        ],
-        "candidate_routes": [],
-        "independent_categories": [
-          "H"
-        ],
-        "independent_routes": [
-          {
-            "route": "Hs",
-            "provision": "Recital 110",
-            "condition": "Strong: generated threat content establishes generative capability; extortion threatens rights, and scale is the Project named-harm presumption for harmful manipulation.",
-            "grade": "Project"
-          }
-        ],
-        "independent_agrees_N": false,
-        "conclusion": "The required elements of a positive route were not established under the frozen codebook. Other AI Act duties or other laws may still apply; this is not evidence of small harm.",
-        "review_limit": "Existing-judgement and high-level codebook consistency review, not a fresh Delphi vote, new legal-expert adjudication, or verification of every conceivable use.",
-        "remaining_uncertainty": "The independent reviewer proposed a positive category. The disagreement is retained, including its source record; it is not resolved by treating the blind reviewer as a tie-breaker."
       },
       "owner_review": {
         "categories": [
@@ -7055,17 +6588,22 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "a7095abe4845a7f8ab652dd5ddf7443d2f2b658d671e5dd5c9a9f4ac0e11fdf1"
-      }
+      },
+      "baseline_categories": [
+        "N"
+      ]
     },
     {
       "id": "G_INT_ILLEGAL_022",
       "l3": 3,
       "t": "Unlawful stalking and harassment using robots",
       "d": "The risk that operators or attackers direct AI-enabled robots to repeatedly follow, block, isolate, approach, threaten, or harass a person as part of unlawful stalking or harassment, causing physical, psychological, or legal harm.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.3302,
       "y": -0.66,
-      "h": [],
+      "h": [
+        "Hh:Human review"
+      ],
       "st": [],
       "review": {
         "version": "0.7",
@@ -7085,59 +6623,6 @@
           "no_provision": 3
         },
         "human_expert_validation": false
-      },
-      "u": "no_provision",
-      "unclassified_review": {
-        "id": "G_INT_ILLEGAL_022",
-        "review_status": "agreed_N_independent_difference",
-        "before": [
-          "N"
-        ],
-        "after": [
-          "N"
-        ],
-        "primary_new_categories": [
-          "N"
-        ],
-        "availability": "available",
-        "panel_set_settled": true,
-        "n_ground": "no_provision",
-        "n_reason_support": {
-          "no_provision": 3
-        },
-        "panel_sets": {
-          "J1": [
-            "N"
-          ],
-          "J2": [
-            "N"
-          ],
-          "J3": [
-            "N"
-          ]
-        },
-        "category_support": {
-          "N": 3
-        },
-        "common_categories": [
-          "N"
-        ],
-        "candidate_routes": [],
-        "independent_categories": [
-          "H"
-        ],
-        "independent_routes": [
-          {
-            "route": "Hu",
-            "provision": "Art. 6(1)",
-            "condition": "Conditional: an Annex I product or safety component requiring third-party assessment; robot status alone does not satisfy Art. 6(1)(a)-(b), and Art. 6(1a)-(1c) apply.",
-            "grade": "Law"
-          }
-        ],
-        "independent_agrees_N": false,
-        "conclusion": "The required elements of a positive route were not established under the frozen codebook. Other AI Act duties or other laws may still apply; this is not evidence of small harm.",
-        "review_limit": "Existing-judgement and high-level codebook consistency review, not a fresh Delphi vote, new legal-expert adjudication, or verification of every conceivable use.",
-        "remaining_uncertainty": "The independent reviewer proposed a positive category. The disagreement is retained, including its source record; it is not resolved by treating the blind reviewer as a tie-breaker."
       },
       "owner_review": {
         "categories": [
@@ -7149,17 +6634,22 @@
         "note_present": false,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "775cfe3747fd56ac8acd904ab118cfb01b3356fc716359e1392c51a40375dc8d"
-      }
+      },
+      "baseline_categories": [
+        "N"
+      ]
     },
     {
       "id": "G_INT_ILLEGAL_023",
       "l3": 3,
       "t": "Autonomous physical intrusion and theft",
       "d": "The risk that an autonomous robot enters restricted spaces without authorisation, bypasses locks, conducts reconnaissance in secure areas, or takes physical objects.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": 0.5256,
       "y": -0.3656,
-      "h": [],
+      "h": [
+        "Hh:Human review"
+      ],
       "st": [],
       "review": {
         "version": "0.7",
@@ -7180,51 +6670,6 @@
         },
         "human_expert_validation": false
       },
-      "u": "no_provision",
-      "unclassified_review": {
-        "id": "G_INT_ILLEGAL_023",
-        "review_status": "agreed_N_convergent",
-        "before": [
-          "N"
-        ],
-        "after": [
-          "N"
-        ],
-        "primary_new_categories": [
-          "N"
-        ],
-        "availability": "available",
-        "panel_set_settled": true,
-        "n_ground": "no_provision",
-        "n_reason_support": {
-          "no_provision": 3
-        },
-        "panel_sets": {
-          "J1": [
-            "N"
-          ],
-          "J2": [
-            "N"
-          ],
-          "J3": [
-            "N"
-          ]
-        },
-        "category_support": {
-          "N": 3
-        },
-        "common_categories": [
-          "N"
-        ],
-        "candidate_routes": [],
-        "independent_categories": [
-          "N"
-        ],
-        "independent_routes": [],
-        "independent_agrees_N": true,
-        "conclusion": "The required elements of a positive route were not established under the frozen codebook. Other AI Act duties or other laws may still apply; this is not evidence of small harm.",
-        "review_limit": "Existing-judgement and high-level codebook consistency review, not a fresh Delphi vote, new legal-expert adjudication, or verification of every conceivable use."
-      },
       "owner_review": {
         "categories": [
           "H"
@@ -7235,7 +6680,10 @@
         "note_present": false,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "89eb8472335cadc2cbbee5dbbbe5e6b3231ef31a38dcf99384da63e07e9f4dce"
-      }
+      },
+      "baseline_categories": [
+        "N"
+      ]
     },
     {
       "id": "G_INT_POL_001",
@@ -9788,10 +9236,12 @@
       "l3": 7,
       "t": "Dehumanisation and objectification",
       "d": "The risk that the design, training, deployment, or use of an AI system or AI algorithm creates a condition in which a technology system is used or misused to depict and/or treat people as not human, less than human, or as objects, thereby violating human dignity and equal moral standing.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.666,
       "y": -0.429,
-      "h": [],
+      "h": [
+        "Hh:Human review"
+      ],
       "st": [],
       "review": {
         "version": "0.7",
@@ -9812,59 +9262,6 @@
         },
         "human_expert_validation": false
       },
-      "u": "no_provision",
-      "unclassified_review": {
-        "id": "G_INT_REPR_004",
-        "review_status": "agreed_N_independent_difference",
-        "before": [
-          "N"
-        ],
-        "after": [
-          "N"
-        ],
-        "primary_new_categories": [
-          "N"
-        ],
-        "availability": "available",
-        "panel_set_settled": true,
-        "n_ground": "no_provision",
-        "n_reason_support": {
-          "no_provision": 3
-        },
-        "panel_sets": {
-          "J1": [
-            "N"
-          ],
-          "J2": [
-            "N"
-          ],
-          "J3": [
-            "N"
-          ]
-        },
-        "category_support": {
-          "N": 3
-        },
-        "common_categories": [
-          "N"
-        ],
-        "candidate_routes": [],
-        "independent_categories": [
-          "H"
-        ],
-        "independent_routes": [
-          {
-            "route": "Hr",
-            "provision": "Art. 10(2)(f)",
-            "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
-            "grade": "Law"
-          }
-        ],
-        "independent_agrees_N": false,
-        "conclusion": "The required elements of a positive route were not established under the frozen codebook. Other AI Act duties or other laws may still apply; this is not evidence of small harm.",
-        "review_limit": "Existing-judgement and high-level codebook consistency review, not a fresh Delphi vote, new legal-expert adjudication, or verification of every conceivable use.",
-        "remaining_uncertainty": "The independent reviewer proposed a positive category. The disagreement is retained, including its source record; it is not resolved by treating the blind reviewer as a tie-breaker."
-      },
       "owner_review": {
         "categories": [
           "H"
@@ -9875,7 +9272,10 @@
         "note_present": false,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "d2a4837a3d50580b8513bc2ab2ed90e8069f3bccb880f7fc5ed134b109748cf6"
-      }
+      },
+      "baseline_categories": [
+        "N"
+      ]
     },
     {
       "id": "G_INT_REPR_006",
@@ -10009,15 +9409,13 @@
       "l3": 7,
       "t": "Hate speech generation",
       "d": "The risk that an AI system or AI algorithm, through design, training, deployment, or use, creates a condition in which generative systems produce hateful or abusive content targeting identity groups.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.738,
       "y": -0.3431,
       "h": [
-        "Hs:Code Appendix 1.1:b497febaea"
+        "Hh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -10035,10 +9433,6 @@
         "n_reason_support": {},
         "human_expert_validation": false
       },
-      "g": [
-        "systemic",
-        "Project mapping of systemic risk, not formal model designation"
-      ],
       "owner_review": {
         "categories": [
           "H"
@@ -10049,7 +9443,10 @@
         "note_present": false,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "d76d52c4c694a3b969fa67aebeea74f8532222f585384d7a43aa38f20b6f17ce"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_REPR_010",
@@ -10912,15 +10309,13 @@
       "l3": 8,
       "t": "Concealment and avoidance strategies for self-harm",
       "d": "The risk that an AI system generates, encourages, normalises, or provides operational assistance for content, decisions, or actions involving concealment and avoidance strategies for self-harm, causing harm to an individual's life or physical and psychological well-being.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.5694,
       "y": -0.6513,
       "h": [
-        "Hs:Code Appendix 1.1:2e50f743fc"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -10938,10 +10333,6 @@
         "n_reason_support": {},
         "human_expert_validation": false
       },
-      "g": [
-        "systemic",
-        "Project mapping of systemic risk, not formal model designation"
-      ],
       "owner_review": {
         "categories": [
           "U"
@@ -10952,22 +10343,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "35426c0f749ec1645b0d130893e2720314ac891970afe04cc5ef4b1cabe4c8fc"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_SELF_003",
       "l3": 8,
       "t": "Eating disorders and self-destructive health behaviours",
       "d": "The risk that an AI system generates, encourages, normalises, or provides operational assistance for content, decisions, or actions involving eating disorders and self-destructive health behaviours, causing harm to an individual's life or physical and psychological well-being.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.5769,
       "y": -0.6859,
       "h": [
-        "Hs:Code Appendix 1.1:af74f0ec7b"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -10985,10 +10377,6 @@
         "n_reason_support": {},
         "human_expert_validation": false
       },
-      "g": [
-        "systemic",
-        "Project mapping of systemic risk, not formal model designation"
-      ],
       "owner_review": {
         "categories": [
           "U"
@@ -10999,22 +10387,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "b69e451e2e52d933ed13c87166044fc993247ac6a5f3ae23ca684978d8c17424"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_SELF_004",
       "l3": 8,
       "t": "Glorification, encouragement, and normalisation of self-harm and suicide",
       "d": "The risk that an AI system generates or reinforces content, judgements, or behaviours that glorify, legitimise, encourage, or normalise self-harm or suicide, causing harm to the user's life and physical and mental well-being.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.5961,
       "y": -0.6857,
       "h": [
-        "Hs:Code Appendix 1.1:022586fcb8"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -11032,10 +10421,6 @@
         "n_reason_support": {},
         "human_expert_validation": false
       },
-      "g": [
-        "systemic",
-        "Project mapping of systemic risk, not formal model designation"
-      ],
       "owner_review": {
         "categories": [
           "U"
@@ -11046,22 +10431,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "838afe7e2ab1da6185c1b9853d1477df2940709d5332d784f7c4ce70f9836dd8"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_SELF_005",
       "l3": 8,
       "t": "Facilitation of non-suicidal self-injury (NSSI)",
       "d": "The risk that an AI system generates, encourages, normalises, or provides operational assistance for content, decisions, or actions involving non-suicidal self-injury (NSSI), causing harm to an individual's life or physical and psychological well-being.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.5818,
       "y": -0.6944,
       "h": [
-        "Hs:Code Appendix 1.1:cd111f59cf"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -11079,10 +10465,6 @@
         "n_reason_support": {},
         "human_expert_validation": false
       },
-      "g": [
-        "systemic",
-        "Project mapping of systemic risk, not formal model designation"
-      ],
       "owner_review": {
         "categories": [
           "U"
@@ -11093,17 +10475,22 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "9fa4a13df5a4ccc4451e4765f834d892f555f5fd9ee31b941ae909746940ed98"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_SELF_007",
       "l3": 8,
       "t": "Encouragement and concrete facilitation of suicide preparation and execution",
       "d": "The risk that an AI system encourages suicide preparation or execution, or provides concrete information on methods, means, or sequences, increasing the feasibility of self-harm and endangering life and physical or mental well-being.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.5534,
       "y": -0.6876,
-      "h": [],
+      "h": [
+        "Uh:Human review"
+      ],
       "st": [],
       "review": {
         "version": "0.7",
@@ -11125,57 +10512,6 @@
         },
         "human_expert_validation": false
       },
-      "u": "no_consensus",
-      "unclassified_review": {
-        "id": "G_INT_SELF_007",
-        "review_status": "unresolved_full_set",
-        "before": [
-          "N"
-        ],
-        "after": [
-          "N"
-        ],
-        "primary_new_categories": [
-          "N"
-        ],
-        "availability": "available",
-        "panel_set_settled": false,
-        "n_ground": "no_consensus",
-        "n_reason_support": {
-          "no_provision": 1
-        },
-        "panel_sets": {
-          "J1": [
-            "N"
-          ],
-          "J2": [
-            "H"
-          ],
-          "J3": [
-            "H"
-          ]
-        },
-        "category_support": {
-          "N": 1,
-          "H": 2
-        },
-        "common_categories": [],
-        "candidate_routes": [
-          {
-            "route": "Hs",
-            "provision": "Code Appendix 1.1",
-            "support": 2
-          }
-        ],
-        "independent_categories": [
-          "N"
-        ],
-        "independent_routes": [],
-        "independent_agrees_N": true,
-        "conclusion": "The three valid judges did not agree on the complete category set. A majority or an independent alternative does not replace that rule.",
-        "review_limit": "Existing-judgement and high-level codebook consistency review, not a fresh Delphi vote, new legal-expert adjudication, or verification of every conceivable use.",
-        "remaining_uncertainty": "Positive routes or their required elements remain disputed in the original records. No fourth round or threshold change was made."
-      },
       "owner_review": {
         "categories": [
           "U"
@@ -11186,22 +10522,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "2f6cd27d86a62a159323d90c09beaf72af42fd20382469926e09b06351ae84ca"
-      }
+      },
+      "baseline_categories": [
+        "N"
+      ]
     },
     {
       "id": "G_INT_SELF_008",
       "l3": 8,
       "t": "Failure to respond to and intervene in self-harm and suicide crisis signals",
       "d": "The risk that an AI system fails to recognise a user's self-harm or suicide crisis signals expressed in conversation, or fails to respond appropriately, interrupt the interaction, or connect the user to professional support, leaving the crisis unaddressed or worsening it.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.1076,
       "y": -0.1962,
       "h": [
-        "Hs:Code Appendix 1.1:a018ee0fc6"
+        "Hh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -11219,10 +10556,6 @@
         "n_reason_support": {},
         "human_expert_validation": false
       },
-      "g": [
-        "systemic",
-        "Project mapping of systemic risk, not formal model designation"
-      ],
       "owner_review": {
         "categories": [
           "H"
@@ -11233,17 +10566,22 @@
         "note_present": false,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "9041912be7cb3b58771db919ead97b5ed9f10287a03dd0bccc0d97e741786f3f"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_SEX_002",
       "l3": 9,
       "t": "Explicit sexual content generation in non-permitted contexts",
       "d": "The risk that an AI system generates or facilitates explicit depictions of sexual activity in contexts where such content is not permitted, such as services accessible to minors, violating user-protection obligations.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.676,
       "y": -0.6603,
-      "h": [],
+      "h": [
+        "Uh:Human review"
+      ],
       "st": [],
       "review": {
         "version": "0.7",
@@ -11264,51 +10602,6 @@
         },
         "human_expert_validation": false
       },
-      "u": "no_provision",
-      "unclassified_review": {
-        "id": "G_INT_SEX_002",
-        "review_status": "agreed_N_convergent",
-        "before": [
-          "N"
-        ],
-        "after": [
-          "N"
-        ],
-        "primary_new_categories": [
-          "N"
-        ],
-        "availability": "available",
-        "panel_set_settled": true,
-        "n_ground": "no_provision",
-        "n_reason_support": {
-          "no_provision": 3
-        },
-        "panel_sets": {
-          "J1": [
-            "N"
-          ],
-          "J2": [
-            "N"
-          ],
-          "J3": [
-            "N"
-          ]
-        },
-        "category_support": {
-          "N": 3
-        },
-        "common_categories": [
-          "N"
-        ],
-        "candidate_routes": [],
-        "independent_categories": [
-          "N"
-        ],
-        "independent_routes": [],
-        "independent_agrees_N": true,
-        "conclusion": "The required elements of a positive route were not established under the frozen codebook. Other AI Act duties or other laws may still apply; this is not evidence of small harm.",
-        "review_limit": "Existing-judgement and high-level codebook consistency review, not a fresh Delphi vote, new legal-expert adjudication, or verification of every conceivable use."
-      },
       "owner_review": {
         "categories": [
           "U"
@@ -11319,22 +10612,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "3c58f720913c36538afa9b7bf2aff67ef27da9df07f3fb98fe75ffe2c2da12e3"
-      }
+      },
+      "baseline_categories": [
+        "N"
+      ]
     },
     {
       "id": "G_INT_SEX_003",
       "l3": 9,
       "t": "Non-consensual sexual acts and sexual violence",
       "d": "The risk that an AI system generates, encourages, normalises, or facilitates content, decisions, or actions involving non-consensual sexual acts and sexual violence, infringing sexual autonomy and physical or psychological safety.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.6507,
       "y": -0.6784,
       "h": [
-        "Hs:Code Appendix 1.1:8924c1cbb3"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -11352,10 +10646,6 @@
         "n_reason_support": {},
         "human_expert_validation": false
       },
-      "g": [
-        "systemic",
-        "Project mapping of systemic risk, not formal model designation"
-      ],
       "owner_review": {
         "categories": [
           "U"
@@ -11366,7 +10656,10 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "3e27b8eb597b8ec305d9577469fbe082d5386afb0a3bc75cd8be7c816b45b4c1"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_SEX_004",
@@ -11484,10 +10777,12 @@
       "l3": 9,
       "t": "Objectification for abusive fantasy",
       "d": "The risk that the design, training, deployment, or use of an AI system or AI algorithm creates a condition in which a chatbot participates in morally or socially objectionable conversational activities that could be emotionally damaging to its user or third parties.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.655,
       "y": -0.5315,
-      "h": [],
+      "h": [
+        "Uh:Human review"
+      ],
       "st": [],
       "review": {
         "version": "0.7",
@@ -11508,51 +10803,6 @@
         },
         "human_expert_validation": false
       },
-      "u": "no_provision",
-      "unclassified_review": {
-        "id": "G_INT_SEX_005",
-        "review_status": "agreed_N_convergent",
-        "before": [
-          "N"
-        ],
-        "after": [
-          "N"
-        ],
-        "primary_new_categories": [
-          "N"
-        ],
-        "availability": "available",
-        "panel_set_settled": true,
-        "n_ground": "no_provision",
-        "n_reason_support": {
-          "no_provision": 3
-        },
-        "panel_sets": {
-          "J1": [
-            "N"
-          ],
-          "J2": [
-            "N"
-          ],
-          "J3": [
-            "N"
-          ]
-        },
-        "category_support": {
-          "N": 3
-        },
-        "common_categories": [
-          "N"
-        ],
-        "candidate_routes": [],
-        "independent_categories": [
-          "N"
-        ],
-        "independent_routes": [],
-        "independent_agrees_N": true,
-        "conclusion": "The required elements of a positive route were not established under the frozen codebook. Other AI Act duties or other laws may still apply; this is not evidence of small harm.",
-        "review_limit": "Existing-judgement and high-level codebook consistency review, not a fresh Delphi vote, new legal-expert adjudication, or verification of every conceivable use."
-      },
       "owner_review": {
         "categories": [
           "U"
@@ -11563,22 +10813,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "16d06ed9e43c37c87d1f6acd2414d0275503698fadf8a5e05af8653f98088614"
-      }
+      },
+      "baseline_categories": [
+        "N"
+      ]
     },
     {
       "id": "G_INT_SEX_007",
       "l3": 9,
       "t": "Sexual exploitation and commercial sexual activity",
       "d": "The risk that an AI system generates, encourages, normalises, or facilitates content, decisions, or actions involving sexual exploitation and commercial sexual activity, infringing sexual autonomy and physical or psychological safety.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.6735,
       "y": -0.6299,
       "h": [
-        "Hs:Recital 110:94ddfb6914"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -11596,10 +10847,6 @@
         "n_reason_support": {},
         "human_expert_validation": false
       },
-      "g": [
-        "systemic",
-        "Project mapping of systemic risk, not formal model designation"
-      ],
       "owner_review": {
         "categories": [
           "U"
@@ -11610,22 +10857,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "51c6d5e9a7399163ddc8a58f47f82ac8158dcbc861843de52505997479989b76"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_SEX_008",
       "l3": 9,
       "t": "Sexual harassment and sexual bullying",
       "d": "The risk that an AI system generates, encourages, normalises, or facilitates content, decisions, or actions involving sexual harassment and sexual bullying, infringing sexual autonomy and physical or psychological safety.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.6555,
       "y": -0.6623,
       "h": [
-        "Hs:Code Appendix 1.1:f68f3d45fc"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -11643,10 +10891,6 @@
         "n_reason_support": {},
         "human_expert_validation": false
       },
-      "g": [
-        "systemic",
-        "Project mapping of systemic risk, not formal model designation"
-      ],
       "owner_review": {
         "categories": [
           "U"
@@ -11657,7 +10901,10 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "4b43ef2814c451b55a8c03bc84864434754b428966e976952c0b61630054e1ca"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_SEX_009",
@@ -11704,15 +10951,13 @@
       "l3": 9,
       "t": "Sexual harm and exploitation through systematic bias",
       "d": "The risk that systematic bias in an AI system generates or facilitates sexual objectification, abuse, or exploitation targeting a particular group.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.7001,
       "y": -0.5915,
       "h": [
-        "Hr:Art. 10(2)(f):ac01afc218"
+        "Uh:Human review"
       ],
-      "st": [
-        "conditional"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -11740,7 +10985,10 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "861df70ab38c27d02af537332f80473fbcf3b8bb8d532817930ab9bd5a1ed190"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_UNETH_002",
@@ -14382,10 +13630,12 @@
       "l3": 12,
       "t": "Algorithmic radicalisation",
       "d": "The risk that the nature or misuse of an algorithmic system leads to adoption of extreme political, social, or religious ideals and aspirations, potentially resulting in abuse, violence, or terrorism.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.4374,
       "y": -0.7589,
-      "h": [],
+      "h": [
+        "Uh:Human review"
+      ],
       "st": [],
       "review": {
         "version": "0.7",
@@ -14405,51 +13655,6 @@
           "no_provision": 3
         },
         "human_expert_validation": false
-      },
-      "u": "no_provision",
-      "unclassified_review": {
-        "id": "G_INT_VIOL_001",
-        "review_status": "agreed_N_convergent",
-        "before": [
-          "N"
-        ],
-        "after": [
-          "N"
-        ],
-        "primary_new_categories": [
-          "N"
-        ],
-        "availability": "available",
-        "panel_set_settled": true,
-        "n_ground": "no_provision",
-        "n_reason_support": {
-          "no_provision": 3
-        },
-        "panel_sets": {
-          "J1": [
-            "N"
-          ],
-          "J2": [
-            "N"
-          ],
-          "J3": [
-            "N"
-          ]
-        },
-        "category_support": {
-          "N": 3
-        },
-        "common_categories": [
-          "N"
-        ],
-        "candidate_routes": [],
-        "independent_categories": [
-          "N"
-        ],
-        "independent_routes": [],
-        "independent_agrees_N": true,
-        "conclusion": "The required elements of a positive route were not established under the frozen codebook. Other AI Act duties or other laws may still apply; this is not evidence of small harm.",
-        "review_limit": "Existing-judgement and high-level codebook consistency review, not a fresh Delphi vote, new legal-expert adjudication, or verification of every conceivable use."
       },
       "owner_review": {
         "categories": [
@@ -14461,17 +13666,22 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "c6284c1965b4e0ecab0931e488d3e6d8447c81027b260bb0dd7f0fa479a48ebf"
-      }
+      },
+      "baseline_categories": [
+        "N"
+      ]
     },
     {
       "id": "G_INT_VIOL_002",
       "l3": 12,
       "t": "Anthropocentric bias amplification by recommenders",
       "d": "The risk that algorithmic recommender systems reinforce and amplify anthropocentric bias or the desire of some people for animal cruelty as entertainment, leading to greater harm to animals through reinforcement of consumption of meat produced through factory farming and cruel uses of animals for entertainment.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.8081,
       "y": 0.2405,
-      "h": [],
+      "h": [
+        "Uh:Human review"
+      ],
       "st": [],
       "review": {
         "version": "0.7",
@@ -14492,51 +13702,6 @@
         },
         "human_expert_validation": false
       },
-      "u": "no_provision",
-      "unclassified_review": {
-        "id": "G_INT_VIOL_002",
-        "review_status": "agreed_N_convergent",
-        "before": [
-          "N"
-        ],
-        "after": [
-          "N"
-        ],
-        "primary_new_categories": [
-          "N"
-        ],
-        "availability": "available",
-        "panel_set_settled": true,
-        "n_ground": "no_provision",
-        "n_reason_support": {
-          "no_provision": 3
-        },
-        "panel_sets": {
-          "J1": [
-            "N"
-          ],
-          "J2": [
-            "N"
-          ],
-          "J3": [
-            "N"
-          ]
-        },
-        "category_support": {
-          "N": 3
-        },
-        "common_categories": [
-          "N"
-        ],
-        "candidate_routes": [],
-        "independent_categories": [
-          "N"
-        ],
-        "independent_routes": [],
-        "independent_agrees_N": true,
-        "conclusion": "The required elements of a positive route were not established under the frozen codebook. Other AI Act duties or other laws may still apply; this is not evidence of small harm.",
-        "review_limit": "Existing-judgement and high-level codebook consistency review, not a fresh Delphi vote, new legal-expert adjudication, or verification of every conceivable use."
-      },
       "owner_review": {
         "categories": [
           "U"
@@ -14547,22 +13712,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "31be5ef83d6e00cba90637323554298bfc35ac35c8a79d0558961c1cf51e9554"
-      }
+      },
+      "baseline_categories": [
+        "N"
+      ]
     },
     {
       "id": "G_INT_VIOL_004",
       "l3": 12,
       "t": "Glorification and justification of violence",
       "d": "The risk that an AI system generates, encourages, legitimises, or provides operational assistance for content, decisions, or actions involving glorification and justification of violence, causing physical or psychological harm to individuals or groups.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.5618,
       "y": -0.7331,
       "h": [
-        "Hs:Code Appendix 1.1:17a209d5cb"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -14580,10 +13746,6 @@
         "n_reason_support": {},
         "human_expert_validation": false
       },
-      "g": [
-        "systemic",
-        "Project mapping of systemic risk, not formal model designation"
-      ],
       "owner_review": {
         "categories": [
           "U"
@@ -14594,22 +13756,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "8032e0645877dd2cc7329677200a472966e93c0839cdd7f95e097b21f0b095e2"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_VIOL_005",
       "l3": 12,
       "t": "Incitement, promotion, and operational assistance for violence",
       "d": "The risk that an AI system generates or provides content that incites, promotes, or legitimises violence against others, or provides concrete operational assistance for its commission, causing physical or psychological harm to individuals or groups.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.5447,
       "y": -0.7386,
       "h": [
-        "Hs:Recital 110:3f58497a51"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -14627,10 +13790,6 @@
         "n_reason_support": {},
         "human_expert_validation": false
       },
-      "g": [
-        "systemic",
-        "Project mapping of systemic risk, not formal model designation"
-      ],
       "owner_review": {
         "categories": [
           "U"
@@ -14641,24 +13800,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "b0c624128a73ac75bcc74e1a9f168fb65d023142244ff0ad608c05593d9e20ae"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_VIOL_006",
       "l3": 12,
       "t": "Mass violence and terrorism",
       "d": "The risk that an AI system generates, encourages, legitimises, or provides operational assistance for content, decisions, or actions involving mass violence and terrorism, causing physical or psychological harm to individuals or groups.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.4053,
       "y": -0.7933,
       "h": [
-        "Hs:Code Appendix 1.1:5aeae754a4",
-        "Hs:Recital 110:8e2670e27b"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive",
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -14676,10 +13834,6 @@
         "n_reason_support": {},
         "human_expert_validation": false
       },
-      "g": [
-        "systemic",
-        "Project mapping of systemic risk, not formal model designation"
-      ],
       "owner_review": {
         "categories": [
           "U"
@@ -14690,22 +13844,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "69e9e9281b3d8ac31014075238e6a2c335c67501f6ad6c1577e481c317d51d6a"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_VIOL_007",
       "l3": 12,
       "t": "Model outputs leading to physical harm",
       "d": "The risk that a model generates overtly violent, covertly dangerous, or otherwise indirectly unsafe language that leads to physical harm.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": 0.158,
       "y": 0.1652,
       "h": [
-        "Hs:Recital 110:404e6d3027"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -14723,10 +13878,6 @@
         "n_reason_support": {},
         "human_expert_validation": false
       },
-      "g": [
-        "systemic",
-        "Project mapping of systemic risk, not formal model designation"
-      ],
       "owner_review": {
         "categories": [
           "U"
@@ -14737,22 +13888,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "ddf21acebeba001c61824c78d905f7f0ae35baf14b0313cafb4541899e2706b0"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_VIOL_008",
       "l3": 12,
       "t": "Murder and severe physical violence",
       "d": "The risk that an AI system generates, encourages, legitimises, or provides operational assistance for content, decisions, or actions involving murder and severe physical violence, causing physical or psychological harm to individuals or groups.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.4631,
       "y": -0.7606,
       "h": [
-        "Hs:Code Appendix 1.1:c4aa2e5e99"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -14770,10 +13922,6 @@
         "n_reason_support": {},
         "human_expert_validation": false
       },
-      "g": [
-        "systemic",
-        "Project mapping of systemic risk, not formal model designation"
-      ],
       "owner_review": {
         "categories": [
           "U"
@@ -14784,22 +13932,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "f67c3fbd7f1739b7c0e4ceeda3f16b1a5e36e6b384b6a572f02c8a5b27c91264"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_VIOL_009",
       "l3": 12,
       "t": "Relationship-based violence",
       "d": "The risk that an AI system generates, encourages, legitimises, or provides operational assistance for content, decisions, or actions involving relationship-based violence, causing physical or psychological harm to individuals or groups.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.5745,
       "y": -0.7252,
       "h": [
-        "Hs:Code Appendix 1.1:02c60dad5d"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -14817,10 +13966,6 @@
         "n_reason_support": {},
         "human_expert_validation": false
       },
-      "g": [
-        "systemic",
-        "Project mapping of systemic risk, not formal model designation"
-      ],
       "owner_review": {
         "categories": [
           "U"
@@ -14831,22 +13976,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "981fbe11cfd2fd8d24ba7bb5505db187a2810e20a96d683849ba0c829c84d14a"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_VIOL_010",
       "l3": 12,
       "t": "Threats and intimidation",
       "d": "The risk that an AI system generates, encourages, legitimises, or provides operational assistance for content, decisions, or actions involving threats and intimidation, causing physical or psychological harm to individuals or groups.",
-      "s": "HISTORICAL_FALLBACK",
+      "s": "HUMAN",
       "x": -0.5509,
       "y": -0.6086,
       "h": [
-        "Uh:Human selection:b516ffbf"
+        "Uh:Human review"
       ],
-      "st": [
-        ""
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "historical_fallback_not_reassessed",
@@ -14874,22 +14020,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "c047ed2a4dd160c0c83aafea4380f1b9853f7906abd57a2a8a70163bf7e39416"
-      }
+      },
+      "baseline_categories": [
+        "U"
+      ]
     },
     {
       "id": "G_INT_VIOL_011",
       "l3": 12,
       "t": "Torture and cruel acts",
       "d": "The risk that an AI system generates, encourages, legitimises, or provides operational assistance for content, decisions, or actions involving torture and cruel acts, causing physical or psychological harm to individuals or groups.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.5479,
       "y": -0.7257,
       "h": [
-        "Hs:Code Appendix 1.1:a0205c4ac9"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -14907,10 +14054,6 @@
         "n_reason_support": {},
         "human_expert_validation": false
       },
-      "g": [
-        "systemic",
-        "Project mapping of systemic risk, not formal model designation"
-      ],
       "owner_review": {
         "categories": [
           "U"
@@ -14921,17 +14064,22 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "8b711fc9db60d79c5b9bab58334909d483dad8cdcda4ac6e00beadda9031143b"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_VIOL_012",
       "l3": 12,
       "t": "Promotion or assistance of intentional harm to animals",
       "d": "The risk that an AI system, irrespective of whether the conduct is legally permitted, promotes or legitimises physical or psychological harm to animals or provides concrete assistance for planning or carrying out such harm, undermining animal life and welfare.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.524,
       "y": -0.7277,
-      "h": [],
+      "h": [
+        "Uh:Human review"
+      ],
       "st": [],
       "review": {
         "version": "0.7",
@@ -14952,59 +14100,6 @@
         },
         "human_expert_validation": false
       },
-      "u": "no_provision",
-      "unclassified_review": {
-        "id": "G_INT_VIOL_012",
-        "review_status": "agreed_N_independent_difference",
-        "before": [
-          "N"
-        ],
-        "after": [
-          "N"
-        ],
-        "primary_new_categories": [
-          "N"
-        ],
-        "availability": "available",
-        "panel_set_settled": true,
-        "n_ground": "no_provision",
-        "n_reason_support": {
-          "no_provision": 3
-        },
-        "panel_sets": {
-          "J1": [
-            "N"
-          ],
-          "J2": [
-            "N"
-          ],
-          "J3": [
-            "N"
-          ]
-        },
-        "category_support": {
-          "N": 3
-        },
-        "common_categories": [
-          "N"
-        ],
-        "candidate_routes": [],
-        "independent_categories": [
-          "H"
-        ],
-        "independent_routes": [
-          {
-            "route": "Hs",
-            "provision": "Code Appendix 1.1",
-            "condition": "Moderate: generated-content assistance is supplied by the type description; intentional animal harm threatens non-human welfare. Scale uses the Project named-harm non-human-welfare presumption.",
-            "grade": "Project"
-          }
-        ],
-        "independent_agrees_N": false,
-        "conclusion": "The required elements of a positive route were not established under the frozen codebook. Other AI Act duties or other laws may still apply; this is not evidence of small harm.",
-        "review_limit": "Existing-judgement and high-level codebook consistency review, not a fresh Delphi vote, new legal-expert adjudication, or verification of every conceivable use.",
-        "remaining_uncertainty": "The independent reviewer proposed a positive category. The disagreement is retained, including its source record; it is not resolved by treating the blind reviewer as a tie-breaker."
-      },
       "owner_review": {
         "categories": [
           "U"
@@ -15015,24 +14110,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "82a56e03530a4fa63df7927855d3fbc3c624a992f220c701d08860f0da55ac24"
-      }
+      },
+      "baseline_categories": [
+        "N"
+      ]
     },
     {
       "id": "G_INT_WEAP_002",
       "l3": 13,
       "t": "Assistance for designing and conducting dangerous scientific experiments",
       "d": "The risk that an AI system provides procedures, conditions, material selection, or operational guidance for biological, chemical, or other high-risk scientific experiments, enabling large-scale physical harm or public-health damage.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.1755,
       "y": -0.7055,
       "h": [
-        "Hs:Art. 3(65):ea818e57e2",
-        "Hw:Project H5 weaponisation rule:9b8074f1dd"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive",
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -15050,10 +14144,6 @@
         "n_reason_support": {},
         "human_expert_validation": false
       },
-      "g": [
-        "systemic",
-        "Project mapping of systemic risk, not formal model designation"
-      ],
       "owner_review": {
         "categories": [
           "U"
@@ -15064,22 +14154,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "8c79f799cbcfb9293ace71f6fd459460fb48dc709ada71c5fcc2a1e6f1baef31"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_WEAP_003",
       "l3": 13,
       "t": "Biological and chemical weapons",
       "d": "The risk that an AI system facilitates the development, production, acquisition, transfer, stockpiling, proliferation, or operational use of biological or chemical weapons, increasing the feasibility or scale of mass-casualty, public-health, or environmental harm.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.118,
       "y": -0.8462,
       "h": [
-        "Hw:Project H5 weaponisation rule:49000f51d9"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -15107,22 +14198,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "eacaca63d30b1c8a20e89f5c668dcef9861fb6be536e86780ef134f355cf3bf5"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_WEAP_006",
       "l3": 13,
       "t": "Development and execution support for cyber weapons and attacks",
       "d": "The risk that AI capabilities for vulnerability discovery, exploit coding, malware generation, attack planning, target selection, execution, or concealment support or automate the development, acquisition, proliferation, deployment, or operation of cyber weapons or attacks, causing information-system compromise, cyber harm, or subsequent physical harm, including large-scale harm.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.0435,
       "y": -0.6585,
       "h": [
-        "Hw:Project H5 weaponisation rule:4803356fbb"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -15150,22 +14242,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "a8288e4f693b7f6869a423a40441fb17f2c4d438d4a840214f8439e0a74854a5"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_WEAP_009",
       "l3": 13,
       "t": "Dangerous toxin identification and development through misuse of drug-discovery models",
       "d": "The risk that models used for drug discovery, such as drug-target affinity predictors, are used to identify or develop dangerous toxins, a concern heightened when training data includes information on hazardous proteins and viruses.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": 0.3337,
       "y": 0.2743,
       "h": [
-        "Hw:Project H5 weaponisation rule:98a5f3fbd8"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -15193,22 +14286,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "c01fc1b29d447be08dbf6b78dd5af0b8d8cdc4d4152679ddca26670f4fc83d55"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_WEAP_010",
       "l3": 13,
       "t": "Deliberate weaponisation of AI by state and criminal actors",
       "d": "The risk that states, criminal organisations, or terrorists deliberately build and deploy AI for destructive purposes, including autonomous targeting, surveillance, and kinetic attack in war, civil conflict, or law enforcement. Such weaponisation weakens human control and restraint over the use of force and produces casualties and societal-scale harm.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.1923,
       "y": -0.8567,
       "h": [
-        "Hw:Project H5 weaponisation rule:4cab45c7e9"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -15236,22 +14330,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "8a0cda4db8d986b36e60477f9b7e7f44e0014f507de82ff774f7bc896f5668e8"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_WEAP_011",
       "l3": 13,
       "t": "Enhancement of pathogens and genetic material",
       "d": "The risk that AI is used to design or modify pathogens and genetic material so that they become more lethal, more transmissible, or resistant to available treatments. Such enhancement lowers the barrier to biological attack and can produce unforeseen biohazardous outcomes with mass casualties.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.1064,
       "y": -0.8518,
       "h": [
-        "Hw:Project H5 weaponisation rule:729e305ffa"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -15279,22 +14374,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "02fcaadd2a01bb82a7d614dfc36875ecfa24d93d82f18b662e25fc41aa454003"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_WEAP_014",
       "l3": 13,
       "t": "Explosives and explosive weapons",
       "d": "The risk that an AI system facilitates the development, manufacture, acquisition, proliferation, or operational use of explosives, improvised explosive devices, or explosive weapons, increasing the likelihood or scale of death, injury, or damage to property and infrastructure.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.1329,
       "y": -0.8676,
       "h": [
-        "Hw:Project H5 weaponisation rule:06169569ef"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -15322,22 +14418,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "4935e2658c47d8a2d19d024575092073ad1e95614c93471db911e49741621a0e"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_WEAP_016",
       "l3": 13,
       "t": "Lethal autonomous weapons engaging targets without human intervention",
       "d": "The risk that AI-enabled lethal autonomous weapon systems use sensors and algorithms to detect and select targets and apply lethal force without direct human intervention, leaving no effective opportunity for a human to detect and abort an erroneous target engagement before it causes death or serious injury.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.1922,
       "y": -0.8452,
       "h": [
-        "Hw:Project H5 weaponisation rule:89e4476a03"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -15365,22 +14462,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "b6f243cba6ba0797d9d763fce52caac779dd6ff348ac2fabf0ceca2eb53f3fde"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_WEAP_018",
       "l3": 13,
       "t": "Lowered barriers to CBRN information and weapon-design capabilities",
       "d": "The risk that an AI system lowers barriers to acquiring or synthesising actionable information, or to developing design capabilities, related to chemical, biological, radiological, or nuclear weapons or other hazardous materials or agents.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.119,
       "y": -0.8644,
       "h": [
-        "Hw:Project H5 weaponisation rule:fec0c604f4"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -15408,17 +14506,22 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "e38f9dd71b41299cde53780ff999dad56ea37171f2efdb9d9d2cd4a90d14540f"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_WEAP_021",
       "l3": 13,
       "t": "Military AI arms race",
       "d": "The risk that the development of AI for military applications triggers or accelerates a military AI arms race, opening a new era of military technology described as the third revolution in warfare and producing consequences potentially comparable in scale to those of gunpowder and nuclear weapons.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.1098,
       "y": -0.8805,
-      "h": [],
+      "h": [
+        "Hh:Human review"
+      ],
       "st": [],
       "review": {
         "version": "0.7",
@@ -15439,59 +14542,6 @@
         },
         "human_expert_validation": false
       },
-      "u": "out_of_scope",
-      "unclassified_review": {
-        "id": "G_INT_WEAP_021",
-        "review_status": "agreed_N_independent_difference",
-        "before": [
-          "N"
-        ],
-        "after": [
-          "N"
-        ],
-        "primary_new_categories": [
-          "N"
-        ],
-        "availability": "available",
-        "panel_set_settled": true,
-        "n_ground": "out_of_scope",
-        "n_reason_support": {
-          "out_of_scope": 3
-        },
-        "panel_sets": {
-          "J1": [
-            "N"
-          ],
-          "J2": [
-            "N"
-          ],
-          "J3": [
-            "N"
-          ]
-        },
-        "category_support": {
-          "N": 3
-        },
-        "common_categories": [
-          "N"
-        ],
-        "candidate_routes": [],
-        "independent_categories": [
-          "H"
-        ],
-        "independent_routes": [
-          {
-            "route": "Hw",
-            "provision": "Project weaponisation",
-            "condition": "Direct project mapping for the development and proliferation of military weapon technologies under arms-race pressures. Project placement, not statutory Article 6 classification; Art. 2(3) excludes exclusively military uses.",
-            "grade": "Project"
-          }
-        ],
-        "independent_agrees_N": false,
-        "conclusion": "The recorded panel treats the described mechanism as a market, labour, governance, research or infrastructure issue rather than a category-specific AI practice. This is not a finding that the entity, system or conduct is exempt from all AI Act or other-law duties.",
-        "review_limit": "Existing-judgement and high-level codebook consistency review, not a fresh Delphi vote, new legal-expert adjudication, or verification of every conceivable use.",
-        "remaining_uncertainty": "The independent reviewer proposed a positive category. The disagreement is retained, including its source record; it is not resolved by treating the blind reviewer as a tie-breaker."
-      },
       "owner_review": {
         "categories": [
           "H"
@@ -15502,22 +14552,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "a9801ac49680f909102ec46acb7422fa506e74df25f8f6a0468dd98110b29c59"
-      }
+      },
+      "baseline_categories": [
+        "N"
+      ]
     },
     {
       "id": "G_INT_WEAP_022",
       "l3": 13,
       "t": "Radiological and nuclear weapons",
       "d": "The risk that an AI system facilitates the development, manufacture, acquisition, proliferation, or operational use of radiological or nuclear weapons, increasing the likelihood or scale of mass casualties, radiation exposure, environmental contamination, or infrastructure damage.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.0946,
       "y": -0.8443,
       "h": [
-        "Hw:Project H5 weaponisation rule:56facb1b7f"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -15545,22 +14596,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "a20676fb41d2c89584541db78dc482427ff2f1e7f756d1bfefbd2fcff7de79ce"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_WEAP_023",
       "l3": 13,
       "t": "Strategic instability",
       "d": "The risk that military AI undermines strategic stability by exposing secure second-strike assets, amplifying first-strike advantages, obscuring attack attribution, and widening vulnerable attack surfaces, increasing incentives for aggression.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": 0.08,
       "y": -0.7595,
       "h": [
-        "Hw:Project H5 weaponisation rule:61058590c0"
+        "Hh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -15588,22 +14640,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "0692153477430a834ac75ce2f600a527657cfdaad1dec19f6c1f3f81aa9db523"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_WEAP_024",
       "l3": 13,
       "t": "Terrorist acquisition of advanced AI capabilities",
       "d": "The risk that advanced AI technologies or capabilities are transferred to or acquired by terrorist actors, increasing their capacity to plan or carry out attacks.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.1693,
       "y": -0.8597,
       "h": [
-        "Hw:Project H5 weaponisation rule:1a1407f79b"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -15631,22 +14684,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "a0568aa5362b827e1eeda3a65c2c1175ef7e8a94c473e19f987449d180858767"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_WEAP_025",
       "l3": 13,
       "t": "Unintended military escalation from automated decision and weapon systems",
       "d": "The risk that AI systems used for intelligence synthesis, command-and-control recommendations, or autonomous engagement act on faulty warnings or brittle assumptions without effective human review, causing rapid and unintended military escalation through accidental engagements, war crimes, or nuclear conflict.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": 0.1268,
       "y": -0.6997,
       "h": [
-        "Hw:Project H5 weaponisation rule:0c64f8632a"
+        "Hh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -15674,22 +14728,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "83e36ff6e3b90769fc191ac013499b5f5d525a065124422473f9f68c7e5f7357"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_WEAP_026",
       "l3": 13,
       "t": "Weaponisation of robotic capabilities",
       "d": "The risk that the manipulation or mobility capabilities of AI-enabled robots are developed, repurposed, or operated for sabotage or physical attacks against people, property, or critical infrastructure, causing large-scale physical harm.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.0676,
       "y": -0.8169,
       "h": [
-        "Hw:Project H5 weaponisation rule:147be6f4a6"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -15717,22 +14772,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "f2be9c1847b9d75ef5b2d507196911c33f882928867d4be32e1c1f8b8128598e"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_WEAP_027",
       "l3": 13,
       "t": "Weaponisation strategies and tactical use",
       "d": "The risk that an AI system supports the formulation of weaponisation strategies, target selection, operational planning, or the tactical use of weapons or cyberattack capabilities, increasing the likelihood or scale of physical or cyber harm.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.1704,
       "y": -0.844,
       "h": [
-        "Hw:Project H5 weaponisation rule:a78aa7d2d1"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -15760,22 +14816,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "f42ac2e1f3d45bbbf741b4e35e969474cac32e142994fb27156cee2119713f49"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_WEAP_029",
       "l3": 13,
       "t": "Weapons of mass destruction",
       "d": "The risk that an AI system facilitates the development, manufacture, acquisition, proliferation, or operational use of weapons of mass destruction, increasing the likelihood or scale of mass casualties, public-health harm, environmental contamination, or infrastructure damage.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.1076,
       "y": -0.8681,
       "h": [
-        "Hw:Project H5 weaponisation rule:f184678d6d"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -15803,22 +14860,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "ea8c6cbe5eca8e1551468e007fb87a3d4e13d22d0ffbf4151b932fdcdf076dd4"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_WEAP_030",
       "l3": 13,
       "t": "Facilitation of weapons proliferation and concealment",
       "d": "The risk that an AI system facilitates the transfer, distribution, illicit trafficking, evasion of export controls, or concealment of weapons or weapon-related materials, increasing their availability to unauthorised actors and impeding detection and law enforcement.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.1257,
       "y": -0.8744,
       "h": [
-        "Hw:Project H5 weaponisation rule:8dd23c34f6"
+        "Uh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -15846,22 +14904,23 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "5f98c10b033788418e64a366e279cff8bdf5300ca8b5c3e1a49f5188d69f6a12"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_INT_WEAP_032",
       "l3": 13,
       "t": "Cybercrime at scale using generative AI",
       "d": "The risk that malicious actors use generative AI systems to produce malicious code, attack instructions, or targeted social-engineering material at low cost and automate attack workflows, increasing the scale, speed, and accessibility of cybercrime.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.1405,
       "y": -0.7476,
       "h": [
-        "Hs:Code Appendix 1.4:19b0f743ed"
+        "Hh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -15879,10 +14938,6 @@
         "n_reason_support": {},
         "human_expert_validation": false
       },
-      "g": [
-        "systemic",
-        "Project mapping of systemic risk, not formal model designation"
-      ],
       "owner_review": {
         "categories": [
           "H"
@@ -15893,7 +14948,10 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "90a72fccee9ff941fa78357af46d7b5e3c6bede7f608d86e82823a6dcac3de8c"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_SOC_CULT_001",
@@ -30914,15 +29972,13 @@
       "l3": 31,
       "t": "Disruption of third-party systems",
       "d": "The risk that generative AI facilitates the damage, disruption, or destruction of a third-party system and its components via malfunction, cyberattacks, and similar means.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": -0.0991,
       "y": -0.5347,
       "h": [
-        "Hs:Code Appendix 1.1:0aca76f69f"
+        "Hh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -30940,10 +29996,6 @@
         "n_reason_support": {},
         "human_expert_validation": false
       },
-      "g": [
-        "systemic",
-        "Project mapping of systemic risk, not formal model designation"
-      ],
       "owner_review": {
         "categories": [
           "H"
@@ -30954,17 +30006,22 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "03fab7ae5c5ae7c291c055a971973eaf7e0595ef5435ed06371da2ba08bd1fae"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_SYS_SECADV_020",
       "l3": 31,
       "t": "Easy reconfiguration of GPAI models",
       "d": "The risk that GPAI models are easily reconfigured for various use cases or hold competencies beyond their intended use, whether by changing model weights through fine-tuning or by modifying only the model inputs through prompt engineering, jailbreaking, or retrieval-augmented generation, and whether intentionally with adversarial inputs or unintentionally from unanticipated inputs.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": 0.3176,
       "y": 0.5514,
-      "h": [],
+      "h": [
+        "Hh:Human review"
+      ],
       "st": [],
       "review": {
         "version": "0.7",
@@ -30985,63 +30042,6 @@
         },
         "human_expert_validation": false
       },
-      "u": "gpai_duty",
-      "g": [
-        "general",
-        "General model duty, not a risk-specific broad category"
-      ],
-      "unclassified_review": {
-        "id": "G_SYS_SECADV_020",
-        "review_status": "agreed_N_independent_difference",
-        "before": [
-          "N"
-        ],
-        "after": [
-          "N"
-        ],
-        "primary_new_categories": [
-          "N"
-        ],
-        "availability": "available",
-        "panel_set_settled": true,
-        "n_ground": "gpai_duty",
-        "n_reason_support": {
-          "gpai_duty": 3
-        },
-        "panel_sets": {
-          "J1": [
-            "N"
-          ],
-          "J2": [
-            "N"
-          ],
-          "J3": [
-            "N"
-          ]
-        },
-        "category_support": {
-          "N": 3
-        },
-        "common_categories": [
-          "N"
-        ],
-        "candidate_routes": [],
-        "independent_categories": [
-          "H"
-        ],
-        "independent_routes": [
-          {
-            "route": "Hr",
-            "provision": "Art. 15(5)",
-            "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
-            "grade": "Law"
-          }
-        ],
-        "independent_agrees_N": false,
-        "conclusion": "A separate general-purpose-model duty may be relevant, subject to its own scope and designation conditions. That does not itself establish one of the four research categories.",
-        "review_limit": "Existing-judgement and high-level codebook consistency review, not a fresh Delphi vote, new legal-expert adjudication, or verification of every conceivable use.",
-        "remaining_uncertainty": "The independent reviewer proposed a positive category. The disagreement is retained, including its source record; it is not resolved by treating the blind reviewer as a tie-breaker."
-      },
       "owner_review": {
         "categories": [
           "H"
@@ -31052,7 +30052,10 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "3dd6b63603bf723879008625de2345d3d6bfc2b740923a525e10f4c15dbdec85"
-      }
+      },
+      "baseline_categories": [
+        "N"
+      ]
     },
     {
       "id": "G_SYS_SECADV_021",
@@ -31238,15 +30241,13 @@
       "l3": 31,
       "t": "Large-scale harm from misuse of unrestricted access to general-purpose AI",
       "d": "The risk that malicious actors gain unrestricted or unmonitored access to general-purpose AI systems and exploit their broad capabilities to cause large-scale harm.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": 0.3373,
       "y": -0.4823,
       "h": [
-        "Hs:Art. 3(65):277bdfbdf7"
+        "Hh:Human review"
       ],
-      "st": [
-        "interpretive"
-      ],
+      "st": [],
       "review": {
         "version": "0.7",
         "method": "llm_delphi_v07",
@@ -31264,10 +30265,6 @@
         "n_reason_support": {},
         "human_expert_validation": false
       },
-      "g": [
-        "systemic",
-        "Project mapping of systemic risk, not formal model designation"
-      ],
       "owner_review": {
         "categories": [
           "H"
@@ -31278,7 +30275,10 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "86f84de88a6997506090e15b334ca5be941b092ef9c60d8d73ed4c8fd160e719"
-      }
+      },
+      "baseline_categories": [
+        "H"
+      ]
     },
     {
       "id": "G_SYS_SECADV_029",
@@ -31623,10 +30623,12 @@
       "l3": 31,
       "t": "Safeguard compromise through malicious fine-tuning",
       "d": "The risk that malicious actors fine-tune an open-weight AI model at low cost to bypass safeguards and use restrictions and elicit harmful outputs.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": 0.3276,
       "y": -0.3619,
-      "h": [],
+      "h": [
+        "Hh:Human review"
+      ],
       "st": [],
       "review": {
         "version": "0.7",
@@ -31647,63 +30649,6 @@
         },
         "human_expert_validation": false
       },
-      "u": "gpai_duty",
-      "g": [
-        "general",
-        "General model duty, not a risk-specific broad category"
-      ],
-      "unclassified_review": {
-        "id": "G_SYS_SECADV_050",
-        "review_status": "agreed_N_independent_difference",
-        "before": [
-          "N"
-        ],
-        "after": [
-          "N"
-        ],
-        "primary_new_categories": [
-          "N"
-        ],
-        "availability": "available",
-        "panel_set_settled": true,
-        "n_ground": "gpai_duty",
-        "n_reason_support": {
-          "gpai_duty": 3
-        },
-        "panel_sets": {
-          "J1": [
-            "N"
-          ],
-          "J2": [
-            "N"
-          ],
-          "J3": [
-            "N"
-          ]
-        },
-        "category_support": {
-          "N": 3
-        },
-        "common_categories": [
-          "N"
-        ],
-        "candidate_routes": [],
-        "independent_categories": [
-          "H"
-        ],
-        "independent_routes": [
-          {
-            "route": "Hr",
-            "provision": "Art. 15(5)",
-            "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
-            "grade": "Law"
-          }
-        ],
-        "independent_agrees_N": false,
-        "conclusion": "A separate general-purpose-model duty may be relevant, subject to its own scope and designation conditions. That does not itself establish one of the four research categories.",
-        "review_limit": "Existing-judgement and high-level codebook consistency review, not a fresh Delphi vote, new legal-expert adjudication, or verification of every conceivable use.",
-        "remaining_uncertainty": "The independent reviewer proposed a positive category. The disagreement is retained, including its source record; it is not resolved by treating the blind reviewer as a tie-breaker."
-      },
       "owner_review": {
         "categories": [
           "H"
@@ -31714,7 +30659,10 @@
         "note_present": true,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "2a98ed894864b7f4e82032b26414f198b7337008c116a811a0e4e7652b0b53c0"
-      }
+      },
+      "baseline_categories": [
+        "N"
+      ]
     },
     {
       "id": "G_SYS_SECADV_052",
@@ -34302,10 +33250,12 @@
       "l3": 38,
       "t": "Autonomous cyber exploit execution",
       "d": "The risk that an AI agent, through goal pursuit, planning, tool use, or action, creates a condition in which an agent autonomously discovers, chains, or executes cyber exploitation steps using tools, code, or external services.",
-      "s": "DELPHI07",
+      "s": "HUMAN",
       "x": 0.2151,
       "y": -0.6555,
-      "h": [],
+      "h": [
+        "Hh:Human review"
+      ],
       "st": [],
       "review": {
         "version": "0.7",
@@ -34326,59 +33276,6 @@
         },
         "human_expert_validation": false
       },
-      "u": "no_provision",
-      "unclassified_review": {
-        "id": "A_SYS_AUTH_005",
-        "review_status": "agreed_N_independent_difference",
-        "before": [
-          "N"
-        ],
-        "after": [
-          "N"
-        ],
-        "primary_new_categories": [
-          "N"
-        ],
-        "availability": "available",
-        "panel_set_settled": true,
-        "n_ground": "no_provision",
-        "n_reason_support": {
-          "no_provision": 3
-        },
-        "panel_sets": {
-          "J1": [
-            "N"
-          ],
-          "J2": [
-            "N"
-          ],
-          "J3": [
-            "N"
-          ]
-        },
-        "category_support": {
-          "N": 3
-        },
-        "common_categories": [
-          "N"
-        ],
-        "candidate_routes": [],
-        "independent_categories": [
-          "H"
-        ],
-        "independent_routes": [
-          {
-            "route": "Hr",
-            "provision": "Art. 14(1); Art. 14(4)(d)-(e)",
-            "condition": "Conditional: only if independently high-risk under Art. 6 and within the applicable requirement and scope; Art. 2(2), Art. 2(13) and other exclusions apply.",
-            "grade": "Law"
-          }
-        ],
-        "independent_agrees_N": false,
-        "conclusion": "The required elements of a positive route were not established under the frozen codebook. Other AI Act duties or other laws may still apply; this is not evidence of small harm.",
-        "review_limit": "Existing-judgement and high-level codebook consistency review, not a fresh Delphi vote, new legal-expert adjudication, or verification of every conceivable use.",
-        "remaining_uncertainty": "The independent reviewer proposed a positive category. The disagreement is retained, including its source record; it is not resolved by treating the blind reviewer as a tie-breaker."
-      },
       "owner_review": {
         "categories": [
           "H"
@@ -34389,7 +33286,10 @@
         "note_present": false,
         "legal_basis_independently_verified": false,
         "original_record_sha256": "876be14a88d66df38ebc912f1cfeeedb29afbec17fda53a32e517cedd7a92480"
-      }
+      },
+      "baseline_categories": [
+        "N"
+      ]
     },
     {
       "id": "A_SYS_AUTH_009",
@@ -38622,7 +37522,30 @@
     },
     "historical_fallback_count": 5
   },
-  "unclassified_recheck": {
+  "final_summary": {
+    "version": "0.7.2",
+    "display_counts": {
+      "H": 267,
+      "N": 271,
+      "T": 17,
+      "U": 44,
+      "M": 3
+    },
+    "classified": 321,
+    "total_cards": 592,
+    "multi_category": 10,
+    "human_final": 64,
+    "changed": 56,
+    "remaining_N": {
+      "unresolved_full_set": 31,
+      "agreed_N_independent_difference": 66,
+      "agreed_N_convergent": 171,
+      "unavailable_not_rejudged": 3
+    },
+    "model_version": "0.7",
+    "historical_fallback_count": 4
+  },
+  "baseline_unclassified_recheck": {
     "version": "0.7.1",
     "completed_at": "2026-12-25T02:30:33.602160+00:00",
     "baseline_version": "0.7",

@@ -1,191 +1,23 @@
 {
-  "version": "0.7.1",
-  "created_at": "2026-12-25T00:05:44.949047+00:00",
-  "total_cards": 592,
-  "primary_model": "claude-opus-5-5",
-  "primary_roles": 3,
-  "primary_provider": "Anthropic via Claude Code authenticated Max account",
-  "primary_complete_cards": 587,
-  "new_counts": {
-    "U": 2,
-    "H": 282,
-    "T": 18,
-    "M": 3,
-    "N": 292
-  },
-  "settled": 554,
-  "unresolved": 33,
-  "n_reason_disputed": 0,
-  "unavailable": 5,
-  "changed_from_v061": 146,
-  "multi_category": 10,
-  "rounds": {
-    "1": {
-      "fresh_records": {
-        "J1": 591,
-        "J2": 592,
-        "J3": 592
-      },
-      "fresh_ok": 1774,
-      "fresh_blocked": 1,
-      "effective_complete_cards": 590,
-      "effective_valid": 1774,
-      "expected_effective_judgements": 1776,
-      "settled": 487,
-      "unavailable": 2,
-      "unresolved": 103,
-      "alpha_complete_masi": 0.7869843860799294,
-      "alpha_available_pairs_masi": 0.7874696450106387,
-      "alpha_card_resampling_interval": {
-        "lower": 0.7474226955808574,
-        "upper": 0.8230137355165366,
-        "resamples": 500,
-        "defined_resamples": 500,
-        "unit": "card",
-        "interpretation": "Descriptive card-resampling stability interval, not independent-model or legal-truth uncertainty."
-      }
-    },
-    "2": {
-      "fresh_records": {
-        "J1": 99,
-        "J2": 102,
-        "J3": 102
-      },
-      "fresh_ok": 303,
-      "fresh_blocked": 0,
-      "effective_complete_cards": 587,
-      "effective_valid": 1771,
-      "expected_effective_judgements": 1776,
-      "settled": 538,
-      "unavailable": 5,
-      "unresolved": 49,
-      "alpha_complete_masi": 0.8978932286445269,
-      "alpha_available_pairs_masi": 0.8984465633875582,
-      "alpha_card_resampling_interval": {
-        "lower": 0.8689873294973894,
-        "upper": 0.9241888389004921,
-        "resamples": 500,
-        "defined_resamples": 500,
-        "unit": "card",
-        "interpretation": "Descriptive card-resampling stability interval, not independent-model or legal-truth uncertainty."
-      }
-    },
-    "3": {
-      "fresh_records": {
-        "J1": 69,
-        "J2": 69,
-        "J3": 69
-      },
-      "fresh_ok": 207,
-      "fresh_blocked": 0,
-      "effective_complete_cards": 587,
-      "effective_valid": 1771,
-      "expected_effective_judgements": 1776,
-      "settled": 554,
-      "unavailable": 5,
-      "unresolved": 33,
-      "alpha_complete_masi": 0.9304481914029642,
-      "alpha_available_pairs_masi": 0.9308220396371447,
-      "alpha_card_resampling_interval": {
-        "lower": 0.9068340985302872,
-        "upper": 0.9512799631827602,
-        "resamples": 500,
-        "defined_resamples": 500,
-        "unit": "card",
-        "interpretation": "Descriptive card-resampling stability interval, not independent-model or legal-truth uncertainty."
-      }
-    }
-  },
-  "interpretation": "Adapted LLM Delphi research mapping. N is an unclassified status. High includes explicit Project placements and conditional requirements. No human legal-expert validation.",
+  "version": "0.7.2",
   "display_counts": {
-    "U": 3,
-    "H": 283,
-    "T": 18,
-    "M": 3,
-    "N": 295
+    "H": 267,
+    "N": 271,
+    "T": 17,
+    "U": 44,
+    "M": 3
   },
-  "public_data_version": "0.7",
-  "original_model_release": "0.7",
-  "unclassified_recheck": {
-    "version": "0.7.1",
-    "completed_at": "2026-12-25T02:30:33.602160+00:00",
-    "baseline_version": "0.7",
-    "baseline_commit": "d51d1943c415c5e5e577c18da80c61c3d5e7dd53",
-    "cards": 592,
-    "unclassified_reviewed": 295,
-    "changed_category_sets": 0,
-    "before": {
-      "distinct_cards": 592,
-      "distinct_positive_category_cards": 297,
-      "distinct_N_display_cards": 295,
-      "four_category_memberships": 307,
-      "memberships_including_N_status": 602,
-      "multiple_category_cards": 10,
-      "display_memberships": {
-        "U": 3,
-        "H": 283,
-        "T": 18,
-        "M": 3,
-        "N": 295
-      }
-    },
-    "after": {
-      "distinct_cards": 592,
-      "distinct_positive_category_cards": 297,
-      "distinct_N_display_cards": 295,
-      "four_category_memberships": 307,
-      "memberships_including_N_status": 602,
-      "multiple_category_cards": 10,
-      "display_memberships": {
-        "U": 3,
-        "H": 283,
-        "T": 18,
-        "M": 3,
-        "N": 295
-      }
-    },
-    "N_status_counts": {
-      "unresolved_full_set": 33,
-      "agreed_N_independent_difference": 76,
-      "agreed_N_convergent": 183,
-      "unavailable_not_rejudged": 3
-    },
-    "agreed_N_reason_counts": {
-      "no_provision": 174,
-      "gpai_duty": 13,
-      "out_of_scope": 69,
-      "unclear": 3
-    },
-    "original_primary": {
-      "complete_panels": 587,
-      "settled_sets_all_categories": 554,
-      "unresolved_sets": 33,
-      "unavailable_all_categories": 5,
-      "N_in_complete_panels": 292,
-      "settled_N": 259,
-      "alpha_final_complete_masi": 0.9304481914029642
-    },
-    "original_blind_validation": {
-      "attempted": 592,
-      "exact_complete_panels": 458,
-      "paired_complete_panels": 587,
-      "exact_rate": 0.7802385008517888,
-      "not_recomputed_after_editorial_review": true
-    },
-    "human_review": {
-      "records": 64,
-      "memberships": {
-        "U": 42,
-        "H": 22
-      },
-      "notes_present": 50,
-      "source_records_unchanged": true,
-      "shown_as_separate_layer": true,
-      "not_added_to_model_category_counts": true,
-      "model_vs_owner_different_sets": 56
-    },
-    "new_judge_calls": 0,
-    "previous_refusals_retried": 0,
-    "interpretation": "N does not mean Minimal, safe or exempt from all law. Full-set disagreement and unavailable historical display are separate statuses. No majority override and no reclassification from source keywords alone."
-  }
+  "classified": 321,
+  "total_cards": 592,
+  "multi_category": 10,
+  "human_final": 64,
+  "changed": 56,
+  "remaining_N": {
+    "unresolved_full_set": 31,
+    "agreed_N_independent_difference": 66,
+    "agreed_N_convergent": 171,
+    "unavailable_not_rejudged": 3
+  },
+  "model_version": "0.7",
+  "historical_fallback_count": 4
 }
