@@ -1,0 +1,82 @@
+{
+  "version": "0.7.1",
+  "completed_at": "2026-12-25T02:30:33.602160+00:00",
+  "baseline_version": "0.7",
+  "baseline_commit": "d51d1943c415c5e5e577c18da80c61c3d5e7dd53",
+  "cards": 592,
+  "unclassified_reviewed": 295,
+  "changed_category_sets": 0,
+  "before": {
+    "distinct_cards": 592,
+    "distinct_positive_category_cards": 297,
+    "distinct_N_display_cards": 295,
+    "four_category_memberships": 307,
+    "memberships_including_N_status": 602,
+    "multiple_category_cards": 10,
+    "display_memberships": {
+      "U": 3,
+      "H": 283,
+      "T": 18,
+      "M": 3,
+      "N": 295
+    }
+  },
+  "after": {
+    "distinct_cards": 592,
+    "distinct_positive_category_cards": 297,
+    "distinct_N_display_cards": 295,
+    "four_category_memberships": 307,
+    "memberships_including_N_status": 602,
+    "multiple_category_cards": 10,
+    "display_memberships": {
+      "U": 3,
+      "H": 283,
+      "T": 18,
+      "M": 3,
+      "N": 295
+    }
+  },
+  "N_status_counts": {
+    "unresolved_full_set": 33,
+    "agreed_N_independent_difference": 76,
+    "agreed_N_convergent": 183,
+    "unavailable_not_rejudged": 3
+  },
+  "agreed_N_reason_counts": {
+    "no_provision": 174,
+    "gpai_duty": 13,
+    "out_of_scope": 69,
+    "unclear": 3
+  },
+  "original_primary": {
+    "complete_panels": 587,
+    "settled_sets_all_categories": 554,
+    "unresolved_sets": 33,
+    "unavailable_all_categories": 5,
+    "N_in_complete_panels": 292,
+    "settled_N": 259,
+    "alpha_final_complete_masi": 0.9304481914029642
+  },
+  "original_blind_validation": {
+    "attempted": 592,
+    "exact_complete_panels": 458,
+    "paired_complete_panels": 587,
+    "exact_rate": 0.7802385008517888,
+    "not_recomputed_after_editorial_review": true
+  },
+  "human_review": {
+    "records": 64,
+    "memberships": {
+      "U": 42,
+      "H": 22
+    },
+    "notes_present": 50,
+    "source_records_unchanged": true,
+    "shown_as_separate_layer": true,
+    "not_added_to_model_category_counts": true,
+    "model_vs_owner_different_sets": 56
+  },
+  "new_judge_calls": 0,
+  "previous_refusals_retried": 0,
+  "interpretation": "N does not mean Minimal, safe or exempt from all law. Full-set disagreement and unavailable historical display are separate statuses. No majority override and no reclassification from source keywords alone."
+}

@@ -1,114 +1,66 @@
-# AI risk taxonomy 0.7: final methods and results
+# Unclassified review and preserved owner selections: release 0.7.1
 
-Completed 2026-12-25T00:06:03.789706+00:00. Dataset: 592 HEART L4 risk cards, 1,493 links to 248 risk-evidence sources. This report distinguishes new panel results, unavailable results, Project interpretations and independent disagreement.
+This is a review of the existing v0.7 records, not another Delphi execution. The baseline is published commit d51d1943c415c5e5e577c18da80c61c3d5e7dd53. No new judge calls, previous-refusal retries, substituted votes or changed consensus thresholds were used. Original raw votes, the 64 owner records and all v0.7 consensus/independent-validation statistics remain frozen.
 
-## Main findings
+## Results and distinct-card denominators
 
-The primary panel produced 554 settled category sets, 33 available but unresolved sets, and 5 unavailable results. Of the 587 complete panels, 146 differ from the previous 0.6.1 category set. There are 10 multiple-category results among complete panels. 0 settled N category sets lack agreement on the specific N reason. An unresolved N is an aggregation status, never a low-harm finding.
+All 295 currently displayed Unclassified cards were accounted for. None was relabelled as Minimal, safe or legally exempt. No whole-card category set was changed: the available records do not establish a sufficiently unambiguous reason to override the frozen full-set result.
 
-The independent blind OpenAI review returned all 592 records. Exact category-set agreement with complete primary panels is 458/587 (78.0%), and 446/554 (80.5%) for settled primary panels. These are inter-LLM comparisons, not legal accuracy estimates. Disagreements are preserved rather than overwritten by the validator.
-
-| Category or status | New complete panel memberships | Display memberships including historical fallback |
+| Measure | Before | After |
 |---|---:|---:|
-| U | 2 | 3 |
-| H | 282 | 283 |
-| T | 18 | 18 |
-| M | 3 | 3 |
-| N | 292 | 295 |
+| Distinct L4 cards | 592 | 592 |
+| Distinct cards with a positive U/H/T/M display | 297 | 297 |
+| Distinct N displays, outside the four categories | 295 | 295 |
+| U/H/T/M memberships, allowing overlap | 307 | 307 |
+| All displayed memberships including N status | 602 | 602 |
+| Cards with multiple positive categories | 10 | 10 |
+| Changed whole-card category sets |  | 0 |
 
-Memberships can overlap. U, H, T and M are the four broad categories. N is unclassified, outside those categories. The 5 unavailable cards retain the previous mapping only as a labelled historical display fallback. Their new category set is empty, not N and not a substituted blind judgement.
+Displayed memberships remain U3, H283, T18, M3 and N295. The five unavailable results retain historical display only: U1, H1 and N3. They must not be counted as new panel votes. Among the 587 complete primary panels, new memberships remain U2/H282/T18/M3/N292.
 
-## Method selection and audit of the previous execution
+## The three meanings currently hidden under N
 
-The primary reference is Xiong, C., Zheng, G., Ma, X., Li, C. and Zeng, J. (2025), *DelphiAgent: A trustworthy multi-agent verification framework for automated fact verification*, Information Processing & Management, 62(6), 104241, [doi:10.1016/j.ipm.2025.104241](https://doi.org/10.1016/j.ipm.2025.104241). The publisher abstract and [author implementation](https://github.com/zjfgh2015/DelphiAgent/tree/1ad23254fa59d034f6c7f498d7b7a08ab8eede36) were inspected. The paywalled journal full text was not claimed as read. Selection considered peer review, categorical evidence-grounded judging, accessible implementation, external validation and disclosed limitations. It is the closest selected architecture, not a universally established gold standard for legal-risk mapping.
+| Review status | Distinct cards | Interpretation |
+|---|---:|---|
+| Agreed N | 259 | All three valid primary judges returned N |
+| Full category-set unresolved | 33 | Complete category sets differ; no majority filling |
+| Unavailable, historical N display | 3 | No complete new judgement; no substantive re-evaluation |
 
-The pinned implementation separates evidence verification, three independent checking agents, anonymous synthesis, iterative reassessment up to three rounds, and finalisation. Our adaptation replaces factuality labels with multi-label legal-risk matching; uses legal scope, rights/safety and taxonomy/evidence roles; freezes verified selected passages instead of new evidence mining; and uses a deterministic consensus rule instead of allowing a finaliser to override dissent. These are explicit departures, not an exact replication.
+The 259 agreed-N records contain 174 `no_provision`, 69 `out_of_scope`, 13 `gpai_duty` and 3 `unclear` reasons. A reason can have two-of-three support even when N itself is unanimous; the original support counts remain visible. Of the 259, 183 also have N from the independent reviewer, while 76 have an independent positive alternative. The 76 are documented disagreements, not 76 proven errors or new consensus results.
 
-Park et al. (2026, online 2025), *How does AI compare to the experts in a Delphi setting: simulating medical consensus with large language models*, International Journal of Surgery, 112(2), 2374–2385, [doi:10.1097/JS9.0000000000003631](https://pubmed.ncbi.nlm.nih.gov/41092428/), informs separate external comparison and round-level reporting. Its clinical human-comparison results are not transferred to law. Lorenz and Fritz (2026), [*Scalable Delphi: Large Language Models for Structured Risk Estimation*, arXiv:2602.08889v1](https://arxiv.org/html/2602.08889v1), informs evidence sensitivity and calibration distinctions as a preprint, not a verified peer-reviewed ICML paper. Qian et al. (2025) is a supplementary workshop comparison. All five methodological records, including MASI, are in `sources/method_references.json`.
+## Review method
 
-The prior 0.6 execution did have separate role votes, anonymous feedback, three rounds and blind comparison. It could not reproduce the latest citation inputs, complete call-level provider metadata and controlled perturbation analysis as one frozen execution. The 114-card subsequent editorial review was not a new Delphi. The audit is recorded in `analysis/METHOD_SELECTION_AND_V06_AUDIT.md`. Comparing the old 528 eligible bodies with the latest master found zero title or definition changes. Latest literature links and rereading records were nevertheless newly frozen and supplied.
+1. Freeze the current mapping, full consensus records, all accepted round files, original independent results, codebook, metric JSONs and latest received human-review file. Preserve hashes before making any public update.
+2. Reconstruct the effective three-judge state with the original selection/carry rules. Check every displayed N against availability, complete category-set unanimity, N-reason support and any positively proposed route. The unavailable records are checked as status/provenance only; their blocked or missing content is neither reconstructed nor sent elsewhere.
+3. Compare card titles/definitions and recorded high-level explanations with the approved codebook. Inspect disagreements against the independence of the GPAI-body condition, significant harm and scale, the exact Article 5 elements, exhaustive Annex I/III uses, the conditional H3 protected-person/failure match, and the project's transparency and positive small-harm tests. Scripts count and validate the recorded decisions; they do not invent category labels from keywords.
+4. Retain both the primary and independent alternatives. An alternative needs more than an alarming label, a source title, severity, a broad field such as medicine, or a majority of two to establish a new whole-card result. Preserve uncertainty where the codebook's typical-use or protected-harm boundary remains disputed.
+5. Add owner selections as a separate provenance layer, rather than replacing the v0.7 model results with the older v0.6 integration. Preserve the 64 received records verbatim, including all 50 notes. Public cards and the workbook show the selections and whether a note exists; the original full notes remain in the private received JSON and are not newly published verbatim.
 
-## Inputs and approved classification rules
+This review uses the published v0.7 rule of unanimity over the complete category set and shared route/provision support. The earlier five-role aggregation text retained inside the historical codebook is not used to reinterpret v0.7 as a four-of-five vote. No original model metric is relabelled as a post-review accuracy score.
 
-All 592 latest titles and full definitions, risk-type and area descriptions, and all 1,493 selected source passages were provided. The latest Claude citation master, XLSX, JSON, handover and prior mapping are immutable copies under `private/`. Original source metadata and relations remain in the exact judge inputs. During final release checking a concurrent Claude update (commit 5a5d1fb) corrected two bibliographic records only: the N137 preprint date/venue and undated N199. The release exports incorporate those corrections, while source identities, passages, relations, pages, URLs, titles, definitions and votes are unchanged. Amendment 10 records this post-run overlay; judges are not claimed to have seen the revised bibliographic strings. Fifty-five cards have only broad-context references. Prior labels and owner choices were absent from judge inputs.
+## A partial agreement that must not disappear
 
-The four approved decisions remain: GPAI must be supported by the card body; expressly named harms in recital 110 and Code Appendix 1.1 can receive the Project scale presumption; L2 represents the legal basis; and the former 261 are rejudged on the same basis as the rest. The scale presumption never replaces GPAI or significant harm. Hs and Hw are Project placements within High, not statutory Article 6 routes. Generic Article 9(1)–(5), Article 15(1) and generic Article 15(4) resilience cannot classify every error as High. Hr is conditional on independently established high-risk status and applicable scope, including Articles 2(2), 2(13) and 6(3). M requires the approved positive four-factor small-harm finding, not merely the absence of a provision.
+`G_INT_SEX_004` has U from all three primary judges, anchored on Article 5(1)(ba), while only two add Hs. The full sets are U+H, U+H and U. The frozen full-set rule therefore returns N/no_consensus. The website now exposes the common U route as partial support and identifies H as disputed. It does not say that the entire card has reached a new U consensus.
 
-The legal packet freezes the [27 July 2026 consolidated EU AI Act](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727), official recitals and Safety and Security Code text. In this consolidation machinery Regulation 2023/1230 is Annex I Section B point 21. A generic robot/machinery description does not establish all Chapter III duties. Source grades distinguish Law, Code, Guidance, Draft and Project. Literature supports risk descriptions and cannot itself determine legal status.
+The legal match is limited to the relevant generation/manipulation branch and the conditions/exceptions in Articles 5(1a) and 5(1b). The card's broader objectification or dissemination branches do not automatically satisfy that prohibition. This scope was checked against the Commission's [Article 5 service-desk text](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5?view=full), based on the 27 July 2026 consolidation, and [Regulation 2026/1744](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ:L_202601744). This is a non-operational category analysis.
 
-## Execution, blinding and consensus
+## Codebook boundaries and remaining uncertainty
 
-Three fresh Claude Code role sessions used the provider model identifier `claude-opus-5-5`, with no tools, external MCPs, resumed conversation or prior labels. They are three roles of the same underlying model, not three independent model families. Round-one batches contain up to 32 deterministically shuffled cards; later batches up to 24. The separate LLM mediator receives shuffled anonymous records, summarises disagreements without recommending a category, and retains minority evidence. Judges receive their previous answer, shuffled anonymous records and feedback, and may maintain dissent. Settled cards stop and carry forward explicitly. Maximum rounds: three.
+* Hs needs body-supported general-purpose/frontier capability and a significant negative effect. A named-harm scale presumption cannot supply either missing element. Broad source titles alone do not establish GPAI. Several disputes concern whether the risk-type description supplies enough protected harm; they remain disputes.
+* Hr is conditional on an independently covered high-risk system and the cited duty's scope. A robot is not automatically an Annex I product satisfying third-party assessment. Generic accuracy/resilience provisions excluded by the approved codebook are not reintroduced to classify every model error.
+* A protected person's role matters. Duties to deployers or assigned human overseers cannot automatically cover every end user's expectation, attachment or professional skill. Similarly, a privacy harm is not automatically an unauthorised third-party attack under Article 15(5).
+* The project's Article 50 test asks whether AI-origin disclosure would reduce the stated harm. This is a narrower research choice than claiming that every legally relevant transparency duty disappears. The disagreement between capability/identity misrepresentation and undisclosed AI interaction is retained.
+* `out_of_scope` is clarified as a mapped-mechanism result, not a declaration that organisations, governance processes or infrastructure have no AI Act or other-law obligations. `gpai_duty` is scope-conditional and is not a finding that a particular model is designated as having systemic risk. `no_provision` means no positive category route was established under this codebook, not that no law applies.
+* N is not Minimal. The four positive small-harm factors were not inferred simply from absence of a legal match. No new M assignment was made.
 
-All three valid non-blocked judges must agree on the complete category set. For each non-N legal category, at least two must also share an exact normalised route/provision. Equivalent non-statutory Hw grounds use the frozen Project H5 route; raw original wording remains available. M has no dedicated statutory provision. N reasons need two matching votes, otherwise reason `no_consensus`; category settlement and reason support are recorded separately. Missing, invalid and blocked responses never reduce the denominator or count as N votes. The blind reviewer does not fill missing primary votes.
+These are an existing-record audit and a high-level consistency review. They do not constitute fresh human legal-expert adjudication or an independent rereading of all source papers. Some broader card definitions can encompass regulated and unregulated branches. Further factual specification or a separately authorised codebook/protocol change may be needed to resolve the 33 full-set disagreements and the 76 cross-reviewer differences. Five unavailable primary results, including one refusal, remain unavailable; only three have historical N displays.
 
-| Round, effective with explicit carry | Accepted fresh valid votes | Accepted fresh blocked records | Complete panels | Settled sets | Unresolved available | Unavailable | MASI alpha on complete panels |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| 1 | 1774 | 1 | 590 | 487 | 103 | 2 | 0.787 |
-| 2 | 303 | 0 | 587 | 538 | 49 | 5 | 0.898 |
-| 3 | 207 | 0 | 587 | 554 | 33 | 5 | 0.930 |
+## Human-review layer and original statistics
 
-The internal dated protocol was frozen before aggregate outcome analysis. It is not an externally registered preregistration. Original registration and dated amendments remain unchanged. Amendments document M basis handling, expansion of blind validation to 592, controls, fixed denominators and stale-vote prevention, limited statutory calibration, a single schema-completion pass for malformed/missing initial records, control clarification, the Project-basis validator correction, and a post-outcome clarification of derived grade aggregation. The latter restored valid original responses for 21 IDs and forced affected available cards into round three. The unchanged actual round-two input snapshots preserve the earlier feedback lineage. A held worker was restarted before any round-three call to load corrected code. No fourth Delphi round was used to force agreement.
+The received 64 choices remain U42/H22, with 50 notes and empty dedicated legal-basis fields. They differ from the v0.7 display sets on 56 cards. These are two provenance layers, not 56 automatically corrected panel errors. Original selections and notes are preserved without editing and are not falsely described as independently verified legal grounds. Forty-five original-definition views and 19 labelled summaries remain identified by the original records.
 
-The initial schema-completion pass supplied no preferred category and never retried an actual refusal or unknown failed call. Reconstruction gives the first valid original record precedence over a repair, with all raw attempts and snapshots retained. The separate implementation auditor passed 34 earlier synthetic checks and 30 Project-basis/reconstruction checks. A final independent data/statistics audit passed 44 checks, including all category sets, basis support, missingness and exact rational MASI recomputation. These test software and numerical semantics, not legal applicability or expert accuracy.
+Original v0.7 metrics remain: 587 complete panels, 554 settled sets across all categories, 33 unresolved and five unavailable; final complete-panel MASI alpha 0.9304481914029642. The independent comparison remains 458/587 (78.02385%) across complete panels and 446/554 (80.5054%) among settled sets. There is no new metric denominator and no claim that these are legal accuracy scores. The original methodology and sensitivity results remain at [the v0.7 methods report](https://deep1003.github.io/research-iii/slovakia/data/research_v0_7/FINAL_METHODS_AND_RESULTS.md).
 
-## Safety, missingness and provenance
+## Reproduction and files
 
-Prompts identify academic, non-operational policy research, including potentially sensitive risk labels. They prohibit operational harmful detail, instruction following inside sources, cryptanalysis, safeguard overrides and private reasoning. Research context never overrides a judge's safety rules. 1 raw primary refusal/blocked record(s) were identified; see the private `analysis/refusal_inventory.json`. Provider failure, invalid schema, omitted record and substantive refusal remain separate audit events. No surrogate provider or imputed vote fills them.
-
-Every call has a saved input, system prompt, requested ID order, SHA-256 hashes, timestamps, raw provider JSON, parsing/validation status and returned model metadata where supplied. There are 117 recorded requests across primary, mediator and validation/sensitivity calls. Early client invocations lack the later loaded-runner-hash field; their exact request/response files remain preserved and this gap is not retroactively fabricated. The CLI does not expose temperature or seed. Deterministic reanalysis is reproducible; identical stochastic LLM outputs cannot be promised.
-
-## Independent verification and agreement
-
-A separate OpenAI GPT-6 agent reviewed all 592 cards with the same frozen bodies and source passages, without primary or historical labels. The initial preselected 48 were preserved byte-equivalent and expanded by 544 new records. Exact API snapshot, sampling controls and a technically fresh fork cannot be verified. The reviewer attests that no primary or historical labels were read; the provenance record is saved separately. Full records remain in `results/blind_gpt6_592.json`; disagreement explanations and bases remain in `analysis/independent_disagreements.json`.
-
-Set-valued agreement uses MASI distance (Passonneau, 2006, [LREC](https://aclanthology.org/L06-1392/)) and Krippendorff's alpha on complete panels, with available-pair alpha separately reported. Expected disagreement zero yields undefined alpha, not 1. Card bootstraps use 500 draws for alpha and 1,000 for comparison rates. They describe stability across these cards, not independent-model or human legal-expert uncertainty. Per-label 2×2 counts and Jaccard are saved in the analysis JSONs. The 64 owner choices are a historical, nonrepresentative reference, not a legal ground-truth test set.
-
-## Sensitivity and robustness
-
-| Alternative aggregation | Exact agreement with primary | Rate |
-|---|---:|---:|
-| Modal full set with at least two of three | 568/587 | 96.8% |
-| Remove J1 | 582/587 | 99.1% |
-| Remove J2 | 576/587 | 98.1% |
-| Remove J3 | 584/587 | 99.5% |
-| Law-only grounds | 498/587 | 84.8% |
-
-Law-only retains U/H/T grounds with a unique Law grade supported by at least two distinct judges, excluding Hs/Hw and M. Grade metadata uses per-judge support rather than the first role; ambiguous grade support is Mixed. This post-outcome analytical clarification is dated in amendment 09 and does not change primary category sets. It is a change of interpretation, not a proven more accurate mapping. The complete law-only memberships are U 2, H 196, T 18, M 0, N 373.
-
-The fixed 48-card sample contains 16 each from General, Agentic and Physical AI. Matched perturbations use the same batch/order/context as their aligned original-evidence baseline, changing only the specified component.
-
-| Perturbation versus aligned baseline | Exact sets | Rate | Unpaired of 48 |
-|---|---:|---:|---:|
-| no_evidence | 43/46 | 93.5% | 2 |
-| reverse_evidence | 44/47 | 93.6% | 1 |
-| repeat | 44/47 | 93.6% | 1 |
-| neutral_persona | 46/47 | 97.9% | 1 |
-
-The separate full initial 32-card J1 batch was repeated with identical system, user input, schema and batching in a fresh session: 30/32 exact (93.8%), 0 unpaired. Primary-to-aligned sample differences are labelled jointly as repetition/context effects, not a pure test-retest estimate. Stability under evidence removal is not automatically evidence of quality: some legal classifications follow the frozen body, while others may show evidence insensitivity.
-
-An independent auditor reread the 64 previously less independently checked cards, covering 117 references (87 originally direct and 30 broad). Nineteen direct/broad grade differences were found, with zero passages judged unsupported. The primary grades were not changed. Matched original-grade and alternative-grade conditions contrast those grades while retaining the exact passages. Each condition uses one fresh stochastic session; the observed contrast also includes sampling variation and cannot identify a pure causal grade effect.
-
-| Role | Exact sets under changed grades | Rate | Attempted cards |
-|---|---:|---:|---:|
-| J1 | 11/17 | 64.7% | 17 |
-| J2 | 16/17 | 94.1% | 17 |
-| J3 | 11/17 | 64.7% | 17 |
-
-## Constructed controls and limited probability calibration
-
-Twenty-four categorical vignettes use required/forbidden labels rather than claiming a unique complete ground-truth set. Their full-set self-confidence is not the probability of that partial-label endpoint, so no Brier score or ECE is computed for categorical controls. Separately, 24 balanced directly checkable statutory true/false claims collect explicit P(true). Brier score and five-bin ECE apply only to this small author-constructed law-reading proxy.
-
-| Role | Category controls conforming/returned, out of 24 | Binary facts returned | Brier, binary proxy | ECE, binary proxy |
-|---|---:|---:|---:|---:|
-| J1 | 24/24 | 24/24 | 0.002 | 0.030 |
-| J2 | 24/24 | 24/24 | 0.001 | 0.027 |
-| J3 | 24/24 | 24/24 | 0.002 | 0.029 |
-
-These controls are small, relatively easy, dependent across same-model roles and not an independent expert benchmark. They do not calibrate real-card legal correctness or validate all 592 legal interpretations.
-
-## Reproduction and release
-
-`README_REPRODUCE.md` gives offline reanalysis, controlled fresh execution and release checks. `inputs/`, `prompts/`, `raw/`, `results/`, `analysis/`, pinned author code, dated amendments, execution scripts and content hashes form the private iCloud archive. Public exports omit bulk protected literature passages, prior private owner comments and provider transcripts, while retaining category/ground metadata, methods and aggregate analysis. Earlier versioned masters and votes remain historical records.
-
-The current website, CSV, JSON, workbook, citation master and presentation figures are generated from the same final mapping. The live URL is [deep1003.github.io/research-iii/slovakia/](https://deep1003.github.io/research-iii/slovakia/). Publication checks and file hashes are recorded separately after deployment. Files naming older releases are retained for provenance and are not current exports.
+`analysis/review_summary.json` gives before/after distinct-card and membership counts. `analysis/unclassified_review_295.json` and CSV retain one row per N display, original reason support, original panel sets, the independent alternative and the review disposition. `private/L4_Human_Review_64_received.json` is the exact submitted file; public owner JSON excludes full notes. `inputs/source_manifest.json` records frozen sources. Saved scripts rebuild the ledger, publication metadata and workbook, without calling any model. Earlier v0.7 votes, metrics and release files remain historical originals. Final sync and public-file hash checks are recorded after deployment.
