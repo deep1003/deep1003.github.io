@@ -1,0 +1,37 @@
+{
+  "integration": "law-source-check-v0.7.1",
+  "classification_release": "0.7.1",
+  "input_hashes": {
+    "citation_master_v0_7_check/law_v0_7_result.json": "919fb9304b4c2a35284dbc5327cbfd93f21d897c48dbc686f0f074f9b0c23c76",
+    "citation_master_v0_7_check/check_law_v0_7.py": "34e20ada948254e3c9a2116620dd8adf3dd00a1d3a04e6b6211d04af03d30dbf",
+    "HANDOVER_20261225_v0_6_1_citations_final.md": "2fb7f0e20c69fe41e911bb0c1e13901576f9dfaf26061be149d36eafc97ea46e"
+  },
+  "provided_files_contain_revised_cards": false,
+  "added_legal_evidence_entries": 383,
+  "distinct_legal_labels": 54,
+  "current_evidence_coverage_exact": true,
+  "linked_source_string_checks_all_true": true,
+  "raw_eurlex_false": [
+    {
+      "label": "Hs:Recital 110",
+      "part": "110",
+      "entries": 36
+    }
+  ],
+  "raw_eurlex_false_preserved": true,
+  "recital_110_commission_page_rechecked": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/recital-110",
+  "eurlex_failure_explanation": "Unresolved by supplied artifacts; do not infer a quotation error or all-source success. Commission page contains the selected passage.",
+  "bibliographic_and_related_passage_fields_unchanged": {
+    "rel": true,
+    "relc": true,
+    "src": true,
+    "refs": true
+  },
+  "card_text_changes": 0,
+  "category_changes": 0,
+  "new_judge_calls": 0,
+  "original_checker_rerun": false,
+  "reproduction_limit": "Original map.json and downloaded source cache were not supplied in the check folder. Script has relative-path and runtime dependencies. This integration verifies saved results and coverage, not a fresh full 54-source audit.",
+  "workbook_hash_unchanged": "54af490d96e9c4608be099ddd71084d31022684b6618bc82a875a99bedcf62a2",
+  "timestamp": "2026-12-25T02:45:53.154071+00:00"
+}
