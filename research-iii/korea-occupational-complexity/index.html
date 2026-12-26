@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Occupational complexity, AI exposure and employment dynamics in Korea</title>
+<meta name="description" content="한국의 직업과 숙련 네트워크, AI 노출도, 고용 진입·이탈·지속을 연결하는 연구계획서.">
+<link rel="stylesheet" href="../../assets/style.css?v=7">
+<style>
+:root{--ink:#162d40;--muted:#526675;--accent:#147669;--line:#dce5e8;--paper:#f5f8f9}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:#fff;font-family:system-ui,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;line-height:1.8}
+.study-nav{border-bottom:1px solid var(--line);padding:15px 5%;display:flex;justify-content:space-between;gap:20px;font-size:.9rem}.study-nav a{color:var(--ink)}
+.study{max-width:1120px;margin:auto;padding:56px 32px 36px}.study h1{max-width:950px;font-size:clamp(2rem,4vw,3.25rem);line-height:1.18;letter-spacing:-.035em;margin:15px 0 24px;color:var(--ink)}
+.eyebrow{font-size:.76rem;letter-spacing:.12em;color:var(--accent);text-transform:uppercase;font-weight:750}.intro{font-size:1.12rem;max-width:840px;color:var(--muted)}
+.thesis{border-left:4px solid var(--accent);padding:12px 22px;margin:28px 0 34px;background:var(--paper);font-size:1.14rem;font-weight:650}
+.status{padding:18px 22px;border:1px solid var(--line);border-radius:10px;font-size:.91rem;color:var(--muted)}.status strong{color:var(--ink)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:28px 0 34px;padding:18px 0;gap:15px}.fact b{display:block;font-size:1.65rem;line-height:1.3}.fact span{font-size:.8rem;color:var(--muted)}
+.study-grid{display:grid;grid-template-columns:190px minmax(0,1fr);gap:48px;align-items:start;margin-top:46px}.contents{position:sticky;top:24px;font-size:.85rem}.contents p{font-size:.72rem;letter-spacing:.1em;color:var(--muted);font-weight:700}.contents a{display:block;padding:5px 0;color:var(--muted);text-decoration:none}.contents a:hover{color:var(--accent)}
+.study section{margin:0 0 48px;scroll-margin-top:24px}.study h2{font-size:1.5rem;line-height:1.4;margin:0 0 20px;letter-spacing:-.02em}.study h2 span{display:block;font-size:.77rem;font-weight:550;letter-spacing:.04em;color:var(--accent);margin-bottom:5px}.study h3{font-size:1.03rem;margin:25px 0 10px}.study p{margin:0 0 15px}.study li{margin:8px 0}.study ol,.study ul{padding-left:1.3em}
+.table-wrap{overflow-x:auto;max-width:100%;border:1px solid var(--line);border-radius:8px;margin:20px 0}.study table{width:100%;border-collapse:collapse;font-size:.84rem;line-height:1.65}.study th,.study td{padding:12px 14px;vertical-align:top;text-align:left;border-bottom:1px solid var(--line)}.study th{background:var(--paper);font-weight:650}.study tr:last-child td{border-bottom:0}.study td:first-child{font-weight:600}.formula{font-family:ui-monospace,SFMono-Regular,monospace;background:var(--paper);padding:16px 18px;font-size:.82rem;border-radius:6px;overflow-wrap:anywhere;line-height:1.9}.note{font-size:.85rem;color:var(--muted)}.study a{color:var(--accent);text-underline-offset:3px}.sources{font-size:.84rem}.study footer{border-top:1px solid var(--line);padding-top:22px;margin-top:30px;font-size:.8rem;color:var(--muted)}
+@media(max-width:760px){.study{padding:32px 20px}.study-grid{grid-template-columns:minmax(0,1fr);gap:28px;margin-top:28px}.contents{position:static;display:flex;flex-wrap:wrap;gap:6px 16px;border-bottom:1px solid var(--line);padding-bottom:20px}.contents p{width:100%;margin-bottom:0}.contents a{font-size:.78rem}.facts{grid-template-columns:repeat(2,1fr);gap:22px}.study h1{font-size:2rem}.study th,.study td{padding:10px;min-width:95px}.study section{margin-bottom:36px}.study-nav{font-size:.8rem}.thesis{padding:12px 16px;font-size:1rem}}
+</style>
+</head>
+<body>
+<nav class="study-nav" aria-label="Project navigation"><a href="../../research-iii.html">← Research III</a><span>Youngsam Chun · Research proposal</span></nav>
+<main class="study">
+<header>
+<p class="eyebrow">Economic complexity · Labour and skills · Korea first</p>
+<h1>Occupational complexity, AI exposure and employment dynamics in Korea</h1>
+<p class="intro">산업 안에서 새로운 직업이 생겨나고, 기존 직업이 사라지거나 유지되는 경로를 직업과 숙련의 연결 구조로 설명한다. AI 노출도가 이 경로를 어떻게 바꾸는지 검증하는 한국 우선 연구이다.</p>
+<p class="thesis">AI는 일자리를 한 번에 없애기보다, 일자리에 들어가는 경로와 버티는 조건을 먼저 바꿀 수 있다.</p>
+<div class="status"><strong>Research in development · 26 December 2026</strong><br>공개 직업 자료 수집과 측정 시안을 준비했다. 고용보험 미시자료 접근은 확정되지 않았으며, 산업×직업×기간 고용 패널도 아직 확보하지 못했다. 아래 가설과 모형은 연구계획이며 고용효과의 추정 결과가 아니다.</div>
+<div class="facts" aria-label="현재 확보한 자료"><div class="fact"><b>461</b><span>공개 직업 프로파일 O</span></div><div class="fact"><b>31</b><span>넓은 숙련 대리항목 S</span></div><div class="fact"><b>4,073</b><span>버전별 NCS 능력단위코드</span></div><div class="fact"><b>9 × 5</b><span>OECD 역량 영역과 수준</span></div></div>
+</header>
+<div class="study-grid">
+<aside class="contents" aria-label="Table of contents"><p>RESEARCH PLAN</p><a href="#questions">01 연구 질문</a><a href="#contribution">02 이론적 기여</a><a href="#variables">03 표기와 변수</a><a href="#data">04 데이터</a><a href="#methods">05 방법</a><a href="#hypotheses">06 가설</a><a href="#outputs">07 기대 산출물</a><a href="#limits">08 한계</a></aside>
+<article>
+<section id="questions"><h2><span>01 · Research questions</span>어떤 직업이 들어오고, 어떤 직업이 남는가</h2>
+<ol><li>산업 I가 이미 가진 직업 O와 숙련 S의 구성이 다음에 진입할 수 있는 직업의 범위를 제한하는가?</li><li>직업 연관성인 occupational relatedness, O_REL이 높을수록 고용의 entry와 sustain이 늘고 exit가 줄어드는가?</li><li>직업 복잡성인 occupational complexity, O_CPX가 높은 직업은 진입하기 어렵지만 일단 자리 잡으면 오래 유지되는가?</li><li>AI exposure, E는 연관성과 복잡성이 고용 진입·이탈·지속에 갖는 관계를 어떻게 조절하는가? 청년에게 다른 관계가 나타나는가?</li></ol>
+</section>
+<section id="contribution"><h2><span>02 · Theoretical contribution</span>AI 노출을 경로의존적 직업 다각화와 연결한다</h2>
+<p>Hidalgo식 economic complexity theory의 relatedness와 complexity를 직업과 숙련의 이원 네트워크인 bipartite network에 적용한다. 산업은 모든 직업으로 똑같이 다각화할 수 없으며, 기존 숙련과 가까운 직업을 수용할 여지가 더 클 수 있다. AI는 개별 직업의 대체 가능성과 함께 이 다각화 경로를 바꾸는 조건으로 분석한다.</p>
+<p>역량 C는 여러 과업에 걸친 일반 능력을 뜻하는 잠재 변수로 남겨 둔다. 실제 네트워크는 학습 가능한 구체적 숙련 S로 구성한다. O_CPX와 O_REL을 O–S 안에서 측정하고, 산업과 직업의 고용 자료에서는 결과변수만 관측한다.</p>
+<p>추가 전문가 패널이나 사람 검수 표본 없이 공개 분류와 관측 프로파일, 재현 가능한 계산 및 민감도 분석을 사용한다. 공개 분류와 OECD 기준표 자체에 이미 포함된 전문가 판단은 자료의 성격으로 명시한다.</p>
+<p class="sources">이론적 출발점은 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2705545/">Hidalgo &amp; Hausmann (2009)</a>와 <a href="https://centerforcollectivelearning.org/workingpapers/economic-complexity-theory-and-applications">Hidalgo (2021)</a>이다.</p>
+</section>
+<section id="variables"><h2><span>03 · Notation and variables</span>직접 관측하는 것과 잠재적인 것을 구분한다</h2>
+<div class="table-wrap"><table><thead><tr><th>표기</th><th>의미</th><th>분석에서의 역할</th></tr></thead><tbody>
+<tr><td>N · I · F</td><td>국가 · 산업 · 기업</td><td>한국 N을 우선한다. 기본 결과 단위는 I×O이며 F는 자료가 허용할 때 확장한다.</td></tr>
+<tr><td>O · T</td><td>직업 · 과업</td><td>공개 직업코드와 수행직무 서술을 보존한다. T의 반복 관측은 별도 확보가 필요하다.</td></tr>
+<tr><td>C</td><td>Capability, 잠재 역량</td><td>OECD 아홉 영역을 이론적 기준으로 둔다. S와 같은 관측변수로 취급하지 않는다.</td></tr>
+<tr><td>S</td><td>Skill, 학습 가능한 숙련</td><td>O–S 행렬의 열이다. KNOW의 넓은 대리항목과 NCS 세부 능력단위를 구분한다.</td></tr>
+<tr><td>O_REL · O_CPX</td><td>직업 연관성 · 복잡성</td><td>O–S에서 affinity와 복잡성을 계산한다. 산업별 O_REL density는 해당 산업의 기존 O 구성으로 가중한다.</td></tr>
+<tr><td>E</td><td>AI exposure, AI 노출도</td><td>S·T와 OECD 기준의 연결을 이용하는 조절변수이다. 현재 계산은 미검증 E_proxy이다.</td></tr>
+<tr><td>P · U</td><td>고용 · 실업</td><td>P의 entry·exit·sustain을 종속변수로 둔다. U는 이전 I·O를 관측할 수 있을 때 별도 연결한다.</td></tr>
+</tbody></table></div>
+</section>
+<section id="data"><h2><span>04 · Data</span>한국 자료를 먼저 연결한다</h2>
+<div class="table-wrap"><table><thead><tr><th>자료</th><th>확보 상태와 용도</th></tr></thead><tbody>
+<tr><td>임금직업포털 · KNOW</td><td>461개 직업의 업무수행능력·업무활동·지식·업무환경 및 직무 서술을 수집했다. 중요도 원점수와 수준 원점수, 백분위를 구분한다. 현재 O–S 시안은 일반·감각·운동 능력 13개를 제외한 31개 항목이며 461×31 행렬에 결측은 없다. 각 프로파일의 조사연도는 API에 명시되지 않는다.</td></tr>
+<tr><td>NCS</td><td>능력단위별 자격·훈련시간 10,064행과 버전별 능력단위코드 4,073개(버전 접미사를 제외한 기본코드 3,086개), 훈련 직무정의를 확보했다. 공식 NCS↔O 연결이 미확정이므로 31개 대리항목과 합치지 않았다. 지식·기술·태도 및 수준의 전체 상세자료는 추가 확보 대상이다.</td></tr>
+<tr><td>고용보험</td><td>2025년 11월 공개 통계표와 요약자료를 확보했다. 산업·연령·지역별 피보험자와 취득·상실 집계는 확인했으나, I×O×기간의 완전 패널이나 개인 이력을 확보한 것은 아니다. 후자는 자료 제공 및 분석시스템 접근 검토가 필요하다.</td></tr>
+<tr><td>경제활동인구조사 · 지역별고용조사</td><td>연간·분기 고용·실업 참조계열, 2025 연보, 2026년 상반기 및 2025년 하반기 산업·직업 특성 자료를 확보했다. 전체 취업자와 피보험 임금근로자의 대표성 차이를 점검한다. 주변 분포만으로 세부 I×O 결합표를 만들지는 않는다.</td></tr>
+<tr><td>분류와 연계표</td><td>KECO 2018과 신구 연계, KSIC 11↔10, KSCO 8 항목표를 확보했다. 현재 O의 고용직업분류 연결 461개 중 42개는 KECO 2018 코드표에 존재하지 않는다. 같은 숫자도 버전 확인 없이 결합하지 않는다.</td></tr>
+<tr><td>OECD · 비교 자료</td><td>공식 2025 beta 보고서와 도구의 45개 수준 설명을 구조화했다. O*NET 31.1의 선정 파일과 ESCO 1.2.1 English CSV는 비교·확장용으로만 보존한다.</td></tr>
+</tbody></table></div>
+<p class="note">원자료는 받은 그대로 보존하고 출처, 버전, 관측범위, 다운로드일, SHA-256을 파일별로 기록한다. 개인 식별정보와 재배포가 제한된 원자료는 이 페이지에 공개하지 않는다.</p>
+<p class="sources"><a href="https://www.wagework.go.kr/pt/b/a/retrieveCtgrSrch.do">임금직업포털</a> · <a href="https://www.data.go.kr/data/15157045/fileData.do">NCS 능력단위</a> · <a href="https://eis.work24.go.kr/eisps/main/index.do">고용행정통계</a> · <a href="https://kosis.kr/">KOSIS</a> · <a href="https://doi.org/10.1787/be745f04-en">OECD 공식 보고서</a> · <a href="https://aicapabilityindicators.oecd.org/ai-capability-indicator-tool.html">OECD 도구</a> · <a href="https://www.onetcenter.org/database.html">O*NET</a> · <a href="https://esco.ec.europa.eu/en/use-esco/download">ESCO</a></p>
+</section>
+<section id="methods"><h2><span>05 · Methods</span>측정부터 고용 사건까지의 분석 경로</h2>
+<h3>O–S bipartite network와 O_CPX</h3><p>O별 S 중요도로 행렬 W를 만들고 revealed comparative advantage, RCA를 이용해 상대적 특화 연결을 정의한다. S 다양성과 보편성을 반영한 이원 네트워크의 두 번째 고유벡터를 O_CPX 기본 지표로 사용하며 희소성 기반 지표와 비교한다. Nestedness는 NODF와 행·열 차수를 고정하는 귀무모형으로 별도 점검한다.</p>
+<div class="formula">RCA<sub>os</sub> = (W<sub>os</sub> / Σ<sub>s</sub>W<sub>os</sub>) / (Σ<sub>o</sub>W<sub>os</sub> / Σ<sub>os</sub>W<sub>os</sub>)<br>M<sub>os</sub> = 1[RCA<sub>os</sub> ≥ 1]<br>A<sub>O</sub> = D<sub>O</sub><sup>−1</sup> M D<sub>S</sub><sup>−1</sup> M<sup>T</sup></div>
+<h3>Semantic similarity와 co-occurrence</h3><p>주 방법은 S의 이름·정의에 기반한 semantic similarity, 의미적 유사도이다. S 벡터를 O의 중요도로 가중하고 O끼리의 affinity를 계산한다. 비교 방법은 같은 O–S 행렬에서 S의 공통 출현을 계산한 co-occurrence이다. 두 방식의 순위 상관과 상위 이웃 겹침을 보고하고 두 다국어 임베딩 모델을 비교한다.</p>
+<div class="formula">O_REL<sub>ito</sub> = Σ<sub>o′≠o</sub> φ<sub>oo′</sub>A<sub>ito′</sub> / Σ<sub>o′≠o</sub> φ<sub>oo′</sub></div>
+<p>산업별 relatedness density는 시점 t에 이미 존재하는 O를 기준으로 계산한다. 자기 직업을 제외하여 기계적인 자기상관을 줄인다. 고용 패널이 확보되기 전에는 O-pair affinity만 계산하며 산업별 O_REL을 관측했다고 하지 않는다. Co-occurrence는 실제 근로자 이동 자료가 아니다.</p>
+<h3>E의 집계 가정</h3><p>S·T 텍스트를 OECD 아홉 영역의 수준 설명과 연결하고 평균 방식, 최대 간격에 기반한 병목 방식, 도달 과업 비중을 비교한다. 영역 선택 수, AI 수준의 한 단계 상승, 영역 하나 제외, 임베딩 모델 변경에 따른 순위 이동을 보고한다. 의미 유사도로 요구 난도를 확인할 수는 없으므로 현 단계 결과는 E_proxy이며, 관측된 요구 수준이나 대체 확률이 아니다.</p>
+<h3>P의 entry · exit · sustain</h3><p>존재 지표 A는 고용 유무와 함께 최소 인원, 산업 내 고용 비중, 특화도 기준을 비교해 정의한다. Entry는 없던 I×O 셀에 고용이 생기는 사건이다. Exit는 존재하던 셀의 고용이 없어지는 사건이며 sustain은 다음 기간에도 존재하는 상태이다. 개인의 입사·이직·계속근무와 셀의 생성·소멸·지속은 별개로 분석한다. 단일 시점 T로 과업의 진입·이탈을 만들지 않는다.</p>
+<div class="formula">Entry risk set &nbsp; A<sub>t</sub> = 0 → A<sub>t+1</sub> = 1<br>Exit risk set &nbsp; A<sub>t</sub> = 1 → A<sub>t+1</sub> = 0<br>Sustain risk set &nbsp; A<sub>t</sub> = 1 → A<sub>t+1</sub> = 1</div>
+<p>위험집합 밖의 값, 누락 기간, 비공개 셀, 표본 없음은 0으로 처리하지 않는다. Exit와 sustain은 같은 위험집합에서 상보적이므로 독립적인 두 증거로 세지 않는다. 청년은 우선 15~29세를 구분하고 자료별 연령 정의를 병기한다.</p>
+<h3>Moderation model</h3><p>위험집합별 이산선택 모형에 O_REL, O_CPX, E와 O_REL×E 및 O_CPX×E를 포함한다. 산업·시점 효과와 기준 고용을 통제하고 청년 조건을 비교한다. 산업·직업·시점 고정효과를 모두 넣는 비교 사양에서는 시간불변 E와 O_CPX의 주효과가 흡수된다는 점을 명시한다. 반복 관측의 상관과 지속기간의 절단·검열을 고려한다.</p>
+<p class="note">현재 프로파일로 과거 고용을 설명하면 미래 정보가 들어갈 수 있다. 실제 검증에서는 기준시점 이전의 S·T를 확보하거나, 고정한 기준 이후의 고용 사건을 추적해야 한다.</p>
+</section>
+<section id="hypotheses"><h2><span>06 · Hypotheses</span>연관성의 법칙과 AI의 조절효과</h2>
+<div class="table-wrap"><table><thead><tr><th>가설</th><th>검증할 관계</th></tr></thead><tbody>
+<tr><td>H1 · Relatedness</td><td>O_REL이 높은 O는 entry와 sustain 가능성이 높고 exit 가능성이 낮다.</td></tr>
+<tr><td>H2 · Complexity</td><td>O_CPX가 높은 O는 진입 장벽이 높지만 진입 이후 지속기간이 길 수 있다.</td></tr>
+<tr><td>H3 · AI moderation</td><td>E가 높을수록 O_REL이 진입·지속을 돕는 관계가 약해지고 이탈 위험과의 관계가 달라진다. O_CPX와 E의 상호작용도 함께 검증한다.</td></tr>
+<tr><td>H4 · Youth and diversification</td><td>청년 entry가 먼저 약화될 수 있으며 기존 O와 가까운 직업으로 다각화할 경로가 좁은 산업에서 고용 조정이 더 클 수 있다.</td></tr>
+</tbody></table></div><p>이들은 예상 관계이며 확인된 사실이 아니다. 반대 방향도 허용하는 검정과 대안 사양을 함께 보고한다.</p>
+</section>
+<section id="outputs"><h2><span>07 · Expected outputs</span>점수 하나보다 측정의 안정성을 제시한다</h2>
+<ul><li>한국 O–S 행렬과 O–T 텍스트, 분류별 연결·미연결 목록, 파일별 출처·버전·해시.</li><li>O_CPX, O-pair affinity와 산업별 O_REL, OECD 기준 코드북 및 E 집계 민감도.</li><li>관측 위험집합을 명시한 P의 entry·exit·sustain 패널과 청년 비교. 자료 접근이 확보된 이후 추정한다.</li><li>모형과 기준을 바꿔도 유지되는 관계, 불안정한 순위, 측정할 수 없는 부분을 구분한 연구 메모와 재현 코드.</li></ul>
+<p>현재의 31개 S는 넓은 숙련 대리변수이므로 세부 NCS 연결을 보완할 필요가 있다. 초기 계산에서 측정 기준에 따른 순위 변화와 병목 점수의 구분력 부족을 발견하면 이를 연구의 진단 결과로 보고한다. 불안정한 점수를 확정적인 직업 순위로 공개하지 않는다.</p>
+</section>
+<section id="limits"><h2><span>08 · Limitations and interpretation</span>자료가 말해 주는 범위 안에서 해석한다</h2>
+<p>고용보험은 전체 취업자를 대표하지 않는다. 공개 집계의 분류 해상도, 반올림과 비공개 셀, 직종 기록의 정확도, 분류 개정은 모두 사건 측정에 영향을 준다. 표준 분류의 의미가 바뀐 것을 신규 직업의 진입으로 오인하지 않도록 버전과 연계 손실을 점검한다.</p>
+<p>Semantic similarity는 과업의 수행 난도나 AI가 실제로 수행할 수 있는 범위를 보장하지 않는다. 평균과 병목은 다른 가정이며 결과가 크게 다르면 그 불확실성을 유지한다. C는 잠재 변수이고, E는 기술의 도달 가능성에 관한 측정 시안이다. 도입 비용·조직 설계·수요·감독 책임을 포함한 고용효과와 동일시하지 않는다.</p>
+<p>AI와 고용의 관계에는 경기, 인구구조, 교육, 산업 수요가 함께 작용한다. 이 연구의 초기 결과는 연관성과 측정 타당도에 관한 것이며 인과적 일자리 소멸을 입증하지 않는다. 한국 자료의 연결과 시점 정합성을 먼저 검증한 후 프랑스·유럽·OECD로 확장한다.</p>
+<p class="note">철회된 OECD 직업 연결 분석은 인용하거나 사용하지 않는다. 이 페이지에서 사용한 OECD 자료는 공식 AI Capability Indicators 기준표이다.</p>
+</section>
+</article>
+</div>
+<footer>Youngsam Chun · 26 December 2026 · <a href="../../research-iii.html">Research III로 돌아가기</a><br>Independent research proposal. This project is not an official OECD occupational exposure assessment.</footer>
+</main>
+</body>
+</html>
